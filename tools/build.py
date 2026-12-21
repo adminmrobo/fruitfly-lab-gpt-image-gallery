@@ -100,11 +100,11 @@ def build_index():
         gc = gcard(g)
         style_line = f'<code>{E(gc["style_prompt"])}</code>' if gc else '<span class="mute">화풍 카드는 GPT 결과가 오면 채웁니다.</span>'
         head = "".join(f'<div class="ch c-{c}"><img src="img/faces/{c}.webp" alt="">{k}</div>' for c, k in CH)
-        srow = "".join(f'<div class="cell c-{c}">{img(f"img/style/{g}_{c}.webp", f"{v["name"]} 화풍 이미지 · {k}")}'
+        srow = "".join(f'<div class="cell c-{c}">{img(f"img/thumb/style/{g}_{c}.webp", f"{v["name"]} 화풍 이미지 · {k}")}'
                        f'<div class="cap"><b>{k}</b><span>style_{g}_{c}</span></div></div>' for c, k in CH)
         rows = []
         for s in v["members"]:
-            cells = "".join(f'<div class="cell c-{c}">{img(f"img/full/src_{s}_{c}.webp", f"src_{s} · {k}")}'
+            cells = "".join(f'<div class="cell c-{c}">{img(f"img/thumb/full/src_{s}_{c}.webp", f"src_{s} · {k}")}'
                             f'<div class="cap"><b>{k}</b><span>full_{s}_{c}</span></div></div>' for c, k in CH)
             rows.append(f'<div class="row"><a class="rl" href="src/src_{s}.html"><b>src_{s}</b><span>구조 분해 →</span></a>{cells}</div>')
         secs.append(f'''<section class="grp" data-g="{g}" id="{g}">
