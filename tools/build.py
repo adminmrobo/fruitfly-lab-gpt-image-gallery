@@ -1,0 +1,219 @@
+# -*- coding: utf-8 -*-
+"""GPT 이미지 갤러리 빌드: index.html + src/src_NNN.html
+    python3 tools/build.py
+그림은 img/full/src_NNN_<캐릭터>.webp, img/style/GNN_<캐릭터>.webp 이름으로 두면 자동으로 보이고,
+아직 없는 그림은 '그림 준비 중' 자리로 보인다(cards/*.json 이 있으면 화풍 카드도 채운다)."""
+import html, json, os, re
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+D = json.load(open(os.path.join(ROOT, "data/gallery.json"), encoding="utf-8"))
+E = html.escape
+CH = [("haru", "하루"), ("sia", "시아"), ("moa", "모아"), ("teacher", "작화선생")]
+AUTHOR = '글 · 안상선 ((주)M-Robo 대표) · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">저자 소개</a>'
+SRC_SITE = "https://adminmrobo.github.io/fruitfly-lab-expressions-for-image-prompt/prompts/"
+
+
+def card(sid):
+    p = os.path.join(ROOT, "data/cards", f"src_{sid}.json")
+    return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else None
+
+
+def gcard(gid):
+    p = os.path.join(ROOT, "data/cards", f"group_{gid}.json")
+    return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else None
+
+
+def img(path, alt, cls="ph"):
+    return (f'<div class="{cls}"><img loading="lazy" src="{path}" alt="{E(alt)}" '
+            f'onload="this.parentNode.classList.add(\'got\')" onerror="this.remove()">'
+            f'<span class="wait">그림 준비 중</span><span class="lb gpt">GPT</span></div>')
+
+
+# ---------- 다이어그램 ----------
+def flow(title, sub, steps, color):
+    """steps: (제목, 설명, [칩...], 강조여부)"""
+    W, y, out = 520, 14, []
+    for i, (t, d, chips, hi) in enumerate(steps):
+        h = 58 + (30 if chips else 0)
+        fill = color if hi else "#fff"
+        tc = "#fff" if hi else "#1d1b20"
+        out.append(f'<rect x="10" y="{y}" width="{W-20}" height="{h}" rx="12" fill="{fill}" stroke="{color}" stroke-width="1.5"/>')
+        out.append(f'<text x="28" y="{y+24}" font-size="15" font-weight="700" fill="{tc}">{E(t)}</text>')
+        out.append(f'<text x="28" y="{y+45}" font-size="12.5" fill="{tc}" opacity=".85">{E(d)}</text>')
+        if chips:
+            x = 28
+            for c in chips:
+                w = 14 + len(c) * 11.5
+                out.append(f'<rect x="{x}" y="{y+56}" width="{w}" height="22" rx="11" fill="{"#ffffff33" if hi else "#f4f2ee"}" stroke="{"#fff" if hi else "#e2ded8"}"/>'
+                           f'<text x="{x+w/2}" y="{y+71}" font-size="11.5" text-anchor="middle" fill="{tc}">{E(c)}</text>')
+                x += w + 6
+        y += h
+        if i < len(steps) - 1:
+            out.append(f'<path d="M{W/2} {y+3} v16" stroke="{color}" stroke-width="2"/><path d="M{W/2-6} {y+13} l6 8 l6 -8" fill="none" stroke="{color}" stroke-width="2"/>')
+            y += 24
+    return (f'<figure class="dg"><figcaption><b>{E(title)}</b><span>{E(sub)}</span></figcaption>'
+            f'<svg viewBox="0 0 {W} {y+14}" role="img" aria-label="{E(title)}" font-family="IBM Plex Sans KR, system-ui, sans-serif">{"".join(out)}</svg></figure>')
+
+
+DG_A = flow("A · 자체 이미지 구조 라이브러리로 생성", "로컬 서버에서 분석하고 로컬 Qwen으로 그린다 (src_001~508 방식)", [
+    ("원본 그림", "분석용으로만 쓰고 싣지 않는다", [], False),
+    ("① 서버 분석", "관절점 17개 + 카드 값(카메라·구도·배경·헤어·의상·감정·화풍)", ["포즈", "카메라", "구도", "피부색 비율"], False),
+    ("② 자체 이미지 구조 라이브러리", "연구실이 직접 만든 참고 그림 묶음", ["얼굴 그림", "라이브러리 전신", "포즈 막대 인형", "표정 라이브러리"], True),
+    ("③ 구조화된 프롬프트", "주제 · 참고 그림 규칙 · 카메라 · 포즈 · 의상 · 헤어 · 감정 · 화풍 8줄", [], False),
+    ("④ 로컬 Qwen-Image-2.1", "회원님 서버 RTX 5060 Ti · ComfyUI", [], False),
+    ("결과 — 로컬 생성 라벨", "구조 분해 페이지 src_NNN에 싣는다", [], False)], "#d9480f")
+DG_B = flow("B · GPT로 만든 이미지 구조 라이브러리로 생성", "화풍을 GPT로 뽑아 라이브러리로 쌓고, 그 라이브러리로 그린다 (src_509~590)", [
+    ("원본 그림", "분석용으로만 쓰고 싣지 않는다", [], False),
+    ("① 화풍 묶음 11개", "비슷한 화풍끼리 묶고 원본에서 색 5개·채도·밝기·대비를 계산", ["G01~G11", "색 코드"], False),
+    ("② GPT 이미지 구조 라이브러리", "GPT가 만든 화풍 참고 자료", ["화풍 카드(글)", "화풍 이미지 44장"], True),
+    ("③ GPT 완성본", "참고 1 원본(포즈·구도·배경) + 2 화풍 이미지 + 3 얼굴 그림", ["82 × 4명 = 328장"], False),
+    ("④ 로컬 Qwen으로도 생성 (다음 단계)", "화풍 이미지를 참고 그림으로, 화풍 카드를 화풍 줄로 붙인다", [], False),
+    ("결과 — GPT · 로컬 나란히 비교", "같은 원본, 같은 캐릭터로 두 결과를 견준다", [], False)], "#1971c2")
+
+CSS = open(os.path.join(ROOT, "tools/site.css"), encoding="utf-8").read()
+HEAD = ('<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
+        '<title>{t}</title><meta name="description" content="{d}">'
+        '<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">'
+        '<style>' + CSS + '</style></head><body>')
+
+
+def page_head(t,d):
+    return HEAD.replace('{t}',E(t)).replace('{d}',E(d))
+
+
+def avg_palette(gid):
+    out = []
+    for s in D["groups"][gid]["reps"]:
+        out += D["src"][s]["palette"][:3]
+    return out[:6]
+
+
+# ---------- 목록 ----------
+def build_index():
+    G = D["groups"]
+    tabs = '<button class="tab on" data-g="all">전체</button>' + "".join(
+        f'<button class="tab" data-g="{g}"><span class="pid">{g}</span>{E(v["name"])}</button>' for g, v in G.items())
+    chips = "".join(f'<button class="tab chr on" data-c="{c}"><img src="img/faces/{c}.webp" alt="">{k}</button>' for c, k in CH)
+    secs = []
+    for g, v in G.items():
+        sw = "".join(f'<i style="background:{c}"></i>' for c in avg_palette(g))
+        gc = gcard(g)
+        style_line = f'<code>{E(gc["style_prompt"])}</code>' if gc else '<span class="mute">화풍 카드는 GPT 결과가 오면 채웁니다.</span>'
+        head = "".join(f'<div class="ch c-{c}"><img src="img/faces/{c}.webp" alt="">{k}</div>' for c, k in CH)
+        srow = "".join(f'<div class="cell c-{c}">{img(f"img/style/{g}_{c}.webp", f"{v["name"]} 화풍 이미지 · {k}")}'
+                       f'<div class="cap"><b>{k}</b><span>style_{g}_{c}</span></div></div>' for c, k in CH)
+        rows = []
+        for s in v["members"]:
+            cells = "".join(f'<div class="cell c-{c}">{img(f"img/full/src_{s}_{c}.webp", f"src_{s} · {k}")}'
+                            f'<div class="cap"><b>{k}</b><span>full_{s}_{c}</span></div></div>' for c, k in CH)
+            rows.append(f'<div class="row"><a class="rl" href="src/src_{s}.html"><b>src_{s}</b><span>구조 분해 →</span></a>{cells}</div>')
+        secs.append(f'''<section class="grp" data-g="{g}" id="{g}">
+<div class="gh"><h2><span class="pid">{g}</span>{E(v["name"])}</h2><div class="sw">{sw}</div><p>원본 {len(v["members"])}장 · 대표 원본 {", ".join("src_"+r for r in v["reps"])} · {style_line}</p></div>
+<div class="row hd"><div class="rl"></div>{head}</div>
+<div class="row st"><div class="rl"><b>화풍 이미지</b><span>참고 그림 2번</span></div>{srow}</div>
+{"".join(rows)}</section>''')
+    total = 44 + 328
+    body = f'''<header class="top"><div class="eyebrow">Fruit Fly Lab · GPT Image Gallery v0.1 · 시안</div>
+<div class="badge">이 갤러리의 그림 {total}장은 모두 <b>GPT 이미지 API</b>로 생성했습니다</div>
+<h1>초파리 연구실 GPT 이미지 갤러리</h1>
+<p class="lede">새 원본 82장을 화풍 묶음 11개로 나누고, GPT로 만든 <b>화풍 이미지</b>를 참고 그림 삼아 하루·시아·모아·작화선생 네 명을 원본의 포즈·구도·배경 그대로 다시 그렸습니다. 원본 그림은 싣지 않습니다. 원본 번호를 누르면 열 가지로 나눠 읽은 구조 분해 페이지로 갑니다.</p>
+<div class="stats"><div><b>82</b>원본</div><div><b>11</b>화풍 묶음</div><div><b>44</b>화풍 이미지</div><div><b>328</b>완성본</div><div><b id="got">0</b>도착 / {total}</div></div>
+<p class="by">{AUTHOR}</p></header>
+<section class="dgs"><h2 class="sh">두 가지 생성 흐름</h2><div class="dgw">{DG_A}{DG_B}</div>
+<p class="mute small">A의 라이브러리는 연구실이 직접 만든 참고 그림(얼굴·전신·포즈·표정)이고, B의 라이브러리는 GPT가 원본의 화풍을 읽고 만든 화풍 카드와 화풍 이미지입니다. 이 갤러리는 B의 ③ 결과를 모두 보여 줍니다.</p></section>
+<nav class="bar"><div class="in"><div class="tabs">{tabs}</div><span class="sep"></span><div class="tabs">{chips}</div><span class="spacer"></span>
+<div class="filters"><button class="on" data-f="all">모두</button><button data-f="got">도착한 그림</button><button data-f="wait">준비 중</button></div></div></nav>
+<main>{"".join(secs)}</main>
+<footer><p>그림은 모두 GPT 이미지 API로 생성(라벨 <span class="lb gpt">GPT</span>). 참고 그림은 1 원본(포즈·카메라·구도·배경·의상) · 2 같은 묶음의 화풍 이미지 · 3 캐릭터 얼굴 그림, 두 명 원본(src_537·557·573)은 4 짝 캐릭터 얼굴 그림을 더했습니다. 색 코드·채도·밝기·대비는 원본 픽셀에서 계산한 값입니다. 앞선 원본 508장은 <a href="{SRC_SITE}index.html">그림 한 장 구조 분해</a>에 있습니다.</p><p>{AUTHOR}</p></footer>
+<script>{JS_INDEX}</script></body></html>'''
+    open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write(
+        page_head(t="초파리 연구실 GPT 이미지 갤러리", d="GPT로 만든 화풍 이미지와 완성본 372장을 화풍 묶음별로 보여 줍니다.") + body)
+
+
+JS_INDEX = r"""
+const $=(s,r=document)=>[...r.querySelectorAll(s)];
+function count(){document.getElementById('got').textContent=$('.ph.got').length}
+setInterval(count,800);
+let G='all',F='all';const C=new Set(['haru','sia','moa','teacher']);
+function apply(){$('.grp').forEach(s=>s.hidden=!(G==='all'||s.dataset.g===G));
+ ['haru','sia','moa','teacher'].forEach(c=>$('.c-'+c).forEach(e=>e.hidden=!C.has(c)));
+ document.body.dataset.f=F;}
+$('.tab[data-g]').forEach(b=>b.onclick=()=>{G=b.dataset.g;$('.tab[data-g]').forEach(x=>x.classList.toggle('on',x===b));apply();});
+$('.chr').forEach(b=>b.onclick=()=>{const c=b.dataset.c;if(C.has(c)&&C.size>1)C.delete(c);else C.add(c);b.classList.toggle('on',C.has(c));apply();});
+$('.filters button').forEach(b=>b.onclick=()=>{F=b.dataset.f;$('.filters button').forEach(x=>x.classList.toggle('on',x===b));apply();});
+"""
+
+# ---------- 구조 분해 페이지 ----------
+TAGS = [("Illustration", "형식", "t0"), ("Layout", "구도·포즈·배경(원본)", "t2"), ("Outfit", "의상", "t4"), ("Character", "인물", "t1"),
+        ("Art style", "화풍", "t7"), ("Do not copy", "얼굴 막기", "t5"), ("No text", "글자 막기", "t6")]
+CARD_KEYS = [("line_art", "선"), ("shading", "명암"), ("lighting", "빛"), ("texture_rendering", "질감"), ("eyes", "눈"),
+             ("background_treatment", "배경 처리"), ("saturation_contrast", "채도와 대비"), ("style_prompt", "화풍 문장")]
+WAIT = '<p class="mute">서버 분석 꾸러미 결과가 오면 채웁니다.</p>'
+
+
+def blocks(prompt):
+    out = []
+    for line in prompt.split("\n"):
+        tag = next(((k, c) for p, k, c in TAGS if line.startswith(p)), ("기타", "t0"))
+        out.append(f'<div class="pb"><span class="tg {tag[1]}">{tag[0]}</span><code>{E(line)}</code></div>')
+    return "".join(out)
+
+
+def build_src(sid, prev, nxt):
+    s = D["src"][sid]; g = s["group"]; gv = D["groups"][g]
+    w, h = s["size"]
+    two = sid in ("537", "557", "573")
+    cd = card(sid)
+    sw = "".join(f'<div class="swc"><i style="background:{c}"></i><code>{c}</code><span>{p}%</span></div>' for c, p in zip(s["palette"], s["share"]))
+    bars = "".join(f'<div class="bl"><span>{k}</span><div class="bar"><i style="width:{min(100,v):.0f}%"></i></div><span>{v}</span></div>'
+                   for k, v in (("채도", s["sat"]), ("밝기", s["bright"]), ("대비", s["contrast"])))
+    warm = "따뜻한 쪽" if s["warm"] > 3 else ("차가운 쪽" if s["warm"] < -3 else "중간")
+    if cd:
+        rows = "".join(f'<tr><th>{k}</th><td>{E(str(cd.get(key,"")))}</td></tr>' for key, k in CARD_KEYS)
+        ko = E(cd.get("ko_summary", ""))
+    else:
+        rows = "".join(f'<tr><th>{k}</th><td class="mute">GPT 화풍 카드가 오면 채웁니다</td></tr>' for _, k in CARD_KEYS)
+        ko = "GPT 화풍 카드 도착 전"
+    cards = [(1, "포즈", "관절점", WAIT), (2, "카메라 위치", "카드 값", WAIT), (3, "구도", "관절점에서 계산", WAIT),
+             (4, "주변 배경", "카드 값", WAIT), (5, "헤어스타일", "카드 값",
+              '<table class="ht"><tr><th>하루</th><td>정수리 번 2개 + 앞머리 가운데 남색 줄</td></tr><tr><th>시아</th><td>흑발, 머리 장식 없음</td></tr><tr><th>모아</th><td>흰 프릴 머리띠 + 왼쪽 귀 흰 리본</td></tr><tr><th>작화선생</th><td>남색 단발, 왼쪽 귀 연필</td></tr></table>' + WAIT),
+             (6, "의상과 분위기", "카드 값", WAIT), (7, "신체 비율", "관절점에서 계산", WAIT), (8, "피부색 비율", "원본에서 계산", WAIT),
+             (9, "감정", "카드 값", WAIT)]
+    cg = "".join(f'<div class="c"><h2><b>{n}</b>{t}<span class="auto">{a}</span></h2>{b}</div>' for n, t, a, b in cards)
+    c10 = f'''<div class="c wide"><h2><b>10</b>화풍<span class="auto calc">원본에서 계산 + GPT 화풍 카드</span></h2>
+<p><b>{gv["name"]}</b> 묶음({g}) — {ko}</p>
+<div class="c10"><div><h3>색 5개 (면적 순)</h3><div class="sws">{sw}</div>{bars}<p class="small mute">색 온도: {warm} (빨강−파랑 {s["warm"]:+.1f})</p></div>
+<div><h3>화풍 카드</h3><table class="ht">{rows}</table></div></div></div>'''
+    tabs, panes = [], []
+    for i, (c, k) in enumerate(CH):
+        j = D["jobs"][f"full_{sid}_{c}"]
+        refs = " · ".join(E(r.replace("out:", "")) for r in j["refs"])
+        tabs.append(f'<button class="tab{" on" if i==0 else ""}" data-p="{c}"><img src="../img/faces/{c}.webp" alt="">{k}</button>')
+        panes.append(f'''<div class="pane" id="p-{c}"{"" if i==0 else " hidden"}>
+<div class="res">{img(f"../img/full/src_{sid}_{c}.webp", f"src_{sid} · {k} · GPT 완성본", "ph big")}
+<div class="small"><span class="lb gpt">GPT 생성</span> full_{sid}_{c} · {j["size"]}</div>
+<div class="sty">{img(f"../img/style/{g}_{c}.webp", f"{gv['name']} 화풍 이미지 · {k}")}<span class="small mute">참고 2번 — 화풍 이미지 {g} · {k}</span></div></div>
+<div class="pr"><p class="refs">참고 그림: {refs}</p>{blocks(j["prompt"])}<button class="cp" data-k="{c}">프롬프트 복사</button></div></div>''')
+    prompts = json.dumps({c: D["jobs"][f"full_{sid}_{c}"]["prompt"] for c, _ in CH}, ensure_ascii=False)
+    nav = f'<a href="src_{prev}.html">← src_{prev}</a> · <a href="../index.html#{g}">갤러리</a> · <a href="src_{nxt}.html">src_{nxt} →</a>'
+    body = f'''<header class="sh2"><main><p class="nav">{nav}</p><h1>그림 한 장을 열 가지로 나눠 읽기 — src_{sid}</h1>
+<p class="mute">원본 그림은 싣지 않고 분석값만 보입니다. 아래 값과 GPT 화풍 이미지로 조립한 프롬프트, GPT 결과 네 장을 함께 실었습니다.</p>
+<div class="pills"><span>원본 {w}×{h}</span><span>인물 {"2명" if two else "1명"}</span><span>화풍 묶음: {g} {gv["name"]}</span><span>결과: 4명 모두</span></div></main></header>
+<main><div class="grid">{cg}{c10}</div>
+<section class="ps"><h2>구조화된 프롬프트와 결과 — 실제로 돌린 그대로</h2><p class="mute small">참고 그림은 1 원본 · 2 화풍 이미지 · 3 얼굴 그림{" · 4 짝 캐릭터 얼굴 그림" if two else ""} 순서입니다. 수위 기준선 문장은 넣지 않았습니다(GPT 자체 기준).</p>
+<div class="tabs pt">{"".join(tabs)}</div>{"".join(panes)}</section>
+<p class="small mute">표시: <span class="auto">카드 값</span> 서버에서 읽은 값 · <span class="auto calc">계산</span> 관절점·픽셀에서 계산한 값. 결과 그림은 모두 GPT 이미지 API로 생성했습니다.</p>
+<p class="nav">{nav}</p><p class="small">{AUTHOR}</p></main>
+<script>const P={prompts};
+document.querySelectorAll('.pt .tab').forEach(b=>b.onclick=()=>{{document.querySelectorAll('.pt .tab').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('.pane').forEach(p=>p.hidden=p.id!=='p-'+b.dataset.p)}});
+document.querySelectorAll('.cp').forEach(b=>b.onclick=()=>{{navigator.clipboard.writeText(P[b.dataset.k]).then(()=>{{b.textContent='복사했습니다';setTimeout(()=>b.textContent='프롬프트 복사',1400)}})}});</script></body></html>'''
+    os.makedirs(os.path.join(ROOT, "src"), exist_ok=True)
+    open(os.path.join(ROOT, "src", f"src_{sid}.html"), "w", encoding="utf-8").write(
+        page_head(t=f"src_{sid} 구조 분해 — GPT 이미지 갤러리", d=f"원본 src_{sid}를 열 가지로 나눠 읽고 GPT 결과 네 장을 함께 보여 줍니다.") + body)
+
+
+build_index()
+ids = sorted(D["src"])
+for i, s in enumerate(ids):
+    build_src(s, ids[i - 1], ids[(i + 1) % len(ids)])
+print("index + src", len(ids))

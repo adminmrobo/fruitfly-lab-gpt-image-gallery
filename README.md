@@ -1,0 +1,17 @@
+# fruitfly-lab-gpt-image-gallery
+
+초파리 연구실 **GPT 이미지 갤러리** — 새 원본 82장(src_509~590)을 화풍 묶음 11개로 나누고, GPT로 만든 화풍 이미지(44장)를 참고 그림 삼아 하루·시아·모아·작화선생 네 명을 원본의 포즈·구도·배경으로 다시 그린 결과(328장)를 모두 보여 줍니다. 원본 그림은 싣지 않습니다.
+
+- `index.html` — 갤러리(화풍 묶음 탭 · 캐릭터 필터 · 도착/준비 중 필터) + 생성 흐름 다이어그램 2개(A 자체 이미지 구조 라이브러리 / B GPT로 만든 이미지 구조 라이브러리)
+- `src/src_NNN.html` — 원본별 열 가지 구조 분해(형식은 [fruitfly-lab-expressions-for-image-prompt](https://adminmrobo.github.io/fruitfly-lab-expressions-for-image-prompt/)와 같음) + 실제로 돌린 GPT 프롬프트와 결과 네 장
+- 아직 없는 그림은 '그림 준비 중' 자리로 보이고, 파일이 들어오면 자동으로 보입니다.
+
+## 그림 넣기
+```
+python3 tools/import_gpt.py <GPT out 폴더> [<cards 폴더>]   # WebP 변환 + 화풍 카드 복사 + 다시 빌드
+python3 tools/build.py                                      # 페이지만 다시 만들기
+```
+
+모든 그림은 GPT 이미지 API로 생성했습니다(라벨 `GPT`). 색 코드·채도·밝기·대비는 원본 픽셀에서 계산한 값입니다.
+
+글 · 안상선 ((주)M-Robo 대표)
