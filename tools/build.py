@@ -3,10 +3,13 @@
     python3 tools/build.py
 그림은 img/full/src_NNN_<캐릭터>.webp, img/style/GNN_<캐릭터>.webp 이름으로 두면 자동으로 보이고,
 아직 없는 그림은 '그림 준비 중' 자리로 보인다(cards/*.json 이 있으면 화풍 카드도 채운다)."""
-import html, json, os, re
+import html, json, math, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import analysis as A
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D = json.load(open(os.path.join(ROOT, "data/gallery.json"), encoding="utf-8"))
+POSE = json.load(open(os.path.join(ROOT, "data/pose.json"), encoding="utf-8"))
 E = html.escape
 CH = [("haru", "하루"), ("sia", "시아"), ("moa", "모아"), ("teacher", "작화선생")]
 AUTHOR = '글 · 안상선 ((주)M-Robo 대표) · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">저자 소개</a>'
@@ -16,6 +19,64 @@ SRC_SITE = "https://adminmrobo.github.io/fruitfly-lab-expressions-for-image-prom
 def card(sid):
     p = os.path.join(ROOT, "data/cards", f"src_{sid}.json")
     return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else None
+
+
+def scard(sid):
+    p = os.path.join(ROOT, "data/scene", f"src_{sid}.json")
+    return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else None
+
+
+AGE = {"t": "10대풍 차림 — 성인 20대로", "y": "20대 캐주얼", "a": "30대 이상 정장·오피스"}
+SW = '<p class="mute">GPT 장면 카드가 오면 채웁니다.</p>'
+
+
+def nine(sid):
+    pd = POSE[sid]; W, H = pd["w"], pd["h"]; ppl = pd["people"]; sc = scard(sid)
+    v = lambda k: E(str(sc.get(k, ""))) if sc else ""
+    line = lambda t, k: f'<p><small>{t}:</small> {v(k)}</p>' if sc else ""
+    if ppl:
+        st, _ = A.stick_svg(ppl, W, H)
+        note = f"CPU 포즈 모델(YOLO11-pose)로 뽑은 관절점 17개(사람 {len(ppl)}명). 애니 그림에서는 근사값입니다."
+    else:
+        st, note = '<p class="mute">사람을 찾지 못해 막대 인형이 없습니다.</p>', ""
+    c = A.comp(ppl, W, H) if ppl else None
+    compp = (f"얼굴이 가로 <b>{c['col']}</b>, 세로 <b>{c['row']}</b> 3분의 1 구역에 있습니다. 인물이 화면 높이의 <b>{c['hcov']:.0f}%</b>, 너비의 <b>{c['wcov']:.0f}%</b>를 차지하고, 얼굴은 위에서 {c['head']:.0f}% 지점입니다."
+             if c else "관절점이 없어 구도를 계산하지 못했습니다.")
+    rat = '<p class="mute">관절점이 없어 비율을 계산하지 못했습니다.</p>'
+    if ppl:
+        k = ppl[0]; ok = lambda i: k[i][2] > 0.3; d = lambda a, b: math.dist(k[a][:2], k[b][:2])
+        vals = []
+        if ok(5) and ok(6): vals.append(("어깨너비", d(5, 6)))
+        if ok(11) and ok(12): vals.append(("엉덩이 너비", d(11, 12)))
+        if ok(5) and ok(6) and ok(11) and ok(12):
+            vals.append(("어깨→엉덩이", math.dist(((k[5][0]+k[6][0])/2, (k[5][1]+k[6][1])/2), ((k[11][0]+k[12][0])/2, (k[11][1]+k[12][1])/2))))
+        legs = [d(11, 13)+d(13, 15) for _ in [0] if ok(11) and ok(13) and ok(15)] + [d(12, 14)+d(14, 16) for _ in [0] if ok(12) and ok(14) and ok(16)]
+        if legs: vals.append(("다리(엉덩이→발목)", max(legs)))
+        if vals:
+            mx = max(x for _, x in vals); tv = dict(vals); notes = []
+            rat = '<div class="rows">' + "".join(A.bar(n, round(x), mx, "px") for n, x in vals) + "</div>"
+            if "어깨너비" in tv and tv.get("엉덩이 너비"): notes.append(f"어깨너비 ÷ 엉덩이 너비 = <b>{tv['어깨너비']/tv['엉덩이 너비']:.2f}</b>")
+            if "다리(엉덩이→발목)" in tv and tv.get("어깨→엉덩이"): notes.append(f"다리 ÷ 상체 = <b>{tv['다리(엉덩이→발목)']/tv['어깨→엉덩이']:.2f}</b>")
+            rat += "<p>" + (" · ".join(notes) or "잘린 샷이라 다리 길이를 잴 수 없습니다.") + "</p>"
+    sk = pd["skin"]
+    skh = '<div class="rows">' + A.bar("색만으로 잰 값", sk["colour"], 100, "%", "#adb5bd")
+    if sk["inside"] is not None:
+        pp = " · ".join(f"{n} {x:.1f}" for n, x in sk["parts"].items() if x >= 0.05)
+        skh += A.bar("관절점 영역 안", sk["inside"], 100, "%") + f'</div><p>색만으로 재면 배경·머리·옷의 비슷한 색까지 잡힙니다. 얼굴·목·팔·손·몸통·다리 영역 안에서만 재면 <b>{sk["inside"]:.1f}%</b>({pp}).</p>'
+    else:
+        skh += '</div><p>관절점이 없어 영역 안 값은 계산하지 못했습니다.</p>'
+    pose_b = st + (line("카드", "pose") + line("손", "hand") if sc else SW) + f'<small>{note}</small>'
+    cam_b = (A.cam_svg(sc.get("yaw", 0), sc.get("pitch", 0), sc.get("shot", "full")) + line("빛", "light")) if sc else SW
+    bg_b = (line("배경", "bg") + line("소품", "props") + line("빛", "light")) if sc else SW
+    hair_b = ((f'<p><b>{v("hair")}</b></p>' if sc else SW) + '<table class="ht"><tr><th>하루</th><td>정수리 번 2개 + 앞머리 가운데 남색 줄</td></tr><tr><th>시아</th><td>흑발, 머리 장식 없음</td></tr><tr><th>모아</th><td>흰 프릴 머리띠 + 왼쪽 귀 흰 리본</td></tr><tr><th>작화선생</th><td>남색 단발, 왼쪽 귀 연필</td></tr></table>')
+    out_b = (f'<p>{v("outfit")}</p><p><small>나이 느낌:</small> {E(AGE.get(sc.get("age",""), str(sc.get("age",""))))}</p>') if sc else SW
+    try: pct = int(sc.get("pct", 0)) if sc else 0
+    except Exception: pct = 0
+    emo_b = (f'<p><b>{v("expr")}, 세기 {pct}%</b> — 시선: {v("gaze")}</p><div class="bar"><i style="width:{pct}%;background:#f08c00"></i></div><small>세기 % 기준: 30% 이하 은은함 · 60% 이하 분명함 · 그 이상 강함</small>') if sc else SW
+    G_ = "GPT 장면 카드"
+    return [(1, "포즈", "관절점 + " + G_, pose_b), (2, "카메라 위치", G_, cam_b), (3, "구도", "관절점에서 계산", A.comp_svg(c, ppl, W, H) + f"<p>{compp}</p>"),
+            (4, "주변 배경", G_, bg_b), (5, "헤어스타일", G_, hair_b), (6, "의상과 분위기", G_, out_b),
+            (7, "신체 비율", "관절점에서 계산", rat), (8, "피부색 비율", "원본에서 계산", skh), (9, "감정", G_, emo_b)]
 
 
 def gcard(gid):
@@ -174,11 +235,7 @@ def build_src(sid, prev, nxt):
     else:
         rows = "".join(f'<tr><th>{k}</th><td class="mute">GPT 화풍 카드가 오면 채웁니다</td></tr>' for _, k in CARD_KEYS)
         ko = "GPT 화풍 카드 도착 전"
-    cards = [(1, "포즈", "관절점", WAIT), (2, "카메라 위치", "카드 값", WAIT), (3, "구도", "관절점에서 계산", WAIT),
-             (4, "주변 배경", "카드 값", WAIT), (5, "헤어스타일", "카드 값",
-              '<table class="ht"><tr><th>하루</th><td>정수리 번 2개 + 앞머리 가운데 남색 줄</td></tr><tr><th>시아</th><td>흑발, 머리 장식 없음</td></tr><tr><th>모아</th><td>흰 프릴 머리띠 + 왼쪽 귀 흰 리본</td></tr><tr><th>작화선생</th><td>남색 단발, 왼쪽 귀 연필</td></tr></table>' + WAIT),
-             (6, "의상과 분위기", "카드 값", WAIT), (7, "신체 비율", "관절점에서 계산", WAIT), (8, "피부색 비율", "원본에서 계산", WAIT),
-             (9, "감정", "카드 값", WAIT)]
+    cards = nine(sid)
     cg = "".join(f'<div class="c"><h2><b>{n}</b>{t}<span class="auto">{a}</span></h2>{b}</div>' for n, t, a, b in cards)
     c10 = f'''<div class="c wide"><h2><b>10</b>화풍<span class="auto calc">원본에서 계산 + GPT 화풍 카드</span></h2>
 <p><b>{gv["name"]}</b> 묶음({g}) — {ko}</p>
@@ -198,7 +255,7 @@ def build_src(sid, prev, nxt):
     nav = f'<a href="src_{prev}.html">← src_{prev}</a> · <a href="../index.html#{g}">갤러리</a> · <a href="src_{nxt}.html">src_{nxt} →</a>'
     body = f'''<header class="sh2"><main><p class="nav">{nav}</p><h1>그림 한 장을 열 가지로 나눠 읽기 — src_{sid}</h1>
 <p class="mute">원본 그림은 싣지 않고 분석값만 보입니다. 아래 값과 GPT 화풍 이미지로 조립한 프롬프트, GPT 결과 네 장을 함께 실었습니다.</p>
-<div class="pills"><span>원본 {w}×{h}</span><span>인물 {"2명" if two else "1명"}</span><span>화풍 묶음: {g} {gv["name"]}</span><span>결과: 4명 모두</span></div></main></header>
+<div class="pills"><span>원본 {w}×{h}</span><span>인물 {"2명" if two else "1명"}</span><span>관절점: {len(POSE[sid]["people"])}명</span><span>화풍 묶음: {g} {gv["name"]}</span><span>결과: 4명 모두</span></div></main></header>
 <main><div class="grid">{cg}{c10}</div>
 <section class="ps"><h2>구조화된 프롬프트와 결과 — 실제로 돌린 그대로</h2><p class="mute small">참고 그림은 1 원본 · 2 화풍 이미지 · 3 얼굴 그림{" · 4 짝 캐릭터 얼굴 그림" if two else ""} 순서입니다. 수위 기준선 문장은 넣지 않았습니다(GPT 자체 기준).</p>
 <div class="tabs pt">{"".join(tabs)}</div>{"".join(panes)}</section>
