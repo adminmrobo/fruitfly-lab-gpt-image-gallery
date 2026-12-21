@@ -1,0 +1,89 @@
+{
+  "line_art": "Fine warm dark contours with precise internal details and painterly softened edges",
+  "shading": "Dimensional cel-painterly gradients, rich warm browns with cool contrasting shade",
+  "lighting": "Natural directional outdoor or urban light, rim gleams and reflected glow",
+  "texture_rendering": "Detailed painterly digital rendering, refined surface patterns and fine hair detail",
+  "eyes": "Gradient irises, delicate lashes and clear catchlights",
+  "background_treatment": "Richly drawn urban streets with layered buildings, foliage, depth and natural perspective",
+  "ko_summary": "세밀한 도시 풍경과 재질감, 자연광의 입체적 채색을 강조함.",
+  "color_palette": "off-white #eaddda ≈21.4%; dark brown #2d2017 ≈19.9%; taupe #bea391 ≈18.9%; brown #644a3b ≈18.4%; muted purple #916b91 ≈9.8%",
+  "saturation_contrast": "Moderate saturation 30.0/100; mid-bright brightness 50.6/100; high contrast 26.7/100; warmth (red minus blue) +8.6. Member ranges: sat 16.3–41.1, bright 38.6–70.3, contrast 22.1–30.7.",
+  "style_prompt": "Fine warm dark contours with precise internal details and painterly softened edges; Dimensional cel-painterly gradients, rich warm browns with cool contrasting shade; Natural directional outdoor or urban light, rim gleams and reflected glow; Detailed painterly digital rendering, refined surface patterns and fine hair detail; Gradient irises, delicate lashes and clear catchlights; Richly drawn urban streets; Palette #eaddda, #2d2017, #bea391; Saturation 30.0, brightness 50.6, contrast 26.7 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G07",
+  "_group_name": "세밀한 거리 풍경 회화풍",
+  "_members": [
+    "525",
+    "531",
+    "547",
+    "561",
+    "578",
+    "584",
+    "590"
+  ],
+  "_palette_method": "Weighted CIELAB clustering of supplied top-five source palettes, equal image weight. Hex is an exact representative source hex; percentages are mean area contributions from supplied top-five palettes, not newly measured all-pixel coverage.",
+  "_palette_details": [
+    {
+      "hex": "#eaddda",
+      "name": "off-white",
+      "mean_top5_area_share": 21.4,
+      "representative_src": "547",
+      "representative_source_share": 14.7,
+      "contributing_images": 6
+    },
+    {
+      "hex": "#2d2017",
+      "name": "dark brown",
+      "mean_top5_area_share": 19.9,
+      "representative_src": "590",
+      "representative_source_share": 21.0,
+      "contributing_images": 4
+    },
+    {
+      "hex": "#bea391",
+      "name": "taupe",
+      "mean_top5_area_share": 18.9,
+      "representative_src": "590",
+      "representative_source_share": 21.4,
+      "contributing_images": 6
+    },
+    {
+      "hex": "#644a3b",
+      "name": "brown",
+      "mean_top5_area_share": 18.4,
+      "representative_src": "578",
+      "representative_source_share": 15.4,
+      "contributing_images": 6
+    },
+    {
+      "hex": "#916b91",
+      "name": "muted purple",
+      "mean_top5_area_share": 9.8,
+      "representative_src": "525",
+      "representative_source_share": 16.9,
+      "contributing_images": 2
+    }
+  ],
+  "_measured_summary": {
+    "sat": {
+      "mean": 30.0,
+      "min": 16.3,
+      "max": 41.1
+    },
+    "bright": {
+      "mean": 50.6,
+      "min": 38.6,
+      "max": 70.3
+    },
+    "contrast": {
+      "mean": 26.7,
+      "min": 22.1,
+      "max": 30.7
+    },
+    "warm": {
+      "mean": 8.6,
+      "min": 0.5,
+      "max": 12.9
+    }
+  }
+}

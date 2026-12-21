@@ -1,0 +1,42 @@
+{
+  "line_art": "Thin dark violet contour, crisp expressive edges",
+  "shading": "Bright layered cel gradients with saturated blue-violet shadows",
+  "lighting": "Intense golden sunset rays, warm rim and luminous bloom",
+  "texture_rendering": "Polished digital anime paint, vibrant reflected hair highlights",
+  "eyes": "Blue and amber iris gradients, distinct lashes and bright glints",
+  "background_treatment": "Detailed sunset interior, window and billowing pale shapes, deep glow",
+  "ko_summary": "보라와 주황의 석양 대비가 강한 TV 애니풍.",
+  "color_palette": "muted rose #dfb7c1 20.7%; dark blue #2c2e49 20.5%; muted violet #665d7a 19.1%; warm ivory #f3e3d2 19.0%; muted blue #a199c3 14.5%",
+  "saturation_contrast": "Moderate saturation 32.0/100; mid-bright brightness 58.8/100; high contrast 26.0/100; warmth (red minus blue) +1.6.",
+  "style_prompt": "Thin dark violet contour, crisp expressive edges; Bright layered cel gradients with saturated blue-violet shadows; Intense golden sunset rays, warm rim and luminous bloom; Polished digital anime paint, vibrant reflected hair highlights; Blue and amber iris gradients, distinct lashes and bright glints; Detailed sunset interior; Palette #dfb7c1, #2c2e49, #665d7a; Saturation 32.0, brightness 58.8, contrast 26.0 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G10",
+  "_group_name": "선명한 TV 애니 셀",
+  "_measured": {
+    "palette": [
+      "#dfb7c1",
+      "#2c2e49",
+      "#665d7a",
+      "#f3e3d2",
+      "#a199c3"
+    ],
+    "share": [
+      20.7,
+      20.5,
+      19.1,
+      19.0,
+      14.5
+    ],
+    "sat": 32.0,
+    "bright": 58.8,
+    "contrast": 26.0,
+    "warm": 1.6,
+    "edge": 11.17,
+    "white_bg": 3.0,
+    "size": [
+      768,
+      1280
+    ],
+    "file": "932419364_2130901497541088_2320643513625946875_n.jpg"
+  }
+}

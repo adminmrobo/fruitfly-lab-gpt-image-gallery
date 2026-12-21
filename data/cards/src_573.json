@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine dark warm lines, crisp graphic shapes",
+  "shading": "Crisp cel gradients with warm ochre and dark green shadows",
+  "lighting": "Bright overhead aisle strips, defined warm surface highlights",
+  "texture_rendering": "Smooth digital cel polish, simple but sharp rendering",
+  "eyes": "Golden and grey irises, clean dark lashes, small highlights",
+  "background_treatment": "Detailed store shelving with receding geometric perspective",
+  "ko_summary": "선명한 매장 조명과 깔끔한 색면이 돋보이는 애니풍.",
+  "color_palette": "taupe #c5ad94 20.2%; brown #9d7b5e 17.7%; warm ivory #ede1d4 17.5%; dark brown #363229 15.3%; brown #6c5642 15.3%",
+  "saturation_contrast": "Moderate saturation 32.1/100; mid-bright brightness 50.5/100; high contrast 28.1/100; warmth (red minus blue) +13.7.",
+  "style_prompt": "Fine dark warm lines, crisp graphic shapes; Crisp cel gradients with warm ochre and dark green shadows; Bright overhead aisle strips, defined warm surface highlights; Smooth digital cel polish, simple but sharp rendering; Golden and grey irises, clean dark lashes, small highlights; Detailed store shelving with receding geometric perspective; Palette #c5ad94, #9d7b5e, #ede1d4; Saturation 32.1, brightness 50.5, contrast 28.1 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G10",
+  "_group_name": "선명한 TV 애니 셀",
+  "_measured": {
+    "palette": [
+      "#c5ad94",
+      "#9d7b5e",
+      "#ede1d4",
+      "#363229",
+      "#6c5642"
+    ],
+    "share": [
+      20.2,
+      17.7,
+      17.5,
+      15.3,
+      15.3
+    ],
+    "sat": 32.1,
+    "bright": 50.5,
+    "contrast": 28.1,
+    "warm": 13.7,
+    "edge": 11.38,
+    "white_bg": 4.4,
+    "size": [
+      720,
+      1200
+    ],
+    "file": "936173632_2131059580858613_5130324119451659272_n.jpg"
+  }
+}

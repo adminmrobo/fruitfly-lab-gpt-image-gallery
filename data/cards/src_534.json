@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine dark rose-brown outline, balanced sharp and softened edges",
+  "shading": "Soft gradient and cel hybrid, warm taupe shadows",
+  "lighting": "Broad diffused window light, restrained rim glow",
+  "texture_rendering": "Smooth semi-real paint with precise small pattern detail",
+  "eyes": "Muted brown irises, fine dark lashes, small glints",
+  "background_treatment": "Warm neutral interior, blurred plants and furniture planes",
+  "ko_summary": "절제된 장밋빛과 섬세한 패턴 표현의 차분한 실내풍.",
+  "color_palette": "pale rose #d5c1ba 21.9%; brown #a8938f 20.1%; dark brown #524443 16.6%; brown #786763 14.9%; near-black #2b2429 14.3%",
+  "saturation_contrast": "Low saturation 16.3/100; mid-bright brightness 55.7/100; high contrast 26.5/100; warmth (red minus blue) +8.0.",
+  "style_prompt": "Fine dark rose-brown outline, balanced sharp and softened edges; Soft gradient and cel hybrid, warm taupe shadows; Broad diffused window light, restrained rim glow; Smooth semi-real paint with precise small pattern detail; Muted brown irises, fine dark lashes, small glints; Warm neutral interior, blurred plants and furniture planes; Palette #d5c1ba, #a8938f, #524443; Saturation 16.3, brightness 55.7, contrast 26.5 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G03",
+  "_group_name": "반실사 광택 실내",
+  "_measured": {
+    "palette": [
+      "#d5c1ba",
+      "#a8938f",
+      "#524443",
+      "#786763",
+      "#2b2429"
+    ],
+    "share": [
+      21.9,
+      20.1,
+      16.6,
+      14.9,
+      14.3
+    ],
+    "sat": 16.3,
+    "bright": 55.7,
+    "contrast": 26.5,
+    "warm": 8.0,
+    "edge": 9.95,
+    "white_bg": 6.8,
+    "size": [
+      562,
+      750
+    ],
+    "file": "929854147_122138918337398349_4752157926326445527_n.jpg"
+  }
+}

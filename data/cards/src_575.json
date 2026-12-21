@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine warm brown and charcoal contours, delicate ornamental edges",
+  "shading": "Smooth cel-painterly gradients, cream and olive shadow",
+  "lighting": "Bright dappled garden sunlight, golden rim, soft airy bloom",
+  "texture_rendering": "Detailed digital painting, soft highlights and precise ornament texture",
+  "eyes": "Pale blue-green gradient irises, fine lashes, white glints",
+  "background_treatment": "Dense flower garden, soft distance blur and sunny green depth",
+  "ko_summary": "화사한 정원의 꽃과 은은한 금빛 자연광을 살린 화풍.",
+  "color_palette": "off-white #e0d7cb 27.5%; taupe #c7b595 19.6%; near-black #1c1d1a 16.6%; brown #949276 13.9%; dark olive #6a6f58 12.3%",
+  "saturation_contrast": "Moderate saturation 20.9/100; mid-bright brightness 57.3/100; high contrast 27.5/100; warmth (red minus blue) +9.9.",
+  "style_prompt": "Fine warm brown and charcoal contours, delicate ornamental edges; Smooth cel-painterly gradients, cream and olive shadow; Bright dappled garden sunlight, golden rim, soft airy bloom; Detailed digital painting, soft highlights and precise ornament texture; Pale blue-green gradient irises, fine lashes, white glints; Dense flower garden; Palette #e0d7cb, #c7b595, #1c1d1a; Saturation 20.9, brightness 57.3, contrast 27.5 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G09",
+  "_group_name": "정원 꽃 햇살",
+  "_measured": {
+    "palette": [
+      "#e0d7cb",
+      "#c7b595",
+      "#1c1d1a",
+      "#949276",
+      "#6a6f58"
+    ],
+    "share": [
+      27.5,
+      19.6,
+      16.6,
+      13.9,
+      12.3
+    ],
+    "sat": 20.9,
+    "bright": 57.3,
+    "contrast": 27.5,
+    "warm": 9.9,
+    "edge": 15.28,
+    "white_bg": 2.2,
+    "size": [
+      1008,
+      2304
+    ],
+    "file": "938530510_122241340586371150_8132121430568359733_n.jpg"
+  }
+}

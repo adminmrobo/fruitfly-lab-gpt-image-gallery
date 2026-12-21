@@ -1,0 +1,42 @@
+{
+  "line_art": "Thin warm lines partly softened by glow",
+  "shading": "Smooth warm volumetric gradients with dark crisp accents",
+  "lighting": "Golden evening lamps, strong back rim, round distant bokeh",
+  "texture_rendering": "Glossy polished digital paint, fine hair shine and reflections",
+  "eyes": "Warm brown eyes, fine lash contours, small luminous glints",
+  "background_treatment": "Deep illuminated arcade, reflective floor and soft distant lights",
+  "ko_summary": "따뜻한 황금빛 조명과 반사광이 풍부한 도시 실내풍.",
+  "color_palette": "muted red #be978d 29.3%; beige #e6b7a2 18.3%; dark brown #342e2e 16.7%; brown #97796d 16.2%; brown #66544b 11.1%",
+  "saturation_contrast": "Moderate saturation 26.0/100; mid-bright brightness 57.3/100; moderate contrast 22.1/100; warmth (red minus blue) +17.0.",
+  "style_prompt": "Thin warm lines partly softened by glow; Smooth warm volumetric gradients with dark crisp accents; Golden evening lamps, strong back rim, round distant bokeh; Glossy polished digital paint, fine hair shine and reflections; Warm brown eyes, fine lash contours, small luminous glints; Deep illuminated arcade; Palette #be978d, #e6b7a2, #342e2e; Saturation 26.0, brightness 57.3, contrast 22.1 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G03",
+  "_group_name": "반실사 광택 실내",
+  "_measured": {
+    "palette": [
+      "#be978d",
+      "#e6b7a2",
+      "#342e2e",
+      "#97796d",
+      "#66544b"
+    ],
+    "share": [
+      29.3,
+      18.3,
+      16.7,
+      16.2,
+      11.1
+    ],
+    "sat": 26.0,
+    "bright": 57.3,
+    "contrast": 22.1,
+    "warm": 17.0,
+    "edge": 10.85,
+    "white_bg": 0.6,
+    "size": [
+      941,
+      1671
+    ],
+    "file": "932419243_122138874873398349_7296575045953579569_n.jpg"
+  }
+}

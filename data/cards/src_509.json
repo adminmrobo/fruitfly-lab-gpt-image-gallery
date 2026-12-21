@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine warm reddish-brown linework, clear graphic edges",
+  "shading": "Layered cel shadows in coral and muted purple",
+  "lighting": "Strong amber stage backlight, starburst and golden bokeh",
+  "texture_rendering": "Polished digital cel with luminous gloss and crisp accents",
+  "eyes": "Amber gradient irises, strong upper lashes, multiple sparkles",
+  "background_treatment": "Dark stage-like field with stylized rows of warm lights",
+  "ko_summary": "황금 별빛과 주황색 포인트가 선명한 공연장 셀풍.",
+  "color_palette": "muted red #ba8c82 23.3%; dark purple #392d38 22.4%; beige #e0b38a 15.8%; brown #a2695a 15.7%; brown #6e4e4b 14.6%",
+  "saturation_contrast": "Moderate saturation 32.3/100; mid-bright brightness 52.1/100; moderate contrast 23.2/100; warmth (red minus blue) +18.3.",
+  "style_prompt": "Fine warm reddish-brown linework, clear graphic edges; Layered cel shadows in coral and muted purple; Strong amber stage backlight, starburst and golden bokeh; Polished digital cel with luminous gloss and crisp accents; Amber gradient irises, strong upper lashes, multiple sparkles; Dark stage-like field with stylized rows of warm lights; Palette #ba8c82, #392d38, #e0b38a; Saturation 32.3, brightness 52.1, contrast 23.2 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G10",
+  "_group_name": "선명한 TV 애니 셀",
+  "_measured": {
+    "palette": [
+      "#ba8c82",
+      "#392d38",
+      "#e0b38a",
+      "#a2695a",
+      "#6e4e4b"
+    ],
+    "share": [
+      23.3,
+      22.4,
+      15.8,
+      15.7,
+      14.6
+    ],
+    "sat": 32.3,
+    "bright": 52.1,
+    "contrast": 23.2,
+    "warm": 18.3,
+    "edge": 9.18,
+    "white_bg": 3.1,
+    "size": [
+      1040,
+      1520
+    ],
+    "file": "925781437_2131305564167348_2776325966523027599_n.jpg"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine warm outline with delicate ornamental edges",
+  "shading": "Layered cyan cel blocks and soft reflected gradients",
+  "lighting": "Strong high-key directional light, pale blue cast shadow",
+  "texture_rendering": "Polished cel rendering, sharp reflective highlights and fine detail",
+  "eyes": "Violet-blue gradient irises, dark upper lashes, tiny glints",
+  "background_treatment": "Nearly pure white studio with prominent floor shadow",
+  "ko_summary": "흰 바탕에 청록색과 정교한 셀 광택이 돋보임.",
+  "color_palette": "white #fcfefe 63.2%; muted cyan #adc1ca 11.2%; off-white #e1e2de 9.4%; taupe #d3af9f 9.3%; cyan #5a9aaa 4.7%",
+  "saturation_contrast": "Low saturation 9.2/100; high-key brightness 90.3/100; moderate contrast 16.1/100; warmth (red minus blue) -1.1.",
+  "style_prompt": "Fine warm outline with delicate ornamental edges; Layered cyan cel blocks and soft reflected gradients; Strong high-key directional light, pale blue cast shadow; Polished cel rendering, sharp reflective highlights and fine detail; Violet-blue gradient irises, dark upper lashes, tiny glints; Nearly pure white studio with prominent floor shadow; Palette #fcfefe, #adc1ca, #e1e2de; Saturation 9.2, brightness 90.3, contrast 16.1 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G02",
+  "_group_name": "흰 바탕 깔끔한 셀",
+  "_measured": {
+    "palette": [
+      "#fcfefe",
+      "#adc1ca",
+      "#e1e2de",
+      "#d3af9f",
+      "#5a9aaa"
+    ],
+    "share": [
+      63.2,
+      11.2,
+      9.4,
+      9.3,
+      4.7
+    ],
+    "sat": 9.2,
+    "bright": 90.3,
+    "contrast": 16.1,
+    "warm": -1.1,
+    "edge": 5.09,
+    "white_bg": 64.2,
+    "size": [
+      771,
+      2047
+    ],
+    "file": "930500601_122138918115398349_8710165897881235278_n.jpg"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "line_art": "Thin warm brown clean contour, sparse internal strokes",
+  "shading": "Two-tone warm cel blocks with soft peach transitions",
+  "lighting": "Even high-key diffuse light, restrained cream highlights",
+  "texture_rendering": "Matte digital cel, narrow hair shine bands, soft blush",
+  "eyes": "Amber gradient, dark upper rim, bright clustered glints",
+  "background_treatment": "Almost blank cream backdrop with tiny pale graphic accents",
+  "ko_summary": "따뜻한 크림색 바탕에 선명한 주황과 얇은 셀 명암이 어우러짐.",
+  "color_palette": "white #f9f7f3 58.9%; beige #e3c9bc 13.6%; pale orange #f0a275 13.6%; orange #be785a 7.2%; taupe #c19d8c 4.8%",
+  "saturation_contrast": "Low saturation 17.7/100; high-key brightness 86.9/100; low contrast 14.7/100; warmth (red minus blue) +14.7.",
+  "style_prompt": "Thin warm brown clean contour, sparse internal strokes; Two-tone warm cel blocks with soft peach transitions; Even high-key diffuse light, restrained cream highlights; Matte digital cel, narrow hair shine bands, soft blush; Amber gradient, dark upper rim, bright clustered glints; Almost blank cream backdrop with tiny pale graphic accents; Palette #f9f7f3, #e3c9bc, #f0a275; Saturation 17.7, brightness 86.9, contrast 14.7 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G01",
+  "_group_name": "파스텔 빛",
+  "_measured": {
+    "palette": [
+      "#f9f7f3",
+      "#e3c9bc",
+      "#f0a275",
+      "#be785a",
+      "#c19d8c"
+    ],
+    "share": [
+      58.9,
+      13.6,
+      13.6,
+      7.2,
+      4.8
+    ],
+    "sat": 17.7,
+    "bright": 86.9,
+    "contrast": 14.7,
+    "warm": 14.7,
+    "edge": 6.52,
+    "white_bg": 52.9,
+    "size": [
+      900,
+      1200
+    ],
+    "file": "928262628_2130138230950748_8585062628671853116_n.jpg"
+  }
+}

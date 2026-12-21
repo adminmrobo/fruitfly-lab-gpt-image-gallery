@@ -1,0 +1,93 @@
+{
+  "line_art": "Fine warm dark or tinted contours, precisely rendered ornament edges",
+  "shading": "Layered smooth cel gradients with wine-red, brown and cool complementary shadows",
+  "lighting": "Warm gold practical lights, soft halo, festive bokeh and occasional contrasting cool fill",
+  "texture_rendering": "Polished digital paint, rich reflective highlights and fine decorative textures",
+  "eyes": "Gradient irises, well-defined upper lashes, luminous catchlights",
+  "background_treatment": "Festive settings with warm point lights, ornaments, soft depth or restrained white space",
+  "ko_summary": "황금빛 전구와 붉은 계열, 반짝이는 장식 및 부드러운 명암이 중심.",
+  "color_palette": "brown #704933 ≈23.5%; muted red #c49d92 ≈22.6%; off-white #ece9ea ≈21.0%; dark rose #302b2e ≈11.8%; muted violet #756b7a ≈11.7%",
+  "saturation_contrast": "Moderate saturation 34.8/100; mid-bright brightness 53.5/100; moderate contrast 25.7/100; warmth (red minus blue) +13.8. Member ranges: sat 19.7–45.2, bright 38.8–68.2, contrast 21.5–30.6.",
+  "style_prompt": "Fine warm dark or tinted contours, precisely rendered ornament edges; Layered smooth cel gradients with wine-red, brown and cool complementary shadows; Warm gold practical lights, soft halo, festive bokeh and occasional contrasting cool fill; Polished digital paint, rich reflective highlights and fine decorative textures; Gradient irises, well-defined upper lashes, luminous catchlights; Festive settings; Palette #704933, #c49d92, #ece9ea; Saturation 34.8, brightness 53.5, contrast 25.7 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G04",
+  "_group_name": "크리스마스 반짝이 빛망울",
+  "_members": [
+    "516",
+    "518",
+    "522",
+    "524",
+    "526",
+    "533",
+    "541",
+    "545",
+    "551",
+    "564",
+    "577"
+  ],
+  "_palette_method": "Weighted CIELAB clustering of supplied top-five source palettes, equal image weight. Hex is an exact representative source hex; percentages are mean area contributions from supplied top-five palettes, not newly measured all-pixel coverage.",
+  "_palette_details": [
+    {
+      "hex": "#704933",
+      "name": "brown",
+      "mean_top5_area_share": 23.5,
+      "representative_src": "518",
+      "representative_source_share": 15.1,
+      "contributing_images": 9
+    },
+    {
+      "hex": "#c49d92",
+      "name": "muted red",
+      "mean_top5_area_share": 22.6,
+      "representative_src": "518",
+      "representative_source_share": 20.5,
+      "contributing_images": 9
+    },
+    {
+      "hex": "#ece9ea",
+      "name": "off-white",
+      "mean_top5_area_share": 21.0,
+      "representative_src": "545",
+      "representative_source_share": 29.0,
+      "contributing_images": 9
+    },
+    {
+      "hex": "#302b2e",
+      "name": "dark rose",
+      "mean_top5_area_share": 11.8,
+      "representative_src": "526",
+      "representative_source_share": 16.9,
+      "contributing_images": 7
+    },
+    {
+      "hex": "#756b7a",
+      "name": "muted violet",
+      "mean_top5_area_share": 11.7,
+      "representative_src": "551",
+      "representative_source_share": 16.2,
+      "contributing_images": 6
+    }
+  ],
+  "_measured_summary": {
+    "sat": {
+      "mean": 34.8,
+      "min": 19.7,
+      "max": 45.2
+    },
+    "bright": {
+      "mean": 53.5,
+      "min": 38.8,
+      "max": 68.2
+    },
+    "contrast": {
+      "mean": 25.7,
+      "min": 21.5,
+      "max": 30.6
+    },
+    "warm": {
+      "mean": 13.8,
+      "min": -10.3,
+      "max": 26.6
+    }
+  }
+}

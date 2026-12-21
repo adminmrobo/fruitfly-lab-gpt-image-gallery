@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine dark sepia outlines, clearly defined graphic edges",
+  "shading": "Crisp cel shadows with soft peach and blue-grey transitions",
+  "lighting": "Bright direct daylight, compact highlights, clear sky fill",
+  "texture_rendering": "Clean digital cel polish, simple smooth surfaces",
+  "eyes": "Blue and amber irises, defined upper lashes, clustered glints",
+  "background_treatment": "Open cobalt sky with sparse wispy clouds and clean perspective lines",
+  "ko_summary": "짙고 맑은 파란 하늘과 얇은 셀 명암이 선명한 화풍.",
+  "color_palette": "blue #448aee 31.0%; warm ivory #edd2cf 19.5%; dark violet #322f3e 15.3%; dark violet #504b5f 14.7%; muted blue #9cb5e3 12.5%",
+  "saturation_contrast": "High saturation 37.8/100; mid-bright brightness 55.4/100; moderate contrast 22.7/100; warmth (red minus blue) -22.8.",
+  "style_prompt": "Fine dark sepia outlines, clearly defined graphic edges; Crisp cel shadows with soft peach and blue-grey transitions; Bright direct daylight, compact highlights, clear sky fill; Clean digital cel polish, simple smooth surfaces; Blue and amber irises, defined upper lashes, clustered glints; Open cobalt sky; Palette #448aee, #edd2cf, #322f3e; Saturation 37.8, brightness 55.4, contrast 22.7 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G05",
+  "_group_name": "맑은 하늘 고채도",
+  "_measured": {
+    "palette": [
+      "#448aee",
+      "#edd2cf",
+      "#322f3e",
+      "#504b5f",
+      "#9cb5e3"
+    ],
+    "share": [
+      31.0,
+      19.5,
+      15.3,
+      14.7,
+      12.5
+    ],
+    "sat": 37.8,
+    "bright": 55.4,
+    "contrast": 22.7,
+    "warm": -22.8,
+    "edge": 7.91,
+    "white_bg": 1.6,
+    "size": [
+      941,
+      1672
+    ],
+    "file": "930382378_2130328117598426_9046880167868633751_n.jpg"
+  }
+}

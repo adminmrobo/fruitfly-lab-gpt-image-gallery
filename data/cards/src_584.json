@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine reddish-brown outlines, carefully modeled edges",
+  "shading": "Soft dimensional gradients, warm beige to deep umber shade",
+  "lighting": "Bright side daylight, leafy dapple and warm cast reflections",
+  "texture_rendering": "Glossy painterly digital paint, precise patterns and fine strands",
+  "eyes": "Muted grey-brown gradient irises, delicate lashes and tiny glints",
+  "background_treatment": "Detailed terrace street with leafy background, shallow depth",
+  "ko_summary": "자연광 속 베이지와 적갈색을 섬세하게 표현한 거리풍.",
+  "color_palette": "dark brown #3f231b 18.5%; near-black #120705 17.1%; off-white #e7e0d3 17.1%; taupe #bca896 17.1%; brown #634739 16.0%",
+  "saturation_contrast": "High saturation 40.5/100; mid-bright brightness 43.7/100; high contrast 30.7/100; warmth (red minus blue) +12.9.",
+  "style_prompt": "Fine reddish-brown outlines, carefully modeled edges; Soft dimensional gradients, warm beige to deep umber shade; Bright side daylight, leafy dapple and warm cast reflections; Glossy painterly digital paint, precise patterns and fine strands; Muted grey-brown gradient irises, delicate lashes and tiny glints; Detailed terrace street; Palette #3f231b, #120705, #e7e0d3; Saturation 40.5, brightness 43.7, contrast 30.7 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G07",
+  "_group_name": "세밀한 거리 풍경 회화풍",
+  "_measured": {
+    "palette": [
+      "#3f231b",
+      "#120705",
+      "#e7e0d3",
+      "#bca896",
+      "#634739"
+    ],
+    "share": [
+      18.5,
+      17.1,
+      17.1,
+      17.1,
+      16.0
+    ],
+    "sat": 40.5,
+    "bright": 43.7,
+    "contrast": 30.7,
+    "warm": 12.9,
+    "edge": 13.33,
+    "white_bg": 2.7,
+    "size": [
+      1008,
+      2231
+    ],
+    "file": "939721902_122241527336371150_3461778919751314153_n.jpg"
+  }
+}

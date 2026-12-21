@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine dark navy outlines, clean polished transitions",
+  "shading": "Soft modeled cel gradients with warm amber and cool grey shadows",
+  "lighting": "Strong sunset back rim, warm translucent glow and subtle flare",
+  "texture_rendering": "Glossy digital paint, fine hair sheen and smooth reflections",
+  "eyes": "Blue iris gradient, fine dark lash, small catchlight",
+  "background_treatment": "Detailed city skyline, atmospheric golden distance and reflective balcony",
+  "ko_summary": "주황빛 석양과 청흑색의 차분한 도시 회화풍.",
+  "color_palette": "warm ivory #efd9bc 25.6%; light grey #b4a4a4 21.2%; beige #e3b592 17.7%; brown #83706e 16.0%; near-black #1c1a1f 12.7%",
+  "saturation_contrast": "Moderate saturation 23.3/100; mid-bright brightness 61.8/100; high contrast 26.2/100; warmth (red minus blue) +14.1.",
+  "style_prompt": "Fine dark navy outlines, clean polished transitions; Soft modeled cel gradients with warm amber and cool grey shadows; Strong sunset back rim, warm translucent glow and subtle flare; Glossy digital paint, fine hair sheen and smooth reflections; Blue iris gradient, fine dark lash, small catchlight; Detailed city skyline; Palette #efd9bc, #b4a4a4, #e3b592; Saturation 23.3, brightness 61.8, contrast 26.2 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G11",
+  "_group_name": "차분한 캐주얼 톤",
+  "_measured": {
+    "palette": [
+      "#efd9bc",
+      "#b4a4a4",
+      "#e3b592",
+      "#83706e",
+      "#1c1a1f"
+    ],
+    "share": [
+      25.6,
+      21.2,
+      17.7,
+      16.0,
+      12.7
+    ],
+    "sat": 23.3,
+    "bright": 61.8,
+    "contrast": 26.2,
+    "warm": 14.1,
+    "edge": 7.47,
+    "white_bg": 0.3,
+    "size": [
+      1248,
+      2016
+    ],
+    "file": "930677792_122138776185398349_168532402051803005_n.jpg"
+  }
+}

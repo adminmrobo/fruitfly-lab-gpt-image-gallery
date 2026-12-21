@@ -1,0 +1,42 @@
+{
+  "line_art": "Very fine muted grey outlines blended into shading",
+  "shading": "Soft semi-real gradients, cool grey and neutral beige shadow",
+  "lighting": "Strong softbox-like side sunlight, large cast wall shapes",
+  "texture_rendering": "Matte semi-real digital texture with subtle material grain",
+  "eyes": "Muted pale blue iris, delicate lashes and tiny glints",
+  "background_treatment": "Minimal neutral studio, architectural lines and broad shadows",
+  "ko_summary": "중성 회색의 절제된 색과 부드러운 입체광을 사용함.",
+  "color_palette": "light grey #bdb5af 29.1%; light grey #d2cac6 23.2%; off-white #ece9e4 19.9%; grey #a19b98 13.0%; dark teal #292e2e 8.2%",
+  "saturation_contrast": "Low saturation 8.0/100; high-key brightness 72.2/100; moderate contrast 20.1/100; warmth (red minus blue) +3.9.",
+  "style_prompt": "Very fine muted grey outlines blended into shading; Soft semi-real gradients, cool grey and neutral beige shadow; Strong softbox-like side sunlight, large cast wall shapes; Matte semi-real digital texture with subtle material grain; Muted pale blue iris, delicate lashes and tiny glints; Minimal neutral studio; Palette #bdb5af, #d2cac6, #ece9e4; Saturation 8.0, brightness 72.2, contrast 20.1 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G11",
+  "_group_name": "차분한 캐주얼 톤",
+  "_measured": {
+    "palette": [
+      "#bdb5af",
+      "#d2cac6",
+      "#ece9e4",
+      "#a19b98",
+      "#292e2e"
+    ],
+    "share": [
+      29.1,
+      23.2,
+      19.9,
+      13.0,
+      8.2
+    ],
+    "sat": 8.0,
+    "bright": 72.2,
+    "contrast": 20.1,
+    "warm": 3.9,
+    "edge": 5.0,
+    "white_bg": 11.8,
+    "size": [
+      1056,
+      1997
+    ],
+    "file": "939721004_122241681722371150_5332866676091699264_n.jpg"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "line_art": "Very delicate rosy outlines, fine ornamental details",
+  "shading": "Low-contrast pastel gradients, pale pink shadows",
+  "lighting": "Soft bright window light, broad pink-white glow",
+  "texture_rendering": "Powdery matte digital rendering, smooth rosy transitions",
+  "eyes": "Turquoise gradient irises, fine rosy lashes, small glints",
+  "background_treatment": "Pale ornamental interior, flowers and window softened into pastel shapes",
+  "ko_summary": "분홍빛이 지배하는 크림처럼 부드러운 파스텔 동화풍.",
+  "color_palette": "white #f6eaef 34.0%; off-white #eedbe2 19.2%; pale pink-grey #e6c5cd 16.7%; muted rose #e5a9bc 13.0%; white #fbf9f9 12.6%",
+  "saturation_contrast": "Low saturation 11.7/100; high-key brightness 87.9/100; low contrast 9.1/100; warmth (red minus blue) +6.9.",
+  "style_prompt": "Very delicate rosy outlines, fine ornamental details; Low-contrast pastel gradients, pale pink shadows; Soft bright window light, broad pink-white glow; Powdery matte digital rendering, smooth rosy transitions; Turquoise gradient irises, fine rosy lashes, small glints; Pale ornamental interior, flowers and window softened into pastel shapes; Palette #f6eaef, #eedbe2, #e6c5cd; Saturation 11.7, brightness 87.9, contrast 9.1 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G01",
+  "_group_name": "파스텔 빛",
+  "_measured": {
+    "palette": [
+      "#f6eaef",
+      "#eedbe2",
+      "#e6c5cd",
+      "#e5a9bc",
+      "#fbf9f9"
+    ],
+    "share": [
+      34.0,
+      19.2,
+      16.7,
+      13.0,
+      12.6
+    ],
+    "sat": 11.7,
+    "bright": 87.9,
+    "contrast": 9.1,
+    "warm": 6.9,
+    "edge": 8.85,
+    "white_bg": 41.9,
+    "size": [
+      1212,
+      1848
+    ],
+    "file": "931365444_2131065624191342_6758459089505009221_n (1).jpg"
+  }
+}

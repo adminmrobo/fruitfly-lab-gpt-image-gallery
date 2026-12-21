@@ -1,0 +1,86 @@
+{
+  "line_art": "Fine warm or cool tinted contours and precise ornament details",
+  "shading": "Soft dimensional cel-painterly gradients with natural warm and cool shaded areas",
+  "lighting": "Bright garden daylight, dappled highlights, rim light and gentle airy bloom",
+  "texture_rendering": "Detailed smooth digital painting, fine botanical and decorative texture",
+  "eyes": "Clear gradient irises, fine upper lashes and bright small catchlights",
+  "background_treatment": "Lush flower gardens, leafy green depth, soft distant detail",
+  "ko_summary": "꽃과 푸른 정원, 맑은 자연광 및 섬세한 입체 명암을 강조함.",
+  "color_palette": "off-white #e0d7cb ≈27.3%; brown #ab8a69 ≈25.0%; brown #6e5d4d ≈20.1%; dark blue #171035 ≈15.4%; orange #b35226 ≈3.2%",
+  "saturation_contrast": "Moderate saturation 33.3/100; mid-bright brightness 53.0/100; moderate contrast 25.7/100; warmth (red minus blue) +10.4. Member ranges: sat 20.9–42.7, bright 40.1–61.4, contrast 19.7–29.7.",
+  "style_prompt": "Fine warm or cool tinted contours and precise ornament details; Soft dimensional cel-painterly gradients with natural warm and cool shaded areas; Bright garden daylight, dappled highlights, rim light and gentle airy bloom; Detailed smooth digital painting, fine botanical and decorative texture; Clear gradient irises, fine upper lashes and bright small catchlights; Lush flower gardens; Palette #e0d7cb, #ab8a69, #6e5d4d; Saturation 33.3, brightness 53.0, contrast 25.7 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G09",
+  "_group_name": "정원 꽃 햇살",
+  "_members": [
+    "575",
+    "582",
+    "586",
+    "589"
+  ],
+  "_palette_method": "Weighted CIELAB clustering of supplied top-five source palettes, equal image weight. Hex is an exact representative source hex; percentages are mean area contributions from supplied top-five palettes, not newly measured all-pixel coverage.",
+  "_palette_details": [
+    {
+      "hex": "#e0d7cb",
+      "name": "off-white",
+      "mean_top5_area_share": 27.3,
+      "representative_src": "575",
+      "representative_source_share": 27.5,
+      "contributing_images": 4
+    },
+    {
+      "hex": "#ab8a69",
+      "name": "brown",
+      "mean_top5_area_share": 25.0,
+      "representative_src": "589",
+      "representative_source_share": 26.2,
+      "contributing_images": 3
+    },
+    {
+      "hex": "#6e5d4d",
+      "name": "brown",
+      "mean_top5_area_share": 20.1,
+      "representative_src": "586",
+      "representative_source_share": 19.2,
+      "contributing_images": 4
+    },
+    {
+      "hex": "#171035",
+      "name": "dark blue",
+      "mean_top5_area_share": 15.4,
+      "representative_src": "582",
+      "representative_source_share": 33.9,
+      "contributing_images": 2
+    },
+    {
+      "hex": "#b35226",
+      "name": "orange",
+      "mean_top5_area_share": 3.2,
+      "representative_src": "589",
+      "representative_source_share": 13.0,
+      "contributing_images": 1
+    }
+  ],
+  "_measured_summary": {
+    "sat": {
+      "mean": 33.3,
+      "min": 20.9,
+      "max": 42.7
+    },
+    "bright": {
+      "mean": 53.0,
+      "min": 40.1,
+      "max": 61.4
+    },
+    "contrast": {
+      "mean": 25.7,
+      "min": 19.7,
+      "max": 29.7
+    },
+    "warm": {
+      "mean": 10.4,
+      "min": -6.2,
+      "max": 26.8
+    }
+  }
+}

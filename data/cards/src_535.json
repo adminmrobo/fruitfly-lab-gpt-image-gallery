@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine cool blue-grey contours, sharp pattern details",
+  "shading": "Dimensional cyan-grey gradients with cool deep shadows",
+  "lighting": "Cold side and dappled sunlight, crystalline reflections",
+  "texture_rendering": "Glossy digital paint, dense patterned texture and gleaming surfaces",
+  "eyes": "Turquoise gradient irises, fine lashes, sharp white glints",
+  "background_treatment": "Detailed cool urban alley, receding architectural planes",
+  "ko_summary": "회청색과 청록색이 지배하는 광택 있는 겨울 거리풍.",
+  "color_palette": "muted cyan #6d869f 22.7%; muted cyan #88acc6 22.4%; white #edf0ef 20.5%; dark cyan #4b5e73 14.0%; light grey #c2c9d2 11.1%",
+  "saturation_contrast": "Moderate saturation 24.7/100; mid-bright brightness 63.8/100; moderate contrast 22.7/100; warmth (red minus blue) -13.0.",
+  "style_prompt": "Fine cool blue-grey contours, sharp pattern details; Dimensional cyan-grey gradients with cool deep shadows; Cold side and dappled sunlight, crystalline reflections; Glossy digital paint, dense patterned texture and gleaming surfaces; Turquoise gradient irises, fine lashes, sharp white glints; Detailed cool urban alley, receding architectural planes; Palette #6d869f, #88acc6, #edf0ef; Saturation 24.7, brightness 63.8, contrast 22.7 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G06",
+  "_group_name": "겨울 거리 차가운 톤",
+  "_measured": {
+    "palette": [
+      "#6d869f",
+      "#88acc6",
+      "#edf0ef",
+      "#4b5e73",
+      "#c2c9d2"
+    ],
+    "share": [
+      22.7,
+      22.4,
+      20.5,
+      14.0,
+      11.1
+    ],
+    "sat": 24.7,
+    "bright": 63.8,
+    "contrast": 22.7,
+    "warm": -13.0,
+    "edge": 14.82,
+    "white_bg": 15.7,
+    "size": [
+      864,
+      1536
+    ],
+    "file": "930147364_122139062001398349_3512263279957924128_n.jpg"
+  }
+}

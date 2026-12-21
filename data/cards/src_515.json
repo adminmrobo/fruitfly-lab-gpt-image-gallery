@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine clean dark blue-grey outlines, sharp silhouette",
+  "shading": "Crisp two-tone cel shadow with cool blue tint",
+  "lighting": "Bright directional studio light, long cyan floor shadow",
+  "texture_rendering": "Flat digital cel with restrained smooth highlights",
+  "eyes": "Dark brown gradient irises, clean lash line and small white glints",
+  "background_treatment": "Off-white seamless field, single geometric cast shadow",
+  "ko_summary": "흰 공간에 날카로운 청색 그림자를 배치한 깔끔한 셀풍.",
+  "color_palette": "white #fafbfc 79.8%; off-white #dedbe0 5.9%; dark blue #454854 5.6%; light grey #c2b5b8 4.0%; muted blue #7c828c 2.6%",
+  "saturation_contrast": "Low saturation 3.7/100; high-key brightness 90.5/100; moderate contrast 20.3/100; warmth (red minus blue) -0.8.",
+  "style_prompt": "Fine clean dark blue-grey outlines, sharp silhouette; Crisp two-tone cel shadow with cool blue tint; Bright directional studio light, long cyan floor shadow; Flat digital cel with restrained smooth highlights; Dark brown gradient irises, clean lash line and small white glints; Off-white seamless field, single geometric cast shadow; Palette #fafbfc, #dedbe0, #454854; Saturation 3.7, brightness 90.5, contrast 20.3 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G02",
+  "_group_name": "흰 바탕 깔끔한 셀",
+  "_measured": {
+    "palette": [
+      "#fafbfc",
+      "#dedbe0",
+      "#454854",
+      "#c2b5b8",
+      "#7c828c"
+    ],
+    "share": [
+      79.8,
+      5.9,
+      5.6,
+      4.0,
+      2.6
+    ],
+    "sat": 3.7,
+    "bright": 90.5,
+    "contrast": 20.3,
+    "warm": -0.8,
+    "edge": 4.84,
+    "white_bg": 79.6,
+    "size": [
+      1536,
+      1536
+    ],
+    "file": "927596829_2130135754284329_8967009912601680527_n.jpg"
+  }
+}

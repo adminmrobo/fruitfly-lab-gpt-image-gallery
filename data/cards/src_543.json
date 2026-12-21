@@ -1,0 +1,42 @@
+{
+  "line_art": "Clean medium-fine plum contours, simple flowing strokes",
+  "shading": "Flat two-tone cel shadows, mauve and warm peach shade",
+  "lighting": "Warm diffuse window light, gentle golden fill",
+  "texture_rendering": "Matte digital cel, minimal texture and simple hair shine",
+  "eyes": "Violet gradient irises, defined dark lashes, crisp bright glints",
+  "background_treatment": "Simplified cozy interior, softly rendered greenery and window",
+  "ko_summary": "부드러운 보라색과 따뜻한 실내광의 간결한 셀풍.",
+  "color_palette": "beige #e0c294 25.9%; warm ivory #f9e8c3 25.4%; dark purple #594e56 16.6%; orange #b1864e 11.1%; muted rose #d49cb2 10.9%",
+  "saturation_contrast": "Moderate saturation 29.3/100; high-key brightness 70.1/100; moderate contrast 20.4/100; warmth (red minus blue) +20.8.",
+  "style_prompt": "Clean medium-fine plum contours, simple flowing strokes; Flat two-tone cel shadows, mauve and warm peach shade; Warm diffuse window light, gentle golden fill; Matte digital cel, minimal texture and simple hair shine; Violet gradient irises, defined dark lashes, crisp bright glints; Simplified cozy interior, softly rendered greenery and window; Palette #e0c294, #f9e8c3, #594e56; Saturation 29.3, brightness 70.1, contrast 20.4 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G11",
+  "_group_name": "차분한 캐주얼 톤",
+  "_measured": {
+    "palette": [
+      "#e0c294",
+      "#f9e8c3",
+      "#594e56",
+      "#b1864e",
+      "#d49cb2"
+    ],
+    "share": [
+      25.9,
+      25.4,
+      16.6,
+      11.1,
+      10.9
+    ],
+    "sat": 29.3,
+    "bright": 70.1,
+    "contrast": 20.4,
+    "warm": 20.8,
+    "edge": 10.71,
+    "white_bg": 0.5,
+    "size": [
+      1402,
+      1122
+    ],
+    "file": "930500615_2130328830931688_2520822145577701942_n.jpg"
+  }
+}

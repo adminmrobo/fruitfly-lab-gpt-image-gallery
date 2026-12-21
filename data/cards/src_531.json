@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine warm dark contours, precise seams and strand lines",
+  "shading": "Smooth dimensional cel gradients with tan and cool grey shadows",
+  "lighting": "Diffuse station daylight, restrained overhead glints",
+  "texture_rendering": "Semi-real digital polish, subtle fabric texture and metal detail",
+  "eyes": "Warm brown irises, dark lash edge and small white points",
+  "background_treatment": "Detailed station architecture with strong receding perspective",
+  "ko_summary": "세밀한 역 구조와 탄색의 차분한 입체 채색.",
+  "color_palette": "off-white #ebe2d6 22.8%; brown #74655b 21.0%; taupe #c8b6a9 16.0%; dark brown #484240 15.2%; brown #978b83 13.1%",
+  "saturation_contrast": "Moderate saturation 23.4/100; mid-bright brightness 55.4/100; high contrast 27.0/100; warmth (red minus blue) +7.7.",
+  "style_prompt": "Fine warm dark contours, precise seams and strand lines; Smooth dimensional cel gradients with tan and cool grey shadows; Diffuse station daylight, restrained overhead glints; Semi-real digital polish, subtle fabric texture and metal detail; Warm brown irises, dark lash edge and small white points; Detailed station architecture; Palette #ebe2d6, #74655b, #c8b6a9; Saturation 23.4, brightness 55.4, contrast 27.0 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G07",
+  "_group_name": "세밀한 거리 풍경 회화풍",
+  "_measured": {
+    "palette": [
+      "#ebe2d6",
+      "#74655b",
+      "#c8b6a9",
+      "#484240",
+      "#978b83"
+    ],
+    "share": [
+      22.8,
+      21.0,
+      16.0,
+      15.2,
+      13.1
+    ],
+    "sat": 23.4,
+    "bright": 55.4,
+    "contrast": 27.0,
+    "warm": 7.7,
+    "edge": 13.65,
+    "white_bg": 6.1,
+    "size": [
+      1024,
+      1448
+    ],
+    "file": "929594177_2128343511130220_6703878122206338828_n.jpg"
+  }
+}

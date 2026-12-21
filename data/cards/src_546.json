@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine subdued brown outline, detailed patterned edges",
+  "shading": "Soft dimensional taupe modelling with warm ochre shadows",
+  "lighting": "Diffuse rainy daylight, tiny reflected glints",
+  "texture_rendering": "Semi-real digital texture with precise woven pattern and fine strands",
+  "eyes": "Quiet dark brown eyes, fine lashes, small catchlights",
+  "background_treatment": "Detailed wet urban paving and muted structural surfaces",
+  "ko_summary": "비 오는 거리의 회색과 황갈색 질감을 세밀하게 표현함.",
+  "color_palette": "brown #96817b 21.9%; brown #776460 21.4%; muted red #b39c98 17.8%; dark brown #554849 17.5%; dark rose #2e2428 16.4%",
+  "saturation_contrast": "Moderate saturation 22.1/100; mid-bright brightness 45.8/100; moderate contrast 19.2/100; warmth (red minus blue) +8.3.",
+  "style_prompt": "Fine subdued brown outline, detailed patterned edges; Soft dimensional taupe modelling with warm ochre shadows; Diffuse rainy daylight, tiny reflected glints; Semi-real digital texture with precise woven pattern and fine strands; Quiet dark brown eyes, fine lashes, small catchlights; Detailed wet urban paving and muted structural surfaces; Palette #96817b, #776460, #b39c98; Saturation 22.1, brightness 45.8, contrast 19.2 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G03",
+  "_group_name": "반실사 광택 실내",
+  "_measured": {
+    "palette": [
+      "#96817b",
+      "#776460",
+      "#b39c98",
+      "#554849",
+      "#2e2428"
+    ],
+    "share": [
+      21.9,
+      21.4,
+      17.8,
+      17.5,
+      16.4
+    ],
+    "sat": 22.1,
+    "bright": 45.8,
+    "contrast": 19.2,
+    "warm": 8.3,
+    "edge": 11.61,
+    "white_bg": 0.1,
+    "size": [
+      562,
+      776
+    ],
+    "file": "930500689_122138918577398349_4107199857120942398_n.jpg"
+  }
+}

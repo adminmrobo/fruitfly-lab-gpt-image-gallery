@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine charcoal outlines, precise elaborate ornamental strokes",
+  "shading": "Layered dark cel gradients with muted gold and ivory lights",
+  "lighting": "Dim warm lanterns against cool gothic interior, subtle halo",
+  "texture_rendering": "Rich ornate digital paint, metallic edge gleams and detailed textures",
+  "eyes": "Ruby iris gradient, fine dark lash, small bright glints",
+  "background_treatment": "Dense gothic arches, dark cool depth and gold window detail",
+  "ko_summary": "금빛 장식과 검푸른 고딕 공간이 조화된 정교한 다크 판타지풍.",
+  "color_palette": "near-black #141619 31.1%; charcoal #312e30 20.3%; brown #604c3f 14.7%; light grey #bdacac 14.6%; brown #987e73 10.4%",
+  "saturation_contrast": "Moderate saturation 25.6/100; dark brightness 35.4/100; high contrast 28.3/100; warmth (red minus blue) +5.0.",
+  "style_prompt": "Fine charcoal outlines, precise elaborate ornamental strokes; Layered dark cel gradients with muted gold and ivory lights; Dim warm lanterns against cool gothic interior, subtle halo; Rich ornate digital paint, metallic edge gleams and detailed textures; Ruby iris gradient, fine dark lash, small bright glints; Dense gothic arches; Palette #141619, #312e30, #604c3f; Saturation 25.6, brightness 35.4, contrast 28.3 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G08",
+  "_group_name": "고딕·판타지 장식",
+  "_measured": {
+    "palette": [
+      "#141619",
+      "#312e30",
+      "#604c3f",
+      "#bdacac",
+      "#987e73"
+    ],
+    "share": [
+      31.1,
+      20.3,
+      14.7,
+      14.6,
+      10.4
+    ],
+    "sat": 25.6,
+    "bright": 35.4,
+    "contrast": 28.3,
+    "warm": 5.0,
+    "edge": 12.69,
+    "white_bg": 2.4,
+    "size": [
+      1008,
+      2304
+    ],
+    "file": "939721783_122241045968371150_494847327776096720_n.jpg"
+  }
+}

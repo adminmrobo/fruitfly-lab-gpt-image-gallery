@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine warm brown linework, clean sculpted edges",
+  "shading": "Smooth cel-gradient modeling, cream and taupe shade",
+  "lighting": "Bright neutral studio light, restrained polished accents",
+  "texture_rendering": "Detailed knit-like surface pattern, softly glossy tonal modeling",
+  "eyes": "Warm brown eyes, dark lash edge, tiny white glints",
+  "background_treatment": "Blank white field, minimal environmental detail",
+  "ko_summary": "크림색 질감과 부드러운 갈색 명암의 정교한 스튜디오풍.",
+  "color_palette": "white #fafafa 35.8%; taupe #d1bcae 24.2%; brown #7f675d 13.7%; brown #5b473e 9.9%; taupe #b19185 8.6%",
+  "saturation_contrast": "Low saturation 16.4/100; high-key brightness 70.5/100; high contrast 27.6/100; warmth (red minus blue) +9.1.",
+  "style_prompt": "Fine warm brown linework, clean sculpted edges; Smooth cel-gradient modeling, cream and taupe shade; Bright neutral studio light, restrained polished accents; Detailed knit-like surface pattern, softly glossy tonal modeling; Warm brown eyes, dark lash edge, tiny white glints; Blank white field, minimal environmental detail; Palette #fafafa, #d1bcae, #7f675d; Saturation 16.4, brightness 70.5, contrast 27.6 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G03",
+  "_group_name": "반실사 광택 실내",
+  "_measured": {
+    "palette": [
+      "#fafafa",
+      "#d1bcae",
+      "#7f675d",
+      "#5b473e",
+      "#b19185"
+    ],
+    "share": [
+      35.8,
+      24.2,
+      13.7,
+      9.9,
+      8.6
+    ],
+    "sat": 16.4,
+    "bright": 70.5,
+    "contrast": 27.6,
+    "warm": 9.1,
+    "edge": 9.03,
+    "white_bg": 33.5,
+    "size": [
+      1152,
+      2048
+    ],
+    "file": "937524917_122138993229398349_365415898473183114_n.jpg"
+  }
+}

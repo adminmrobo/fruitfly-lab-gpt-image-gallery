@@ -1,0 +1,42 @@
+{
+  "line_art": "Bold clean dark outline, sharp small ornamental strokes",
+  "shading": "High-contrast cel blocks with cyan and peach gradients",
+  "lighting": "Clear direct sunlight and sharp white shine, bright sky fill",
+  "texture_rendering": "Polished graphic digital cel, reflective edges and intricate line detail",
+  "eyes": "Teal iris gradient, bold lash and bright glints",
+  "background_treatment": "Flat saturated turquoise sky with crisp cloud shapes",
+  "ko_summary": "강한 청록색 배경과 깨끗한 흰색 광택의 고채도 셀풍.",
+  "color_palette": "cyan #1faee4 29.5%; off-white #eeeeee 24.2%; muted cyan #b0ccd8 18.9%; muted red #c89c95 14.1%; cyan #447486 9.0%",
+  "saturation_contrast": "High saturation 44.1/100; high-key brightness 72.8/100; moderate contrast 17.8/100; warmth (red minus blue) -25.4.",
+  "style_prompt": "Bold clean dark outline, sharp small ornamental strokes; High-contrast cel blocks with cyan and peach gradients; Clear direct sunlight and sharp white shine, bright sky fill; Polished graphic digital cel, reflective edges and intricate line detail; Teal iris gradient, bold lash and bright glints; Flat saturated turquoise sky; Palette #1faee4, #eeeeee, #b0ccd8; Saturation 44.1, brightness 72.8, contrast 17.8 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G05",
+  "_group_name": "맑은 하늘 고채도",
+  "_measured": {
+    "palette": [
+      "#1faee4",
+      "#eeeeee",
+      "#b0ccd8",
+      "#c89c95",
+      "#447486"
+    ],
+    "share": [
+      29.5,
+      24.2,
+      18.9,
+      14.1,
+      9.0
+    ],
+    "sat": 44.1,
+    "bright": 72.8,
+    "contrast": 17.8,
+    "warm": -25.4,
+    "edge": 11.41,
+    "white_bg": 13.1,
+    "size": [
+      768,
+      1360
+    ],
+    "file": "932419713_122138994627398349_3905680949150309453_n.jpg"
+  }
+}

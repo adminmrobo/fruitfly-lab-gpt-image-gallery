@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine navy and burgundy contours, clean sharp edges",
+  "shading": "Smooth cel-gradient modelling with red and violet shade",
+  "lighting": "Warm corner light, soft background sparkle and bright rim",
+  "texture_rendering": "Glossy digital anime rendering, fine strands and crisp highlights",
+  "eyes": "Emerald gradient iris, dark lash edge and bright pinpoint",
+  "background_treatment": "Warm interior with softly blurred festive tree lights",
+  "ko_summary": "선명한 적색과 남청색을 따뜻한 전구빛으로 묶은 화풍.",
+  "color_palette": "muted red #c9aba7 21.3%; white #f2e5dc 20.8%; dark purple #40333f 16.6%; muted violet #756b7a 16.2%; brown #78302a 13.6%",
+  "saturation_contrast": "Moderate saturation 35.1/100; mid-bright brightness 55.7/100; moderate contrast 25.5/100; warmth (red minus blue) +14.7.",
+  "style_prompt": "Fine navy and burgundy contours, clean sharp edges; Smooth cel-gradient modelling with red and violet shade; Warm corner light, soft background sparkle and bright rim; Glossy digital anime rendering, fine strands and crisp highlights; Emerald gradient iris, dark lash edge and bright pinpoint; Warm interior; Palette #c9aba7, #f2e5dc, #40333f; Saturation 35.1, brightness 55.7, contrast 25.5 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G04",
+  "_group_name": "크리스마스 반짝이 빛망울",
+  "_measured": {
+    "palette": [
+      "#c9aba7",
+      "#f2e5dc",
+      "#40333f",
+      "#756b7a",
+      "#78302a"
+    ],
+    "share": [
+      21.3,
+      20.8,
+      16.6,
+      16.2,
+      13.6
+    ],
+    "sat": 35.1,
+    "bright": 55.7,
+    "contrast": 25.5,
+    "warm": 14.7,
+    "edge": 9.09,
+    "white_bg": 8.0,
+    "size": [
+      682,
+      1365
+    ],
+    "file": "931556272_2131304834167421_5042742808356583897_n.jpg"
+  }
+}

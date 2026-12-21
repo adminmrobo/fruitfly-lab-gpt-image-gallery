@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine near-black lines integrated into gradients",
+  "shading": "Smooth semireal tonal modeling, warm beige and cool charcoal",
+  "lighting": "Soft side window light, glossy reflected points",
+  "texture_rendering": "Glossy layered digital paint, fine hair strands and textile grain",
+  "eyes": "Grey-brown irises, fine lashes and soft realistic glints",
+  "background_treatment": "Minimal warm interior, detailed reflective furniture surfaces",
+  "ko_summary": "따뜻한 피부톤과 짙은 청흑색 광택이 어우러진 반실사풍.",
+  "color_palette": "white #f0ebe6 27.0%; brown #a58b86 24.5%; light grey #b7aaab 17.0%; near-black #16171f 14.4%; dark purple #3c343b 9.5%",
+  "saturation_contrast": "Low saturation 18.0/100; mid-bright brightness 58.7/100; high contrast 29.6/100; warmth (red minus blue) +5.5.",
+  "style_prompt": "Fine near-black lines integrated into gradients; Smooth semireal tonal modeling, warm beige and cool charcoal; Soft side window light, glossy reflected points; Glossy layered digital paint, fine hair strands and textile grain; Grey-brown irises, fine lashes and soft realistic glints; Minimal warm interior, detailed reflective furniture surfaces; Palette #f0ebe6, #a58b86, #b7aaab; Saturation 18.0, brightness 58.7, contrast 29.6 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G03",
+  "_group_name": "반실사 광택 실내",
+  "_measured": {
+    "palette": [
+      "#f0ebe6",
+      "#a58b86",
+      "#b7aaab",
+      "#16171f",
+      "#3c343b"
+    ],
+    "share": [
+      27.0,
+      24.5,
+      17.0,
+      14.4,
+      9.5
+    ],
+    "sat": 18.0,
+    "bright": 58.7,
+    "contrast": 29.6,
+    "warm": 5.5,
+    "edge": 7.12,
+    "white_bg": 22.3,
+    "size": [
+      832,
+      1248
+    ],
+    "file": "927283841_122138873451398349_5758350185803715477_n.jpg"
+  }
+}

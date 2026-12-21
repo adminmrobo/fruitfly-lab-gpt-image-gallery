@@ -1,0 +1,42 @@
+{
+  "line_art": "Clean warm brown line, smooth contours and fine strand marks",
+  "shading": "Crisp cel with soft peach transitions and caramel shadows",
+  "lighting": "Bright even light, small warm strand glints",
+  "texture_rendering": "Matte digital cel with lightly patterned surfaces",
+  "eyes": "Golden-brown irises, dark lash and sharp glints",
+  "background_treatment": "Flat saturated cyan field with minimal white decorative pattern",
+  "ko_summary": "선명한 하늘색 배경과 따뜻한 갈색 선이 어우러진 셀풍.",
+  "color_palette": "pale cyan #89e7fa 32.3%; white #f7f9f6 22.5%; muted red #c89788 16.1%; warm ivory #e6bebd 15.3%; brown #ac7a67 10.0%",
+  "saturation_contrast": "Moderate saturation 30.0/100; high-key brightness 80.3/100; moderate contrast 15.7/100; warmth (red minus blue) -3.8.",
+  "style_prompt": "Clean warm brown line, smooth contours and fine strand marks; Crisp cel with soft peach transitions and caramel shadows; Bright even light, small warm strand glints; Matte digital cel with lightly patterned surfaces; Golden-brown irises, dark lash and sharp glints; Flat saturated cyan field with minimal white decorative pattern; Palette #89e7fa, #f7f9f6, #c89788; Saturation 30.0, brightness 80.3, contrast 15.7 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G02",
+  "_group_name": "흰 바탕 깔끔한 셀",
+  "_measured": {
+    "palette": [
+      "#89e7fa",
+      "#f7f9f6",
+      "#c89788",
+      "#e6bebd",
+      "#ac7a67"
+    ],
+    "share": [
+      32.3,
+      22.5,
+      16.1,
+      15.3,
+      10.0
+    ],
+    "sat": 30.0,
+    "bright": 80.3,
+    "contrast": 15.7,
+    "warm": -3.8,
+    "edge": 6.85,
+    "white_bg": 17.9,
+    "size": [
+      852,
+      1200
+    ],
+    "file": "931883305_2130326764265228_2899038457401588254_n.jpg"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine low-contrast neutral lines blended into painting",
+  "shading": "Soft dimensional grey shadows, restrained yellow accents",
+  "lighting": "Hard upper-side sunlight, strong wall shadow",
+  "texture_rendering": "Semi-real digital surface rendering, fine hair and knit grain",
+  "eyes": "Muted golden iris, fine upper lash, restrained catchlight",
+  "background_treatment": "Minimal warm-white wall with a clear directional cast shadow",
+  "ko_summary": "회색의 반실사 명암과 노란 포인트가 절제된 스튜디오풍.",
+  "color_palette": "white #f6f8f5 48.4%; light grey #b0aaa3 19.7%; brown #615d55 10.1%; brown #998360 8.0%; beige #ddcfc4 7.4%",
+  "saturation_contrast": "Low saturation 9.3/100; high-key brightness 76.8/100; moderate contrast 25.0/100; warmth (red minus blue) +5.3.",
+  "style_prompt": "Fine low-contrast neutral lines blended into painting; Soft dimensional grey shadows, restrained yellow accents; Hard upper-side sunlight, strong wall shadow; Semi-real digital surface rendering, fine hair and knit grain; Muted golden iris, fine upper lash, restrained catchlight; Minimal warm-white wall with a clear directional cast shadow; Palette #f6f8f5, #b0aaa3, #615d55; Saturation 9.3, brightness 76.8, contrast 25.0 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G02",
+  "_group_name": "흰 바탕 깔끔한 셀",
+  "_measured": {
+    "palette": [
+      "#f6f8f5",
+      "#b0aaa3",
+      "#615d55",
+      "#998360",
+      "#ddcfc4"
+    ],
+    "share": [
+      48.4,
+      19.7,
+      10.1,
+      8.0,
+      7.4
+    ],
+    "sat": 9.3,
+    "bright": 76.8,
+    "contrast": 25.0,
+    "warm": 5.3,
+    "edge": 5.67,
+    "white_bg": 47.5,
+    "size": [
+      1004,
+      1579
+    ],
+    "file": "939740609_122241681884371150_8713089674886427943_n.jpg"
+  }
+}

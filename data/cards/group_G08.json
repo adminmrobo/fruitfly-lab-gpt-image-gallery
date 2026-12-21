@@ -1,0 +1,86 @@
+{
+  "line_art": "Fine dark contours and intricate decorative edges, precise linework",
+  "shading": "Layered dimensional fantasy gradients with dark blue-black shadows and luminous pale accents",
+  "lighting": "Dramatic directional or ambient light, metallic glints and warm-cool contrast",
+  "texture_rendering": "Polished ornate digital painting, fine decorative textures and glossy highlights",
+  "eyes": "Rich iris gradients with delicate defined lashes and small luminous glints",
+  "background_treatment": "Gothic or atmospheric fantasy depth, elaborate architecture or restrained high-key space",
+  "ko_summary": "짙은 명암과 광택, 섬세한 장식 및 극적인 빛이 특징인 판타지풍.",
+  "color_palette": "near-black #131720 ≈31.2%; white #f5f4f0 ≈18.5%; brown #ad8d8c ≈16.4%; dark violet #4b4354 ≈14.3%; brown #7f5450 ≈10.5%",
+  "saturation_contrast": "Moderate saturation 24.6/100; mid-bright brightness 45.8/100; high contrast 27.6/100; warmth (red minus blue) +3.0. Member ranges: sat 14.3–32.8, bright 31.5–67.4, contrast 26.0–28.6.",
+  "style_prompt": "Fine dark contours and intricate decorative edges, precise linework; Layered dimensional fantasy gradients with dark blue-black shadows and luminous pale accents; Dramatic directional or ambient light, metallic glints and warm-cool contrast; Polished ornate digital painting, fine decorative textures and glossy highlights; Rich iris gradients with delicate defined lashes and small luminous glints; Gothic or atmospheric fantasy depth; Palette #131720, #f5f4f0, #ad8d8c; Saturation 24.6, brightness 45.8, contrast 27.6 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G08",
+  "_group_name": "고딕·판타지 장식",
+  "_members": [
+    "520",
+    "536",
+    "580",
+    "583"
+  ],
+  "_palette_method": "Weighted CIELAB clustering of supplied top-five source palettes, equal image weight. Hex is an exact representative source hex; percentages are mean area contributions from supplied top-five palettes, not newly measured all-pixel coverage.",
+  "_palette_details": [
+    {
+      "hex": "#131720",
+      "name": "near-black",
+      "mean_top5_area_share": 31.2,
+      "representative_src": "580",
+      "representative_source_share": 34.8,
+      "contributing_images": 3
+    },
+    {
+      "hex": "#f5f4f0",
+      "name": "white",
+      "mean_top5_area_share": 18.5,
+      "representative_src": "520",
+      "representative_source_share": 13.6,
+      "contributing_images": 2
+    },
+    {
+      "hex": "#ad8d8c",
+      "name": "brown",
+      "mean_top5_area_share": 16.4,
+      "representative_src": "536",
+      "representative_source_share": 22.3,
+      "contributing_images": 3
+    },
+    {
+      "hex": "#4b4354",
+      "name": "dark violet",
+      "mean_top5_area_share": 14.3,
+      "representative_src": "520",
+      "representative_source_share": 27.0,
+      "contributing_images": 3
+    },
+    {
+      "hex": "#7f5450",
+      "name": "brown",
+      "mean_top5_area_share": 10.5,
+      "representative_src": "520",
+      "representative_source_share": 14.7,
+      "contributing_images": 3
+    }
+  ],
+  "_measured_summary": {
+    "sat": {
+      "mean": 24.6,
+      "min": 14.3,
+      "max": 32.8
+    },
+    "bright": {
+      "mean": 45.8,
+      "min": 31.5,
+      "max": 67.4
+    },
+    "contrast": {
+      "mean": 27.6,
+      "min": 26.0,
+      "max": 28.6
+    },
+    "warm": {
+      "mean": 3.0,
+      "min": -5.6,
+      "max": 7.7
+    }
+  }
+}

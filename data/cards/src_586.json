@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine warm sepia lines with precise decorative detail",
+  "shading": "Smooth painterly gradients, beige and chocolate shade",
+  "lighting": "Soft golden backlight with dapple, subtle bloom",
+  "texture_rendering": "Detailed digital paint, fine hair glints and embossed-like patterns",
+  "eyes": "Muted grey-brown gradient, delicate dark lashes and catchlights",
+  "background_treatment": "Lush flower garden, warm blurred distant foliage and sunspots",
+  "ko_summary": "따뜻한 갈색과 크림색, 정원 햇살을 섬세하게 표현함.",
+  "color_palette": "dark brown #524033 21.0%; off-white #e5dfd8 20.2%; brown #6e5d4d 19.2%; taupe #bfb3a7 16.0%; brown #938673 14.3%",
+  "saturation_contrast": "Moderate saturation 27.0/100; mid-bright brightness 53.1/100; moderate contrast 25.7/100; warmth (red minus blue) +11.1.",
+  "style_prompt": "Fine warm sepia lines with precise decorative detail; Smooth painterly gradients, beige and chocolate shade; Soft golden backlight with dapple, subtle bloom; Detailed digital paint, fine hair glints and embossed-like patterns; Muted grey-brown gradient, delicate dark lashes and catchlights; Lush flower garden, warm blurred distant foliage and sunspots; Palette #524033, #e5dfd8, #6e5d4d; Saturation 27.0, brightness 53.1, contrast 25.7 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G09",
+  "_group_name": "정원 꽃 햇살",
+  "_measured": {
+    "palette": [
+      "#524033",
+      "#e5dfd8",
+      "#6e5d4d",
+      "#bfb3a7",
+      "#938673"
+    ],
+    "share": [
+      21.0,
+      20.2,
+      19.2,
+      16.0,
+      14.3
+    ],
+    "sat": 27.0,
+    "bright": 53.1,
+    "contrast": 25.7,
+    "warm": 11.1,
+    "edge": 14.1,
+    "white_bg": 5.4,
+    "size": [
+      1008,
+      2304
+    ],
+    "file": "939740729_122241686324371150_416470117800465119_n.jpg"
+  }
+}

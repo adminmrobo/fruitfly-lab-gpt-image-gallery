@@ -1,0 +1,42 @@
+{
+  "line_art": "Clean dark brown outlines and controlled block edges",
+  "shading": "Crisp two-tone cel, warm brown and cream shadows",
+  "lighting": "Warm indoor overhead light, crisp local highlights",
+  "texture_rendering": "Matte polished cel with smooth flat colour regions",
+  "eyes": "Pale grey-blue irises, fine dark lashes, small highlights",
+  "background_treatment": "Detailed warm interior, hard-edged festive ornaments and boxes",
+  "ko_summary": "따뜻한 갈색과 적색의 명확한 셀 표현을 사용한 실내풍.",
+  "color_palette": "dark brown #59341f 27.0%; taupe #ceb6a5 21.5%; taupe #b1937d 17.0%; white #f3ebe0 12.3%; brown #8e5338 11.6%",
+  "saturation_contrast": "High saturation 41.1/100; mid-bright brightness 51.8/100; high contrast 27.2/100; warmth (red minus blue) +19.5.",
+  "style_prompt": "Clean dark brown outlines and controlled block edges; Crisp two-tone cel, warm brown and cream shadows; Warm indoor overhead light, crisp local highlights; Matte polished cel with smooth flat colour regions; Pale grey-blue irises, fine dark lashes, small highlights; Detailed warm interior, hard-edged festive ornaments and boxes; Palette #59341f, #ceb6a5, #b1937d; Saturation 41.1, brightness 51.8, contrast 27.2 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G04",
+  "_group_name": "크리스마스 반짝이 빛망울",
+  "_measured": {
+    "palette": [
+      "#59341f",
+      "#ceb6a5",
+      "#b1937d",
+      "#f3ebe0",
+      "#8e5338"
+    ],
+    "share": [
+      27.0,
+      21.5,
+      17.0,
+      12.3,
+      11.6
+    ],
+    "sat": 41.1,
+    "bright": 51.8,
+    "contrast": 27.2,
+    "warm": 19.5,
+    "edge": 8.49,
+    "white_bg": 7.8,
+    "size": [
+      800,
+      1344
+    ],
+    "file": "928262813_2131303537500884_6299532984264380049_n.jpg"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "line_art": "Thin blue-grey and warm contour, tapered hair lines",
+  "shading": "Soft painterly gradients with cool cyan reflected shadows",
+  "lighting": "Intense beach daylight, bright rim and sparkling water",
+  "texture_rendering": "Smooth painterly digital polish, airy highlights and reflective detail",
+  "eyes": "Lavender-blue irises, dark upper lash, subtle glints",
+  "background_treatment": "Detailed tropical sea, softly layered sky and distant horizon",
+  "ko_summary": "푸른 바다의 밝은 색과 은은한 파스텔 광택이 어우러짐.",
+  "color_palette": "off-white #dfe7e5 24.3%; muted cyan #7bb0d1 22.4%; light grey #c1b3b3 21.8%; muted cyan #9fcfe3 17.5%; grey #8c8f9a 12.1%",
+  "saturation_contrast": "Moderate saturation 23.0/100; high-key brightness 75.8/100; low contrast 12.9/100; warmth (red minus blue) -11.7.",
+  "style_prompt": "Thin blue-grey and warm contour, tapered hair lines; Soft painterly gradients with cool cyan reflected shadows; Intense beach daylight, bright rim and sparkling water; Smooth painterly digital polish, airy highlights and reflective detail; Lavender-blue irises, dark upper lash, subtle glints; Detailed tropical sea, softly layered sky and distant horizon; Palette #dfe7e5, #7bb0d1, #c1b3b3; Saturation 23.0, brightness 75.8, contrast 12.9 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G01",
+  "_group_name": "파스텔 빛",
+  "_measured": {
+    "palette": [
+      "#dfe7e5",
+      "#7bb0d1",
+      "#c1b3b3",
+      "#9fcfe3",
+      "#8c8f9a"
+    ],
+    "share": [
+      24.3,
+      22.4,
+      21.8,
+      17.5,
+      12.1
+    ],
+    "sat": 23.0,
+    "bright": 75.8,
+    "contrast": 12.9,
+    "warm": -11.7,
+    "edge": 9.6,
+    "white_bg": 6.6,
+    "size": [
+      1008,
+      2304
+    ],
+    "file": "939741112_122241510272371150_3436993160440200014_n.jpg"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "line_art": "Very fine cool navy contours integrated into atmospheric shade",
+  "shading": "Layered painterly gradients, black-blue and cool grey shadows",
+  "lighting": "Cold moonlike ambient light, blue and red luminous pinpoints",
+  "texture_rendering": "Glossy dark digital painting, fine wet texture and silver glints",
+  "eyes": "Red iris highlights within dark lash edge, subtle glow",
+  "background_treatment": "Deep nocturnal sea and rain, cool atmospheric perspective",
+  "ko_summary": "어두운 청흑색 밤바다에 은빛과 붉은 광원을 더한 판타지풍.",
+  "color_palette": "near-black #131720 34.8%; dark blue #202837 19.7%; grey #9f99a2 18.1%; muted blue #717180 10.1%; dark blue #3f4556 10.0%",
+  "saturation_contrast": "Moderate saturation 32.8/100; dark brightness 31.5/100; high contrast 26.0/100; warmth (red minus blue) -5.6.",
+  "style_prompt": "Very fine cool navy contours integrated into atmospheric shade; Layered painterly gradients, black-blue and cool grey shadows; Cold moonlike ambient light, blue and red luminous pinpoints; Glossy dark digital painting, fine wet texture and silver glints; Red iris highlights within dark lash edge, subtle glow; Deep nocturnal sea; Palette #131720, #202837, #9f99a2; Saturation 32.8, brightness 31.5, contrast 26.0 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G08",
+  "_group_name": "고딕·판타지 장식",
+  "_measured": {
+    "palette": [
+      "#131720",
+      "#202837",
+      "#9f99a2",
+      "#717180",
+      "#3f4556"
+    ],
+    "share": [
+      34.8,
+      19.7,
+      18.1,
+      10.1,
+      10.0
+    ],
+    "sat": 32.8,
+    "bright": 31.5,
+    "contrast": 26.0,
+    "warm": -5.6,
+    "edge": 9.54,
+    "white_bg": 1.5,
+    "size": [
+      1008,
+      2304
+    ],
+    "file": "939720899_122241178766371150_3438464942789842869_n.jpg"
+  }
+}

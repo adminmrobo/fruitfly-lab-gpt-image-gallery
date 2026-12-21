@@ -1,0 +1,42 @@
+{
+  "line_art": "Clean thin umber and blue-grey line, defined edges",
+  "shading": "Crisp cel patches mixed with gentle mint-grey gradients",
+  "lighting": "Bright frontal diffuse light, small cream hair glints",
+  "texture_rendering": "Smooth digital cel, flat shapes with polished edges",
+  "eyes": "Honey iris gradient, thick upper lashes, multiple starry highlights",
+  "background_treatment": "Flat ivory and pale cyan graphic field, sparse small motifs",
+  "ko_summary": "민트와 청색 포인트가 돋보이는 밝은 그래픽 셀 화풍.",
+  "color_palette": "white #f2fbfb 45.4%; light grey #d2cfc4 24.3%; taupe #bcada5 14.0%; dark blue #48516f 6.1%; grey #89858d 5.8%",
+  "saturation_contrast": "Low saturation 14.1/100; high-key brightness 81.2/100; moderate contrast 21.9/100; warmth (red minus blue) +0.5.",
+  "style_prompt": "Clean thin umber and blue-grey line, defined edges; Crisp cel patches mixed with gentle mint-grey gradients; Bright frontal diffuse light, small cream hair glints; Smooth digital cel, flat shapes with polished edges; Honey iris gradient, thick upper lashes, multiple starry highlights; Flat ivory; Palette #f2fbfb, #d2cfc4, #bcada5; Saturation 14.1, brightness 81.2, contrast 21.9 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G01",
+  "_group_name": "파스텔 빛",
+  "_measured": {
+    "palette": [
+      "#f2fbfb",
+      "#d2cfc4",
+      "#bcada5",
+      "#48516f",
+      "#89858d"
+    ],
+    "share": [
+      45.4,
+      24.3,
+      14.0,
+      6.1,
+      5.8
+    ],
+    "sat": 14.1,
+    "bright": 81.2,
+    "contrast": 21.9,
+    "warm": 0.5,
+    "edge": 12.61,
+    "white_bg": 32.8,
+    "size": [
+      900,
+      1200
+    ],
+    "file": "929376674_2128333401131231_3525762041133427374_n.jpg"
+  }
+}

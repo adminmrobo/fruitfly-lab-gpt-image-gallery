@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine dark blue contour, sharp reflective edges",
+  "shading": "Layered cel gradients in cool navy and neutral grey",
+  "lighting": "Bright side window light, luminous cyan highlights and rim",
+  "texture_rendering": "Glossy digital anime paint, polished surface accents and fine strands",
+  "eyes": "Bright blue gradient irises, dark lash and pinpoint glints",
+  "background_treatment": "Bright interior with angled architecture and softened window depth",
+  "ko_summary": "청색 반사광과 또렷한 실내 조명이 어우러진 셀풍.",
+  "color_palette": "grey #928b87 19.8%; light grey #b1b1b1 19.3%; off-white #e7e6e4 18.5%; dark blue #363c49 17.4%; brown #675d5c 16.4%",
+  "saturation_contrast": "Moderate saturation 23.3/100; mid-bright brightness 54.3/100; high contrast 26.6/100; warmth (red minus blue) +0.0.",
+  "style_prompt": "Fine dark blue contour, sharp reflective edges; Layered cel gradients in cool navy and neutral grey; Bright side window light, luminous cyan highlights and rim; Glossy digital anime paint, polished surface accents and fine strands; Bright blue gradient irises, dark lash and pinpoint glints; Bright interior; Palette #928b87, #b1b1b1, #e7e6e4; Saturation 23.3, brightness 54.3, contrast 26.6 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G10",
+  "_group_name": "선명한 TV 애니 셀",
+  "_measured": {
+    "palette": [
+      "#928b87",
+      "#b1b1b1",
+      "#e7e6e4",
+      "#363c49",
+      "#675d5c"
+    ],
+    "share": [
+      19.8,
+      19.3,
+      18.5,
+      17.4,
+      16.4
+    ],
+    "sat": 23.3,
+    "bright": 54.3,
+    "contrast": 26.6,
+    "warm": 0.0,
+    "edge": 7.72,
+    "white_bg": 6.6,
+    "size": [
+      1280,
+      1840
+    ],
+    "file": "934052694_122138917893398349_5433911747460993045_n.jpg"
+  }
+}

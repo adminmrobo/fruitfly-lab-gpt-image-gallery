@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine sepia-grey contours, precisely detailed edgework",
+  "shading": "Layered dimensional gradients in deep red and cool dusk blue",
+  "lighting": "Cool night ambient, golden festive spots and rim, snow specks",
+  "texture_rendering": "Glossy digital rendering, fine reflective texture and rich darks",
+  "eyes": "Muted pink-brown iris gradient, delicate lashes, small glints",
+  "background_treatment": "Detailed snowy festive street with deep luminous bokeh",
+  "ko_summary": "차가운 밤빛과 붉은색·황금 전구 대비가 돋보이는 겨울풍.",
+  "color_palette": "grey #908289 21.7%; charcoal #2c282b 19.0%; brown #5c1a17 18.4%; light grey #d3c5c7 16.5%; dark brown #574e50 15.6%",
+  "saturation_contrast": "High saturation 41.6/100; mid-bright brightness 41.6/100; moderate contrast 23.2/100; warmth (red minus blue) +10.8.",
+  "style_prompt": "Fine sepia-grey contours, precisely detailed edgework; Layered dimensional gradients in deep red and cool dusk blue; Cool night ambient, golden festive spots and rim, snow specks; Glossy digital rendering, fine reflective texture and rich darks; Muted pink-brown iris gradient, delicate lashes, small glints; Detailed snowy festive street; Palette #908289, #2c282b, #5c1a17; Saturation 41.6, brightness 41.6, contrast 23.2 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G04",
+  "_group_name": "크리스마스 반짝이 빛망울",
+  "_measured": {
+    "palette": [
+      "#908289",
+      "#2c282b",
+      "#5c1a17",
+      "#d3c5c7",
+      "#574e50"
+    ],
+    "share": [
+      21.7,
+      19.0,
+      18.4,
+      16.5,
+      15.6
+    ],
+    "sat": 41.6,
+    "bright": 41.6,
+    "contrast": 23.2,
+    "warm": 10.8,
+    "edge": 11.16,
+    "white_bg": 1.2,
+    "size": [
+      1008,
+      2304
+    ],
+    "file": "939641557_122241572804371150_7882327952302483523_n.jpg"
+  }
+}

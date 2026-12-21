@@ -1,0 +1,42 @@
+{
+  "line_art": "Thin cool violet-grey outlines, intricate small decoration",
+  "shading": "Rich dimensional cel gradients with deep violet shadows",
+  "lighting": "Natural outdoor light, crisp pale highlights and cool reflections",
+  "texture_rendering": "Polished detailed digital paint, glossy purple shades and fine textures",
+  "eyes": "Dark violet-grey iris gradient, fine defined lashes, white glints",
+  "background_treatment": "Detailed rose garden with green foliage and stone softened in depth",
+  "ko_summary": "보라색의 깊은 광택과 장미 정원의 녹색 대비가 특징.",
+  "color_palette": "dark blue #171035 33.9%; light grey #b0aab3 19.0%; muted violet #837893 16.5%; dark violet #47386a 11.0%; off-white #e0e5e8 10.4%",
+  "saturation_contrast": "High saturation 42.7/100; mid-bright brightness 40.1/100; high contrast 29.7/100; warmth (red minus blue) -6.2.",
+  "style_prompt": "Thin cool violet-grey outlines, intricate small decoration; Rich dimensional cel gradients with deep violet shadows; Natural outdoor light, crisp pale highlights and cool reflections; Polished detailed digital paint, glossy purple shades and fine textures; Dark violet-grey iris gradient, fine defined lashes, white glints; Detailed rose garden; Palette #171035, #b0aab3, #837893; Saturation 42.7, brightness 40.1, contrast 29.7 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G09",
+  "_group_name": "정원 꽃 햇살",
+  "_measured": {
+    "palette": [
+      "#171035",
+      "#b0aab3",
+      "#837893",
+      "#47386a",
+      "#e0e5e8"
+    ],
+    "share": [
+      33.9,
+      19.0,
+      16.5,
+      11.0,
+      10.4
+    ],
+    "sat": 42.7,
+    "bright": 40.1,
+    "contrast": 29.7,
+    "warm": -6.2,
+    "edge": 13.9,
+    "white_bg": 4.2,
+    "size": [
+      1008,
+      2259
+    ],
+    "file": "939721247_122241146258371150_1985004335566225729_n.jpg"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "line_art": "Thin deep blue and warm contours, airy tapered strokes",
+  "shading": "Luminous cel-painterly gradients, cyan and violet reflected shade",
+  "lighting": "Intense sun, dappled leaf light, sparkling white rim",
+  "texture_rendering": "Painterly digital brilliance, fine hair glints, airy reflected colour",
+  "eyes": "Violet-blue gradient irises, delicate dark lashes, luminous glints",
+  "background_treatment": "Richly painted tropical shore and cloudscape with bright depth",
+  "ko_summary": "고채도 청록 바다와 햇살의 색 번짐을 살린 회화풍.",
+  "color_palette": "white #f1eadd 25.6%; muted cyan #c1d2e5 24.1%; pale cyan #76b0e0 22.5%; blue #3c7dd1 17.0%; muted green #538c55 6.9%",
+  "saturation_contrast": "High saturation 40.1/100; high-key brightness 73.5/100; moderate contrast 18.5/100; warmth (red minus blue) -23.6.",
+  "style_prompt": "Thin deep blue and warm contours, airy tapered strokes; Luminous cel-painterly gradients, cyan and violet reflected shade; Intense sun, dappled leaf light, sparkling white rim; Painterly digital brilliance, fine hair glints, airy reflected colour; Violet-blue gradient irises, delicate dark lashes, luminous glints; Richly painted tropical shore; Palette #f1eadd, #c1d2e5, #76b0e0; Saturation 40.1, brightness 73.5, contrast 18.5 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G05",
+  "_group_name": "맑은 하늘 고채도",
+  "_measured": {
+    "palette": [
+      "#f1eadd",
+      "#c1d2e5",
+      "#76b0e0",
+      "#3c7dd1",
+      "#538c55"
+    ],
+    "share": [
+      25.6,
+      24.1,
+      22.5,
+      17.0,
+      6.9
+    ],
+    "sat": 40.1,
+    "bright": 73.5,
+    "contrast": 18.5,
+    "warm": -23.6,
+    "edge": 12.86,
+    "white_bg": 9.1,
+    "size": [
+      768,
+      1280
+    ],
+    "file": "926882367_2130902154207689_8801190320351944008_n.jpg"
+  }
+}

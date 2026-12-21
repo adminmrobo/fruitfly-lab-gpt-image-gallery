@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine dark reddish outlines, sharp gleaming edges",
+  "shading": "Smooth glossy gradients, deep violet and warm reflected shade",
+  "lighting": "Warm shop-window rim against cold night, bright wet reflections",
+  "texture_rendering": "Polished digital painting, fine highlights and snowy texture",
+  "eyes": "Warm amber-brown eyes with fine dark lashes and glints",
+  "background_treatment": "Detailed night street, snow and rain sparkle, deep lit perspective",
+  "ko_summary": "차가운 밤 거리와 따뜻한 상점빛의 극적인 반사광.",
+  "color_palette": "dark rose #6a5b64 22.9%; dark rose #483b42 18.5%; muted rose #957c84 17.2%; muted rose #c2a5af 14.8%; near-black #1e1b20 14.8%",
+  "saturation_contrast": "Low saturation 19.8/100; mid-bright brightness 46.1/100; moderate contrast 24.4/100; warmth (red minus blue) +4.3.",
+  "style_prompt": "Fine dark reddish outlines, sharp gleaming edges; Smooth glossy gradients, deep violet and warm reflected shade; Warm shop-window rim against cold night, bright wet reflections; Polished digital painting, fine highlights and snowy texture; Warm amber-brown eyes with fine dark lashes and glints; Detailed night street; Palette #6a5b64, #483b42, #957c84; Saturation 19.8, brightness 46.1, contrast 24.4 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G06",
+  "_group_name": "겨울 거리 차가운 톤",
+  "_measured": {
+    "palette": [
+      "#6a5b64",
+      "#483b42",
+      "#957c84",
+      "#c2a5af",
+      "#1e1b20"
+    ],
+    "share": [
+      22.9,
+      18.5,
+      17.2,
+      14.8,
+      14.8
+    ],
+    "sat": 19.8,
+    "bright": 46.1,
+    "contrast": 24.4,
+    "warm": 4.3,
+    "edge": 18.27,
+    "white_bg": 2.9,
+    "size": [
+      955,
+      2048
+    ],
+    "file": "932493959_122138873217398349_6069022378834909583_n.jpg"
+  }
+}

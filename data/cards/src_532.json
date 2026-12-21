@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine warm tan and blue lines, precise clean edges",
+  "shading": "Smooth cel-gradient modeling, cool teal and golden brown shadows",
+  "lighting": "Warm side window illumination, bright hair rim, night bokeh",
+  "texture_rendering": "Polished digital paint, fine woven texture and glossy highlights",
+  "eyes": "Vivid blue irises with dark upper lashes and bright glints",
+  "background_treatment": "Cozy warm interior, dark window with soft snowy night lights",
+  "ko_summary": "청록과 갈색의 대비, 차분한 밤 창빛을 살린 화풍.",
+  "color_palette": "dark cyan #152d43 22.5%; brown #8e7c75 18.3%; taupe #cca488 17.3%; near-black #2a1c17 16.0%; brown #61483e 13.8%",
+  "saturation_contrast": "High saturation 43.5/100; mid-bright brightness 43.3/100; high contrast 27.2/100; warmth (red minus blue) +7.1.",
+  "style_prompt": "Fine warm tan and blue lines, precise clean edges; Smooth cel-gradient modeling, cool teal and golden brown shadows; Warm side window illumination, bright hair rim, night bokeh; Polished digital paint, fine woven texture and glossy highlights; Vivid blue irises with dark upper lashes and bright glints; Cozy warm interior; Palette #152d43, #8e7c75, #cca488; Saturation 43.5, brightness 43.3, contrast 27.2 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G11",
+  "_group_name": "차분한 캐주얼 톤",
+  "_measured": {
+    "palette": [
+      "#152d43",
+      "#8e7c75",
+      "#cca488",
+      "#2a1c17",
+      "#61483e"
+    ],
+    "share": [
+      22.5,
+      18.3,
+      17.3,
+      16.0,
+      13.8
+    ],
+    "sat": 43.5,
+    "bright": 43.3,
+    "contrast": 27.2,
+    "warm": 7.1,
+    "edge": 11.26,
+    "white_bg": 0.9,
+    "size": [
+      1024,
+      1472
+    ],
+    "file": "929691765_122139062733398349_2007774208519323304_n.jpg"
+  }
+}

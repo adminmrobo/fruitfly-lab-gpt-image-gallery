@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine cool blue outlines and sharp crystalline edges",
+  "shading": "Layered cel gradients with icy cyan and dark navy shadows",
+  "lighting": "Cool luminous crystalline reflections, sparse warm points",
+  "texture_rendering": "Glossy fantasy digital painting, faceted texture and fine strands",
+  "eyes": "Pale icy blue irises, delicate lashes, cool white glints",
+  "background_treatment": "Dark richly detailed crystalline scene with contrasting festive greenery",
+  "ko_summary": "얼음빛 청색과 따뜻한 크리스마스 포인트의 판타지풍.",
+  "color_palette": "off-white #e4e9ee 20.8%; dark blue #282639 20.6%; muted cyan #9fb5c9 18.2%; blue #425776 16.8%; muted cyan #6e859e 15.4%",
+  "saturation_contrast": "Moderate saturation 34.5/100; mid-bright brightness 52.6/100; high contrast 28.3/100; warmth (red minus blue) -10.3.",
+  "style_prompt": "Fine cool blue outlines and sharp crystalline edges; Layered cel gradients with icy cyan and dark navy shadows; Cool luminous crystalline reflections, sparse warm points; Glossy fantasy digital painting, faceted texture and fine strands; Pale icy blue irises, delicate lashes, cool white glints; Dark richly detailed crystalline scene; Palette #e4e9ee, #282639, #9fb5c9; Saturation 34.5, brightness 52.6, contrast 28.3 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G04",
+  "_group_name": "크리스마스 반짝이 빛망울",
+  "_measured": {
+    "palette": [
+      "#e4e9ee",
+      "#282639",
+      "#9fb5c9",
+      "#425776",
+      "#6e859e"
+    ],
+    "share": [
+      20.8,
+      20.6,
+      18.2,
+      16.8,
+      15.4
+    ],
+    "sat": 34.5,
+    "bright": 52.6,
+    "contrast": 28.3,
+    "warm": -10.3,
+    "edge": 14.52,
+    "white_bg": 10.6,
+    "size": [
+      682,
+      1365
+    ],
+    "file": "928497553_2130134907617747_5345695662873046416_n (1).jpg"
+  }
+}

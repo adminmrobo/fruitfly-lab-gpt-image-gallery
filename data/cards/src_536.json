@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine dark brown contours, crisp elaborate small outlines",
+  "shading": "Smooth warm cel gradients, blush pink and gold shading",
+  "lighting": "Even high-key studio light, bright metallic accents",
+  "texture_rendering": "Glossy ornate digital paint, precise decorative line and material details",
+  "eyes": "Dark grey-brown irises, fine lashes, white highlights",
+  "background_treatment": "Near-white flat field, restrained environmental detail",
+  "ko_summary": "연분홍과 금빛 장식이 두드러지는 고명도 판타지 채색.",
+  "color_palette": "white #faf8f8 29.3%; brown #ad8d8c 22.3%; pale rose #e5d2ce 18.1%; brown #866563 12.7%; dark brown #4f3d3f 10.0%",
+  "saturation_contrast": "Low saturation 14.3/100; mid-bright brightness 67.4/100; high contrast 28.6/100; warmth (red minus blue) +7.7.",
+  "style_prompt": "Fine dark brown contours, crisp elaborate small outlines; Smooth warm cel gradients, blush pink and gold shading; Even high-key studio light, bright metallic accents; Glossy ornate digital paint, precise decorative line and material details; Dark grey-brown irises, fine lashes, white highlights; Near-white flat field, restrained environmental detail; Palette #faf8f8, #ad8d8c, #e5d2ce; Saturation 14.3, brightness 67.4, contrast 28.6 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G08",
+  "_group_name": "고딕·판타지 장식",
+  "_measured": {
+    "palette": [
+      "#faf8f8",
+      "#ad8d8c",
+      "#e5d2ce",
+      "#866563",
+      "#4f3d3f"
+    ],
+    "share": [
+      29.3,
+      22.3,
+      18.1,
+      12.7,
+      10.0
+    ],
+    "sat": 14.3,
+    "bright": 67.4,
+    "contrast": 28.6,
+    "warm": 7.7,
+    "edge": 10.38,
+    "white_bg": 26.1,
+    "size": [
+      1152,
+      2048
+    ],
+    "file": "930213171_122138993871398349_820789518920120182_n.jpg"
+  }
+}

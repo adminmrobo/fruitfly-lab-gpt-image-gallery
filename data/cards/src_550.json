@@ -1,0 +1,42 @@
+{
+  "line_art": "Thin dark brown outline, subdued clean edges",
+  "shading": "Soft cel gradients with cool navy and warm peach shadows",
+  "lighting": "Bright diffuse window light, understated shading",
+  "texture_rendering": "Smooth matte digital cel, restrained hair shine and fine detail",
+  "eyes": "Muted brown-grey irises, defined lashes, small catchlights",
+  "background_treatment": "Simple bright interior, window geometry and mild outdoor blur",
+  "ko_summary": "차분한 창빛과 청회색 그림자를 살린 정돈된 셀풍.",
+  "color_palette": "light grey #acabaf 23.0%; white #f4f5f3 21.3%; dark blue #3c3d4c 19.2%; warm ivory #ebd1c1 16.2%; grey #796f70 11.2%",
+  "saturation_contrast": "Low saturation 18.8/100; mid-bright brightness 62.4/100; high contrast 29.1/100; warmth (red minus blue) +1.4.",
+  "style_prompt": "Thin dark brown outline, subdued clean edges; Soft cel gradients with cool navy and warm peach shadows; Bright diffuse window light, understated shading; Smooth matte digital cel, restrained hair shine and fine detail; Muted brown-grey irises, defined lashes, small catchlights; Simple bright interior, window geometry and mild outdoor blur; Palette #acabaf, #f4f5f3, #3c3d4c; Saturation 18.8, brightness 62.4, contrast 29.1 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G10",
+  "_group_name": "선명한 TV 애니 셀",
+  "_measured": {
+    "palette": [
+      "#acabaf",
+      "#f4f5f3",
+      "#3c3d4c",
+      "#ebd1c1",
+      "#796f70"
+    ],
+    "share": [
+      23.0,
+      21.3,
+      19.2,
+      16.2,
+      11.2
+    ],
+    "sat": 18.8,
+    "bright": 62.4,
+    "contrast": 29.1,
+    "warm": 1.4,
+    "edge": 5.78,
+    "white_bg": 16.3,
+    "size": [
+      1088,
+      1824
+    ],
+    "file": "931421010_2129926880971883_1157462021376357964_n.jpg"
+  }
+}

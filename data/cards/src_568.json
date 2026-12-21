@@ -1,0 +1,42 @@
+{
+  "line_art": "Thin cool-grey clean outlines, smooth tapered strands",
+  "shading": "Crisp but gentle cel blocks, blue-grey and peach shadows",
+  "lighting": "Even white ambient illumination, restrained glints",
+  "texture_rendering": "Smooth matte digital cel with subtle gradient polish",
+  "eyes": "Amber eyes, dark upper lash, small crisp inner highlights",
+  "background_treatment": "Pure white cutout field, no spatial background",
+  "ko_summary": "흰 배경에서 은은한 회청색과 담백한 셀 명암을 강조함.",
+  "color_palette": "white #fefefe 58.6%; dark blue #4a4c60 13.8%; off-white #dfd0d0 11.8%; muted red #b9a4a0 5.9%; brown #947873 5.4%",
+  "saturation_contrast": "Low saturation 8.8/100; high-key brightness 80.9/100; high contrast 27.1/100; warmth (red minus blue) +0.9.",
+  "style_prompt": "Thin cool-grey clean outlines, smooth tapered strands; Crisp but gentle cel blocks, blue-grey and peach shadows; Even white ambient illumination, restrained glints; Smooth matte digital cel with subtle gradient polish; Amber eyes, dark upper lash, small crisp inner highlights; Pure white cutout field, no spatial background; Palette #fefefe, #4a4c60, #dfd0d0; Saturation 8.8, brightness 80.9, contrast 27.1 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G01",
+  "_group_name": "파스텔 빛",
+  "_measured": {
+    "palette": [
+      "#fefefe",
+      "#4a4c60",
+      "#dfd0d0",
+      "#b9a4a0",
+      "#947873"
+    ],
+    "share": [
+      58.6,
+      13.8,
+      11.8,
+      5.9,
+      5.4
+    ],
+    "sat": 8.8,
+    "bright": 80.9,
+    "contrast": 27.1,
+    "warm": 0.9,
+    "edge": 5.84,
+    "white_bg": 57.2,
+    "size": [
+      932,
+      2048
+    ],
+    "file": "933499662_2131302837500954_3790539720611304883_n.jpg"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine dark warm outline, carefully tapered strand lines",
+  "shading": "Soft dimensional cel gradients with deep blue and umber shadows",
+  "lighting": "Strong warm arched-window backlight, white rim and soft glow",
+  "texture_rendering": "Polished fantasy digital paint, ornate edges and glossy highlights",
+  "eyes": "Violet irises, dark upper lash and small bright glints",
+  "background_treatment": "Rich interior architecture with bright window and softly rendered detail",
+  "ko_summary": "푸른색과 따뜻한 창빛을 대비시킨 섬세한 판타지풍.",
+  "color_palette": "dark violet #4b4354 27.0%; dark violet #332a36 18.7%; brown #7f5450 14.7%; white #f5f4f0 13.6%; taupe #d2c1b5 13.0%",
+  "saturation_contrast": "Moderate saturation 25.8/100; mid-bright brightness 48.9/100; high contrast 27.3/100; warmth (red minus blue) +4.8.",
+  "style_prompt": "Fine dark warm outline, carefully tapered strand lines; Soft dimensional cel gradients with deep blue and umber shadows; Strong warm arched-window backlight, white rim and soft glow; Polished fantasy digital paint, ornate edges and glossy highlights; Violet irises, dark upper lash and small bright glints; Rich interior architecture; Palette #4b4354, #332a36, #7f5450; Saturation 25.8, brightness 48.9, contrast 27.3 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G08",
+  "_group_name": "고딕·판타지 장식",
+  "_measured": {
+    "palette": [
+      "#4b4354",
+      "#332a36",
+      "#7f5450",
+      "#f5f4f0",
+      "#d2c1b5"
+    ],
+    "share": [
+      27.0,
+      18.7,
+      14.7,
+      13.6,
+      13.0
+    ],
+    "sat": 25.8,
+    "bright": 48.9,
+    "contrast": 27.3,
+    "warm": 4.8,
+    "edge": 8.88,
+    "white_bg": 9.8,
+    "size": [
+      1024,
+      2048
+    ],
+    "file": "928262648_2130138840950687_7463814337702471767_n.jpg"
+  }
+}

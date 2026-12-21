@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine muted grey contours, soft clean strand lines",
+  "shading": "Soft gradient-cel hybrid with pale cool grey shade",
+  "lighting": "Broad natural daylight, bright water reflection and soft rim",
+  "texture_rendering": "Matte digital paint with controlled smooth gradients",
+  "eyes": "Grey-green iris gradient, fine upper lash, subtle glint",
+  "background_treatment": "Quiet lake landscape, layered soft evergreen and mountain depth",
+  "ko_summary": "차분한 회청색 호수와 은은한 자연광을 살린 화풍.",
+  "color_palette": "white #f5f9fa 28.3%; grey #a3a3a3 26.6%; light grey #cfc9c9 15.1%; muted cyan #778486 12.2%; dark cyan #4b5a61 11.1%",
+  "saturation_contrast": "Low saturation 12.4/100; mid-bright brightness 69.5/100; moderate contrast 25.1/100; warmth (red minus blue) -2.0.",
+  "style_prompt": "Fine muted grey contours, soft clean strand lines; Soft gradient-cel hybrid with pale cool grey shade; Broad natural daylight, bright water reflection and soft rim; Matte digital paint with controlled smooth gradients; Grey-green iris gradient, fine upper lash, subtle glint; Quiet lake landscape, layered soft evergreen and mountain depth; Palette #f5f9fa, #a3a3a3, #cfc9c9; Saturation 12.4, brightness 69.5, contrast 25.1 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G11",
+  "_group_name": "차분한 캐주얼 톤",
+  "_measured": {
+    "palette": [
+      "#f5f9fa",
+      "#a3a3a3",
+      "#cfc9c9",
+      "#778486",
+      "#4b5a61"
+    ],
+    "share": [
+      28.3,
+      26.6,
+      15.1,
+      12.2,
+      11.1
+    ],
+    "sat": 12.4,
+    "bright": 69.5,
+    "contrast": 25.1,
+    "warm": -2.0,
+    "edge": 7.48,
+    "white_bg": 25.8,
+    "size": [
+      780,
+      1200
+    ],
+    "file": "926882075_2128501254447779_2798339135572673710_n.jpg"
+  }
+}

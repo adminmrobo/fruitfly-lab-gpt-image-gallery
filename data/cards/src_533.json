@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine warm sepia lines, smooth rounded edges",
+  "shading": "Soft cel gradients with warm ochre and brown shade",
+  "lighting": "Warm fireplace and fairy lights, golden rim and bloom",
+  "texture_rendering": "Polished matte digital cel with fine hair highlights",
+  "eyes": "Golden iris gradients, dark upper lashes, bright catchlights",
+  "background_treatment": "Cozy interior, blurred string lights and fireplace glow",
+  "ko_summary": "난롯불과 금빛 전구의 따뜻하고 부드러운 셀 화풍.",
+  "color_palette": "brown #694530 24.0%; taupe #bf9985 22.3%; dark brown #402e22 17.4%; beige #ddb99d 15.8%; brown #a37151 11.4%",
+  "saturation_contrast": "High saturation 39.8/100; mid-bright brightness 53.3/100; moderate contrast 24.1/100; warmth (red minus blue) +21.9.",
+  "style_prompt": "Fine warm sepia lines, smooth rounded edges; Soft cel gradients with warm ochre and brown shade; Warm fireplace and fairy lights, golden rim and bloom; Polished matte digital cel with fine hair highlights; Golden iris gradients, dark upper lashes, bright catchlights; Cozy interior, blurred string lights and fireplace glow; Palette #694530, #bf9985, #402e22; Saturation 39.8, brightness 53.3, contrast 24.1 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G04",
+  "_group_name": "크리스마스 반짝이 빛망울",
+  "_measured": {
+    "palette": [
+      "#694530",
+      "#bf9985",
+      "#402e22",
+      "#ddb99d",
+      "#a37151"
+    ],
+    "share": [
+      24.0,
+      22.3,
+      17.4,
+      15.8,
+      11.4
+    ],
+    "sat": 39.8,
+    "bright": 53.3,
+    "contrast": 24.1,
+    "warm": 21.9,
+    "edge": 7.38,
+    "white_bg": 2.4,
+    "size": [
+      616,
+      1024
+    ],
+    "file": "929766326_2130902777540960_8775358240534310005_n.jpg"
+  }
+}

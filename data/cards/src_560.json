@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine dark violet outlines, sharp clean edges",
+  "shading": "Soft cel-gradient hybrid, lavender shadows and dark contrast",
+  "lighting": "Bright neutral studio light, strong polished accents",
+  "texture_rendering": "Glossy digital highlights, fine strands and intricate pattern detail",
+  "eyes": "Vivid cyan-blue iris, dark lash edge, sharp white glints",
+  "background_treatment": "Blank white backdrop without environmental detail",
+  "ko_summary": "흰 바탕에 보랏빛 머리와 광택 표현이 선명한 파스텔 화풍.",
+  "color_palette": "white #fbf9f9 43.4%; light grey #d2c4c9 16.3%; muted violet #a59bb1 12.1%; brown #716566 10.5%; near-black #1d1c1e 8.8%",
+  "saturation_contrast": "Low saturation 8.5/100; high-key brightness 71.6/100; high contrast 30.3/100; warmth (red minus blue) +1.0.",
+  "style_prompt": "Fine dark violet outlines, sharp clean edges; Soft cel-gradient hybrid, lavender shadows and dark contrast; Bright neutral studio light, strong polished accents; Glossy digital highlights, fine strands and intricate pattern detail; Vivid cyan-blue iris, dark lash edge, sharp white glints; Blank white backdrop without environmental detail; Palette #fbf9f9, #d2c4c9, #a59bb1; Saturation 8.5, brightness 71.6, contrast 30.3 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G01",
+  "_group_name": "파스텔 빛",
+  "_measured": {
+    "palette": [
+      "#fbf9f9",
+      "#d2c4c9",
+      "#a59bb1",
+      "#716566",
+      "#1d1c1e"
+    ],
+    "share": [
+      43.4,
+      16.3,
+      12.1,
+      10.5,
+      8.8
+    ],
+    "sat": 8.5,
+    "bright": 71.6,
+    "contrast": 30.3,
+    "warm": 1.0,
+    "edge": 10.74,
+    "white_bg": 38.5,
+    "size": [
+      1214,
+      2048
+    ],
+    "file": "932419545_122138875509398349_4005912516347172477_n.jpg"
+  }
+}

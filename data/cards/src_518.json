@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine warm brown contours, tapered intricate strands",
+  "shading": "Soft layered gradients, deep warm red-brown shadow",
+  "lighting": "Golden close point lights and strong side rim, subtle bloom",
+  "texture_rendering": "Polished digital paint, silky strand reflections and fine surface detail",
+  "eyes": "Green-gold gradient irises, fine lashes, bright sparkles",
+  "background_treatment": "Richly detailed dark festive interior, warm blurred light points",
+  "ko_summary": "붉은 갈색과 황금색 전구의 따뜻한 크리스마스 감성.",
+  "color_palette": "dark brown #4d2d1f 23.4%; near-black #2b1b18 23.1%; muted red #c49d92 20.5%; brown #704933 15.1%; brown #a36b4f 10.4%",
+  "saturation_contrast": "High saturation 44.9/100; dark brightness 38.8/100; moderate contrast 24.5/100; warmth (red minus blue) +18.6.",
+  "style_prompt": "Fine warm brown contours, tapered intricate strands; Soft layered gradients, deep warm red-brown shadow; Golden close point lights and strong side rim, subtle bloom; Polished digital paint, silky strand reflections and fine surface detail; Green-gold gradient irises, fine lashes, bright sparkles; Richly detailed dark festive interior; Palette #4d2d1f, #2b1b18, #c49d92; Saturation 44.9, brightness 38.8, contrast 24.5 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G04",
+  "_group_name": "크리스마스 반짝이 빛망울",
+  "_measured": {
+    "palette": [
+      "#4d2d1f",
+      "#2b1b18",
+      "#c49d92",
+      "#704933",
+      "#a36b4f"
+    ],
+    "share": [
+      23.4,
+      23.1,
+      20.5,
+      15.1,
+      10.4
+    ],
+    "sat": 44.9,
+    "bright": 38.8,
+    "contrast": 24.5,
+    "warm": 18.6,
+    "edge": 12.17,
+    "white_bg": 1.1,
+    "size": [
+      832,
+      1248
+    ],
+    "file": "928232776_2130903660874205_4910885574737069829_n.jpg"
+  }
+}

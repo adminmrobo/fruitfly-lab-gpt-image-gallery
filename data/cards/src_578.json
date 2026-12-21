@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine sepia outlines, intricate ornament and fold lines",
+  "shading": "Smooth painterly cel gradients with warm chocolate shadows",
+  "lighting": "Directional outdoor sunlight, dappled rim and reflected warmth",
+  "texture_rendering": "Detailed digital painting, realistic textile pattern and soft sheen",
+  "eyes": "Muted brown-grey iris, fine lashes and small catchlights",
+  "background_treatment": "Layered café street, trees and architecture in mild focus blur",
+  "ko_summary": "따뜻한 갈색 계열과 도심의 세밀한 질감이 특징.",
+  "color_palette": "dark brown #42241d 20.7%; near-black #160a06 18.1%; taupe #c0af9e 17.6%; brown #644a3b 15.4%; brown #947866 14.7%",
+  "saturation_contrast": "High saturation 41.1/100; mid-bright brightness 42.2/100; high contrast 30.0/100; warmth (red minus blue) +12.6.",
+  "style_prompt": "Fine sepia outlines, intricate ornament and fold lines; Smooth painterly cel gradients with warm chocolate shadows; Directional outdoor sunlight, dappled rim and reflected warmth; Detailed digital painting, realistic textile pattern and soft sheen; Muted brown-grey iris, fine lashes and small catchlights; Layered café street; Palette #42241d, #160a06, #c0af9e; Saturation 41.1, brightness 42.2, contrast 30.0 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G07",
+  "_group_name": "세밀한 거리 풍경 회화풍",
+  "_measured": {
+    "palette": [
+      "#42241d",
+      "#160a06",
+      "#c0af9e",
+      "#644a3b",
+      "#947866"
+    ],
+    "share": [
+      20.7,
+      18.1,
+      17.6,
+      15.4,
+      14.7
+    ],
+    "sat": 41.1,
+    "bright": 42.2,
+    "contrast": 30.0,
+    "warm": 12.6,
+    "edge": 13.68,
+    "white_bg": 2.4,
+    "size": [
+      1008,
+      2241
+    ],
+    "file": "939705678_122241527426371150_321726987497725446_n.jpg"
+  }
+}

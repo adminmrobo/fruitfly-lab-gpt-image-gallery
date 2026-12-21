@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine dark olive-grey outline with rim-softened edges",
+  "shading": "Layered cel shadows, cool charcoal and warm amber",
+  "lighting": "Spectacular golden radial backlight, bright rim, multicolour bokeh",
+  "texture_rendering": "Stylized cinematic digital paint with gentle hair gleam",
+  "eyes": "Blue-grey iris gradient, dark lash and bright round glints",
+  "background_treatment": "Dark dusk field, luminous branching light trails, deep bokeh",
+  "ko_summary": "황금빛 방사형 역광과 반짝이는 야경의 영화적 화풍.",
+  "color_palette": "brown #a68f77 21.0%; off-white #e0e1d0 19.1%; brown #7b705f 16.4%; dark cyan #2b3034 15.7%; taupe #cfb68e 14.6%",
+  "saturation_contrast": "Moderate saturation 23.3/100; mid-bright brightness 55.9/100; moderate contrast 24.3/100; warmth (red minus blue) +11.5.",
+  "style_prompt": "Fine dark olive-grey outline with rim-softened edges; Layered cel shadows, cool charcoal and warm amber; Spectacular golden radial backlight, bright rim, multicolour bokeh; Stylized cinematic digital paint with gentle hair gleam; Blue-grey iris gradient, dark lash and bright round glints; Dark dusk field, luminous branching light trails, deep bokeh; Palette #a68f77, #e0e1d0, #7b705f; Saturation 23.3, brightness 55.9, contrast 24.3 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G04",
+  "_group_name": "크리스마스 반짝이 빛망울",
+  "_measured": {
+    "palette": [
+      "#a68f77",
+      "#e0e1d0",
+      "#7b705f",
+      "#2b3034",
+      "#cfb68e"
+    ],
+    "share": [
+      21.0,
+      19.1,
+      16.4,
+      15.7,
+      14.6
+    ],
+    "sat": 23.3,
+    "bright": 55.9,
+    "contrast": 24.3,
+    "warm": 11.5,
+    "edge": 8.57,
+    "white_bg": 1.1,
+    "size": [
+      1040,
+      1520
+    ],
+    "file": "928232558_2130137477617490_8347865497937172109_n.jpg"
+  }
+}

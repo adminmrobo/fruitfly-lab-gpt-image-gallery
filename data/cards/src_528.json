@@ -1,0 +1,42 @@
+{
+  "line_art": "Clean dark warm contour with defined crease lines",
+  "shading": "Crisp cel blocks with soft peach and grey shadows",
+  "lighting": "Strong hard daylight and starburst, sharp wall shadow",
+  "texture_rendering": "Bright polished digital cel with compact reflective marks",
+  "eyes": "Rose gradient iris, defined upper lashes, white glints",
+  "background_treatment": "Simple pale exterior architecture and clear blue sky",
+  "ko_summary": "밝은 겨울 햇빛과 또렷한 셀 그림자가 특징.",
+  "color_palette": "white #f3eeeb 49.7%; muted red #ccafab 22.7%; brown #998482 12.6%; dark purple #5e545c 7.7%; near-black #28191a 4.3%",
+  "saturation_contrast": "Low saturation 16.8/100; high-key brightness 75.4/100; moderate contrast 24.3/100; warmth (red minus blue) +7.7.",
+  "style_prompt": "Clean dark warm contour with defined crease lines; Crisp cel blocks with soft peach and grey shadows; Strong hard daylight and starburst, sharp wall shadow; Bright polished digital cel with compact reflective marks; Rose gradient iris, defined upper lashes, white glints; Simple pale exterior architecture and clear blue sky; Palette #f3eeeb, #ccafab, #998482; Saturation 16.8, brightness 75.4, contrast 24.3 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G06",
+  "_group_name": "겨울 거리 차가운 톤",
+  "_measured": {
+    "palette": [
+      "#f3eeeb",
+      "#ccafab",
+      "#998482",
+      "#5e545c",
+      "#28191a"
+    ],
+    "share": [
+      49.7,
+      22.7,
+      12.6,
+      7.7,
+      4.3
+    ],
+    "sat": 16.8,
+    "bright": 75.4,
+    "contrast": 24.3,
+    "warm": 7.7,
+    "edge": 12.42,
+    "white_bg": 33.3,
+    "size": [
+      944,
+      1258
+    ],
+    "file": "929317853_2130136624284242_4914213201566836979_n.jpg"
+  }
+}

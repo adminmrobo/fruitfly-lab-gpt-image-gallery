@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine dark violet lines, intricate patterned edges",
+  "shading": "Layered cel gradients with purple and charcoal shadows",
+  "lighting": "Bright backlight with pale lavender bloom and sparkles",
+  "texture_rendering": "Glossy digital paint, fine luminous hair and patterned texture",
+  "eyes": "Ruby gradient irises, refined dark lashes, small glints",
+  "background_treatment": "Soft field of lilac flowers fading into high-key white depth",
+  "ko_summary": "연보라 꽃의 부드러운 빛과 짙은 색의 광택 채색.",
+  "color_palette": "white #faf7f1 23.6%; off-white #d9cad0 21.4%; near-black #181822 17.1%; muted violet #a89cae 16.5%; muted violet #787181 11.8%",
+  "saturation_contrast": "Low saturation 14.7/100; mid-bright brightness 61.5/100; high contrast 32.1/100; warmth (red minus blue) +0.0.",
+  "style_prompt": "Fine dark violet lines, intricate patterned edges; Layered cel gradients with purple and charcoal shadows; Bright backlight with pale lavender bloom and sparkles; Glossy digital paint, fine luminous hair and patterned texture; Ruby gradient irises; Soft field of lilac flowers fading into high-key white depth; Palette #faf7f1, #d9cad0, #181822; Saturation 14.7, brightness 61.5, contrast 32.1 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G11",
+  "_group_name": "차분한 캐주얼 톤",
+  "_measured": {
+    "palette": [
+      "#faf7f1",
+      "#d9cad0",
+      "#181822",
+      "#a89cae",
+      "#787181"
+    ],
+    "share": [
+      23.6,
+      21.4,
+      17.1,
+      16.5,
+      11.8
+    ],
+    "sat": 14.7,
+    "bright": 61.5,
+    "contrast": 32.1,
+    "warm": 0.0,
+    "edge": 15.64,
+    "white_bg": 23.1,
+    "size": [
+      1056,
+      2400
+    ],
+    "file": "939741619_122241340502371150_1968829615857914480_n.jpg"
+  }
+}

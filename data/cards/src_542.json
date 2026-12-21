@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine subdued brown-grey contours integrated into paint",
+  "shading": "Smooth dimensional gradients, cool grey and warm beige shades",
+  "lighting": "Soft overcast daylight and warm glass reflections, wet glints",
+  "texture_rendering": "Glossy semi-real digital rendering, precise material highlights",
+  "eyes": "Small side-view muted brown eye, restrained dark lash",
+  "background_treatment": "Detailed glass facade, reflective wet pavement and deep urban layers",
+  "ko_summary": "회색 비 오는 거리와 유리 반사를 사실감 있게 표현함.",
+  "color_palette": "grey #70717c 23.0%; grey #8d8b97 21.9%; dark blue #54565e 16.6%; light grey #b3adb6 15.5%; off-white #e0cdd0 13.8%",
+  "saturation_contrast": "Low saturation 17.6/100; mid-bright brightness 54.5/100; moderate contrast 18.8/100; warmth (red minus blue) -2.1.",
+  "style_prompt": "Fine subdued brown-grey contours integrated into paint; Smooth dimensional gradients, cool grey and warm beige shades; Soft overcast daylight and warm glass reflections, wet glints; Glossy semi-real digital rendering, precise material highlights; Small side-view muted brown eye, restrained dark lash; Detailed glass facade; Palette #70717c, #8d8b97, #54565e; Saturation 17.6, brightness 54.5, contrast 18.8 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G11",
+  "_group_name": "차분한 캐주얼 톤",
+  "_measured": {
+    "palette": [
+      "#70717c",
+      "#8d8b97",
+      "#54565e",
+      "#b3adb6",
+      "#e0cdd0"
+    ],
+    "share": [
+      23.0,
+      21.9,
+      16.6,
+      15.5,
+      13.8
+    ],
+    "sat": 17.6,
+    "bright": 54.5,
+    "contrast": 18.8,
+    "warm": -2.1,
+    "edge": 18.23,
+    "white_bg": 1.2,
+    "size": [
+      960,
+      1221
+    ],
+    "file": "930500610_122139061539398349_9109612708584169615_n.jpg"
+  }
+}

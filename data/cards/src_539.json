@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine dark brown lines, clean hair subdivisions",
+  "shading": "Controlled cel shadows with pale cool grey gradients",
+  "lighting": "Directional cool daylight, clear blue cast shadow behind",
+  "texture_rendering": "Polished digital cel, fine specular bands and matte fabric",
+  "eyes": "Lilac irises, dark upper lashes, restrained white glints",
+  "background_treatment": "Simple pale lavender-grey wall, distinct cast shadow",
+  "ko_summary": "빛과 그림자의 방향이 선명한 저채도 라벤더 셀 화풍.",
+  "color_palette": "white #f2f1f5 49.2%; off-white #d3d4dc 17.5%; light grey #aeb3c1 12.8%; dark rose #736367 8.2%; brown #a58a8a 6.5%",
+  "saturation_contrast": "Low saturation 8.9/100; high-key brightness 80.2/100; moderate contrast 21.4/100; warmth (red minus blue) -0.6.",
+  "style_prompt": "Fine dark brown lines, clean hair subdivisions; Controlled cel shadows with pale cool grey gradients; Directional cool daylight, clear blue cast shadow behind; Polished digital cel, fine specular bands and matte fabric; Lilac irises, dark upper lashes, restrained white glints; Simple pale lavender-grey wall, distinct cast shadow; Palette #f2f1f5, #d3d4dc, #aeb3c1; Saturation 8.9, brightness 80.2, contrast 21.4 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G01",
+  "_group_name": "파스텔 빛",
+  "_measured": {
+    "palette": [
+      "#f2f1f5",
+      "#d3d4dc",
+      "#aeb3c1",
+      "#736367",
+      "#a58a8a"
+    ],
+    "share": [
+      49.2,
+      17.5,
+      12.8,
+      8.2,
+      6.5
+    ],
+    "sat": 8.9,
+    "bright": 80.2,
+    "contrast": 21.4,
+    "warm": -0.6,
+    "edge": 9.11,
+    "white_bg": 45.8,
+    "size": [
+      1548,
+      2048
+    ],
+    "file": "930455736_2128332474464657_4800853649458356555_n.jpg"
+  }
+}

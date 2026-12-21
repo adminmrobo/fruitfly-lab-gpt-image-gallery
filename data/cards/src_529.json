@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine blue-grey and dark brown contours, painterly soft edges",
+  "shading": "Soft layered gradients, smoky blue and warm taupe shadows",
+  "lighting": "Broad golden window backlight, blooming flare and floating flecks",
+  "texture_rendering": "Painterly digital rendering, fine strands and muted reflective details",
+  "eyes": "Closed eye lashes, fine dark curves, no visible iris",
+  "background_treatment": "Softly blurred luminous interior, pale warm bokeh and floral detail",
+  "ko_summary": "은은한 금빛 역광과 청회색의 부드러운 회화풍.",
+  "color_palette": "light grey #c4b8b7 26.9%; dark rose #4e3f47 16.7%; brown #756164 16.1%; grey #8f8998 15.5%; off-white #eee6de 12.9%",
+  "saturation_contrast": "Moderate saturation 20.5/100; mid-bright brightness 54.7/100; moderate contrast 25.7/100; warmth (red minus blue) +2.8.",
+  "style_prompt": "Fine blue-grey and dark brown contours, painterly soft edges; Soft layered gradients, smoky blue and warm taupe shadows; Broad golden window backlight, blooming flare and floating flecks; Painterly digital rendering, fine strands and muted reflective details; Closed eye lashes, fine dark curves, no visible iris; Softly blurred luminous interior; Palette #c4b8b7, #4e3f47, #756164; Saturation 20.5, brightness 54.7, contrast 25.7 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G11",
+  "_group_name": "차분한 캐주얼 톤",
+  "_measured": {
+    "palette": [
+      "#c4b8b7",
+      "#4e3f47",
+      "#756164",
+      "#8f8998",
+      "#eee6de"
+    ],
+    "share": [
+      26.9,
+      16.7,
+      16.1,
+      15.5,
+      12.9
+    ],
+    "sat": 20.5,
+    "bright": 54.7,
+    "contrast": 25.7,
+    "warm": 2.8,
+    "edge": 9.19,
+    "white_bg": 4.6,
+    "size": [
+      1440,
+      2048
+    ],
+    "file": "929376663_2130329630931608_8800460219347103966_n.jpg"
+  }
+}

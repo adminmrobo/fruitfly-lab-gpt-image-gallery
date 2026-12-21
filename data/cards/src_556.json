@@ -1,0 +1,42 @@
+{
+  "line_art": "Thin subdued sepia lines blended into shaded edges",
+  "shading": "Soft semi-real gradients, warm rose and brown shade",
+  "lighting": "Large side window key, rim light and amber pendants",
+  "texture_rendering": "Polished digital paint, fine knit and hair textures, gentle sheen",
+  "eyes": "Bright cyan gradient irises, delicate upper lashes, white points",
+  "background_treatment": "Warm café interior with window depth and restrained focus blur",
+  "ko_summary": "따뜻한 카페 조명과 청록색 눈의 대비가 섬세한 반실사풍.",
+  "color_palette": "brown #785a51 23.1%; dark brown #442f28 21.3%; brown #ac8780 19.3%; near-black #1b1717 13.2%; white #f4f1ec 12.8%",
+  "saturation_contrast": "Moderate saturation 27.1/100; mid-bright brightness 47.3/100; high contrast 28.3/100; warmth (red minus blue) +11.6.",
+  "style_prompt": "Thin subdued sepia lines blended into shaded edges; Soft semi-real gradients, warm rose and brown shade; Large side window key, rim light and amber pendants; Polished digital paint, fine knit and hair textures, gentle sheen; Bright cyan gradient irises, delicate upper lashes, white points; Warm café interior; Palette #785a51, #442f28, #ac8780; Saturation 27.1, brightness 47.3, contrast 28.3 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G03",
+  "_group_name": "반실사 광택 실내",
+  "_measured": {
+    "palette": [
+      "#785a51",
+      "#442f28",
+      "#ac8780",
+      "#1b1717",
+      "#f4f1ec"
+    ],
+    "share": [
+      23.1,
+      21.3,
+      19.3,
+      13.2,
+      12.8
+    ],
+    "sat": 27.1,
+    "bright": 47.3,
+    "contrast": 28.3,
+    "warm": 11.6,
+    "edge": 10.33,
+    "white_bg": 7.9,
+    "size": [
+      768,
+      1280
+    ],
+    "file": "932419256_122139062481398349_2097540204727945318_n.jpg"
+  }
+}

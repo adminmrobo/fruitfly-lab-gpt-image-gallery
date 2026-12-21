@@ -1,0 +1,42 @@
+{
+  "line_art": "Thin warm dark outlines, softened by tonal gradients",
+  "shading": "Smooth semi-real gradients with rose and grey shadows",
+  "lighting": "Warm interior light against deep blue night, dappled bright flecks",
+  "texture_rendering": "Glossy digital paint, precise small surface pattern and hair shine",
+  "eyes": "Visible amber iris, fine upper lash, subtle catchlight",
+  "background_treatment": "Detailed cozy interior and night window, layered warm depth",
+  "ko_summary": "분홍색과 남색의 대비에 따뜻한 실내 광택을 더함.",
+  "color_palette": "brown #a78c91 33.9%; white #f2e9e9 18.4%; dark brown #523c3f 13.1%; muted red #ceafad 12.6%; near-black #211b24 12.5%",
+  "saturation_contrast": "Moderate saturation 26.0/100; mid-bright brightness 56.7/100; high contrast 26.2/100; warmth (red minus blue) +5.8.",
+  "style_prompt": "Thin warm dark outlines, softened by tonal gradients; Smooth semi-real gradients with rose and grey shadows; Warm interior light against deep blue night, dappled bright flecks; Glossy digital paint, precise small surface pattern and hair shine; Visible amber iris, fine upper lash, subtle catchlight; Detailed cozy interior; Palette #a78c91, #f2e9e9, #523c3f; Saturation 26.0, brightness 56.7, contrast 26.2 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G11",
+  "_group_name": "차분한 캐주얼 톤",
+  "_measured": {
+    "palette": [
+      "#a78c91",
+      "#f2e9e9",
+      "#523c3f",
+      "#ceafad",
+      "#211b24"
+    ],
+    "share": [
+      33.9,
+      18.4,
+      13.1,
+      12.6,
+      12.5
+    ],
+    "sat": 26.0,
+    "bright": 56.7,
+    "contrast": 26.2,
+    "warm": 5.8,
+    "edge": 9.51,
+    "white_bg": 12.0,
+    "size": [
+      1152,
+      2048
+    ],
+    "file": "928262719_122139061347398349_8406670428022888708_n.jpg"
+  }
+}

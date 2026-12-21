@@ -1,0 +1,42 @@
+{
+  "line_art": "Very fine warm-grey lines softened into brushwork",
+  "shading": "Soft painterly gradients, cream and warm red shadows",
+  "lighting": "Broad snowy window daylight, tiny warm background lights",
+  "texture_rendering": "Soft textured digital painting, delicate surface grain and glints",
+  "eyes": "Muted blue-grey iris, fine upper lash and a subtle glint",
+  "background_treatment": "Detailed bright winter interior with soft depth haze and snowy exterior",
+  "ko_summary": "눈 내리는 창가의 크림색 빛과 따뜻한 붉은색이 어우러짐.",
+  "color_palette": "off-white #ece9ea 29.0%; taupe #d2c1b9 22.5%; taupe #b5a199 19.9%; brown #773632 11.7%; brown #8e7366 9.1%",
+  "saturation_contrast": "Low saturation 19.7/100; mid-bright brightness 68.2/100; moderate contrast 24.2/100; warmth (red minus blue) +10.4.",
+  "style_prompt": "Very fine warm-grey lines softened into brushwork; Soft painterly gradients, cream and warm red shadows; Broad snowy window daylight, tiny warm background lights; Soft textured digital painting, delicate surface grain and glints; Muted blue-grey iris, fine upper lash and a subtle glint; Detailed bright winter interior; Palette #ece9ea, #d2c1b9, #b5a199; Saturation 19.7, brightness 68.2, contrast 24.2 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G04",
+  "_group_name": "크리스마스 반짝이 빛망울",
+  "_measured": {
+    "palette": [
+      "#ece9ea",
+      "#d2c1b9",
+      "#b5a199",
+      "#773632",
+      "#8e7366"
+    ],
+    "share": [
+      29.0,
+      22.5,
+      19.9,
+      11.7,
+      9.1
+    ],
+    "sat": 19.7,
+    "bright": 68.2,
+    "contrast": 24.2,
+    "warm": 10.4,
+    "edge": 9.64,
+    "white_bg": 17.9,
+    "size": [
+      1152,
+      2047
+    ],
+    "file": "930500686_2130900277541210_7363474058027373170_n.jpg"
+  }
+}

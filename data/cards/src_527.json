@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine rose-brown outlines, backlit strands softly defined",
+  "shading": "Warm peach gradients with cool cyan reflected shade",
+  "lighting": "Strong golden backlight, glowing edges, tiny snow lights",
+  "texture_rendering": "Polished digital paint, fine knit texture and luminous hair",
+  "eyes": "Ruby iris gradient, dark upper lashes, bright highlights",
+  "background_treatment": "Snowy street softly overexposed with warm-cool depth",
+  "ko_summary": "분홍과 청색의 대비에 황금 역광이 빛나는 겨울풍.",
+  "color_palette": "brown #aa8280 27.8%; white #f2e9e3 25.0%; light grey #b9b3be 14.1%; dark violet #25222c 12.6%; beige #e2a686 11.3%",
+  "saturation_contrast": "Moderate saturation 25.3/100; mid-bright brightness 63.4/100; moderate contrast 25.5/100; warmth (red minus blue) +11.5.",
+  "style_prompt": "Fine rose-brown outlines, backlit strands softly defined; Warm peach gradients with cool cyan reflected shade; Strong golden backlight, glowing edges, tiny snow lights; Polished digital paint, fine knit texture and luminous hair; Ruby iris gradient, dark upper lashes, bright highlights; Snowy street softly overexposed with warm-cool depth; Palette #aa8280, #f2e9e3, #b9b3be; Saturation 25.3, brightness 63.4, contrast 25.5 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G06",
+  "_group_name": "겨울 거리 차가운 톤",
+  "_measured": {
+    "palette": [
+      "#aa8280",
+      "#f2e9e3",
+      "#b9b3be",
+      "#25222c",
+      "#e2a686"
+    ],
+    "share": [
+      27.8,
+      25.0,
+      14.1,
+      12.6,
+      11.3
+    ],
+    "sat": 25.3,
+    "bright": 63.4,
+    "contrast": 25.5,
+    "warm": 11.5,
+    "edge": 11.45,
+    "white_bg": 13.0,
+    "size": [
+      1200,
+      1800
+    ],
+    "file": "928790603_2131060604191844_8060503615326665891_n.jpg"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine warm brown outlines, clear cool-grey edges",
+  "shading": "Soft dimensional cel gradients, icy blue-grey shadows",
+  "lighting": "Broad bright winter daylight, diffuse snow reflection",
+  "texture_rendering": "Detailed digital paint, fine hair strands, crisp fabric creases",
+  "eyes": "Amber-brown gradient irises, defined lashes and white glints",
+  "background_treatment": "Detailed snowy park with soft distant bare trees",
+  "ko_summary": "밝은 설경의 차가운 청회색과 따뜻한 갈색이 어우러짐.",
+  "color_palette": "white #e0ebf5 31.6%; muted cyan #97a4b0 19.3%; muted cyan #bfccd9 18.9%; muted blue #707984 16.2%; charcoal #4e4948 9.6%",
+  "saturation_contrast": "Low saturation 17.2/100; mid-bright brightness 69.5/100; moderate contrast 23.6/100; warmth (red minus blue) -7.1.",
+  "style_prompt": "Fine warm brown outlines, clear cool-grey edges; Soft dimensional cel gradients, icy blue-grey shadows; Broad bright winter daylight, diffuse snow reflection; Detailed digital paint, fine hair strands, crisp fabric creases; Amber-brown gradient irises, defined lashes and white glints; Detailed snowy park with soft distant bare trees; Palette #e0ebf5, #97a4b0, #bfccd9; Saturation 17.2, brightness 69.5, contrast 23.6 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G06",
+  "_group_name": "겨울 거리 차가운 톤",
+  "_measured": {
+    "palette": [
+      "#e0ebf5",
+      "#97a4b0",
+      "#bfccd9",
+      "#707984",
+      "#4e4948"
+    ],
+    "share": [
+      31.6,
+      19.3,
+      18.9,
+      16.2,
+      9.6
+    ],
+    "sat": 17.2,
+    "bright": 69.5,
+    "contrast": 23.6,
+    "warm": -7.1,
+    "edge": 15.44,
+    "white_bg": 14.3,
+    "size": [
+      1024,
+      1448
+    ],
+    "file": "931883405_122138834361398349_5214698574989933159_n.jpg"
+  }
+}

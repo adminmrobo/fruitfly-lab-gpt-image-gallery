@@ -1,0 +1,42 @@
+{
+  "line_art": "Thin dark brown contours, compact clean strokes",
+  "shading": "Soft cel-gradient mix, warm taupe shadows and rich red blocks",
+  "lighting": "Diffuse warm studio light from above, grey cast shadow",
+  "texture_rendering": "Smooth matte digital paint, subtle glossy accents",
+  "eyes": "Brown iris gradient, dark upper lash, soft glints",
+  "background_treatment": "Plain warm off-white studio with a small floor shadow",
+  "ko_summary": "따뜻한 백색 바탕에 적갈색의 깔끔한 명암이 살아 있음.",
+  "color_palette": "white #f5f1ee 59.6%; dark brown #4f3934 12.9%; muted red #c7b7b3 10.0%; brown #a38179 7.8%; brown #691914 5.6%",
+  "saturation_contrast": "Low saturation 17.6/100; high-key brightness 75.2/100; high contrast 28.2/100; warmth (red minus blue) +9.9.",
+  "style_prompt": "Thin dark brown contours, compact clean strokes; Soft cel-gradient mix, warm taupe shadows and rich red blocks; Diffuse warm studio light from above, grey cast shadow; Smooth matte digital paint, subtle glossy accents; Brown iris gradient, dark upper lash, soft glints; Plain warm off-white studio; Palette #f5f1ee, #4f3934, #c7b7b3; Saturation 17.6, brightness 75.2, contrast 28.2 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G02",
+  "_group_name": "흰 바탕 깔끔한 셀",
+  "_measured": {
+    "palette": [
+      "#f5f1ee",
+      "#4f3934",
+      "#c7b7b3",
+      "#a38179",
+      "#691914"
+    ],
+    "share": [
+      59.6,
+      12.9,
+      10.0,
+      7.8,
+      5.6
+    ],
+    "sat": 17.6,
+    "bright": 75.2,
+    "contrast": 28.2,
+    "warm": 9.9,
+    "edge": 5.46,
+    "white_bg": 53.6,
+    "size": [
+      1024,
+      2048
+    ],
+    "file": "932419464_2129925177638720_5588268429865812552_n.jpg"
+  }
+}

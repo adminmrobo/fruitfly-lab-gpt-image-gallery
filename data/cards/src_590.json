@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine muted brown lines, precise edges softened by light",
+  "shading": "Warm dimensional cel gradients with dark brown and teal shade",
+  "lighting": "Dappled bright daylight, golden strand rim and scattered highlights",
+  "texture_rendering": "Detailed painterly digital texture, polished material shine",
+  "eyes": "Green gradient irises, dark lash edge and bright glints",
+  "background_treatment": "Richly rendered narrow shopping street, blossoms and depth",
+  "ko_summary": "봄 햇살과 녹색·갈색의 깊은 채색을 활용한 거리 회화풍.",
+  "color_palette": "taupe #bea391 21.4%; dark brown #2d2017 21.0%; dark brown #4c3a2d 17.3%; brown #655e5a 17.0%; off-white #dbcfc8 12.8%",
+  "saturation_contrast": "Moderate saturation 32.5/100; mid-bright brightness 45.8/100; moderate contrast 25.0/100; warmth (red minus blue) +11.2.",
+  "style_prompt": "Fine muted brown lines, precise edges softened by light; Warm dimensional cel gradients with dark brown and teal shade; Dappled bright daylight, golden strand rim and scattered highlights; Detailed painterly digital texture, polished material shine; Green gradient irises, dark lash edge and bright glints; Richly rendered narrow shopping street; Palette #bea391, #2d2017, #4c3a2d; Saturation 32.5, brightness 45.8, contrast 25.0 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G07",
+  "_group_name": "세밀한 거리 풍경 회화풍",
+  "_measured": {
+    "palette": [
+      "#bea391",
+      "#2d2017",
+      "#4c3a2d",
+      "#655e5a",
+      "#dbcfc8"
+    ],
+    "share": [
+      21.4,
+      21.0,
+      17.3,
+      17.0,
+      12.8
+    ],
+    "sat": 32.5,
+    "bright": 45.8,
+    "contrast": 25.0,
+    "warm": 11.2,
+    "edge": 15.34,
+    "white_bg": 0.7,
+    "size": [
+      1008,
+      2246
+    ],
+    "file": "939768172_122241536798371150_167207080927628182_n.jpg"
+  }
+}

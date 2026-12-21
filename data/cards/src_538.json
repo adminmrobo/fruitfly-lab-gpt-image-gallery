@@ -1,0 +1,42 @@
+{
+  "line_art": "Muted dark brown fine contours, softened by atmosphere",
+  "shading": "Soft modeled gradients in dusty mauve and charcoal",
+  "lighting": "Overcast diffuse light, wet reflections, sparse bright droplets",
+  "texture_rendering": "Textured digital paint, fine ribbed grain and subtle highlights",
+  "eyes": "Subdued dark brown irises, delicate upper lashes",
+  "background_treatment": "Grey rainy pavement and glass, muted depth and reflections",
+  "ko_summary": "비에 젖은 회색 공간과 탁한 보라색의 반실사풍.",
+  "color_palette": "dark purple #3f3640 21.0%; muted rose #95828d 20.3%; dark purple #5c5159 18.9%; muted purple #766772 17.7%; dark violet #2b252e 13.9%",
+  "saturation_contrast": "Low saturation 16.5/100; dark brightness 39.6/100; moderate contrast 17.1/100; warmth (red minus blue) +2.5.",
+  "style_prompt": "Muted dark brown fine contours, softened by atmosphere; Soft modeled gradients in dusty mauve and charcoal; Overcast diffuse light, wet reflections, sparse bright droplets; Textured digital paint, fine ribbed grain and subtle highlights; Subdued dark brown irises, delicate upper lashes; Grey rainy pavement and glass, muted depth and reflections; Palette #3f3640, #95828d, #5c5159; Saturation 16.5, brightness 39.6, contrast 17.1 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G03",
+  "_group_name": "반실사 광택 실내",
+  "_measured": {
+    "palette": [
+      "#3f3640",
+      "#95828d",
+      "#5c5159",
+      "#766772",
+      "#2b252e"
+    ],
+    "share": [
+      21.0,
+      20.3,
+      18.9,
+      17.7,
+      13.9
+    ],
+    "sat": 16.5,
+    "bright": 39.6,
+    "contrast": 17.1,
+    "warm": 2.5,
+    "edge": 6.96,
+    "white_bg": 0.0,
+    "size": [
+      562,
+      758
+    ],
+    "file": "930413947_122138919363398349_4998757233830613566_n.jpg"
+  }
+}

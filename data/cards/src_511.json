@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine muted mauve-grey contours, soft strand lines",
+  "shading": "Soft layered cel gradients with cool lilac shadows",
+  "lighting": "Diffuse snowy dusk, pale sky fill, small warm window lights",
+  "texture_rendering": "Matte pastel rendering, fine luminous hair strands, delicate blush",
+  "eyes": "Subdued rosy iris gradient, narrow upper lash, small catchlight",
+  "background_treatment": "Detailed blue-violet winter street, distant architecture softened by snow",
+  "ko_summary": "차가운 겨울빛과 연보라 계열의 부드러운 파스텔 채색.",
+  "color_palette": "muted blue #8a8fb2 21.5%; muted blue #a4b1dc 21.4%; pale rose #dbc3c7 19.1%; pale blue-grey #c6cbf0 14.8%; dark blue #5c5d70 11.8%",
+  "saturation_contrast": "Low saturation 19.8/100; mid-bright brightness 69.0/100; low contrast 13.5/100; warmth (red minus blue) -8.8.",
+  "style_prompt": "Fine muted mauve-grey contours, soft strand lines; Soft layered cel gradients with cool lilac shadows; Diffuse snowy dusk, pale sky fill, small warm window lights; Matte pastel rendering, fine luminous hair strands, delicate blush; Subdued rosy iris gradient, narrow upper lash, small catchlight; Detailed blue-violet winter street; Palette #8a8fb2, #a4b1dc, #dbc3c7; Saturation 19.8, brightness 69.0, contrast 13.5 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G01",
+  "_group_name": "파스텔 빛",
+  "_measured": {
+    "palette": [
+      "#8a8fb2",
+      "#a4b1dc",
+      "#dbc3c7",
+      "#c6cbf0",
+      "#5c5d70"
+    ],
+    "share": [
+      21.5,
+      21.4,
+      19.1,
+      14.8,
+      11.8
+    ],
+    "sat": 19.8,
+    "bright": 69.0,
+    "contrast": 13.5,
+    "warm": -8.8,
+    "edge": 11.71,
+    "white_bg": 0.1,
+    "size": [
+      1153,
+      2047
+    ],
+    "file": "926882069_2130899314207973_1379904259922144787_n.jpg"
+  }
+}

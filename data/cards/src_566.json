@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine subdued warm-brown contours blended into paint",
+  "shading": "Smooth dimensional gradients, taupe and warm brown shadows",
+  "lighting": "Soft directional studio sunlight, clear floor cast shadow",
+  "texture_rendering": "Semi-real satin rendering, fine hair curls and subtle fabric grain",
+  "eyes": "Muted brown irises, delicate lashes, soft catchlights",
+  "background_treatment": "Warm near-white minimal studio, subtle wall and floor",
+  "ko_summary": "따뜻한 베이지와 차분한 갈색의 부드러운 반실사풍.",
+  "color_palette": "white #f8f7f5 50.0%; light grey #c3b7b0 15.5%; brown #7d6762 11.5%; dark brown #584946 9.5%; dark brown #342d2c 7.2%",
+  "saturation_contrast": "Low saturation 9.9/100; high-key brightness 74.3/100; high contrast 27.6/100; warmth (red minus blue) +5.1.",
+  "style_prompt": "Fine subdued warm-brown contours blended into paint; Smooth dimensional gradients, taupe and warm brown shadows; Soft directional studio sunlight, clear floor cast shadow; Semi-real satin rendering, fine hair curls and subtle fabric grain; Muted brown irises, delicate lashes, soft catchlights; Warm near-white minimal studio, subtle wall and floor; Palette #f8f7f5, #c3b7b0, #7d6762; Saturation 9.9, brightness 74.3, contrast 27.6 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G01",
+  "_group_name": "파스텔 빛",
+  "_measured": {
+    "palette": [
+      "#f8f7f5",
+      "#c3b7b0",
+      "#7d6762",
+      "#584946",
+      "#342d2c"
+    ],
+    "share": [
+      50.0,
+      15.5,
+      11.5,
+      9.5,
+      7.2
+    ],
+    "sat": 9.9,
+    "bright": 74.3,
+    "contrast": 27.6,
+    "warm": 5.1,
+    "edge": 7.74,
+    "white_bg": 48.3,
+    "size": [
+      840,
+      1400
+    ],
+    "file": "932732899_122138919111398349_170577945631916295_n.jpg"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine low-contrast lilac-grey outlines, softened contours",
+  "shading": "Feathered pastel gradients with rosy lavender shadows",
+  "lighting": "Bright window backlight, diffuse bloom and edge glow",
+  "texture_rendering": "Silky soft digital rendering, luminous hair glints and blush",
+  "eyes": "Pale blue-lilac iris gradient, delicate upper lashes",
+  "background_treatment": "Recognizable interior softened by warm window bloom and depth blur",
+  "ko_summary": "창빛의 번짐과 연분홍·라벤더 색감이 어우러진 몽환풍.",
+  "color_palette": "off-white #e8d2d3 26.9%; muted rose #d1bac0 22.6%; white #f5f0f1 19.6%; muted rose #b29aa0 13.8%; grey #7c717b 12.2%",
+  "saturation_contrast": "Low saturation 13.1/100; high-key brightness 76.2/100; moderate contrast 17.2/100; warmth (red minus blue) +6.0.",
+  "style_prompt": "Fine low-contrast lilac-grey outlines, softened contours; Feathered pastel gradients with rosy lavender shadows; Bright window backlight, diffuse bloom and edge glow; Silky soft digital rendering, luminous hair glints and blush; Pale blue-lilac iris gradient, delicate upper lashes; Recognizable interior softened by warm window bloom and depth blur; Palette #e8d2d3, #d1bac0, #f5f0f1; Saturation 13.1, brightness 76.2, contrast 17.2 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G01",
+  "_group_name": "파스텔 빛",
+  "_measured": {
+    "palette": [
+      "#e8d2d3",
+      "#d1bac0",
+      "#f5f0f1",
+      "#b29aa0",
+      "#7c717b"
+    ],
+    "share": [
+      26.9,
+      22.6,
+      19.6,
+      13.8,
+      12.2
+    ],
+    "sat": 13.1,
+    "bright": 76.2,
+    "contrast": 17.2,
+    "warm": 6.0,
+    "edge": 8.3,
+    "white_bg": 16.7,
+    "size": [
+      576,
+      1024
+    ],
+    "file": "933672090_2131062430858328_4094427703413817698_n.jpg"
+  }
+}

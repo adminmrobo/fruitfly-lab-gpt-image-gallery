@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine warm dark contours, crisp hair and pattern detail",
+  "shading": "Layered warm cel gradients with cool navy shadows",
+  "lighting": "Bright directional window daylight, strong edge highlights",
+  "texture_rendering": "Glossy digital paint, polished metal and detailed strands",
+  "eyes": "Golden brown gradient irises, defined lash edges, white glints",
+  "background_treatment": "Detailed office interior with windows and layered spatial depth",
+  "ko_summary": "밝은 사무실 창빛과 정교한 광택 명암의 반실사풍.",
+  "color_palette": "dark violet #372f3b 18.7%; muted red #ae9191 17.4%; off-white #ebe0e3 16.8%; dark rose #625058 16.1%; brown #897072 15.6%",
+  "saturation_contrast": "Moderate saturation 21.2/100; mid-bright brightness 55.7/100; moderate contrast 24.5/100; warmth (red minus blue) +4.2.",
+  "style_prompt": "Fine warm dark contours, crisp hair and pattern detail; Layered warm cel gradients with cool navy shadows; Bright directional window daylight, strong edge highlights; Glossy digital paint, polished metal and detailed strands; Golden brown gradient irises, defined lash edges, white glints; Detailed office interior; Palette #372f3b, #ae9191, #ebe0e3; Saturation 21.2, brightness 55.7, contrast 24.5 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G03",
+  "_group_name": "반실사 광택 실내",
+  "_measured": {
+    "palette": [
+      "#372f3b",
+      "#ae9191",
+      "#ebe0e3",
+      "#625058",
+      "#897072"
+    ],
+    "share": [
+      18.7,
+      17.4,
+      16.8,
+      16.1,
+      15.6
+    ],
+    "sat": 21.2,
+    "bright": 55.7,
+    "contrast": 24.5,
+    "warm": 4.2,
+    "edge": 11.85,
+    "white_bg": 5.6,
+    "size": [
+      941,
+      1672
+    ],
+    "file": "933878821_122138874351398349_971886751149554760_n.jpg"
+  }
+}

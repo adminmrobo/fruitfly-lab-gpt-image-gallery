@@ -1,0 +1,42 @@
+{
+  "line_art": "Thin warm dark line with painterly softened edges",
+  "shading": "Layered warm gradients, deep burgundy and charcoal shadow",
+  "lighting": "Bright slanted street light and luminous warm rim",
+  "texture_rendering": "Detailed glossy painterly rendering with fine ornament highlights",
+  "eyes": "Muted burgundy eyes, fine dark lashes, delicate catchlights",
+  "background_treatment": "Dense historic winter street, festive detail and atmospheric perspective",
+  "ko_summary": "붉은색과 짙은 갈색이 풍부한 섬세한 겨울 도시 회화풍.",
+  "color_palette": "dark rose #352a2e 25.0%; near-black #1f1517 18.6%; brown #682b2f 16.7%; off-white #eaddda 14.7%; muted red #c0a5a6 13.7%",
+  "saturation_contrast": "Moderate saturation 31.6/100; dark brightness 38.6/100; high contrast 29.1/100; warmth (red minus blue) +9.1.",
+  "style_prompt": "Thin warm dark line with painterly softened edges; Layered warm gradients, deep burgundy and charcoal shadow; Bright slanted street light and luminous warm rim; Detailed glossy painterly rendering with fine ornament highlights; Muted burgundy eyes, fine dark lashes, delicate catchlights; Dense historic winter street, festive detail and atmospheric perspective; Palette #352a2e, #1f1517, #682b2f; Saturation 31.6, brightness 38.6, contrast 29.1 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G07",
+  "_group_name": "세밀한 거리 풍경 회화풍",
+  "_measured": {
+    "palette": [
+      "#352a2e",
+      "#1f1517",
+      "#682b2f",
+      "#eaddda",
+      "#c0a5a6"
+    ],
+    "share": [
+      25.0,
+      18.6,
+      16.7,
+      14.7,
+      13.7
+    ],
+    "sat": 31.6,
+    "bright": 38.6,
+    "contrast": 29.1,
+    "warm": 9.1,
+    "edge": 10.87,
+    "white_bg": 3.5,
+    "size": [
+      738,
+      2047
+    ],
+    "file": "930623347_122138833857398349_2791515712819014585_n.jpg"
+  }
+}

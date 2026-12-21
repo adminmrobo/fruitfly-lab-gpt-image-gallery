@@ -1,0 +1,42 @@
+{
+  "line_art": "Sharp dark navy edges with fine accent lines",
+  "shading": "High-contrast layered cel gradients in cool blues",
+  "lighting": "Bright frontal softbox-like light, polished white shine",
+  "texture_rendering": "Glossy digital paint, refined reflective surfaces and patterned detail",
+  "eyes": "Saturated blue irises, bold lash line, bright catchlights",
+  "background_treatment": "Near-white studio with a simple pink ground accent",
+  "ko_summary": "짙은 남청색과 밝은 광택을 강조한 선명한 스튜디오풍.",
+  "color_palette": "white #f8f8fc 51.9%; muted rose #d8c0ca 13.1%; muted red #af8b8d 12.3%; near-black #0f1229 10.1%; blue #688cce 6.7%",
+  "saturation_contrast": "Moderate saturation 21.1/100; high-key brightness 75.1/100; high contrast 30.4/100; warmth (red minus blue) -2.6.",
+  "style_prompt": "Sharp dark navy edges with fine accent lines; High-contrast layered cel gradients in cool blues; Bright frontal softbox-like light, polished white shine; Glossy digital paint, refined reflective surfaces and patterned detail; Saturated blue irises, bold lash line, bright catchlights; Near-white studio with a simple pink ground accent; Palette #f8f8fc, #d8c0ca, #af8b8d; Saturation 21.1, brightness 75.1, contrast 30.4 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G02",
+  "_group_name": "흰 바탕 깔끔한 셀",
+  "_measured": {
+    "palette": [
+      "#f8f8fc",
+      "#d8c0ca",
+      "#af8b8d",
+      "#0f1229",
+      "#688cce"
+    ],
+    "share": [
+      51.9,
+      13.1,
+      12.3,
+      10.1,
+      6.7
+    ],
+    "sat": 21.1,
+    "bright": 75.1,
+    "contrast": 30.4,
+    "warm": -2.6,
+    "edge": 8.53,
+    "white_bg": 44.3,
+    "size": [
+      768,
+      1280
+    ],
+    "file": "933446970_122138834121398349_662527588849827511_n.jpg"
+  }
+}

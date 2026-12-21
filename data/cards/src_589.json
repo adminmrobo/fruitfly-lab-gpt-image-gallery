@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine warm brown outlines, clean tapered details",
+  "shading": "Soft cel gradients with peach and orange warm shadows",
+  "lighting": "Bright sunny garden light, golden rim and sharp flower glints",
+  "texture_rendering": "Polished digital painting, delicate surface highlights and botanical detail",
+  "eyes": "Bright blue gradient irises, fine dark upper lash, white glints",
+  "background_treatment": "Rich flower meadow, vivid green and orange, softened depth",
+  "ko_summary": "오렌지색 꽃과 햇살을 중심으로 한 따뜻한 고명도 화풍.",
+  "color_palette": "brown #ab8a69 26.2%; beige #d7ab82 26.1%; warm ivory #e9decf 16.1%; orange #b35226 13.0%; brown #636242 11.6%",
+  "saturation_contrast": "High saturation 42.5/100; mid-bright brightness 61.4/100; moderate contrast 19.7/100; warmth (red minus blue) +26.8.",
+  "style_prompt": "Fine warm brown outlines, clean tapered details; Soft cel gradients with peach and orange warm shadows; Bright sunny garden light, golden rim and sharp flower glints; Polished digital painting, delicate surface highlights and botanical detail; Bright blue gradient irises, fine dark upper lash, white glints; Rich flower meadow; Palette #ab8a69, #d7ab82, #e9decf; Saturation 42.5, brightness 61.4, contrast 19.7 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G09",
+  "_group_name": "정원 꽃 햇살",
+  "_measured": {
+    "palette": [
+      "#ab8a69",
+      "#d7ab82",
+      "#e9decf",
+      "#b35226",
+      "#636242"
+    ],
+    "share": [
+      26.2,
+      26.1,
+      16.1,
+      13.0,
+      11.6
+    ],
+    "sat": 42.5,
+    "bright": 61.4,
+    "contrast": 19.7,
+    "warm": 26.8,
+    "edge": 15.7,
+    "white_bg": 1.3,
+    "size": [
+      1008,
+      2304
+    ],
+    "file": "939768144_122241671180371150_8506708148564315457_n (1).jpg"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine cool-grey contours, softened edge modelling",
+  "shading": "Soft dimensional cool blue-grey gradients, glossy dark shade",
+  "lighting": "Bright window daylight and overhead white reflections",
+  "texture_rendering": "Glossy semi-real digital cel with polished surface highlights",
+  "eyes": "Bright blue gradient irises, fine dark lashes and white glints",
+  "background_treatment": "Architectural interior with bright blue sky and city through glass",
+  "ko_summary": "차가운 청색 창빛과 반실사 광택이 만드는 맑은 분위기.",
+  "color_palette": "muted cyan #8d969f 27.4%; muted cyan #6b7682 22.7%; off-white #e0e9ed 15.1%; muted cyan #b6c9d9 14.5%; dark blue #1c2636 12.1%",
+  "saturation_contrast": "Moderate saturation 22.5/100; mid-bright brightness 58.3/100; moderate contrast 23.5/100; warmth (red minus blue) -8.5.",
+  "style_prompt": "Fine cool-grey contours, softened edge modelling; Soft dimensional cool blue-grey gradients, glossy dark shade; Bright window daylight and overhead white reflections; Glossy semi-real digital cel with polished surface highlights; Bright blue gradient irises, fine dark lashes and white glints; Architectural interior with bright blue sky and city through glass; Palette #8d969f, #6b7682, #e0e9ed; Saturation 22.5, brightness 58.3, contrast 23.5 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G05",
+  "_group_name": "맑은 하늘 고채도",
+  "_measured": {
+    "palette": [
+      "#8d969f",
+      "#6b7682",
+      "#e0e9ed",
+      "#b6c9d9",
+      "#1c2636"
+    ],
+    "share": [
+      27.4,
+      22.7,
+      15.1,
+      14.5,
+      12.1
+    ],
+    "sat": 22.5,
+    "bright": 58.3,
+    "contrast": 23.5,
+    "warm": -8.5,
+    "edge": 6.38,
+    "white_bg": 4.5,
+    "size": [
+      1280,
+      1840
+    ],
+    "file": "926882066_122138993415398349_561471711728303409_n.jpg"
+  }
+}

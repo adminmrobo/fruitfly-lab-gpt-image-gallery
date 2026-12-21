@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine cool grey lines with detailed strand and pattern work",
+  "shading": "Soft cel gradients, blue-grey shadows and crisp edges",
+  "lighting": "Bright neutral diffuse studio illumination, narrow white glints",
+  "texture_rendering": "Polished digital paint, patterned surface detail and smooth highlights",
+  "eyes": "Blue iris gradient with fine dark lash and small glints",
+  "background_treatment": "Near-white lightly textured background, minimal depth",
+  "ko_summary": "청백 대비와 가는 선을 살린 단정한 파스텔 화풍.",
+  "color_palette": "white #f9f9f9 49.1%; light grey #c0b0b8 21.3%; off-white #dcd0d5 12.5%; dark blue #222a45 7.7%; muted blue #8387a1 5.3%",
+  "saturation_contrast": "Low saturation 10.5/100; high-key brightness 80.5/100; moderate contrast 24.1/100; warmth (red minus blue) -0.9.",
+  "style_prompt": "Fine cool grey lines with detailed strand and pattern work; Soft cel gradients, blue-grey shadows and crisp edges; Bright neutral diffuse studio illumination, narrow white glints; Polished digital paint, patterned surface detail and smooth highlights; Blue iris gradient with fine dark lash and small glints; Near-white lightly textured background; Palette #f9f9f9, #c0b0b8, #dcd0d5; Saturation 10.5, brightness 80.5, contrast 24.1 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G01",
+  "_group_name": "파스텔 빛",
+  "_measured": {
+    "palette": [
+      "#f9f9f9",
+      "#c0b0b8",
+      "#dcd0d5",
+      "#222a45",
+      "#8387a1"
+    ],
+    "share": [
+      49.1,
+      21.3,
+      12.5,
+      7.7,
+      5.3
+    ],
+    "sat": 10.5,
+    "bright": 80.5,
+    "contrast": 24.1,
+    "warm": -0.9,
+    "edge": 10.45,
+    "white_bg": 47.4,
+    "size": [
+      1008,
+      2168
+    ],
+    "file": "939720543_122241376226371150_2730220264521067109_n (1).jpg"
+  }
+}

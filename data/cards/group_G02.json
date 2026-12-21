@@ -1,0 +1,90 @@
+{
+  "line_art": "Fine clean dark or tinted outlines with distinct graphic silhouettes",
+  "shading": "Crisp two-tone cel blocks with compact gradient accents and neutral shadows",
+  "lighting": "Bright neutral studio lighting, directional cast shadows where present",
+  "texture_rendering": "Smooth polished digital cel, restrained texture and defined shine",
+  "eyes": "Readable gradient irises, dark upper lashes and crisp catchlights",
+  "background_treatment": "Predominantly white or neutral seamless backgrounds with concise shadows",
+  "ko_summary": "흰 배경에 깔끔한 선과 또렷한 셀 명암이 중심.",
+  "color_palette": "white #f5f1ee ≈57.4%; muted red #cdaaa9 ≈20.3%; dark blue #454854 ≈8.7%; pale cyan #89e7fa ≈6.9%; rose #bc5978 ≈2.5%",
+  "saturation_contrast": "Low saturation 15.2/100; high-key brightness 79.5/100; moderate contrast 23.6/100; warmth (red minus blue) +1.9. Member ranges: sat 3.7–30.0, bright 68.2–90.5, contrast 15.7–30.4.",
+  "style_prompt": "Fine clean dark or tinted outlines with distinct graphic silhouettes; Crisp two-tone cel blocks with compact gradient accents and neutral shadows; Bright neutral studio lighting, directional cast shadows where present; Smooth polished digital cel, restrained texture and defined shine; Readable gradient irises, dark upper lashes and crisp catchlights; Predominantly white or neutral seamless backgrounds with concise shadows; Palette #f5f1ee, #cdaaa9, #454854; Saturation 15.2, brightness 79.5, contrast 23.6 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G02",
+  "_group_name": "흰 바탕 깔끔한 셀",
+  "_members": [
+    "515",
+    "540",
+    "544",
+    "553",
+    "559",
+    "567",
+    "576",
+    "585"
+  ],
+  "_palette_method": "Weighted CIELAB clustering of supplied top-five source palettes, equal image weight. Hex is an exact representative source hex; percentages are mean area contributions from supplied top-five palettes, not newly measured all-pixel coverage.",
+  "_palette_details": [
+    {
+      "hex": "#f5f1ee",
+      "name": "white",
+      "mean_top5_area_share": 57.4,
+      "representative_src": "559",
+      "representative_source_share": 59.6,
+      "contributing_images": 8
+    },
+    {
+      "hex": "#cdaaa9",
+      "name": "muted red",
+      "mean_top5_area_share": 20.3,
+      "representative_src": "576",
+      "representative_source_share": 21.6,
+      "contributing_images": 8
+    },
+    {
+      "hex": "#454854",
+      "name": "dark blue",
+      "mean_top5_area_share": 8.7,
+      "representative_src": "515",
+      "representative_source_share": 5.6,
+      "contributing_images": 6
+    },
+    {
+      "hex": "#89e7fa",
+      "name": "pale cyan",
+      "mean_top5_area_share": 6.9,
+      "representative_src": "553",
+      "representative_source_share": 32.3,
+      "contributing_images": 3
+    },
+    {
+      "hex": "#bc5978",
+      "name": "rose",
+      "mean_top5_area_share": 2.5,
+      "representative_src": "576",
+      "representative_source_share": 14.3,
+      "contributing_images": 2
+    }
+  ],
+  "_measured_summary": {
+    "sat": {
+      "mean": 15.2,
+      "min": 3.7,
+      "max": 30.0
+    },
+    "bright": {
+      "mean": 79.5,
+      "min": 68.2,
+      "max": 90.5
+    },
+    "contrast": {
+      "mean": 23.6,
+      "min": 15.7,
+      "max": 30.4
+    },
+    "warm": {
+      "mean": 1.9,
+      "min": -3.8,
+      "max": 9.9
+    }
+  }
+}

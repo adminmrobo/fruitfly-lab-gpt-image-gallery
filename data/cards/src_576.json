@@ -1,0 +1,42 @@
+{
+  "line_art": "Clean thin plum outlines, sharp internal graphic edges",
+  "shading": "Controlled cel gradients with magenta and grey shadows",
+  "lighting": "Even studio light, compact bright surface highlights",
+  "texture_rendering": "Smooth digital cel, strong hue blocks and polished surfaces",
+  "eyes": "Pink-magenta gradient, dark upper lash, small glints",
+  "background_treatment": "Plain light grey graphic field, dark border at sides",
+  "ko_summary": "분홍과 회색의 대비에 명확한 셀 경계가 돋보임.",
+  "color_palette": "off-white #e2dbd8 45.8%; muted red #cdaaa9 21.6%; rose #bc5978 14.3%; muted blue #61738a 6.7%; dark blue #374057 6.2%",
+  "saturation_contrast": "Moderate saturation 20.6/100; mid-bright brightness 68.2/100; moderate contrast 24.9/100; warmth (red minus blue) +7.4.",
+  "style_prompt": "Clean thin plum outlines, sharp internal graphic edges; Controlled cel gradients with magenta and grey shadows; Even studio light, compact bright surface highlights; Smooth digital cel, strong hue blocks and polished surfaces; Pink-magenta gradient, dark upper lash, small glints; Plain light grey graphic field, dark border at sides; Palette #e2dbd8, #cdaaa9, #bc5978; Saturation 20.6, brightness 68.2, contrast 24.9 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G02",
+  "_group_name": "흰 바탕 깔끔한 셀",
+  "_measured": {
+    "palette": [
+      "#e2dbd8",
+      "#cdaaa9",
+      "#bc5978",
+      "#61738a",
+      "#374057"
+    ],
+    "share": [
+      45.8,
+      21.6,
+      14.3,
+      6.7,
+      6.2
+    ],
+    "sat": 20.6,
+    "bright": 68.2,
+    "contrast": 24.9,
+    "warm": 7.4,
+    "edge": 6.43,
+    "white_bg": 5.8,
+    "size": [
+      901,
+      2352
+    ],
+    "file": "938530559_122241318014371150_2333960791820454195_n.jpg"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine rosy-brown outline, precise surface edges",
+  "shading": "Soft cel gradients with neutral and pink shade",
+  "lighting": "Bright direct street daylight, clear pavement shadows",
+  "texture_rendering": "Polished digital paint, detailed patterns and luminous highlights",
+  "eyes": "Blue-violet gradient irises, dark lash edge and bright points",
+  "background_treatment": "Richly detailed brick streetscape, realistic architecture and depth",
+  "ko_summary": "햇빛 받은 벽돌 거리와 연분홍의 선명한 회화풍.",
+  "color_palette": "off-white #ebe3e9 29.4%; light grey #d3c8d5 21.8%; pale rose #d2a4a3 18.5%; muted rose #9b7e87 11.2%; dark rose #6c555d 10.2%",
+  "saturation_contrast": "Low saturation 16.3/100; high-key brightness 70.3/100; moderate contrast 22.1/100; warmth (red minus blue) +5.9.",
+  "style_prompt": "Fine rosy-brown outline, precise surface edges; Soft cel gradients with neutral and pink shade; Bright direct street daylight, clear pavement shadows; Polished digital paint, detailed patterns and luminous highlights; Blue-violet gradient irises, dark lash edge and bright points; Richly detailed brick streetscape, realistic architecture and depth; Palette #ebe3e9, #d3c8d5, #d2a4a3; Saturation 16.3, brightness 70.3, contrast 22.1 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G07",
+  "_group_name": "세밀한 거리 풍경 회화풍",
+  "_measured": {
+    "palette": [
+      "#ebe3e9",
+      "#d3c8d5",
+      "#d2a4a3",
+      "#9b7e87",
+      "#6c555d"
+    ],
+    "share": [
+      29.4,
+      21.8,
+      18.5,
+      11.2,
+      10.2
+    ],
+    "sat": 16.3,
+    "bright": 70.3,
+    "contrast": 22.1,
+    "warm": 5.9,
+    "edge": 18.47,
+    "white_bg": 15.6,
+    "size": [
+      941,
+      1672
+    ],
+    "file": "932419683_122138873697398349_5017823234572831892_n.jpg"
+  }
+}

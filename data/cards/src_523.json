@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine warm grey outline, individually tapered strands",
+  "shading": "Soft modeled gradients with neutral grey-beige shade",
+  "lighting": "Strong white backlight, fine rim along hair, luminous wash",
+  "texture_rendering": "Silky detailed hair, soft satin surface highlights, smooth skin",
+  "eyes": "Glowing gold irises, heavy upper lash, tiny white sparkles",
+  "background_treatment": "Near-white blown-out studio space with subtle planar shadow",
+  "ko_summary": "백색 역광과 은은한 회색 음영을 살린 고명도 채색.",
+  "color_palette": "white #fafafa 40.5%; brown #aaa095 20.8%; taupe #d1b7a8 13.1%; off-white #e3d6cd 11.7%; charcoal #383739 7.5%",
+  "saturation_contrast": "Low saturation 10.9/100; high-key brightness 79.0/100; moderate contrast 21.9/100; warmth (red minus blue) +6.2.",
+  "style_prompt": "Fine warm grey outline, individually tapered strands; Soft modeled gradients with neutral grey-beige shade; Strong white backlight, fine rim along hair, luminous wash; Silky detailed hair, soft satin surface highlights, smooth skin; Glowing gold irises, heavy upper lash, tiny white sparkles; Near-white blown-out studio space with subtle planar shadow; Palette #fafafa, #aaa095, #d1b7a8; Saturation 10.9, brightness 79.0, contrast 21.9 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G01",
+  "_group_name": "파스텔 빛",
+  "_measured": {
+    "palette": [
+      "#fafafa",
+      "#aaa095",
+      "#d1b7a8",
+      "#e3d6cd",
+      "#383739"
+    ],
+    "share": [
+      40.5,
+      20.8,
+      13.1,
+      11.7,
+      7.5
+    ],
+    "sat": 10.9,
+    "bright": 79.0,
+    "contrast": 21.9,
+    "warm": 6.2,
+    "edge": 9.74,
+    "white_bg": 40.1,
+    "size": [
+      1152,
+      1536
+    ],
+    "file": "928497537_122138873025398349_6389639480605860331_n.jpg"
+  }
+}

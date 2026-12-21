@@ -1,0 +1,42 @@
+{
+  "line_art": "Clean medium-fine dark contour, clear graphic boundaries",
+  "shading": "Crisp cel blocks and smooth magenta-grey gradients",
+  "lighting": "Even office illumination, sharp hair shine and neutral shadows",
+  "texture_rendering": "Smooth polished digital cel, precise geometric detail",
+  "eyes": "Violet iris gradient, defined upper lash and white glints",
+  "background_treatment": "Detailed office graphic environment, clear perspective and clean lines",
+  "ko_summary": "선명한 자홍색과 중성 회색의 그래픽 셀 화풍.",
+  "color_palette": "light grey #cbc4ce 21.8%; dark violet #352f36 19.8%; muted purple #998995 17.8%; dark violet #59545e 15.4%; off-white #edebee 15.2%",
+  "saturation_contrast": "Moderate saturation 20.8/100; mid-bright brightness 56.0/100; high contrast 26.5/100; warmth (red minus blue) +2.8.",
+  "style_prompt": "Clean medium-fine dark contour, clear graphic boundaries; Crisp cel blocks and smooth magenta-grey gradients; Even office illumination, sharp hair shine and neutral shadows; Smooth polished digital cel, precise geometric detail; Violet iris gradient, defined upper lash and white glints; Detailed office graphic environment, clear perspective and clean lines; Palette #cbc4ce, #352f36, #998995; Saturation 20.8, brightness 56.0, contrast 26.5 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G10",
+  "_group_name": "선명한 TV 애니 셀",
+  "_measured": {
+    "palette": [
+      "#cbc4ce",
+      "#352f36",
+      "#998995",
+      "#59545e",
+      "#edebee"
+    ],
+    "share": [
+      21.8,
+      19.8,
+      17.8,
+      15.4,
+      15.2
+    ],
+    "sat": 20.8,
+    "bright": 56.0,
+    "contrast": 26.5,
+    "warm": 2.8,
+    "edge": 9.83,
+    "white_bg": 9.6,
+    "size": [
+      832,
+      1536
+    ],
+    "file": "933703726_122138919627398349_224194963700669104_n.jpg"
+  }
+}

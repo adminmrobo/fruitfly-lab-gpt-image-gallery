@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine dark muted contour with slightly grainy transitions",
+  "shading": "Soft painterly modelling, dusty pink and grey shadows",
+  "lighting": "Cloudy diffused light, scattered bright rain flecks",
+  "texture_rendering": "Textured semi-real painting, subtle fabric grain and soft sheen",
+  "eyes": "Muted rosy-brown irises, delicate upper lash, tiny glints",
+  "background_treatment": "Dark windowed architecture softened by rain and grey atmosphere",
+  "ko_summary": "비와 회갈색 분위기 속 옅은 장밋빛을 살린 회화풍.",
+  "color_palette": "muted red #c3acaa 24.7%; brown #a18686 24.2%; brown #857074 17.2%; brown #605356 14.2%; dark brown #433839 11.6%",
+  "saturation_contrast": "Low saturation 18.2/100; mid-bright brightness 55.5/100; moderate contrast 17.7/100; warmth (red minus blue) +7.9.",
+  "style_prompt": "Fine dark muted contour with slightly grainy transitions; Soft painterly modelling, dusty pink and grey shadows; Cloudy diffused light, scattered bright rain flecks; Textured semi-real painting, subtle fabric grain and soft sheen; Muted rosy-brown irises, delicate upper lash, tiny glints; Dark windowed architecture softened by rain and grey atmosphere; Palette #c3acaa, #a18686, #857074; Saturation 18.2, brightness 55.5, contrast 17.7 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G03",
+  "_group_name": "반실사 광택 실내",
+  "_measured": {
+    "palette": [
+      "#c3acaa",
+      "#a18686",
+      "#857074",
+      "#605356",
+      "#433839"
+    ],
+    "share": [
+      24.7,
+      24.2,
+      17.2,
+      14.2,
+      11.6
+    ],
+    "sat": 18.2,
+    "bright": 55.5,
+    "contrast": 17.7,
+    "warm": 7.9,
+    "edge": 8.28,
+    "white_bg": 0.1,
+    "size": [
+      564,
+      772
+    ],
+    "file": "932620075_122138918841398349_4471737922221075021_n.jpg"
+  }
+}

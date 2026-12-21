@@ -1,0 +1,42 @@
+{
+  "line_art": "Thin warm brown contours, soft edge transitions",
+  "shading": "Volumetric gradients with warm skin tone and cool dark shadows",
+  "lighting": "Strong slanting window daylight, reflective strips and rim glints",
+  "texture_rendering": "Glossy semi-real digital rendering, detailed hair and textile highlights",
+  "eyes": "Blue-grey gradient irises, dark delicate lashes, white catchlights",
+  "background_treatment": "Perspective-rich bright interior with window geometry and mild blur",
+  "ko_summary": "강한 사선 창빛과 매끄러운 입체 명암이 특징인 실내풍.",
+  "color_palette": "white #f5f4f2 25.6%; light grey #c8bbb8 25.1%; grey #a19697 16.0%; near-black #201f20 11.9%; brown #746360 10.9%",
+  "saturation_contrast": "Low saturation 13.4/100; mid-bright brightness 63.1/100; high contrast 29.0/100; warmth (red minus blue) +4.0.",
+  "style_prompt": "Thin warm brown contours, soft edge transitions; Volumetric gradients with warm skin tone and cool dark shadows; Strong slanting window daylight, reflective strips and rim glints; Glossy semi-real digital rendering, detailed hair and textile highlights; Blue-grey gradient irises, dark delicate lashes, white catchlights; Perspective-rich bright interior; Palette #f5f4f2, #c8bbb8, #a19697; Saturation 13.4, brightness 63.1, contrast 29.0 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G03",
+  "_group_name": "반실사 광택 실내",
+  "_measured": {
+    "palette": [
+      "#f5f4f2",
+      "#c8bbb8",
+      "#a19697",
+      "#201f20",
+      "#746360"
+    ],
+    "share": [
+      25.6,
+      25.1,
+      16.0,
+      11.9,
+      10.9
+    ],
+    "sat": 13.4,
+    "bright": 63.1,
+    "contrast": 29.0,
+    "warm": 4.0,
+    "edge": 7.51,
+    "white_bg": 19.9,
+    "size": [
+      1280,
+      1840
+    ],
+    "file": "928232583_122139062997398349_8880001138516789027_n.jpg"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "line_art": "Fine subdued neutral or tinted outlines, smooth clean edges",
+  "shading": "Soft cel-gradient hybrid with low-key cool or warm shaded transitions",
+  "lighting": "Natural or practical soft light, subdued reflections and occasional warm rim",
+  "texture_rendering": "Smooth polished digital paint with restrained texture and gentle sheen",
+  "eyes": "Subdued gradient irises, fine lashes and subtle catchlights",
+  "background_treatment": "Quiet natural or everyday architectural settings with mild atmospheric depth",
+  "ko_summary": "차분한 중성색과 부드러운 광원, 절제된 질감의 캐주얼 화풍.",
+  "color_palette": "light grey #b4a4a4 ≈30.5%; off-white #eee6de ≈25.3%; dark purple #594e56 ≈17.2%; near-black #211b24 ≈9.9%; beige #e3b592 ≈8.0%",
+  "saturation_contrast": "Moderate saturation 21.7/100; mid-bright brightness 60.5/100; moderate contrast 24.6/100; warmth (red minus blue) +5.6. Member ranges: sat 8.0–43.5, bright 43.3–72.2, contrast 18.8–32.1.",
+  "style_prompt": "Fine subdued neutral or tinted outlines, smooth clean edges; Soft cel-gradient hybrid with low-key cool or warm shaded transitions; Natural or practical soft light, subdued reflections and occasional warm rim; Smooth polished digital paint with restrained texture and gentle sheen; Subdued gradient irises, fine lashes and subtle catchlights; Quiet natural or everyday architectural settings with mild atmospheric depth; Palette #b4a4a4, #eee6de, #594e56; Saturation 21.7, brightness 60.5, contrast 24.6 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G11",
+  "_group_name": "차분한 캐주얼 톤",
+  "_members": [
+    "512",
+    "521",
+    "529",
+    "532",
+    "542",
+    "543",
+    "548",
+    "581",
+    "588"
+  ],
+  "_palette_method": "Weighted CIELAB clustering of supplied top-five source palettes, equal image weight. Hex is an exact representative source hex; percentages are mean area contributions from supplied top-five palettes, not newly measured all-pixel coverage.",
+  "_palette_details": [
+    {
+      "hex": "#b4a4a4",
+      "name": "light grey",
+      "mean_top5_area_share": 30.5,
+      "representative_src": "548",
+      "representative_source_share": 21.2,
+      "contributing_images": 9
+    },
+    {
+      "hex": "#eee6de",
+      "name": "off-white",
+      "mean_top5_area_share": 25.3,
+      "representative_src": "529",
+      "representative_source_share": 12.9,
+      "contributing_images": 8
+    },
+    {
+      "hex": "#594e56",
+      "name": "dark purple",
+      "mean_top5_area_share": 17.2,
+      "representative_src": "543",
+      "representative_source_share": 16.6,
+      "contributing_images": 8
+    },
+    {
+      "hex": "#211b24",
+      "name": "near-black",
+      "mean_top5_area_share": 9.9,
+      "representative_src": "521",
+      "representative_source_share": 12.5,
+      "contributing_images": 5
+    },
+    {
+      "hex": "#e3b592",
+      "name": "beige",
+      "mean_top5_area_share": 8.0,
+      "representative_src": "548",
+      "representative_source_share": 17.7,
+      "contributing_images": 3
+    }
+  ],
+  "_measured_summary": {
+    "sat": {
+      "mean": 21.7,
+      "min": 8.0,
+      "max": 43.5
+    },
+    "bright": {
+      "mean": 60.5,
+      "min": 43.3,
+      "max": 72.2
+    },
+    "contrast": {
+      "mean": 24.6,
+      "min": 18.8,
+      "max": 32.1
+    },
+    "warm": {
+      "mean": 5.6,
+      "min": -2.1,
+      "max": 20.8
+    }
+  }
+}

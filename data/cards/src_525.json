@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine plum contours with luminous tapered hair lines",
+  "shading": "Soft layered gradients, lilac shadows and magenta accents",
+  "lighting": "Warm shop glow plus cool blue rim, glittering bokeh",
+  "texture_rendering": "Polished painterly digital anime with glossy strand detail",
+  "eyes": "Violet irises, dark lash lines, bright tiered glints",
+  "background_treatment": "Detailed luminous street with cool depth and softened windows",
+  "ko_summary": "보랏빛과 분홍 반사광이 풍부한 야경 회화풍.",
+  "color_palette": "muted purple #ac93b0 24.5%; muted purple #916b91 16.9%; dark purple #624465 16.3%; white #f1e1e9 15.9%; muted purple #d0b8cc 15.4%",
+  "saturation_contrast": "Moderate saturation 24.4/100; mid-bright brightness 58.4/100; moderate contrast 22.7/100; warmth (red minus blue) +0.5.",
+  "style_prompt": "Fine plum contours with luminous tapered hair lines; Soft layered gradients, lilac shadows and magenta accents; Warm shop glow plus cool blue rim, glittering bokeh; Polished painterly digital anime with glossy strand detail; Violet irises, dark lash lines, bright tiered glints; Detailed luminous street; Palette #ac93b0, #916b91, #624465; Saturation 24.4, brightness 58.4, contrast 22.7 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G07",
+  "_group_name": "세밀한 거리 풍경 회화풍",
+  "_measured": {
+    "palette": [
+      "#ac93b0",
+      "#916b91",
+      "#624465",
+      "#f1e1e9",
+      "#d0b8cc"
+    ],
+    "share": [
+      24.5,
+      16.9,
+      16.3,
+      15.9,
+      15.4
+    ],
+    "sat": 24.4,
+    "bright": 58.4,
+    "contrast": 22.7,
+    "warm": 0.5,
+    "edge": 12.58,
+    "white_bg": 4.6,
+    "size": [
+      941,
+      1672
+    ],
+    "file": "928519856_2130324447598793_3762969519897288181_n.jpg"
+  }
+}

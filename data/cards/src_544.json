@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine dark sepia outlines, clean taper on hair",
+  "shading": "Two-tone cel shadows, gentle peach and cool grey transitions",
+  "lighting": "Even bright upper-side light, compact cast shadow",
+  "texture_rendering": "Smooth digital cel, warm hair shine and light blush",
+  "eyes": "Amber-brown gradient, defined upper lash, clustered white glints",
+  "background_treatment": "Blank cool white background with minimal ground shadow",
+  "ko_summary": "갈색 선과 부드러운 살구색 명암의 정갈한 셀 스타일.",
+  "color_palette": "white #fbfcfd 55.6%; muted rose #bda7af 12.4%; dark violet #544c58 12.0%; white #f1e1dd 9.8%; near-black #1e1d26 5.7%",
+  "saturation_contrast": "Low saturation 10.3/100; high-key brightness 79.7/100; high contrast 28.2/100; warmth (red minus blue) +1.3.",
+  "style_prompt": "Fine dark sepia outlines, clean taper on hair; Two-tone cel shadows, gentle peach and cool grey transitions; Even bright upper-side light, compact cast shadow; Smooth digital cel, warm hair shine and light blush; Amber-brown gradient, defined upper lash, clustered white glints; Blank cool white background with minimal ground shadow; Palette #fbfcfd, #bda7af, #544c58; Saturation 10.3, brightness 79.7, contrast 28.2 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G02",
+  "_group_name": "흰 바탕 깔끔한 셀",
+  "_measured": {
+    "palette": [
+      "#fbfcfd",
+      "#bda7af",
+      "#544c58",
+      "#f1e1dd",
+      "#1e1d26"
+    ],
+    "share": [
+      55.6,
+      12.4,
+      12.0,
+      9.8,
+      5.7
+    ],
+    "sat": 10.3,
+    "bright": 79.7,
+    "contrast": 28.2,
+    "warm": 1.3,
+    "edge": 8.22,
+    "white_bg": 56.6,
+    "size": [
+      1616,
+      1616
+    ],
+    "file": "930500621_2130325567598681_870886349429817814_n.jpg"
+  }
+}

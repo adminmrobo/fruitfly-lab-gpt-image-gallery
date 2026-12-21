@@ -1,0 +1,42 @@
+{
+  "line_art": "Fine dark plum contour and silky tapered strands",
+  "shading": "Smooth cel gradients of lavender-blue and pale pink",
+  "lighting": "Cool bright snowy daylight, soft warm edge highlights",
+  "texture_rendering": "Polished anime painting, fine folds and strand highlights",
+  "eyes": "Pink-brown gradient irises, thin lashes and small gleam",
+  "background_treatment": "Narrow snowy avenue with pale sky and vanishing tree lines",
+  "ko_summary": "연분홍과 차가운 청색을 조합한 맑은 설경풍.",
+  "color_palette": "pale blue-grey #e0f1f9 29.8%; muted blue #b5c0db 26.2%; muted violet #aa9bae 16.3%; dark violet #453d4c 10.2%; near-black #221b22 8.9%",
+  "saturation_contrast": "Low saturation 18.5/100; mid-bright brightness 67.2/100; high contrast 27.1/100; warmth (red minus blue) -6.9.",
+  "style_prompt": "Fine dark plum contour and silky tapered strands; Smooth cel gradients of lavender-blue and pale pink; Cool bright snowy daylight, soft warm edge highlights; Polished anime painting, fine folds and strand highlights; Pink-brown gradient irises, thin lashes and small gleam; Narrow snowy avenue; Palette #e0f1f9, #b5c0db, #aa9bae; Saturation 18.5, brightness 67.2, contrast 27.1 (0–100).",
+  "_model": "ChatGPT visual analysis",
+  "_group": "G06",
+  "_group_name": "겨울 거리 차가운 톤",
+  "_measured": {
+    "palette": [
+      "#e0f1f9",
+      "#b5c0db",
+      "#aa9bae",
+      "#453d4c",
+      "#221b22"
+    ],
+    "share": [
+      29.8,
+      26.2,
+      16.3,
+      10.2,
+      8.9
+    ],
+    "sat": 18.5,
+    "bright": 67.2,
+    "contrast": 27.1,
+    "warm": -6.9,
+    "edge": 9.74,
+    "white_bg": 13.6,
+    "size": [
+      560,
+      2048
+    ],
+    "file": "931612342_122139063291398349_8225904411831951493_n.jpg"
+  }
+}
