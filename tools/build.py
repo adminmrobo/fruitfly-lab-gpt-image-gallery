@@ -56,7 +56,7 @@ def loc_meta(sid, c):
     d = LOC.get(f"src_{sid}_{c}")
     if not d:
         return '<span class="mute">로컬 생성 실패(시간 초과) — 그림 없음</span>'
-    t = f'{E(d["key"])} · 시드 {E(d["seed"])} · {E(d["sec"])}초'
+    t = f'{E(d["key"])} · 시드 {E(d["seed"])}' + (f' · {E(d["sec"])}초' if d["sec"] != '-' else '')
     if d["pair"]:
         t += " · 두 명을 한 장에 함께 그림"
     if not any("refs/pose/" in r for r in d["refs"]):
