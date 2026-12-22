@@ -228,9 +228,9 @@ def build_index():
                        f'<div class="cap"><b>{k}</b><span>style_{g}_{c}</span></div></div>' for c, k in CH)
         rows = []
         for s in v["members"]:
-            cells = "".join(f'<div class="cell c-{c}"><div class="v-gpt">{img(f"img/thumb/full/src_{s}_{c}.webp", f"src_{s} · {k} · GPT")}</div><div class="v-loc">{img(f"img/thumb/local/src_{s}_{c}.webp", f"src_{s} · {k} · 로컬", "ph loc")}</div>'
-                            f'<div class="cap"><b>{k}</b><span>full_{s}_{c}</span></div></div>' for c, k in CH)
-            rows.append(f'<div class="row"><a class="rl" href="src/src_{s}.html"><b>src_{s}</b><span>구조 분해 →</span></a>{cells}</div>')
+            cells = "".join(f'<a class="cell c-{c} lk" href="src/src_{s}.html#{c}" title="src_{s} · {k} 구조 분해 보기"><div class="v-gpt">{img(f"img/thumb/full/src_{s}_{c}.webp", f"src_{s} · {k} · GPT")}</div><div class="v-loc">{img(f"img/thumb/local/src_{s}_{c}.webp", f"src_{s} · {k} · 로컬", "ph loc")}</div>'
+                            f'<div class="cap"><b>{k}</b><span class="more">자세히 보기 →</span></div></a>' for c, k in CH)
+            rows.append(f'<div class="row"><a class="rl go" href="src/src_{s}.html"><b>src_{s}</b><span class="gobtn">구조 분해 보기 →</span><small>열 가지 분석 · 프롬프트</small></a>{cells}</div>')
         secs.append(f'''<section class="grp" data-g="{g}" id="{g}">
 <div class="gh"><h2><span class="pid">{g}</span>{E(v["name"])}</h2><div class="sw">{sw}</div><p>원본 {len(v["members"])}장 · 대표 원본 {", ".join("src_"+r for r in v["reps"])} · {style_line}</p></div>
 <div class="row hd"><div class="rl"></div>{head}</div>
@@ -247,7 +247,7 @@ def build_index():
 <p class="mute small">A의 라이브러리는 연구실이 직접 만든 참고 그림(얼굴·전신·포즈·표정)이고, B의 라이브러리는 GPT가 원본의 화풍을 읽고 만든 화풍 카드와 화풍 이미지입니다. 이 갤러리는 B의 ③ 결과를 모두 보여 줍니다.</p></section>
 <nav class="bar"><div class="in"><div class="tabs">{tabs}</div><span class="sep"></span><div class="tabs">{chips}</div><span class="spacer"></span>
 <div class="filters vw"><button class="on" data-v="both">GPT+로컬</button><button data-v="gpt">GPT만</button><button data-v="loc">로컬만</button></div><div class="filters"><button class="on" data-f="all">모두</button><button data-f="got">도착한 그림</button><button data-f="wait">준비 중</button></div></div></nav>
-<main>{"".join(secs)}</main>
+<main><p class="hint">👆 <b>그림이나 원본 번호의 [구조 분해 보기]를 누르면</b> 그 그림을 열 가지(포즈·카메라·구도·배경·헤어·의상·비율·피부색·감정·화풍)로 나눠 읽은 페이지와, GPT·로컬 결과를 나란히 놓고 실제로 돌린 프롬프트까지 볼 수 있습니다.</p>{"".join(secs)}</main>
 <footer><p>그림은 모두 GPT 이미지 API로 생성(라벨 <span class="lb gpt">GPT-6.2 Sol (ChatGPT ImageGen)</span>). 참고 그림은 1 원본(포즈·카메라·구도·배경·의상) · 2 같은 묶음의 화풍 이미지 · 3 캐릭터 얼굴 그림, 두 명 원본(src_537·557·573)은 4 짝 캐릭터 얼굴 그림을 더했습니다. 색 코드·채도·밝기·대비는 원본 픽셀에서 계산한 값입니다. 앞선 원본 508장은 <a href="{SRC_SITE}index.html">그림 한 장 구조 분해</a>에 있습니다.</p><p>{AUTHOR}</p></footer>
 <script>{JS_INDEX}</script></body></html>'''
     open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write(
@@ -329,7 +329,8 @@ def build_src(sid, prev, nxt):
 <div class="tabs pt">{"".join(tabs)}</div>{"".join(panes)}</section>
 <p class="small mute">표시: <span class="auto">카드 값</span> 서버에서 읽은 값 · <span class="auto calc">계산</span> 관절점·픽셀에서 계산한 값. 결과 그림은 모두 GPT 이미지 API로 생성했습니다.</p>
 <p class="nav">{nav}</p><p class="small">{AUTHOR}</p></main>
-<script>const P={prompts};const LP={lprompts};
+<script>const P={prompts};
+addEventListener('DOMContentLoaded',()=>{{const h=location.hash.slice(1);const b=document.querySelector('.pt .tab[data-p="'+h+'"]');if(b){{b.click();document.querySelector('.ps').scrollIntoView()}}}});const LP={lprompts};
 document.querySelectorAll('.pt2').forEach(b=>b.onclick=()=>{{const pr=b.closest('.pr');pr.querySelectorAll('.pt2').forEach(x=>x.classList.toggle('on',x===b));pr.querySelector('.pw-g').hidden=b.dataset.w!=='g';pr.querySelector('.pw-l').hidden=b.dataset.w!=='l'}});
 document.querySelectorAll('.pt .tab').forEach(b=>b.onclick=()=>{{document.querySelectorAll('.pt .tab').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('.pane').forEach(p=>p.hidden=p.id!=='p-'+b.dataset.p)}});
 document.querySelectorAll('.bt').forEach(b=>b.onclick=()=>{{const on=document.body.classList.toggle('nobone');document.querySelectorAll('.bt').forEach(x=>x.textContent=on?'뼈대 켜기':'뼈대 끄기')}});
