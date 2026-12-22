@@ -237,7 +237,7 @@ def build_index():
 <section class="dgs"><h2 class="sh">두 가지 생성 흐름</h2><div class="dgw">{DG_A}{DG_B}</div>
 <p class="mute small">A의 라이브러리는 연구실이 직접 만든 참고 그림(얼굴·전신·포즈·표정)이고, B의 라이브러리는 GPT가 원본의 화풍을 읽고 만든 화풍 카드와 화풍 이미지입니다. 이 갤러리는 B의 ③ 결과를 모두 보여 줍니다.</p></section>
 <nav class="bar"><div class="in"><div class="tabs">{tabs}</div><span class="sep"></span><div class="tabs">{chips}</div><span class="spacer"></span>
-<div class="filters vw"><button class="on" data-v="gpt">GPT</button><button data-v="loc">로컬 Qwen</button></div><div class="filters"><button class="on" data-f="all">모두</button><button data-f="got">도착한 그림</button><button data-f="wait">준비 중</button></div></div></nav>
+<div class="filters vw"><button class="on" data-v="both">GPT+로컬</button><button data-v="gpt">GPT만</button><button data-v="loc">로컬만</button></div><div class="filters"><button class="on" data-f="all">모두</button><button data-f="got">도착한 그림</button><button data-f="wait">준비 중</button></div></div></nav>
 <main>{"".join(secs)}</main>
 <footer><p>그림은 모두 GPT 이미지 API로 생성(라벨 <span class="lb gpt">GPT</span>). 참고 그림은 1 원본(포즈·카메라·구도·배경·의상) · 2 같은 묶음의 화풍 이미지 · 3 캐릭터 얼굴 그림, 두 명 원본(src_537·557·573)은 4 짝 캐릭터 얼굴 그림을 더했습니다. 색 코드·채도·밝기·대비는 원본 픽셀에서 계산한 값입니다. 앞선 원본 508장은 <a href="{SRC_SITE}index.html">그림 한 장 구조 분해</a>에 있습니다.</p><p>{AUTHOR}</p></footer>
 <script>{JS_INDEX}</script></body></html>'''
@@ -256,7 +256,8 @@ function apply(){$('.grp').forEach(s=>s.hidden=!(G==='all'||s.dataset.g===G));
 $('.tab[data-g]').forEach(b=>b.onclick=()=>{G=b.dataset.g;$('.tab[data-g]').forEach(x=>x.classList.toggle('on',x===b));apply();});
 $('.chr').forEach(b=>b.onclick=()=>{const c=b.dataset.c;if(C.has(c)&&C.size>1)C.delete(c);else C.add(c);b.classList.toggle('on',C.has(c));apply();});
 $('.filters button[data-f]').forEach(b=>b.onclick=()=>{F=b.dataset.f;$('.filters button[data-f]').forEach(x=>x.classList.toggle('on',x===b));apply();});
-$('.filters button[data-v]').forEach(b=>b.onclick=()=>{document.body.classList.toggle('view-loc',b.dataset.v==='loc');$('.filters button[data-v]').forEach(x=>x.classList.toggle('on',x===b));});
+document.body.classList.add('view-both');
+$('.filters button[data-v]').forEach(b=>b.onclick=()=>{['both','gpt','loc'].forEach(v=>document.body.classList.toggle('view-'+v,b.dataset.v===v));$('.filters button[data-v]').forEach(x=>x.classList.toggle('on',x===b));});
 """
 
 # ---------- 구조 분해 페이지 ----------

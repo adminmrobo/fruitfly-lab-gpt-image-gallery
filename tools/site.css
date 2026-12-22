@@ -91,3 +91,5 @@ body.nobone .bone{display:none}.rfig .wait{display:none}.rfig.none .rimg{aspect-
 .v-loc{display:none}body.view-loc .v-loc{display:block}body.view-loc .v-gpt{display:none}.lb.loc{background:#2b8a3e}
 .cmp{display:grid;grid-template-columns:1fr 1fr;gap:10px}.cmp figcaption{font-size:12px}.pane{grid-template-columns:minmax(300px,520px) 1fr}
 .ptab{display:flex;gap:6px;margin-bottom:8px}.pt2{border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer}.pt2.on{background:var(--fg);color:#fff}
+body.view-both .v-loc{display:block;border-top:2px solid #b2f2bb}body.view-both .v-gpt{display:block}
+body.view-gpt .v-loc{display:none}body.view-gpt .v-gpt{display:block}
