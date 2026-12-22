@@ -282,6 +282,8 @@ def blocks(prompt):
     for line in prompt.split("\n"):
         tag = next(((k, c) for p, k, c in TAGS if line.startswith(p)), ("기타", "t0"))
         out.append(f'<div class="pb"><span class="tg {tag[1]}">{tag[0]}</span><code>{E(line)}</code></div>')
+        if line.startswith("Art style"):
+            out.append('<div class="pnote">이 실행에서는 화풍을 글로 쓰지 않고 <b>참고 그림 2번(화풍 이미지)</b>으로 넘겼습니다. 그래서 이 줄은 "2번 그림의 화풍을 따르라"는 지시만 있습니다. 위 10번 칸의 화풍 카드(선·명암·빛…)는 그림을 만든 <b>뒤에</b> GPT가 원본을 읽고 적은 기록이라, 이 프롬프트에는 들어가지 않았습니다.</div>')
     return "".join(out)
 
 
@@ -305,7 +307,7 @@ def build_src(sid, prev, nxt):
     c10 = f'''<div class="c wide"><h2><b>10</b>화풍<span class="auto calc">원본에서 계산 + GPT 화풍 카드</span></h2>
 <p><b>{gv["name"]}</b> 묶음({g}) — {ko}</p>
 <div class="c10"><div><h3>색 5개 (면적 순)</h3><div class="sws">{sw}</div>{bars}<p class="small mute">색 온도: {warm} (빨강−파랑 {s["warm"]:+.1f})</p></div>
-<div><h3>화풍 카드</h3><table class="ht">{rows}</table>{f'<details class="sp"><summary>위 항목을 프롬프트용 한 줄로 합친 문장 보기</summary><code>{E(cd["style_prompt"])}</code></details>' if cd else ""}</div></div></div>'''
+<div><h3>화풍 카드</h3><p class="small mute">그림을 만든 뒤에 원본을 읽고 적은 기록입니다. 아래 GPT 프롬프트에는 이 글 대신 화풍 이미지(참고 그림 2번)가 쓰였습니다.</p><table class="ht">{rows}</table>{f'<details class="sp"><summary>위 항목을 프롬프트용 한 줄로 합친 문장 보기</summary><code>{E(cd["style_prompt"])}</code></details>' if cd else ""}</div></div></div>'''
     tabs, panes = [], []
     for i, (c, k) in enumerate(CH):
         j = D["jobs"][f"full_{sid}_{c}"]
