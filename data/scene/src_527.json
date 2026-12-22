@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing beneath an open parasol on a snowy path, torso slightly turned",
+  "hand": "Both hands grip umbrella handle near waist",
+  "shot": "thigh",
+  "yaw": 25,
+  "pitch": 0,
+  "light": "Strong golden backlight through hair with cool snow fill",
+  "bg": "Bright snowy outdoor path with soft trees and sparse falling flakes",
+  "props": "black lace parasol",
+  "hair": "Long wavy loose hair with partial side braid and dark ribbon",
+  "outfit": "Cream cable-knit cardigan, white blouse with navy neck bow, dark skirt",
+  "age": "y",
+  "expr": "gentle smile",
+  "pct": 30,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

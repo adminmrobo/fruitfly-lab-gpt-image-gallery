@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing in a doorway facing viewer with head lightly tilted",
+  "hand": "One hand holds door edge, other touches opposite doorframe",
+  "shot": "thigh",
+  "yaw": 0,
+  "pitch": 0,
+  "light": "Strong soft warm window light from behind and right, luminous edge",
+  "bg": "Simple warmly lit indoor hallway behind open door",
+  "props": "open door, door handle, window",
+  "hair": "Long loose slightly wavy hair with long side-swept fringe",
+  "outfit": "Loose pale grey-white short-sleeved tunic dress",
+  "age": "y",
+  "expr": "gentle smile",
+  "pct": 40,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

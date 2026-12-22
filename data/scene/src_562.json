@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Crouching on a low ledge with knees bent, torso angled and head turned toward viewer",
+  "hand": "One gloved hand waves, the other supports balance on ledge",
+  "shot": "full",
+  "yaw": 35,
+  "pitch": -5,
+  "light": "Strong bright outdoor daylight, crisp cyan and white reflections",
+  "bg": "Saturated blue sky with white clouds and diagonal contrail",
+  "props": "white ledge, small graphic hearts",
+  "hair": "Long side braid with straight bangs, cat-ear headpiece",
+  "outfit": "White and teal hooded sporty outfit with teal gloves and white lace-up boots",
+  "age": "y",
+  "expr": "friendly smile",
+  "pct": 50,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

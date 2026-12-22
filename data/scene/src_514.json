@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Sitting cross-legged on a dark tufted sofa, leaning head against one hand",
+  "hand": "One hand supports cheek, other rests on knee",
+  "shot": "knee",
+  "yaw": 20,
+  "pitch": 5,
+  "light": "Soft warm side window light with glossy reflections on sofa",
+  "bg": "Warm neutral indoor wall and leather sofa",
+  "props": "tufted dark sofa, gold hoop earrings",
+  "hair": "Medium wavy hair, loose high side ponytail and swept bangs",
+  "outfit": "Cream off-shoulder cable-knit sweater dress",
+  "age": "a",
+  "expr": "gentle smile",
+  "pct": 35,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

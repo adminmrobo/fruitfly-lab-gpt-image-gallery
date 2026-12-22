@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing beside outdoor café tables with torso slightly angled, head tilted",
+  "hand": "One hand touches hair near ear, other arm lowered",
+  "shot": "thigh",
+  "yaw": 20,
+  "pitch": 0,
+  "light": "Bright warm daylight with soft dappled green and gold reflections",
+  "bg": "Decorated café-lined street with trees, buildings and chairs",
+  "props": "burgundy shoulder bag, café tables, hanging belt ornaments",
+  "hair": "Shoulder-length loose wavy hair, parted bangs and burgundy beret",
+  "outfit": "Cream ruffled blouse with puff sleeves, red and black neck bow, brown plaid high-waisted skirt, black belt",
+  "age": "a",
+  "expr": "slightly questioning look",
+  "pct": 30,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

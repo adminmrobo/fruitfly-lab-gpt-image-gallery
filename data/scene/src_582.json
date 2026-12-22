@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Sitting upright in a garden, torso facing forward and head slightly tilted",
+  "hand": "One arm lowered toward seat, other arm raised to side and cropped",
+  "shot": "knee",
+  "yaw": 0,
+  "pitch": 0,
+  "light": "Bright natural daylight with cool violet shade and soft garden reflections",
+  "bg": "Rose garden with trellis, stone wall and green foliage",
+  "props": "garden bench, roses",
+  "hair": "Very long straight loose hair, blunt fringe, purple floral lace headband",
+  "outfit": "Deep purple ornate long dress with white lace bib, purple neck bow and lace-up waist",
+  "age": "y",
+  "expr": "reserved neutral",
+  "pct": 20,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

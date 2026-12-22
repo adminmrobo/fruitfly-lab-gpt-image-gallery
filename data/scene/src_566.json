@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Sitting on the floor with knees bent and legs angled, leaning back slightly",
+  "hand": "One hand rests on floor behind or beside hip, other partly obscured",
+  "shot": "full",
+  "yaw": 20,
+  "pitch": 5,
+  "light": "Soft warm daylight from upper left with pronounced floor shadow",
+  "bg": "Near-white simple studio wall and floor",
+  "props": "none",
+  "hair": "Long loose wavy hair with full side-swept bangs",
+  "outfit": "Cream buttoned knit top and scarf collar, beige open coat, dusty mauve pleated skirt, dark tights, black lace-up boots",
+  "age": "y",
+  "expr": "quiet gentle smile",
+  "pct": 30,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

@@ -1,0 +1,18 @@
+{
+  "people": 2,
+  "pose": "Main left figure sits sideways at a desk, leaning toward her seated friend in conversation",
+  "hand": "One hand cups near mouth as if whispering, other forearm near desktop",
+  "shot": "knee",
+  "yaw": 75,
+  "pitch": 0,
+  "light": "Vivid golden sunset through window, purple-blue ambient shadows and glowing rim",
+  "bg": "Sunlit classroom-like interior, billowing white curtain and sunset sky",
+  "props": "wooden desk, chairs, open notebook, pen, bag",
+  "hair": "Very long loose straight hair with bangs and flowing blue-highlighted strands",
+  "outfit": "White and navy sailor-style blouse, navy pleated skirt and dark socks",
+  "age": "t",
+  "expr": "excited conversational grin",
+  "pct": 75,
+  "gaze": "away",
+  "_model": "ChatGPT visual analysis"
+}

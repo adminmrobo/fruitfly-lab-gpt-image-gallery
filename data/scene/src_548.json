@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing at a balcony railing, body facing city and head turned back toward viewer",
+  "hand": "One hand rests on railing, other arm mostly hidden",
+  "shot": "full",
+  "yaw": 135,
+  "pitch": 0,
+  "light": "Strong warm sunset backlight, glowing orange rim and cool shadows",
+  "bg": "High-rise balcony overlooking a city skyline at sunset",
+  "props": "balcony railing, city skyline",
+  "hair": "Very long straight loose hair with side-swept bangs",
+  "outfit": "White long-sleeve blouse, black pencil skirt, black tights and black high heels",
+  "age": "a",
+  "expr": "calm slight smile",
+  "pct": 25,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Sitting in swivel chair at a desk, torso turned, head resting on hand",
+  "hand": "One hand supports temple, other forearm crosses body against desk",
+  "shot": "full",
+  "yaw": 55,
+  "pitch": 30,
+  "light": "Even bright overhead office illumination with cool window fill",
+  "bg": "Open-plan office cubicles with monitors, chairs and distant coworkers",
+  "props": "computer, keyboard, coffee mug, ID lanyard, sticky notes, swivel chair",
+  "hair": "Short smooth side-parted bob with swept fringe",
+  "outfit": "White long-sleeve blouse, pink plaid vest, pink neck bow, dark navy skirt, dark tights and black heels",
+  "age": "a",
+  "expr": "unimpressed thoughtful",
+  "pct": 35,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

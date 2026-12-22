@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Kneeling with torso turned sideways and looking back toward viewer",
+  "hand": "One hand raised in an open wave, other arm lowered for balance",
+  "shot": "knee",
+  "yaw": 70,
+  "pitch": 5,
+  "light": "Very bright white backlight and soft neutral fill",
+  "bg": "Minimal nearly white studio backdrop",
+  "props": "none",
+  "hair": "Long loose wavy hair with swept bangs and windblown strands",
+  "outfit": "Beige off-shoulder knit sweater, blue denim shorts, dark tights",
+  "age": "y",
+  "expr": "bright friendly smile",
+  "pct": 65,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

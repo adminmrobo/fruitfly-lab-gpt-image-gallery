@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing sideways on a garden path, turning head toward viewer, holding skirt lightly",
+  "hand": "One hand lightly lifts skirt edge, other hangs elegantly at side",
+  "shot": "full",
+  "yaw": 75,
+  "pitch": 0,
+  "light": "Bright dappled garden sunlight with warm rim",
+  "bg": "Flower-filled garden, stone path, greenery and flowering branches",
+  "props": "none",
+  "hair": "Long loose wavy hair with swept bangs, black lace headband and black ribbon",
+  "outfit": "Black flared dress with white ruffled trim and white collar, long white gloves, white socks, black shoes",
+  "age": "y",
+  "expr": "graceful modest smile",
+  "pct": 35,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

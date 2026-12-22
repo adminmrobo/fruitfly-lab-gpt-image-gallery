@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing on wet pavement with torso angled slightly and head lowered",
+  "hand": "Both hands grasp jacket lapels",
+  "shot": "thigh",
+  "yaw": 20,
+  "pitch": 30,
+  "light": "Cool overcast rain light with soft warm building reflections",
+  "bg": "Wet stone walkway near glass storefront, umbrella stand",
+  "props": "folded umbrella in background, rain",
+  "hair": "Shoulder-length loose hair with side-swept bangs",
+  "outfit": "Mustard and cream houndstooth blazer, black ribbed top, beige fitted skirt",
+  "age": "a",
+  "expr": "thoughtful subdued",
+  "pct": 20,
+  "gaze": "down",
+  "_model": "ChatGPT visual analysis"
+}

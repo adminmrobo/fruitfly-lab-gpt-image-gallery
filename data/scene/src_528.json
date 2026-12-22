@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Sitting by an outdoor wall with one knee drawn up, relaxed posture",
+  "hand": "One hand holds a drink can low, other raises another can",
+  "shot": "knee",
+  "yaw": 0,
+  "pitch": -5,
+  "light": "Hard bright sunlight from upper right, distinct shadow and sun flare",
+  "bg": "Pale building wall, vertical pipe and glimpse of blue sky",
+  "props": "two canned drinks, wall pipe",
+  "hair": "Short twin ponytails with dark ties, side fringe",
+  "outfit": "Pale lavender sweater, white ruffled collar, red scarf, navy skirt, white socks",
+  "age": "t",
+  "expr": "playful wink and grin",
+  "pct": 75,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

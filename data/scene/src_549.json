@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Sitting at a café table, leaning forward with elbows on table and face resting in hands",
+  "hand": "Both hands cup cheeks",
+  "shot": "waist",
+  "yaw": 0,
+  "pitch": 10,
+  "light": "Soft bright white and pink window light",
+  "bg": "Pastel pink tearoom with rose wall pattern and white window frame",
+  "props": "teacup, parfait, small cakes, table, saucers",
+  "hair": "Very long loose straight hair, heavy bangs, small pink floral hair ties on sides",
+  "outfit": "Pink and white frilled dress with pink ribbons and grey patterned cuffs",
+  "age": "y",
+  "expr": "dreamy gentle smile",
+  "pct": 25,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

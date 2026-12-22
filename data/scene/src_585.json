@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Leaning lightly against a pale wall with legs relaxed and head turned to one side",
+  "hand": "Both hands tucked into trouser pockets",
+  "shot": "thigh",
+  "yaw": 35,
+  "pitch": 0,
+  "light": "Strong upper-side sunlight, distinct cast shadow on wall",
+  "bg": "Plain warm-white studio wall",
+  "props": "baseball cap",
+  "hair": "Very long straight loose hair, full bangs, white baseball cap",
+  "outfit": "Grey ribbed sleeveless crop top, grey drawstring joggers, black choker and gold wrist accessories",
+  "age": "y",
+  "expr": "cool neutral",
+  "pct": 20,
+  "gaze": "away",
+  "_model": "ChatGPT visual analysis"
+}

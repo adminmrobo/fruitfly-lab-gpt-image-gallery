@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing facing forward with feet close and arms relaxed slightly outward",
+  "hand": "Both hands relaxed at sides",
+  "shot": "full",
+  "yaw": 0,
+  "pitch": 0,
+  "light": "Bright directional studio sunlight with long cool shadow",
+  "bg": "Plain white floor and backdrop",
+  "props": "none",
+  "hair": "Very long loose hair with side fringe, shorter curled front sections and navy ribbons",
+  "outfit": "White and pale turquoise ornate blouse, cyan neck bow and skirt, dark navy waist panel, white hosiery, dark blue heels",
+  "age": "y",
+  "expr": "happy smile",
+  "pct": 55,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Performing a lively jump, torso tilted, one knee bent back and the other leg extended downward",
+  "hand": "One hand holds microphone near mouth, other arm reaches to the side",
+  "shot": "knee",
+  "yaw": 20,
+  "pitch": 0,
+  "light": "Golden stage spotlights behind and below, bright rim and sparkling highlights",
+  "bg": "Dark concert stage with rows of circular lamps and golden sparkle effects",
+  "props": "handheld microphone, stage lights",
+  "hair": "Medium wavy hair with full bangs, partial updo and white ribbon headband",
+  "outfit": "White and coral performance dress with layered ruffles and turquoise patterned lining, white ankle boots with red ties",
+  "age": "y",
+  "expr": "joyful singing",
+  "pct": 85,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

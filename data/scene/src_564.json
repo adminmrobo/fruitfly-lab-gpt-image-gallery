@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Kneeling comfortably on a cream rug with body slightly turned, head tilted",
+  "hand": "One hand curled near chin, other rests near lap",
+  "shot": "full",
+  "yaw": 25,
+  "pitch": 0,
+  "light": "Warm golden fireplace and tree lights, soft cozy fill",
+  "bg": "Christmas interior with decorated trees, wrapped gifts and brick fireplace",
+  "props": "wrapped presents, trees, rug, fireplace",
+  "hair": "Short wavy bob with bangs under a reindeer hood",
+  "outfit": "Brown reindeer hooded onesie with white cuffs, pom-pom ties and festive antlers",
+  "age": "y",
+  "expr": "bright happy smile",
+  "pct": 70,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

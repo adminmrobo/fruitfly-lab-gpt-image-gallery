@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing on a snowy path in a lively stepping pose with one knee bent behind",
+  "hand": "One hand raised loosely near shoulder, other arm partly outside frame",
+  "shot": "full",
+  "yaw": 35,
+  "pitch": -10,
+  "light": "Bright cool winter daylight with gentle warm rim",
+  "bg": "Narrow snowy park avenue with bare trees and blue sky",
+  "props": "none",
+  "hair": "Long loose wavy hair with bangs, strands lifted in breeze",
+  "outfit": "Pale pink toggle coat, light blue scarf, dark plaid skirt, dark brown lace-up boots",
+  "age": "t",
+  "expr": "soft playful smile",
+  "pct": 45,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

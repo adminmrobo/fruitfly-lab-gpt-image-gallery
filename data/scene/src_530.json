@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing with torso tilted in a playful diagonal, one arm raised",
+  "hand": "One hand opens in a wave near head, other arm lowered",
+  "shot": "thigh",
+  "yaw": 10,
+  "pitch": 5,
+  "light": "Bright soft frontal daylight with pale warm highlights",
+  "bg": "White and pale cyan graphic backdrop with small star motifs",
+  "props": "none",
+  "hair": "Medium-long low twin ponytails, straight bangs, navy ribbons and plaid bow headband",
+  "outfit": "Mint cardigan, white collared shirt with navy bow, blue plaid pleated skirt",
+  "age": "t",
+  "expr": "quiet curious look",
+  "pct": 25,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

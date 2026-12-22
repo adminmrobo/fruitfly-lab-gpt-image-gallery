@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Sitting on the edge of a wooden desk, upright with head tilted",
+  "hand": "Both palms rest on the desk at sides",
+  "shot": "knee",
+  "yaw": 0,
+  "pitch": 5,
+  "light": "Strong diffuse window daylight, warm rim and pastel bloom",
+  "bg": "Bright classroom-like room with desks, chairs, window and board",
+  "props": "wooden desk, chairs, window",
+  "hair": "Medium-long loose waves with side fringe and small blue ribbons",
+  "outfit": "Cream blazer, white collared blouse, red plaid bow, grey plaid skirt and dark hosiery",
+  "age": "t",
+  "expr": "joyful friendly smile",
+  "pct": 65,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

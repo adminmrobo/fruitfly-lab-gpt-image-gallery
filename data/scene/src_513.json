@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing on a seaside path with arms gently spread and skirt moving in the breeze",
+  "hand": "One hand lightly holds dress hem, other hangs outward",
+  "shot": "knee",
+  "yaw": 0,
+  "pitch": 0,
+  "light": "Brilliant summer sun with dappled leaf light and reflected cyan from water",
+  "bg": "Tropical beach, vivid blue ocean, towering clouds, green trees and distant buildings",
+  "props": "none",
+  "hair": "Very long loose wavy hair, straight fringe, wind-swept strands",
+  "outfit": "Pale blue and white summer sundress with short puff sleeves and flowing skirt",
+  "age": "y",
+  "expr": "shy gentle smile",
+  "pct": 35,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

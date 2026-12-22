@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing among garden flowers, body slightly angled, head toward viewer",
+  "hand": "One hand holds skirt edge gently, other raises toward nearby flowers",
+  "shot": "thigh",
+  "yaw": 15,
+  "pitch": 0,
+  "light": "Warm dappled backlight with golden leaf reflections and soft fill",
+  "bg": "Lush rose garden with sunlit leaves and flowers",
+  "props": "roses, decorative headband",
+  "hair": "Very long straight loose hair, blunt bangs, white ribbon headband",
+  "outfit": "White ruffled blouse with brown neck bow and blue brooch, brown high-waisted dress with embroidered white hem",
+  "age": "y",
+  "expr": "elegant gentle smile",
+  "pct": 35,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing on a plain studio floor in a playful festive stance, looking up",
+  "hand": "Both hands relaxed close to hips",
+  "shot": "full",
+  "yaw": 0,
+  "pitch": 30,
+  "light": "Soft high-key warm neutral studio light from above, short cast shadow",
+  "bg": "Warm off-white seamless studio backdrop",
+  "props": "none",
+  "hair": "Medium low twin ponytails with white ties, full bangs and small Santa hat",
+  "outfit": "White long-sleeved top, red apron-style festive costume with white trim, brown skirt and shoes",
+  "age": "y",
+  "expr": "friendly slight smile",
+  "pct": 35,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

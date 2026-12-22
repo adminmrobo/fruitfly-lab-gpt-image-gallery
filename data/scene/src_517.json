@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Leaning forward beside an office desk, head turned toward the viewer",
+  "hand": "Both hands rest on desktop for support",
+  "shot": "thigh",
+  "yaw": 45,
+  "pitch": -15,
+  "light": "Strong angled window daylight, bright warm highlights and cool shadows",
+  "bg": "Modern office, desk, monitor, windows and chair",
+  "props": "desk, monitor, office chair, potted plant",
+  "hair": "Long loose wavy hair with swept bangs and a small pinned side section",
+  "outfit": "White long-sleeved high-neck blouse, black fitted skirt, white hosiery",
+  "age": "a",
+  "expr": "pleasant surprised smile",
+  "pct": 40,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

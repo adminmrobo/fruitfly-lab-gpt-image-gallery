@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Walking along a decorated winter street with one leg stepping forward",
+  "hand": "One hand carries handbag, other touches coat collar near shoulder",
+  "shot": "full",
+  "yaw": 10,
+  "pitch": 0,
+  "light": "Bright winter daylight with warm decorative lamp accents",
+  "bg": "Historic European-style street with café fronts, lampposts, snow and festive foliage",
+  "props": "black handbag, street lamps, festive decorations",
+  "hair": "Hair arranged in high loose bun with face-framing strands and side fringe",
+  "outfit": "Long burgundy coat, black high-neck belted dress, dark tights and tall black boots",
+  "age": "a",
+  "expr": "composed smile",
+  "pct": 35,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing on a pedestrian street, body slightly turned, elbows angled outward",
+  "hand": "Both hands rest on hips",
+  "shot": "thigh",
+  "yaw": 25,
+  "pitch": 10,
+  "light": "Bright dappled spring daylight with warm golden highlights and soft shade",
+  "bg": "Traditional shop-lined pedestrian lane beneath pink flowering branches, distant pedestrians",
+  "props": "shopfronts, cherry blossom branches",
+  "hair": "Short rounded bob with swept fringe",
+  "outfit": "Teal ribbed sleeveless top, brown leather-look vest and brown shorts with belt",
+  "age": "y",
+  "expr": "confident subtle smile",
+  "pct": 35,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

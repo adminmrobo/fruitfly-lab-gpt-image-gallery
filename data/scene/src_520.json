@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Turning sideways beside a counter with one knee bent and head looking back",
+  "hand": "One hand balances a serving tray, other rests on the counter",
+  "shot": "knee",
+  "yaw": 110,
+  "pitch": 0,
+  "light": "Bright warm sun through arched window, white rim and soft fill",
+  "bg": "Elegant sunlit café or fantasy tavern with decorative arched window",
+  "props": "serving tray, two glasses, counter, fruit",
+  "hair": "Very long half-tied loose hair with side fringe, large blue rose ribbon",
+  "outfit": "Royal-blue ornate jacket and layered overskirt, dark bodice, rust-red skirt, dark stockings and shoes",
+  "age": "y",
+  "expr": "mild surprise",
+  "pct": 25,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

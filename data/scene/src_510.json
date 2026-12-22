@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing at a slight tilt looking down toward the camera",
+  "hand": "Both arms hang at sides, fingers relaxed",
+  "shot": "thigh",
+  "yaw": 10,
+  "pitch": -20,
+  "light": "Bright cool window daylight from behind and right, white overhead fluorescent light",
+  "bg": "Modern high-rise office with large windows, blue sky and buildings",
+  "props": "ceiling light, office window, ID badge",
+  "hair": "Very long straight hair with full bangs, loose and wind-swept",
+  "outfit": "White long-sleeved blouse, navy fitted vest and skirt, bright blue neck bow, dark stockings",
+  "age": "a",
+  "expr": "gentle smile",
+  "pct": 30,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

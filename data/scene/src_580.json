@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing upright on a dark beach beside a large upright fantasy sword",
+  "hand": "One hand rests on sword hilt, other arm hangs relaxed at side",
+  "shot": "full",
+  "yaw": 25,
+  "pitch": 0,
+  "light": "Cold nocturnal blue light with rain and glowing blue-red accents",
+  "bg": "Night beach, dark waves, rain and distant rocks",
+  "props": "oversized decorative fantasy sword, glowing particles",
+  "hair": "Extremely long straight loose hair with bangs and white side ribbon",
+  "outfit": "Black sleeveless asymmetrical gothic dress, small red neck and ankle ribbons",
+  "age": "y",
+  "expr": "solemn neutral",
+  "pct": 20,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

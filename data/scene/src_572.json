@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Kneeling on a floor near a desk, head tilted toward a raised hand",
+  "hand": "One hand touches cheek, other lowered near lap",
+  "shot": "knee",
+  "yaw": 10,
+  "pitch": 0,
+  "light": "Bright angled window daylight, cool navy shadows and reflective cyan highlights",
+  "bg": "Bright classroom-like workspace with desks, chairs and ceiling light",
+  "props": "desk, chair, window",
+  "hair": "Short chin-length bob with side fringe",
+  "outfit": "White lab coat over dark navy high-neck top, teal navy skirt, dark opaque hosiery",
+  "age": "y",
+  "expr": "curious surprised",
+  "pct": 40,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

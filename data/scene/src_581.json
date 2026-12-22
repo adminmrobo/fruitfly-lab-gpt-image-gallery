@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing casually at a railing, weight on one leg, other foot slightly crossed behind",
+  "hand": "One hand in trouser pocket, other rests on railing",
+  "shot": "long",
+  "yaw": 0,
+  "pitch": 0,
+  "light": "Soft strong side daylight casting broad geometric wall shadows",
+  "bg": "Minimal neutral indoor studio with white walls, concrete floor and metal railing",
+  "props": "dark metal railing",
+  "hair": "Very long loose wavy hair with side-swept fringe",
+  "outfit": "Cream sleeveless crop top, black open jacket, light-blue distressed jeans, white sneakers",
+  "age": "y",
+  "expr": "relaxed neutral",
+  "pct": 20,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Stepping energetically along a wet snowy pavement with arms spread for balance",
+  "hand": "One hand reaches forward open, other arm extends sideways",
+  "shot": "full",
+  "yaw": 10,
+  "pitch": 5,
+  "light": "Warm station lights contrasting with cold blue night, sparkling wet reflections",
+  "bg": "Snowy city walkway beside illuminated station entrance and trees",
+  "props": "station building, snow, shoulder bag",
+  "hair": "Long loose wavy windblown hair, side-swept bangs",
+  "outfit": "Black duffle coat, pink plaid scarf, dark skirt, white socks, black loafers",
+  "age": "t",
+  "expr": "startled open-mouth look",
+  "pct": 75,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

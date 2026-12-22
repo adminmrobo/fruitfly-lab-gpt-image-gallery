@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Sitting sideways on a café chair, head turned toward viewer",
+  "hand": "Both hands hold a black smartphone in front",
+  "shot": "thigh",
+  "yaw": 45,
+  "pitch": 0,
+  "light": "Warm side daylight through large windows, amber pendant lights",
+  "bg": "Cozy café with wooden tables, chairs and wide windows",
+  "props": "smartphone, white cup and saucer, café chair, pendant lamps",
+  "hair": "Very long high ponytail with side-swept fringe, turquoise triangular earrings",
+  "outfit": "Dusty pink cable-knit turtleneck, beige skirt, dark tights",
+  "age": "a",
+  "expr": "slight surprise",
+  "pct": 40,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

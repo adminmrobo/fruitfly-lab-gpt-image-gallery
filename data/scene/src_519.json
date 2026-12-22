@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Sitting with knees together, raising one elbow as if adjusting hair",
+  "hand": "One hand near top of head, other palm on seat",
+  "shot": "knee",
+  "yaw": 0,
+  "pitch": 0,
+  "light": "Even bright soft warm studio light",
+  "bg": "Cream plain background with tiny yellow flower doodles",
+  "props": "small decorative flower motifs",
+  "hair": "Long low twin ponytails, full bangs, orange ribbons",
+  "outfit": "Orange oversized knit sweater, blue yellow white argyle skirt, brown boots",
+  "age": "t",
+  "expr": "neutral slight pout",
+  "pct": 20,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

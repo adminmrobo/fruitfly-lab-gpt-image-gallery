@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Sitting upright on a cream sofa with knees together, head tilted",
+  "hand": "Both hands hold a small wrapped present in front of lap",
+  "shot": "knee",
+  "yaw": 0,
+  "pitch": 5,
+  "light": "Bright neutral studio light from front and above",
+  "bg": "Plain white wall with cream sofa",
+  "props": "red wrapped gift, small gift box, sofa",
+  "hair": "Long high ponytail with red tie, straight fringe and snowflake earrings",
+  "outfit": "Red snowflake knit sweater, grey pleated plaid skirt, dark hosiery",
+  "age": "y",
+  "expr": "soft smile",
+  "pct": 35,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

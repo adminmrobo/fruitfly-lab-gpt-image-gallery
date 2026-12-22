@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing next to a Christmas tree, torso slightly tilted and head resting against one hand",
+  "hand": "One gloved hand near cheek, other lowered in front",
+  "shot": "thigh",
+  "yaw": 10,
+  "pitch": 0,
+  "light": "Warm indoor festive light with soft golden bokeh",
+  "bg": "Christmas interior with decorated tree and wood-trimmed windows",
+  "props": "Christmas tree, festive ribbon decorations",
+  "hair": "Very long straight loose hair with bangs, red bow and holly clip",
+  "outfit": "Red Santa dress with white fur trim, black belt, red gloves, white hosiery",
+  "age": "y",
+  "expr": "playful wink and smile",
+  "pct": 65,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

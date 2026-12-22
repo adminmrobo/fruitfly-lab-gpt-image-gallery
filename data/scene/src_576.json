@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing facing forward, shoulders relaxed, head slightly tilted",
+  "hand": "One hand forms a peace sign near face, other rests in pocket",
+  "shot": "thigh",
+  "yaw": 0,
+  "pitch": 0,
+  "light": "Even neutral studio light with clear surface highlights",
+  "bg": "Plain light grey backdrop with narrow dark edge borders",
+  "props": "none",
+  "hair": "Very long straight loose hair with blunt bangs",
+  "outfit": "White T-shirt with pink raglan sleeves and small graphic, blue denim shorts",
+  "age": "y",
+  "expr": "friendly smile",
+  "pct": 40,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing with torso leaning forward and one knee bent behind",
+  "hand": "One hand forms a peace sign beside face, other hangs near knee",
+  "shot": "knee",
+  "yaw": 15,
+  "pitch": 20,
+  "light": "Bright directional daylight casting a clear cool-blue shadow",
+  "bg": "Simple pale lavender-grey wall with silhouette shadow",
+  "props": "none",
+  "hair": "Medium wavy low twin ponytails, full parted bangs",
+  "outfit": "Cream cardigan, white collared blouse, rust-red neck bow, brown plaid skirt, navy socks, black shoes",
+  "age": "t",
+  "expr": "quiet neutral",
+  "pct": 20,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

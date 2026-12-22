@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Reclining on back inside a large open gift box, knees comfortably bent, head tilted",
+  "hand": "One hand rests near face, other arm rests alongside the body",
+  "shot": "full",
+  "yaw": 0,
+  "pitch": 60,
+  "light": "Bright diffuse overhead light with soft burgundy reflections",
+  "bg": "Red open gift box with padded lining and gold decorative ribbons on white background",
+  "props": "large red gift box, lid, decorative satin ribbon",
+  "hair": "Long loose wavy hair with layered bangs and red Santa hat",
+  "outfit": "Red and white Santa-themed festive outfit with white trim and red ribbon accents",
+  "age": "y",
+  "expr": "sleepy playful wink",
+  "pct": 45,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

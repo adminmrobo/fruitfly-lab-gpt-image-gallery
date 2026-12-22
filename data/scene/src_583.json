@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing upright in a dark ornate hall, shoulders squared, head slightly tilted",
+  "hand": "Both hands make small peace signs beside cheeks",
+  "shot": "thigh",
+  "yaw": 0,
+  "pitch": 0,
+  "light": "Dim gold lantern glow and cool overhead ambient light",
+  "bg": "Gothic cathedral-like hall with pointed arches and patterned windows",
+  "props": "hanging lanterns, decorative windows",
+  "hair": "Very long loose curled hair with side fringe and small gold bow clips",
+  "outfit": "Black gothic flared dress with gold trim, black ruffled cuffs, white hosiery",
+  "age": "y",
+  "expr": "playful gentle smile",
+  "pct": 40,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

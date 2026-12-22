@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing on a snowy street with one foot set ahead, holding skirt sides",
+  "hand": "Both hands lightly hold skirt edges outward",
+  "shot": "full",
+  "yaw": 0,
+  "pitch": 0,
+  "light": "Cool blue evening light with warm festive string lights and snow highlights",
+  "bg": "Snowy Christmas street with decorated trees and garlands",
+  "props": "Christmas trees, garlands, coloured fairy lights",
+  "hair": "Long side ponytail with full bangs and red hair bow",
+  "outfit": "Deep red long-sleeve belted festive dress with white collar and cuffs, tall red boots",
+  "age": "y",
+  "expr": "gentle festive smile",
+  "pct": 40,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing on a snowy sidewalk, shoulders slightly hunched against the cold",
+  "hand": "One hand grips scarf near chin, other holds a phone at side",
+  "shot": "knee",
+  "yaw": 15,
+  "pitch": 0,
+  "light": "Soft cool dusk light with warm shop-window accents, falling snow",
+  "bg": "Snow-covered street with bare trees, black railing and shops",
+  "props": "smartphone, railing, snow",
+  "hair": "Long very wavy hair with bangs and loose side sections tied by small dark ribbons",
+  "outfit": "Cream toggle coat, pink fringed scarf, charcoal pleated skirt",
+  "age": "t",
+  "expr": "pensive",
+  "pct": 25,
+  "gaze": "down",
+  "_model": "ChatGPT visual analysis"
+}

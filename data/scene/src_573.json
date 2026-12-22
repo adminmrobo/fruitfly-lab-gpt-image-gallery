@@ -1,0 +1,18 @@
+{
+  "people": 2,
+  "pose": "Main left figure stands beside a shorter companion in a supermarket aisle, body angled toward her",
+  "hand": "Both arms relaxed, one hand lowered at side, other partially obscured",
+  "shot": "thigh",
+  "yaw": 15,
+  "pitch": 0,
+  "light": "Bright overhead strip lights, warm product reflections",
+  "bg": "Supermarket aisle with shelves of colourful packaged goods and dark ceiling",
+  "props": "shelves, packaged groceries",
+  "hair": "Very long straight loose hair with side-swept fringe",
+  "outfit": "Dark brown jacket over white top, dark green high-waisted skirt",
+  "age": "y",
+  "expr": "happy open smile",
+  "pct": 65,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

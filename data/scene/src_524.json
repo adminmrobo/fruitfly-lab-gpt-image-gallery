@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Seated sideways on a fantasy ice throne with head tilted and legs angled down",
+  "hand": "One hand supports cheek, other rests on throne arm",
+  "shot": "full",
+  "yaw": 30,
+  "pitch": 20,
+  "light": "Cool cyan crystalline reflected light with small warm points",
+  "bg": "Decorated Christmas tree beside an angular ice throne",
+  "props": "ice throne, Christmas tree, snowflake decorations",
+  "hair": "Very long loose hair with braided crown, bangs and icy crown ornaments",
+  "outfit": "Red and white festive fantasy dress with green ribbon, white gloves and stockings, pale shoes",
+  "age": "y",
+  "expr": "dreamy neutral",
+  "pct": 20,
+  "gaze": "down",
+  "_model": "ChatGPT visual analysis"
+}

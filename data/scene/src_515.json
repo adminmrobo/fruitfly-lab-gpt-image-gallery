@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing with feet wide apart, leaning to one side, elbows raised",
+  "hand": "Both hands behind head",
+  "shot": "full",
+  "yaw": 0,
+  "pitch": 0,
+  "light": "Bright studio daylight from upper left, long cool-blue cast shadow",
+  "bg": "Plain white seamless backdrop",
+  "props": "none",
+  "hair": "Long twin ponytails with bangs and turquoise ribbons, little decorative clips",
+  "outfit": "White sailor-style blouse with navy bow, navy pleated skirt, white socks, black loafers",
+  "age": "t",
+  "expr": "small smile",
+  "pct": 35,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

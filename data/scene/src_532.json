@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Sitting by a window at night, shoulders relaxed, body angled slightly",
+  "hand": "Both hands hold a steaming white mug near face",
+  "shot": "thigh",
+  "yaw": 25,
+  "pitch": 0,
+  "light": "Warm indoor side light, golden rim against blue night",
+  "bg": "Cozy wooden window seat with snow and out-of-focus lights outside",
+  "props": "white mug, wooden windowsill",
+  "hair": "Very long loose slightly wavy hair, side-swept fringe",
+  "outfit": "Deep teal ribbed turtleneck, beige plaid high-waisted skirt",
+  "age": "y",
+  "expr": "warm gentle smile",
+  "pct": 35,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

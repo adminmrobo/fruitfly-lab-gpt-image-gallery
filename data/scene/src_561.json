@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing mid-step in a sunny pedestrian plaza, one leg crossed lightly in front",
+  "hand": "One hand carries a handbag, other touches hair near shoulder",
+  "shot": "full",
+  "yaw": 10,
+  "pitch": 0,
+  "light": "Bright direct daylight with clear shadows, warm brick reflections",
+  "bg": "Pedestrian square with brick warehouse buildings, outdoor cafés and distant passersby",
+  "props": "black handbag, café umbrellas, planters",
+  "hair": "Very long wavy loosely tied side ponytail with bangs and decorative floral clips",
+  "outfit": "Beige double-breasted jacket, black turtleneck, black-and-white plaid dress, dark tights, black ankle boots",
+  "age": "y",
+  "expr": "cheerful smile",
+  "pct": 60,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

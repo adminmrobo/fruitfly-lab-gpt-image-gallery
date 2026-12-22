@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Sitting at an angle on a plain studio backdrop, head tilted and leaning slightly forward",
+  "hand": "One hand makes a peace sign, other arm extends behind or out of view",
+  "shot": "knee",
+  "yaw": 25,
+  "pitch": 5,
+  "light": "Bright soft white studio light with polished highlights",
+  "bg": "Plain white seamless field",
+  "props": "none",
+  "hair": "Long high twin ponytails, side bangs, black ribbon ties",
+  "outfit": "White blouse, black and white plaid pinafore dress, black choker, dark hosiery",
+  "age": "y",
+  "expr": "playful wink and smile",
+  "pct": 65,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

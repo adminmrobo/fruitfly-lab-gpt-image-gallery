@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing on a lit street, slightly leaning toward the viewer",
+  "hand": "One hand holds shoulder-bag strap, other arm lowered",
+  "shot": "thigh",
+  "yaw": 10,
+  "pitch": 15,
+  "light": "Mixed warm storefront light and cool violet-blue street illumination",
+  "bg": "Wet nighttime shopping street with glowing shop windows",
+  "props": "shoulder bag, flower hair clip",
+  "hair": "Long wavy half-up ponytail, side bangs and one floral clip",
+  "outfit": "Light mauve long coat, white ribbed turtleneck, muted plaid skirt",
+  "age": "y",
+  "expr": "cheerful open smile",
+  "pct": 65,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

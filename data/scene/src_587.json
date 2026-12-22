@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing sideways on a sunny beach, head turned back toward viewer",
+  "hand": "One hand waves near shoulder, other holds blue wrap at waist",
+  "shot": "thigh",
+  "yaw": 60,
+  "pitch": 0,
+  "light": "Intense clear beach daylight with cyan sea reflections and soft white highlights",
+  "bg": "Bright tropical shoreline, turquoise ocean, pale sand, clouds and blue sky",
+  "props": "blue beach wrap, sea",
+  "hair": "Extremely long loose wavy hair with straight bangs and blue ribbon ornament",
+  "outfit": "White and black halter-style beachwear with pale blue wrap skirt",
+  "age": "y",
+  "expr": "calm friendly smile",
+  "pct": 35,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

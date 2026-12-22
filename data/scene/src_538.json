@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing or walking on a wet pavement with head lowered and coat held open",
+  "hand": "One hand grips coat lapel, other arm held near body inside coat",
+  "shot": "thigh",
+  "yaw": 15,
+  "pitch": 25,
+  "light": "Diffuse overcast rainy light, cool reflections and soft warm fill",
+  "bg": "Grey wet urban walkway beside glass wall",
+  "props": "dark coat, rain droplets",
+  "hair": "Shoulder-length loose hair with side bangs",
+  "outfit": "Lavender ribbed turtleneck, dark charcoal skirt, dark tights, dark grey coat",
+  "age": "a",
+  "expr": "subdued thoughtful smile",
+  "pct": 25,
+  "gaze": "down",
+  "_model": "ChatGPT visual analysis"
+}

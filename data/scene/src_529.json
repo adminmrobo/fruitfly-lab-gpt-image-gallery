@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing with head lowered slightly, cradling a bouquet",
+  "hand": "One arm wraps around bouquet, other hand rests near chin",
+  "shot": "thigh",
+  "yaw": 20,
+  "pitch": 0,
+  "light": "Soft golden backlight from window, warm bloom and floating highlights",
+  "bg": "Brightly lit floral interior with blurred window and flowers",
+  "props": "bouquet wrapped in brown paper",
+  "hair": "Very long loose wavy hair with layered bangs, black beret",
+  "outfit": "Dark navy ornate dress or jacket with gold trim, pale cuffs and decorative chains",
+  "age": "y",
+  "expr": "serene closed-eye smile",
+  "pct": 35,
+  "gaze": "closed",
+  "_model": "ChatGPT visual analysis"
+}

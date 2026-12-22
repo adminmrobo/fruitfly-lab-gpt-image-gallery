@@ -1,0 +1,18 @@
+{
+  "people": 2,
+  "pose": "Main left figure reaches upward after launching a paper airplane, torso tilted slightly toward the other figure",
+  "hand": "One hand reaches toward paper airplane, other rests on bent knee",
+  "shot": "thigh",
+  "yaw": 10,
+  "pitch": -10,
+  "light": "Bright direct outdoor daylight, blue sky fill",
+  "bg": "Open rooftop or courtyard with fence and vivid blue sky",
+  "props": "paper airplane, camera held by second figure, green fence",
+  "hair": "Long twin ponytails with blue ties, straight bangs and face-framing strands",
+  "outfit": "White short-sleeved collared blouse, navy sleeveless sweater vest, navy pleated skirt",
+  "age": "t",
+  "expr": "excited open smile",
+  "pct": 85,
+  "gaze": "up",
+  "_model": "ChatGPT visual analysis"
+}

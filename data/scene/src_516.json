@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing facing the camera, shoulders raised slightly, hands near mouth",
+  "hand": "Both mittened hands held together in front of lips",
+  "shot": "thigh",
+  "yaw": 0,
+  "pitch": 0,
+  "light": "Intense golden backlight with bright rim, cool evening fill",
+  "bg": "Outdoor winter night illumination with branching golden lights and distant bokeh",
+  "props": "decorative light branches, snowflakes",
+  "hair": "Short bob with blunt bangs, small blue side clips",
+  "outfit": "Dark olive duffle coat with fur-trimmed hood and red mittens",
+  "age": "t",
+  "expr": "awed quiet look",
+  "pct": 40,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

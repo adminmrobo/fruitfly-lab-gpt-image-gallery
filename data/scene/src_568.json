@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing on a plain white field with knees slightly bent and scarf trailing",
+  "hand": "Both hands cover mouth in a surprised or cold-weather gesture",
+  "shot": "full",
+  "yaw": 0,
+  "pitch": 0,
+  "light": "Even soft bright white ambient light",
+  "bg": "Pure white backdrop",
+  "props": "tan crossbody bag",
+  "hair": "Long loose hair with a high side ponytail, blunt bangs, dark ribbon and decorative hair clips",
+  "outfit": "Navy flared coat with cream fur collar, tan scarf, dark skirt, tan ankle boots",
+  "age": "t",
+  "expr": "surprised shy look",
+  "pct": 45,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

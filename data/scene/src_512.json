@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Sitting sideways on a rock, knees bent upward, torso turned back to glance at the viewer",
+  "hand": "Both palms rest on rock for support",
+  "shot": "knee",
+  "yaw": 135,
+  "pitch": 0,
+  "light": "Diffuse bright daylight reflected by lake, cool soft fill",
+  "bg": "Calm lake, forested shores, mountains and leafy branch overhead",
+  "props": "large rock, lake",
+  "hair": "Long high ponytail secured with dark scrunchie, side bangs and loose face-framing strands",
+  "outfit": "Light beige knit sweater over white collared shirt, navy pleated skirt",
+  "age": "t",
+  "expr": "quiet neutral",
+  "pct": 20,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

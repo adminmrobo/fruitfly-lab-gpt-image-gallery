@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Sitting sideways next to a desk with torso turned toward the viewer, chin supported by hand",
+  "hand": "One hand supports chin, other loosely crosses arm or rests on knee",
+  "shot": "knee",
+  "yaw": 45,
+  "pitch": 0,
+  "light": "Bright diffuse daylight from window, soft cool shadows",
+  "bg": "Simple indoor room with window, desk and chair",
+  "props": "desk, chair, blue bag",
+  "hair": "Long high ponytail with blue tie, swept fringe",
+  "outfit": "White short-sleeved button-up shirt, red necktie, navy pleated skirt",
+  "age": "t",
+  "expr": "quiet thoughtful",
+  "pct": 20,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

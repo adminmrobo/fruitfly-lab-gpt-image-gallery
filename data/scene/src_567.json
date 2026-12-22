@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Kneeling upright on a round cushion, shoulders relaxed, head slightly tilted",
+  "hand": "Both hands lowered beside hips, partially hidden",
+  "shot": "full",
+  "yaw": 0,
+  "pitch": 5,
+  "light": "Bright even frontal studio light with glossy highlights",
+  "bg": "White seamless backdrop with pink round rug",
+  "props": "pink rug, mouse-ear cap",
+  "hair": "Long curled low ponytails with bangs, ribbon ties and navy mouse-ear cap",
+  "outfit": "Light blue sailor-inspired costume blouse, navy neck scarf and belt, blue plaid skirt, white socks, black shoes",
+  "age": "y",
+  "expr": "warm small smile",
+  "pct": 35,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

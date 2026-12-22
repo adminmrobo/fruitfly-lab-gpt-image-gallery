@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing or stepping forward in a tall atrium, head turned slightly",
+  "hand": "One arm lowered and open, other partly concealed by open coat",
+  "shot": "knee",
+  "yaw": 15,
+  "pitch": -20,
+  "light": "Diffuse overcast light through windows, scattered bright rain droplets",
+  "bg": "Glass-walled modern atrium with grey ceiling and rainy exterior",
+  "props": "rain droplets, glass windows",
+  "hair": "Shoulder-length loose hair with side-swept bangs",
+  "outfit": "Cream high-neck fitted dress, dusty pink textured jacket, dark tights",
+  "age": "a",
+  "expr": "gentle composed smile",
+  "pct": 30,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

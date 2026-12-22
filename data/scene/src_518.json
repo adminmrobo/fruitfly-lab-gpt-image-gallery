@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing next to a decorated tree, torso turned slightly toward it",
+  "hand": "Both hands carefully hold a strand of decoration near the tree",
+  "shot": "waist",
+  "yaw": 30,
+  "pitch": 0,
+  "light": "Warm golden fairy lights and strong soft rim from side",
+  "bg": "Cozy Christmas interior with tree, ornaments and window",
+  "props": "Christmas tree, string lights, baubles",
+  "hair": "Long straight loose hair, straight bangs, pearl drop earrings",
+  "outfit": "White lace blouse with puff sleeves, red neck bow, dark waist belt and red plaid skirt",
+  "age": "y",
+  "expr": "gentle smile",
+  "pct": 35,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

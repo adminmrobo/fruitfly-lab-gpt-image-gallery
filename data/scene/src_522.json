@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing facing the camera in a festive costume, elbows bent",
+  "hand": "Both hands raised in small playful fists near shoulders",
+  "shot": "knee",
+  "yaw": 0,
+  "pitch": 20,
+  "light": "Warm bright indoor light from upper front",
+  "bg": "Christmas interior with decorated tree, presents and white carpet",
+  "props": "Christmas tree, wrapped gifts, star",
+  "hair": "Shoulder-length loose hair, blunt bangs under reindeer hood",
+  "outfit": "Brown reindeer onesie with cream belly and cuffs, antler hood, red neck bow and gold bell",
+  "age": "y",
+  "expr": "neutral playful",
+  "pct": 30,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing facing forward with shoulders relaxed and hands together in front",
+  "hand": "Both hands clasped in front of waist",
+  "shot": "thigh",
+  "yaw": 0,
+  "pitch": 0,
+  "light": "Bright neutral diffuse studio light, soft highlights",
+  "bg": "White lightly textured seamless backdrop",
+  "props": "small decorative blue hat",
+  "hair": "Very long loose wavy hair with blunt fringe, tiny tilted navy hat with bow",
+  "outfit": "Navy pinstripe maid-inspired dress with white frilled apron, white cuffs and blue neck bow",
+  "age": "y",
+  "expr": "gentle smile",
+  "pct": 35,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

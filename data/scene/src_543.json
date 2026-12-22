@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing in a doorway, torso facing forward, welcoming gesture",
+  "hand": "One arm reaches toward viewer with open palm, other hand touches door frame",
+  "shot": "waist",
+  "yaw": 0,
+  "pitch": 0,
+  "light": "Warm soft window daylight from side and behind",
+  "bg": "Cozy home interior with wood doorway, window, plants and flowers",
+  "props": "door frame, potted greenery, flower vase",
+  "hair": "Very long loose straight hair with side-swept bangs",
+  "outfit": "Mauve pink loose blouse with gathered tie neckline, dark charcoal skirt",
+  "age": "y",
+  "expr": "welcoming open smile",
+  "pct": 70,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing in a gentle three-quarter turn, one arm lifted",
+  "hand": "One hand holds a star-tipped wand, other arm lowered and partly cropped",
+  "shot": "thigh",
+  "yaw": 15,
+  "pitch": 0,
+  "light": "Even bright studio light with soft warm gold reflections",
+  "bg": "Plain white background with fantasy wings and halo",
+  "props": "gold star wand, golden halo, feathered wings",
+  "hair": "Very long loose wavy hair with bangs and side braid",
+  "outfit": "Pale pink and white angel-themed fantasy outfit with gold edging and decorative motifs",
+  "age": "y",
+  "expr": "gentle smile",
+  "pct": 40,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

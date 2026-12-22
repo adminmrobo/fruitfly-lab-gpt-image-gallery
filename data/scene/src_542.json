@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing sideways outside a building on wet pavement, looking down at umbrella",
+  "hand": "One hand holds curved umbrella handle, other adjusts folded canopy",
+  "shot": "full",
+  "yaw": 80,
+  "pitch": 0,
+  "light": "Soft cool overcast daylight with warm reflected interior lights",
+  "bg": "Modern glass-fronted office entrance and wet reflective tile pavement",
+  "props": "transparent umbrella, glass door, planter",
+  "hair": "Hair pulled into a low twisted bun with side bangs",
+  "outfit": "Pale grey-white long-sleeved blouse, navy pinstripe pencil skirt, blue high heels",
+  "age": "a",
+  "expr": "focused neutral",
+  "pct": 25,
+  "gaze": "down",
+  "_model": "ChatGPT visual analysis"
+}

@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing on a railway platform, facing the viewer",
+  "hand": "One hand raised in an open wave, other hangs at side",
+  "shot": "thigh",
+  "yaw": 0,
+  "pitch": 0,
+  "light": "Cool diffuse station daylight, bright overhead lighting",
+  "bg": "Covered railway platform with metal columns, tactile paving and train",
+  "props": "black shoulder bag, train",
+  "hair": "Medium-long loose wavy hair with side-swept fringe",
+  "outfit": "Tan belted trench coat, thick cream scarf, dark pleated skirt",
+  "age": "y",
+  "expr": "friendly greeting smile",
+  "pct": 55,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing in a living room, body turned toward a clothes rail and head in profile",
+  "hand": "One raised hand handles a hanging garment, other near the rail",
+  "shot": "thigh",
+  "yaw": 135,
+  "pitch": 0,
+  "light": "Warm interior daylight-like lamp against blue night window, scattered bright flecks",
+  "bg": "Cozy living room with sofas, clothing rail and night city view",
+  "props": "clothes hanger, hanging blue garment, sofas",
+  "hair": "Very long single high ponytail with dark tie and side bangs",
+  "outfit": "Pink patterned long-sleeved pajama set with blue trim",
+  "age": "y",
+  "expr": "focused neutral",
+  "pct": 20,
+  "gaze": "away",
+  "_model": "ChatGPT visual analysis"
+}

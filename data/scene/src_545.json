@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Kneeling on a soft rug beside a tall window, body in side profile looking outdoors",
+  "hand": "Both palms raised near window glass",
+  "shot": "full",
+  "yaw": 85,
+  "pitch": 0,
+  "light": "Bright diffuse snowy daylight through window with warm fairy lights behind",
+  "bg": "Christmas-decorated room, snowy landscape outside, curtains, tree and gifts",
+  "props": "black cat on windowsill, Christmas tree, wrapped gifts, white rug",
+  "hair": "Very long loose hair with bangs, festive Santa hat and small ribbons",
+  "outfit": "Red long-sleeved Santa dress and cape with white fur edging, dark opaque tights",
+  "age": "y",
+  "expr": "quiet wonder",
+  "pct": 35,
+  "gaze": "up",
+  "_model": "ChatGPT visual analysis"
+}

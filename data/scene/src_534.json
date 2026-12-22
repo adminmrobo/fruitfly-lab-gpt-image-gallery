@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Sitting upright on a cream sofa, legs together angled to one side",
+  "hand": "Both hands neatly rest on lap",
+  "shot": "knee",
+  "yaw": 35,
+  "pitch": 0,
+  "light": "Broad soft daylight from left, warm neutral ambient fill",
+  "bg": "Modern lounge with cream sofa, potted plant and warm wall lights",
+  "props": "cream sofa, potted plant",
+  "hair": "Shoulder-length loose hair with side-swept bangs and softly curled ends",
+  "outfit": "Black and white houndstooth blazer, dusty pink ribbed turtleneck, black skirt, dark tights",
+  "age": "a",
+  "expr": "polite smile",
+  "pct": 35,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

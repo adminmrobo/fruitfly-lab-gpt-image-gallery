@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Sitting on a wooden stool with one knee bent, upper body tilted slightly",
+  "hand": "One hand rests near cheek, other rests on stool seat",
+  "shot": "knee",
+  "yaw": 30,
+  "pitch": 0,
+  "light": "Soft bright studio light with subtle warm cast",
+  "bg": "Plain white background",
+  "props": "round wooden stool",
+  "hair": "Short bob with blunt bangs and side braid",
+  "outfit": "Cream cable-knit turtleneck sweater dress with narrow beige belt, dark tights",
+  "age": "a",
+  "expr": "quiet gentle smile",
+  "pct": 30,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing in a side-facing pose, head turned over shoulder toward viewer",
+  "hand": "One hand held in front near waist, other arm reaches slightly behind",
+  "shot": "waist",
+  "yaw": 90,
+  "pitch": 0,
+  "light": "Even bright daylight from upper front",
+  "bg": "Flat turquoise sky and sparse white decorative silhouette shapes",
+  "props": "none",
+  "hair": "Long low ponytail tied with a brown ribbon, blunt bangs and shorter side locks",
+  "outfit": "Pink plaid sleeveless jumper dress, white puff-sleeve blouse, brown neck ribbon",
+  "age": "y",
+  "expr": "mild surprise",
+  "pct": 30,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

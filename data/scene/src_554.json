@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing in a snowy park, shoulders open, one arm lifted high",
+  "hand": "One hand waves overhead, other holds a snowball",
+  "shot": "thigh",
+  "yaw": 0,
+  "pitch": 0,
+  "light": "Bright soft winter daylight with reflected blue-grey tones",
+  "bg": "Snowy park with bare trees, path, benches and lampposts",
+  "props": "snowball, park bench, lampposts",
+  "hair": "Long loose wavy hair, wispy bangs",
+  "outfit": "White buttoned belted winter coat, pale blue scarf and waist tie, dark skirt and dark hosiery",
+  "age": "y",
+  "expr": "joyful greeting",
+  "pct": 80,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

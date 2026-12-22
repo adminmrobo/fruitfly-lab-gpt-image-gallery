@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Sitting upright in an office swivel chair with legs crossed and shoulders angled",
+  "hand": "Both hands rest neatly on top knee",
+  "shot": "knee",
+  "yaw": 30,
+  "pitch": 0,
+  "light": "Bright window daylight from side, warm hair shine",
+  "bg": "Modern office with desk, bookshelves, large windows and city view",
+  "props": "office chair, binders, laptop, mug, vase of flowers",
+  "hair": "Very long loose gently wavy hair with side bangs",
+  "outfit": "White puff-sleeved blouse with tied bow, navy pinstripe vest and skirt, dark tights",
+  "age": "a",
+  "expr": "polite gentle smile",
+  "pct": 35,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing in a doorway, body slightly turned, head toward viewer",
+  "hand": "One hand raised to adjust hair near ear, other arm extends toward door frame",
+  "shot": "thigh",
+  "yaw": 20,
+  "pitch": 0,
+  "light": "Cool dappled exterior daylight, bright blue reflected highlights",
+  "bg": "Narrow paved urban alley viewed from doorway with building facades",
+  "props": "doorframe, floral hair ornament",
+  "hair": "Short layered bob with long side bangs, flower-shaped clip above ear",
+  "outfit": "Pale icy-blue textured jacket, white patterned turtleneck, glossy blue high-waisted trousers",
+  "age": "y",
+  "expr": "soft friendly smile",
+  "pct": 30,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

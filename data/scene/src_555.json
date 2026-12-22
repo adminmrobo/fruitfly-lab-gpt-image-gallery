@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Walking along a polished shopping arcade, upright posture, head slightly tilted",
+  "hand": "One hand carries handbag, other rests near belt",
+  "shot": "full",
+  "yaw": 0,
+  "pitch": 0,
+  "light": "Warm golden shop illumination with bright reflected floor and distant bokeh",
+  "bg": "Upscale covered shopping promenade with illuminated glass storefronts and plants",
+  "props": "cream handbag, storefront lights",
+  "hair": "Hair in elegant low updo with swept fringe and small decorative hairpiece",
+  "outfit": "Dusty pink long-sleeved off-shoulder knit top, black knee-length pencil skirt and black heels",
+  "age": "a",
+  "expr": "polite gentle smile",
+  "pct": 35,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

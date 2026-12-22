@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Standing in a flower field with shoulders relaxed, hair moving in breeze",
+  "hand": "One hand holds a sprig of purple flowers, other hangs at side",
+  "shot": "full",
+  "yaw": 0,
+  "pitch": 0,
+  "light": "Bright white backlight, lavender reflected bloom and scattered dapple",
+  "bg": "Pale lavender flower meadow fading into sunlit white distance",
+  "props": "sprig of purple flowers",
+  "hair": "Very long loose straight hair with blunt bangs, small white rabbit-shaped clip",
+  "outfit": "Black jacket, white turtleneck, purple plaid pleated skirt, white knee socks and black lace-up boots",
+  "age": "y",
+  "expr": "soft quiet smile",
+  "pct": 25,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}

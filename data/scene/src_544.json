@@ -1,0 +1,18 @@
+{
+  "people": 1,
+  "pose": "Kneeling in a simple studio pose, upper body tilted forward",
+  "hand": "Hands lowered to support posture near knees",
+  "shot": "knee",
+  "yaw": 25,
+  "pitch": 5,
+  "light": "Bright soft neutral studio light",
+  "bg": "Plain off-white background",
+  "props": "none",
+  "hair": "Short twin ponytails, straight bangs, yellow ribbons and small flower clips",
+  "outfit": "White sailor-style blouse with dark navy bow, navy pleated skirt, white socks, black loafers",
+  "age": "t",
+  "expr": "small friendly smile",
+  "pct": 35,
+  "gaze": "viewer",
+  "_model": "ChatGPT visual analysis"
+}
