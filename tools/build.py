@@ -69,8 +69,17 @@ def loc_prompt(sid, c):
     if not d:
         return '<p class="mute">로컬 생성에 실패해 프롬프트 결과가 없습니다.</p>'
     refs = " · ".join(E(r) for r in d["refs"])
-    lines = "".join(f'<div class="pb"><span class="tg t0">{i+1}</span><code>{E(l)}</code></div>' for i, l in enumerate(d["prompt"].split("\n")))
-    note = f'<p class="small mute">로컬 작업 번호 src_{d["local_id"]}' + (f' (같은 원본의 중복 번호 {", ".join("src_"+x for x in d["dupes"])}는 생략)' if d["dupes"] else "") + "</p>"
+    LT = [(("One ", "Exactly "), "인물", "t1"), (("Local rules",), "참고 그림·포즈 가이드", "t5"), (("Camera",), "카메라·빛", "t2"),
+          (("Pose",), "포즈", "t2"), (("Outfit",), "의상", "t4"), (("Hair",), "헤어", "t4"), (("Expression",), "감정", "t6"),
+          (("Style",), "화풍·배경", "t7")]
+    def tag(l):
+        for pre, n, cl in LT:
+            if l.startswith(pre) or (pre == ("Hair",) and "'s hair:" in l[:40]):
+                return n, cl
+        return "기타", "t0"
+    lines = "".join(f'<div class="pb"><span class="tg {tag(l)[1]}">{tag(l)[0]}</span><code>{E(l)}</code></div>' for l in d["prompt"].split("\n") if l.strip())
+    note = ('<p class="small mute">안전장치: 수위 기준선·옷 바꾸기·치마·구도·글자 금지·작화선생 나이 문구는 모두 끔(OFF). '
+            '켜진 것은 캐릭터 사양인 성인 신체비율 한 줄뿐(make_jobs.py 프리셋 one).</p>') + f'<p class="small mute">로컬 작업 번호 src_{d["local_id"]}' + (f' (같은 원본의 중복 번호 {", ".join("src_"+x for x in d["dupes"])}는 생략)' if d["dupes"] else "") + "</p>"
     return f'<p class="refs">참고 그림: {refs}</p>{lines}{note}<button class="cp" data-l="{c}">프롬프트 복사</button>'
 
 
