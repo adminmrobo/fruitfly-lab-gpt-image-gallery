@@ -9,6 +9,8 @@ import analysis as A
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D = json.load(open(os.path.join(ROOT, "data/gallery.json"), encoding="utf-8"))
+PF_PATH = os.path.join(ROOT, "data/pose_full.json")
+PF = json.load(open(PF_PATH, encoding="utf-8")) if os.path.exists(PF_PATH) else {}
 POSE = json.load(open(os.path.join(ROOT, "data/pose.json"), encoding="utf-8"))
 E = html.escape
 CH = [("haru", "하루"), ("sia", "시아"), ("moa", "모아"), ("teacher", "작화선생")]
@@ -19,6 +21,25 @@ SRC_SITE = "https://adminmrobo.github.io/fruitfly-lab-expressions-for-image-prom
 def card(sid):
     p = os.path.join(ROOT, "data/cards", f"src_{sid}.json")
     return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else None
+
+
+BONES = [(5,7),(7,9),(6,8),(8,10),(5,6),(5,11),(6,12),(11,12),(11,13),(13,15),(12,14),(14,16),(0,1),(0,2),(1,3),(2,4)]
+
+
+def bone_svg(key):
+    d = PF.get(key)
+    if not d or not d["people"]:
+        return ""
+    W, H = d["w"], d["h"]; r = max(W, H) / 120
+    o = [f'<svg class="bone" viewBox="0 0 {W} {H}" preserveAspectRatio="none" aria-hidden="true">']
+    for k in d["people"]:
+        for a, b in BONES:
+            if k[a][2] > .3 and k[b][2] > .3:
+                o.append(f'<line x1="{k[a][0]}" y1="{k[a][1]}" x2="{k[b][0]}" y2="{k[b][1]}" stroke="#e64980" stroke-width="{r*.55:.1f}" stroke-linecap="round"/>')
+        for x, y, c in k:
+            if c > .3:
+                o.append(f'<circle cx="{x}" cy="{y}" r="{r*.75:.1f}" fill="#22b8cf" stroke="#fff" stroke-width="{r*.25:.1f}"/>')
+    return "".join(o) + "</svg>"
 
 
 def scard(sid):
@@ -36,7 +57,8 @@ def nine(sid):
     line = lambda t, k: f'<p><small>{t}:</small> {v(k)}</p>' if sc else ""
     if ppl:
         st, _ = A.stick_svg(ppl, W, H)
-        note = f"CPU 포즈 모델(YOLO11-pose)로 뽑은 관절점 17개(사람 {len(ppl)}명). 애니 그림에서는 근사값입니다."
+        note = ("포즈 모델이 사람을 찾지 못해 사람이 눈으로 위치를 짚어 보완한 관절점입니다(수동 추정, 검출 모델 결과 아님)." if pd.get("manual")
+                else f"CPU 포즈 모델(YOLO11-pose)로 뽑은 관절점 17개(사람 {len(ppl)}명). 애니 그림에서는 근사값입니다.")
     else:
         st, note = '<p class="mute">사람을 찾지 못해 막대 인형이 없습니다.</p>', ""
     c = A.comp(ppl, W, H) if ppl else None
@@ -247,8 +269,9 @@ def build_src(sid, prev, nxt):
         refs = " · ".join(E(r.replace("out:", "")) for r in j["refs"])
         tabs.append(f'<button class="tab{" on" if i==0 else ""}" data-p="{c}"><img src="../img/faces/{c}.webp" alt="">{k}</button>')
         panes.append(f'''<div class="pane" id="p-{c}"{"" if i==0 else " hidden"}>
-<div class="res">{img(f"../img/full/src_{sid}_{c}.webp", f"src_{sid} · {k} · GPT 완성본", "ph big")}
-<div class="small"><span class="lb gpt">GPT 생성</span> full_{sid}_{c} · {j["size"]}</div>
+<div class="res"><figure class="rfig"><div class="rimg"><img loading="lazy" src="../img/full/src_{sid}_{c}.webp" alt="src_{sid} · {k} · GPT 완성본" onerror="this.closest('.rfig').classList.add('none')">{bone_svg(f"src_{sid}_{c}")}<span class="who">{k}</span><span class="lb gpt">GPT</span><span class="wait">그림 준비 중</span></div>
+<figcaption><b>{k}</b> · src_{sid}<br><small>포즈:</small> {E(str((scard(sid) or {}).get("pose", "")))}</figcaption></figure>
+<div class="small rbar"><span class="lb gpt">GPT 생성</span> full_{sid}_{c} · {j["size"]} <button class="bt" type="button">뼈대 끄기</button></div>
 <div class="sty">{img(f"../img/style/{g}_{c}.webp", f"{gv['name']} 화풍 이미지 · {k}")}<span class="small mute">참고 2번 — 화풍 이미지 {g} · {k}</span></div></div>
 <div class="pr"><p class="refs">참고 그림: {refs}</p>{blocks(j["prompt"])}<button class="cp" data-k="{c}">프롬프트 복사</button></div></div>''')
     prompts = json.dumps({c: D["jobs"][f"full_{sid}_{c}"]["prompt"] for c, _ in CH}, ensure_ascii=False)
@@ -263,6 +286,7 @@ def build_src(sid, prev, nxt):
 <p class="nav">{nav}</p><p class="small">{AUTHOR}</p></main>
 <script>const P={prompts};
 document.querySelectorAll('.pt .tab').forEach(b=>b.onclick=()=>{{document.querySelectorAll('.pt .tab').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('.pane').forEach(p=>p.hidden=p.id!=='p-'+b.dataset.p)}});
+document.querySelectorAll('.bt').forEach(b=>b.onclick=()=>{{const on=document.body.classList.toggle('nobone');document.querySelectorAll('.bt').forEach(x=>x.textContent=on?'뼈대 켜기':'뼈대 끄기')}});
 document.querySelectorAll('.cp').forEach(b=>b.onclick=()=>{{navigator.clipboard.writeText(P[b.dataset.k]).then(()=>{{b.textContent='복사했습니다';setTimeout(()=>b.textContent='프롬프트 복사',1400)}})}});</script></body></html>'''
     os.makedirs(os.path.join(ROOT, "src"), exist_ok=True)
     open(os.path.join(ROOT, "src", f"src_{sid}.html"), "w", encoding="utf-8").write(
