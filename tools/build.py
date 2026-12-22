@@ -181,7 +181,7 @@ def build_index():
     for g, v in G.items():
         sw = "".join(f'<i style="background:{c}"></i>' for c in avg_palette(g))
         gc = gcard(g)
-        style_line = f'<code>{E(gc["style_prompt"])}</code>' if gc else '<span class="mute">화풍 카드는 GPT 결과가 오면 채웁니다.</span>'
+        style_line = E(gc.get("ko_summary", "")) if gc else '<span class="mute">화풍 카드는 GPT 결과가 오면 채웁니다.</span>'
         head = "".join(f'<div class="ch c-{c}"><img src="img/faces/{c}.webp" alt="">{k}</div>' for c, k in CH)
         srow = "".join(f'<div class="cell c-{c}">{img(f"img/thumb/style/{g}_{c}.webp", f"{v["name"]} 화풍 이미지 · {k}")}'
                        f'<div class="cap"><b>{k}</b><span>style_{g}_{c}</span></div></div>' for c, k in CH)
@@ -230,7 +230,7 @@ $('.filters button').forEach(b=>b.onclick=()=>{F=b.dataset.f;$('.filters button'
 TAGS = [("Illustration", "형식", "t0"), ("Layout", "구도·포즈·배경(원본)", "t2"), ("Outfit", "의상", "t4"), ("Character", "인물", "t1"),
         ("Art style", "화풍", "t7"), ("Do not copy", "얼굴 막기", "t5"), ("No text", "글자 막기", "t6")]
 CARD_KEYS = [("line_art", "선"), ("shading", "명암"), ("lighting", "빛"), ("texture_rendering", "질감"), ("eyes", "눈"),
-             ("background_treatment", "배경 처리"), ("saturation_contrast", "채도와 대비"), ("style_prompt", "화풍 문장")]
+             ("background_treatment", "배경 처리"), ("saturation_contrast", "채도와 대비")]
 WAIT = '<p class="mute">서버 분석 꾸러미 결과가 오면 채웁니다.</p>'
 
 
@@ -262,7 +262,7 @@ def build_src(sid, prev, nxt):
     c10 = f'''<div class="c wide"><h2><b>10</b>화풍<span class="auto calc">원본에서 계산 + GPT 화풍 카드</span></h2>
 <p><b>{gv["name"]}</b> 묶음({g}) — {ko}</p>
 <div class="c10"><div><h3>색 5개 (면적 순)</h3><div class="sws">{sw}</div>{bars}<p class="small mute">색 온도: {warm} (빨강−파랑 {s["warm"]:+.1f})</p></div>
-<div><h3>화풍 카드</h3><table class="ht">{rows}</table></div></div></div>'''
+<div><h3>화풍 카드</h3><table class="ht">{rows}</table>{f'<details class="sp"><summary>위 항목을 프롬프트용 한 줄로 합친 문장 보기</summary><code>{E(cd["style_prompt"])}</code></details>' if cd else ""}</div></div></div>'''
     tabs, panes = [], []
     for i, (c, k) in enumerate(CH):
         j = D["jobs"][f"full_{sid}_{c}"]
