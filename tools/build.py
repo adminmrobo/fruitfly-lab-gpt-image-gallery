@@ -150,7 +150,7 @@ def gcard(gid):
 def img(path, alt, cls="ph"):
     return (f'<div class="{cls}"><img loading="lazy" src="{path}" alt="{E(alt)}" '
             f'onload="this.parentNode.classList.add(\'got\')" onerror="this.remove()">'
-            f'<span class="wait">그림 준비 중</span>' + ('<span class="lb loc">로컬 생성</span>' if "loc" in cls else '<span class="lb gpt">GPT</span>') + '</div>')
+            f'<span class="wait">그림 준비 중</span>' + ('<span class="lb loc">로컬 생성 · Qwen-Image-2.1</span>' if "loc" in cls else '<span class="lb gpt">GPT-6.2 Sol (ChatGPT ImageGen)</span>') + '</div>')
 
 
 # ---------- 다이어그램 ----------
@@ -238,7 +238,7 @@ def build_index():
 {"".join(rows)}</section>''')
     total = 44 + 328
     body = f'''<header class="top"><div class="eyebrow">Fruit Fly Lab · GPT Image Gallery v0.1 · 시안</div>
-<div class="badge">이 갤러리의 그림 {total}장은 모두 <b>GPT 이미지 API</b>로 생성했습니다</div>
+<div class="badge">이 갤러리의 그림 {total}장은 모두 <b>GPT-6.2 Sol (ChatGPT ImageGen)</b>로 생성했습니다</div>
 <h1>초파리 연구실 GPT 이미지 갤러리</h1>
 <p class="lede">새 원본 82장을 화풍 묶음 11개로 나누고, GPT로 만든 <b>화풍 이미지</b>를 참고 그림 삼아 하루·시아·모아·작화선생 네 명을 원본의 포즈·구도·배경 그대로 다시 그렸습니다. 원본 그림은 싣지 않습니다. 원본 번호를 누르면 열 가지로 나눠 읽은 구조 분해 페이지로 갑니다.</p>
 <div class="stats"><div><b>82</b>원본</div><div><b>11</b>화풍 묶음</div><div><b>44</b>화풍 이미지</div><div><b>328</b>완성본</div><div><b id="got">0</b>도착 / {total}</div></div>
@@ -248,7 +248,7 @@ def build_index():
 <nav class="bar"><div class="in"><div class="tabs">{tabs}</div><span class="sep"></span><div class="tabs">{chips}</div><span class="spacer"></span>
 <div class="filters vw"><button class="on" data-v="both">GPT+로컬</button><button data-v="gpt">GPT만</button><button data-v="loc">로컬만</button></div><div class="filters"><button class="on" data-f="all">모두</button><button data-f="got">도착한 그림</button><button data-f="wait">준비 중</button></div></div></nav>
 <main>{"".join(secs)}</main>
-<footer><p>그림은 모두 GPT 이미지 API로 생성(라벨 <span class="lb gpt">GPT</span>). 참고 그림은 1 원본(포즈·카메라·구도·배경·의상) · 2 같은 묶음의 화풍 이미지 · 3 캐릭터 얼굴 그림, 두 명 원본(src_537·557·573)은 4 짝 캐릭터 얼굴 그림을 더했습니다. 색 코드·채도·밝기·대비는 원본 픽셀에서 계산한 값입니다. 앞선 원본 508장은 <a href="{SRC_SITE}index.html">그림 한 장 구조 분해</a>에 있습니다.</p><p>{AUTHOR}</p></footer>
+<footer><p>그림은 모두 GPT 이미지 API로 생성(라벨 <span class="lb gpt">GPT-6.2 Sol (ChatGPT ImageGen)</span>). 참고 그림은 1 원본(포즈·카메라·구도·배경·의상) · 2 같은 묶음의 화풍 이미지 · 3 캐릭터 얼굴 그림, 두 명 원본(src_537·557·573)은 4 짝 캐릭터 얼굴 그림을 더했습니다. 색 코드·채도·밝기·대비는 원본 픽셀에서 계산한 값입니다. 앞선 원본 508장은 <a href="{SRC_SITE}index.html">그림 한 장 구조 분해</a>에 있습니다.</p><p>{AUTHOR}</p></footer>
 <script>{JS_INDEX}</script></body></html>'''
     open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write(
         page_head(t="초파리 연구실 GPT 이미지 갤러리", d="GPT로 만든 화풍 이미지와 완성본 372장을 화풍 묶음별로 보여 줍니다.") + body)
@@ -312,7 +312,7 @@ def build_src(sid, prev, nxt):
         refs = " · ".join(E(r.replace("out:", "")) for r in j["refs"])
         tabs.append(f'<button class="tab{" on" if i==0 else ""}" data-p="{c}"><img src="../img/faces/{c}.webp" alt="">{k}</button>')
         panes.append(f'''<div class="pane" id="p-{c}"{"" if i==0 else " hidden"}>
-<div class="res"><div class="cmp">{fig("../img/full/src_"+sid+"_"+c+".webp", bone_svg(f"src_{sid}_{c}"), k, "GPT", "gpt", f"full_{sid}_{c} · {j['size']}")}{fig("../img/local/src_"+sid+"_"+c+".webp", bone_svg(f"src_{sid}_{c}", PL), k, "로컬 생성 · Qwen-Image-2.1", "loc", loc_meta(sid, c))}</div>
+<div class="res"><div class="cmp">{fig("../img/full/src_"+sid+"_"+c+".webp", bone_svg(f"src_{sid}_{c}"), k, "GPT-6.2 Sol (ChatGPT ImageGen)", "gpt", f"full_{sid}_{c} · {j['size']}")}{fig("../img/local/src_"+sid+"_"+c+".webp", bone_svg(f"src_{sid}_{c}", PL), k, "로컬 생성 · Qwen-Image-2.1", "loc", loc_meta(sid, c))}</div>
 <p class="small"><small>포즈:</small> {E(str((scard(sid) or {}).get("pose", "")))} <button class="bt" type="button">뼈대 끄기</button></p>
 <div class="sty">{img(f"../img/style/{g}_{c}.webp", f"{gv['name']} 화풍 이미지 · {k}")}<span class="small mute">참고 2번 — 화풍 이미지 {g} · {k}</span></div></div>
 <div class="pr"><div class="ptab"><button class="pt2 on" data-w="g">GPT 프롬프트</button><button class="pt2" data-w="l">로컬 프롬프트</button></div>

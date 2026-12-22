@@ -13,6 +13,6 @@ python3 tools/import_gpt.py <GPT out 폴더> [<cards 폴더>]   # WebP 변환 + 
 python3 tools/build.py                                      # 페이지만 다시 만들기
 ```
 
-모든 그림은 GPT 이미지 API로 생성했습니다(라벨 `GPT`). 색 코드·채도·밝기·대비는 원본 픽셀에서 계산한 값입니다.
+GPT 결과는 GPT-6.2 Sol (ChatGPT ImageGen), 로컬 결과는 로컬 생성 · Qwen-Image-2.1 라벨을 붙였습니다. 색 코드·채도·밝기·대비는 원본 픽셀에서 계산한 값입니다.
 
 글 · 안상선 ((주)M-Robo 대표)

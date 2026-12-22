@@ -93,3 +93,4 @@ body.nobone .bone{display:none}.rfig .wait{display:none}.rfig.none .rimg{aspect-
 .ptab{display:flex;gap:6px;margin-bottom:8px}.pt2{border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer}.pt2.on{background:var(--fg);color:#fff}
 body.view-both .v-loc{display:block;border-top:2px solid #a5d8ff}body.view-both .v-gpt{display:block}
 body.view-gpt .v-loc{display:none}body.view-gpt .v-gpt{display:block}
+.ph .lb{max-width:calc(100% - 16px);white-space:normal;line-height:1.35;text-align:right}
