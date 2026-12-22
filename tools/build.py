@@ -150,7 +150,7 @@ def gcard(gid):
 def img(path, alt, cls="ph"):
     return (f'<div class="{cls}"><img loading="lazy" src="{path}" alt="{E(alt)}" '
             f'onload="this.parentNode.classList.add(\'got\')" onerror="this.remove()">'
-            f'<span class="wait">그림 준비 중</span>' + ('<span class="lb loc">로컬</span>' if "loc" in cls else '<span class="lb gpt">GPT</span>') + '</div>')
+            f'<span class="wait">그림 준비 중</span>' + ('<span class="lb loc">로컬 생성</span>' if "loc" in cls else '<span class="lb gpt">GPT</span>') + '</div>')
 
 
 # ---------- 다이어그램 ----------
@@ -185,14 +185,14 @@ DG_A = flow("A · 자체 이미지 구조 라이브러리로 생성", "로컬 �
     ("② 자체 이미지 구조 라이브러리", "연구실이 직접 만든 참고 그림 묶음", ["얼굴 그림", "라이브러리 전신", "포즈 막대 인형", "표정 라이브러리"], True),
     ("③ 구조화된 프롬프트", "주제 · 참고 그림 규칙 · 카메라 · 포즈 · 의상 · 헤어 · 감정 · 화풍 8줄", [], False),
     ("④ 로컬 Qwen-Image-2.1", "회원님 서버 RTX 5060 Ti · ComfyUI", [], False),
-    ("결과 — 로컬 생성 라벨", "구조 분해 페이지 src_NNN에 싣는다", [], False)], "#d9480f")
+    ("결과 — 로컬 생성 라벨", "구조 분해 페이지 src_NNN에 싣는다", [], False)], "#2b6cb0")
 DG_B = flow("B · GPT로 만든 이미지 구조 라이브러리로 생성", "화풍을 GPT로 뽑아 라이브러리로 쌓고, 그 라이브러리로 그린다 (src_509~590)", [
     ("원본 그림", "분석용으로만 쓰고 싣지 않는다", [], False),
     ("① 화풍 묶음 11개", "비슷한 화풍끼리 묶고 원본에서 색 5개·채도·밝기·대비를 계산", ["G01~G11", "색 코드"], False),
     ("② GPT 이미지 구조 라이브러리", "GPT가 만든 화풍 참고 자료", ["화풍 카드(글)", "화풍 이미지 44장"], True),
     ("③ GPT 완성본", "참고 1 원본(포즈·구도·배경) + 2 화풍 이미지 + 3 얼굴 그림", ["82 × 4명 = 328장"], False),
     ("④ 로컬 Qwen으로도 생성 (다음 단계)", "화풍 이미지를 참고 그림으로, 화풍 카드를 화풍 줄로 붙인다", [], False),
-    ("결과 — GPT · 로컬 나란히 비교", "같은 원본, 같은 캐릭터로 두 결과를 견준다", [], False)], "#1971c2")
+    ("결과 — GPT · 로컬 나란히 비교", "같은 원본, 같은 캐릭터로 두 결과를 견준다", [], False)], "#e8590c")
 
 CSS = open(os.path.join(ROOT, "tools/site.css"), encoding="utf-8").read()
 HEAD = ('<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
@@ -312,7 +312,7 @@ def build_src(sid, prev, nxt):
         refs = " · ".join(E(r.replace("out:", "")) for r in j["refs"])
         tabs.append(f'<button class="tab{" on" if i==0 else ""}" data-p="{c}"><img src="../img/faces/{c}.webp" alt="">{k}</button>')
         panes.append(f'''<div class="pane" id="p-{c}"{"" if i==0 else " hidden"}>
-<div class="res"><div class="cmp">{fig("../img/full/src_"+sid+"_"+c+".webp", bone_svg(f"src_{sid}_{c}"), k, "GPT", "gpt", f"full_{sid}_{c} · {j['size']}")}{fig("../img/local/src_"+sid+"_"+c+".webp", bone_svg(f"src_{sid}_{c}", PL), k, "로컬 Qwen-Image 2.1", "loc", loc_meta(sid, c))}</div>
+<div class="res"><div class="cmp">{fig("../img/full/src_"+sid+"_"+c+".webp", bone_svg(f"src_{sid}_{c}"), k, "GPT", "gpt", f"full_{sid}_{c} · {j['size']}")}{fig("../img/local/src_"+sid+"_"+c+".webp", bone_svg(f"src_{sid}_{c}", PL), k, "로컬 생성 · Qwen-Image-2.1", "loc", loc_meta(sid, c))}</div>
 <p class="small"><small>포즈:</small> {E(str((scard(sid) or {}).get("pose", "")))} <button class="bt" type="button">뼈대 끄기</button></p>
 <div class="sty">{img(f"../img/style/{g}_{c}.webp", f"{gv['name']} 화풍 이미지 · {k}")}<span class="small mute">참고 2번 — 화풍 이미지 {g} · {k}</span></div></div>
 <div class="pr"><div class="ptab"><button class="pt2 on" data-w="g">GPT 프롬프트</button><button class="pt2" data-w="l">로컬 프롬프트</button></div>
