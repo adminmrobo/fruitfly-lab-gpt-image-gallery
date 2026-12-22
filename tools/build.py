@@ -11,6 +11,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D = json.load(open(os.path.join(ROOT, "data/gallery.json"), encoding="utf-8"))
 PF_PATH = os.path.join(ROOT, "data/pose_full.json")
 PF = json.load(open(PF_PATH, encoding="utf-8")) if os.path.exists(PF_PATH) else {}
+PL_PATH = os.path.join(ROOT, "data/pose_local.json")
+PL = json.load(open(PL_PATH, encoding="utf-8")) if os.path.exists(PL_PATH) else {}
+LOC_PATH = os.path.join(ROOT, "data/local.json")
+LOC = json.load(open(LOC_PATH, encoding="utf-8")) if os.path.exists(LOC_PATH) else {}
 POSE = json.load(open(os.path.join(ROOT, "data/pose.json"), encoding="utf-8"))
 E = html.escape
 CH = [("haru", "하루"), ("sia", "시아"), ("moa", "모아"), ("teacher", "작화선생")]
@@ -26,8 +30,8 @@ def card(sid):
 BONES = [(5,7),(7,9),(6,8),(8,10),(5,6),(5,11),(6,12),(11,12),(11,13),(13,15),(12,14),(14,16),(0,1),(0,2),(1,3),(2,4)]
 
 
-def bone_svg(key):
-    d = PF.get(key)
+def bone_svg(key, src=None):
+    d = (src if src is not None else PF).get(key)
     if not d or not d["people"]:
         return ""
     W, H = d["w"], d["h"]; r = max(W, H) / 120
@@ -40,6 +44,34 @@ def bone_svg(key):
             if c > .3:
                 o.append(f'<circle cx="{x}" cy="{y}" r="{r*.75:.1f}" fill="#22b8cf" stroke="#fff" stroke-width="{r*.25:.1f}"/>')
     return "".join(o) + "</svg>"
+
+
+def fig(src, bones, who, lab, cls, meta):
+    return (f'<figure class="rfig"><div class="rimg"><img loading="lazy" src="{src}" alt="{E(who)} · {E(lab)}" onerror="this.closest(\'.rfig\').classList.add(\'none\')">{bones}'
+            f'<span class="who">{E(who)}</span><span class="lb {cls}">{E(lab)}</span><span class="wait">그림 없음</span></div>'
+            f'<figcaption><span class="lb {cls}">{E(lab)}</span> {meta}</figcaption></figure>')
+
+
+def loc_meta(sid, c):
+    d = LOC.get(f"src_{sid}_{c}")
+    if not d:
+        return '<span class="mute">로컬 생성 실패(시간 초과) — 그림 없음</span>'
+    t = f'{E(d["key"])} · 시드 {E(d["seed"])} · {E(d["sec"])}초'
+    if d["pair"]:
+        t += " · 두 명을 한 장에 함께 그림"
+    if not any("refs/pose/" in r for r in d["refs"]):
+        t += " · 포즈 가이드 없이 그림"
+    return t
+
+
+def loc_prompt(sid, c):
+    d = LOC.get(f"src_{sid}_{c}")
+    if not d:
+        return '<p class="mute">로컬 생성에 실패해 프롬프트 결과가 없습니다.</p>'
+    refs = " · ".join(E(r) for r in d["refs"])
+    lines = "".join(f'<div class="pb"><span class="tg t0">{i+1}</span><code>{E(l)}</code></div>' for i, l in enumerate(d["prompt"].split("\n")))
+    note = f'<p class="small mute">로컬 작업 번호 src_{d["local_id"]}' + (f' (같은 원본의 중복 번호 {", ".join("src_"+x for x in d["dupes"])}는 생략)' if d["dupes"] else "") + "</p>"
+    return f'<p class="refs">참고 그림: {refs}</p>{lines}{note}<button class="cp" data-l="{c}">프롬프트 복사</button>'
 
 
 def scard(sid):
@@ -109,7 +141,7 @@ def gcard(gid):
 def img(path, alt, cls="ph"):
     return (f'<div class="{cls}"><img loading="lazy" src="{path}" alt="{E(alt)}" '
             f'onload="this.parentNode.classList.add(\'got\')" onerror="this.remove()">'
-            f'<span class="wait">그림 준비 중</span><span class="lb gpt">GPT</span></div>')
+            f'<span class="wait">그림 준비 중</span>' + ('<span class="lb loc">로컬</span>' if "loc" in cls else '<span class="lb gpt">GPT</span>') + '</div>')
 
 
 # ---------- 다이어그램 ----------
@@ -187,7 +219,7 @@ def build_index():
                        f'<div class="cap"><b>{k}</b><span>style_{g}_{c}</span></div></div>' for c, k in CH)
         rows = []
         for s in v["members"]:
-            cells = "".join(f'<div class="cell c-{c}">{img(f"img/thumb/full/src_{s}_{c}.webp", f"src_{s} · {k}")}'
+            cells = "".join(f'<div class="cell c-{c}"><div class="v-gpt">{img(f"img/thumb/full/src_{s}_{c}.webp", f"src_{s} · {k} · GPT")}</div><div class="v-loc">{img(f"img/thumb/local/src_{s}_{c}.webp", f"src_{s} · {k} · 로컬", "ph loc")}</div>'
                             f'<div class="cap"><b>{k}</b><span>full_{s}_{c}</span></div></div>' for c, k in CH)
             rows.append(f'<div class="row"><a class="rl" href="src/src_{s}.html"><b>src_{s}</b><span>구조 분해 →</span></a>{cells}</div>')
         secs.append(f'''<section class="grp" data-g="{g}" id="{g}">
@@ -205,7 +237,7 @@ def build_index():
 <section class="dgs"><h2 class="sh">두 가지 생성 흐름</h2><div class="dgw">{DG_A}{DG_B}</div>
 <p class="mute small">A의 라이브러리는 연구실이 직접 만든 참고 그림(얼굴·전신·포즈·표정)이고, B의 라이브러리는 GPT가 원본의 화풍을 읽고 만든 화풍 카드와 화풍 이미지입니다. 이 갤러리는 B의 ③ 결과를 모두 보여 줍니다.</p></section>
 <nav class="bar"><div class="in"><div class="tabs">{tabs}</div><span class="sep"></span><div class="tabs">{chips}</div><span class="spacer"></span>
-<div class="filters"><button class="on" data-f="all">모두</button><button data-f="got">도착한 그림</button><button data-f="wait">준비 중</button></div></div></nav>
+<div class="filters vw"><button class="on" data-v="gpt">GPT</button><button data-v="loc">로컬 Qwen</button></div><div class="filters"><button class="on" data-f="all">모두</button><button data-f="got">도착한 그림</button><button data-f="wait">준비 중</button></div></div></nav>
 <main>{"".join(secs)}</main>
 <footer><p>그림은 모두 GPT 이미지 API로 생성(라벨 <span class="lb gpt">GPT</span>). 참고 그림은 1 원본(포즈·카메라·구도·배경·의상) · 2 같은 묶음의 화풍 이미지 · 3 캐릭터 얼굴 그림, 두 명 원본(src_537·557·573)은 4 짝 캐릭터 얼굴 그림을 더했습니다. 색 코드·채도·밝기·대비는 원본 픽셀에서 계산한 값입니다. 앞선 원본 508장은 <a href="{SRC_SITE}index.html">그림 한 장 구조 분해</a>에 있습니다.</p><p>{AUTHOR}</p></footer>
 <script>{JS_INDEX}</script></body></html>'''
@@ -223,7 +255,8 @@ function apply(){$('.grp').forEach(s=>s.hidden=!(G==='all'||s.dataset.g===G));
  document.body.dataset.f=F;}
 $('.tab[data-g]').forEach(b=>b.onclick=()=>{G=b.dataset.g;$('.tab[data-g]').forEach(x=>x.classList.toggle('on',x===b));apply();});
 $('.chr').forEach(b=>b.onclick=()=>{const c=b.dataset.c;if(C.has(c)&&C.size>1)C.delete(c);else C.add(c);b.classList.toggle('on',C.has(c));apply();});
-$('.filters button').forEach(b=>b.onclick=()=>{F=b.dataset.f;$('.filters button').forEach(x=>x.classList.toggle('on',x===b));apply();});
+$('.filters button[data-f]').forEach(b=>b.onclick=()=>{F=b.dataset.f;$('.filters button[data-f]').forEach(x=>x.classList.toggle('on',x===b));apply();});
+$('.filters button[data-v]').forEach(b=>b.onclick=()=>{document.body.classList.toggle('view-loc',b.dataset.v==='loc');$('.filters button[data-v]').forEach(x=>x.classList.toggle('on',x===b));});
 """
 
 # ---------- 구조 분해 페이지 ----------
@@ -269,12 +302,14 @@ def build_src(sid, prev, nxt):
         refs = " · ".join(E(r.replace("out:", "")) for r in j["refs"])
         tabs.append(f'<button class="tab{" on" if i==0 else ""}" data-p="{c}"><img src="../img/faces/{c}.webp" alt="">{k}</button>')
         panes.append(f'''<div class="pane" id="p-{c}"{"" if i==0 else " hidden"}>
-<div class="res"><figure class="rfig"><div class="rimg"><img loading="lazy" src="../img/full/src_{sid}_{c}.webp" alt="src_{sid} · {k} · GPT 완성본" onerror="this.closest('.rfig').classList.add('none')">{bone_svg(f"src_{sid}_{c}")}<span class="who">{k}</span><span class="lb gpt">GPT</span><span class="wait">그림 준비 중</span></div>
-<figcaption><b>{k}</b> · src_{sid}<br><small>포즈:</small> {E(str((scard(sid) or {}).get("pose", "")))}</figcaption></figure>
-<div class="small rbar"><span class="lb gpt">GPT 생성</span> full_{sid}_{c} · {j["size"]} <button class="bt" type="button">뼈대 끄기</button></div>
+<div class="res"><div class="cmp">{fig("../img/full/src_"+sid+"_"+c+".webp", bone_svg(f"src_{sid}_{c}"), k, "GPT", "gpt", f"full_{sid}_{c} · {j['size']}")}{fig("../img/local/src_"+sid+"_"+c+".webp", bone_svg(f"src_{sid}_{c}", PL), k, "로컬 Qwen-Image 2.1", "loc", loc_meta(sid, c))}</div>
+<p class="small"><small>포즈:</small> {E(str((scard(sid) or {}).get("pose", "")))} <button class="bt" type="button">뼈대 끄기</button></p>
 <div class="sty">{img(f"../img/style/{g}_{c}.webp", f"{gv['name']} 화풍 이미지 · {k}")}<span class="small mute">참고 2번 — 화풍 이미지 {g} · {k}</span></div></div>
-<div class="pr"><p class="refs">참고 그림: {refs}</p>{blocks(j["prompt"])}<button class="cp" data-k="{c}">프롬프트 복사</button></div></div>''')
+<div class="pr"><div class="ptab"><button class="pt2 on" data-w="g">GPT 프롬프트</button><button class="pt2" data-w="l">로컬 프롬프트</button></div>
+<div class="pw pw-g"><p class="refs">참고 그림: {refs}</p>{blocks(j["prompt"])}<button class="cp" data-k="{c}">프롬프트 복사</button></div>
+<div class="pw pw-l" hidden>{loc_prompt(sid, c)}</div></div></div>''')
     prompts = json.dumps({c: D["jobs"][f"full_{sid}_{c}"]["prompt"] for c, _ in CH}, ensure_ascii=False)
+    lprompts = json.dumps({c: LOC.get(f"src_{sid}_{c}", {}).get("prompt", "") for c, _ in CH}, ensure_ascii=False)
     nav = f'<a href="src_{prev}.html">← src_{prev}</a> · <a href="../index.html#{g}">갤러리</a> · <a href="src_{nxt}.html">src_{nxt} →</a>'
     body = f'''<header class="sh2"><main><p class="nav">{nav}</p><h1>그림 한 장을 열 가지로 나눠 읽기 — src_{sid}</h1>
 <p class="mute">원본 그림은 싣지 않고 분석값만 보입니다. 아래 값과 GPT 화풍 이미지로 조립한 프롬프트, GPT 결과 네 장을 함께 실었습니다.</p>
@@ -284,10 +319,11 @@ def build_src(sid, prev, nxt):
 <div class="tabs pt">{"".join(tabs)}</div>{"".join(panes)}</section>
 <p class="small mute">표시: <span class="auto">카드 값</span> 서버에서 읽은 값 · <span class="auto calc">계산</span> 관절점·픽셀에서 계산한 값. 결과 그림은 모두 GPT 이미지 API로 생성했습니다.</p>
 <p class="nav">{nav}</p><p class="small">{AUTHOR}</p></main>
-<script>const P={prompts};
+<script>const P={prompts};const LP={lprompts};
+document.querySelectorAll('.pt2').forEach(b=>b.onclick=()=>{{const pr=b.closest('.pr');pr.querySelectorAll('.pt2').forEach(x=>x.classList.toggle('on',x===b));pr.querySelector('.pw-g').hidden=b.dataset.w!=='g';pr.querySelector('.pw-l').hidden=b.dataset.w!=='l'}});
 document.querySelectorAll('.pt .tab').forEach(b=>b.onclick=()=>{{document.querySelectorAll('.pt .tab').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('.pane').forEach(p=>p.hidden=p.id!=='p-'+b.dataset.p)}});
 document.querySelectorAll('.bt').forEach(b=>b.onclick=()=>{{const on=document.body.classList.toggle('nobone');document.querySelectorAll('.bt').forEach(x=>x.textContent=on?'뼈대 켜기':'뼈대 끄기')}});
-document.querySelectorAll('.cp').forEach(b=>b.onclick=()=>{{navigator.clipboard.writeText(P[b.dataset.k]).then(()=>{{b.textContent='복사했습니다';setTimeout(()=>b.textContent='프롬프트 복사',1400)}})}});</script></body></html>'''
+document.querySelectorAll('.cp').forEach(b=>b.onclick=()=>{{navigator.clipboard.writeText(b.dataset.l?LP[b.dataset.l]:P[b.dataset.k]).then(()=>{{b.textContent='복사했습니다';setTimeout(()=>b.textContent='프롬프트 복사',1400)}})}});</script></body></html>'''
     os.makedirs(os.path.join(ROOT, "src"), exist_ok=True)
     open(os.path.join(ROOT, "src", f"src_{sid}.html"), "w", encoding="utf-8").write(
         page_head(t=f"src_{sid} 구조 분해 — GPT 이미지 갤러리", d=f"원본 src_{sid}를 열 가지로 나눠 읽고 GPT 결과 네 장을 함께 보여 줍니다.") + body)
