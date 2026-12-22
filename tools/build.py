@@ -48,7 +48,7 @@ def bone_svg(key, src=None):
 
 def fig(src, bones, who, lab, cls, meta):
     return (f'<figure class="rfig"><div class="rimg"><img loading="lazy" src="{src}" alt="{E(who)} · {E(lab)}" onerror="this.closest(\'.rfig\').classList.add(\'none\')">{bones}'
-            f'<span class="who">{E(who)}</span><span class="lb {cls}">{E(lab)}</span><span class="wait">그림 없음</span></div>'
+            f'<span class="who">{E(who)}</span><span class="wait">그림 없음</span></div>'
             f'<figcaption><span class="lb {cls}">{E(lab)}</span> {meta}</figcaption></figure>')
 
 
@@ -147,10 +147,11 @@ def gcard(gid):
     return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else None
 
 
-def img(path, alt, cls="ph"):
+def img(path, alt, cls="ph", strip=False):
+    lab = ('<div class="vb loc">로컬 생성 · Qwen-Image-2.1</div>' if "loc" in cls else '<div class="vb gpt">GPT-6.2 Sol (ChatGPT ImageGen)</div>') if strip else ""
     return (f'<div class="{cls}"><img loading="lazy" src="{path}" alt="{E(alt)}" '
             f'onload="this.parentNode.classList.add(\'got\')" onerror="this.remove()">'
-            f'<span class="wait">그림 준비 중</span>' + ('<span class="lb loc">로컬 생성 · Qwen-Image-2.1</span>' if "loc" in cls else '<span class="lb gpt">GPT-6.2 Sol (ChatGPT ImageGen)</span>') + '</div>')
+            f'<span class="wait">그림 준비 중</span></div>' + lab)
 
 
 # ---------- 다이어그램 ----------
@@ -224,11 +225,11 @@ def build_index():
         gc = gcard(g)
         style_line = E(gc.get("ko_summary", "")) if gc else '<span class="mute">화풍 카드는 GPT 결과가 오면 채웁니다.</span>'
         head = "".join(f'<div class="ch c-{c}"><img src="img/faces/{c}.webp" alt="">{k}</div>' for c, k in CH)
-        srow = "".join(f'<div class="cell c-{c}">{img(f"img/thumb/style/{g}_{c}.webp", f"{v["name"]} 화풍 이미지 · {k}")}'
+        srow = "".join(f'<div class="cell c-{c}">{img(f"img/thumb/style/{g}_{c}.webp", f"{v["name"]} 화풍 이미지 · {k}", strip=True)}'
                        f'<div class="cap"><b>{k}</b><span>style_{g}_{c}</span></div></div>' for c, k in CH)
         rows = []
         for s in v["members"]:
-            cells = "".join(f'<a class="cell c-{c} lk" href="src/src_{s}.html#{c}" title="src_{s} · {k} 구조 분해 보기"><div class="v-gpt">{img(f"img/thumb/full/src_{s}_{c}.webp", f"src_{s} · {k} · GPT")}</div><div class="v-loc">{img(f"img/thumb/local/src_{s}_{c}.webp", f"src_{s} · {k} · 로컬", "ph loc")}</div>'
+            cells = "".join(f'<a class="cell c-{c} lk" href="src/src_{s}.html#{c}" title="src_{s} · {k} 구조 분해 보기"><div class="v-gpt">{img(f"img/thumb/full/src_{s}_{c}.webp", f"src_{s} · {k} · GPT", strip=True)}</div><div class="v-loc">{img(f"img/thumb/local/src_{s}_{c}.webp", f"src_{s} · {k} · 로컬", "ph loc", strip=True)}</div>'
                             f'<div class="cap"><b>{k}</b><span class="more">자세히 보기 →</span></div></a>' for c, k in CH)
             rows.append(f'<div class="row"><a class="rl go" href="src/src_{s}.html"><b>src_{s}</b><span class="gobtn">구조 분해 보기 →</span><small>열 가지 분석 · 프롬프트</small></a>{cells}</div>')
         secs.append(f'''<section class="grp" data-g="{g}" id="{g}">
