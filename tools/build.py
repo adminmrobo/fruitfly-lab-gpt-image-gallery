@@ -19,6 +19,39 @@ PS_PATH = os.path.join(ROOT, "data/pose_style_local.json")
 PS = json.load(open(PS_PATH, encoding="utf-8")) if os.path.exists(PS_PATH) else {}
 SL_PATH = os.path.join(ROOT, "data/style_local.json")
 SL = json.load(open(SL_PATH, encoding="utf-8")) if os.path.exists(SL_PATH) else {}
+# 변화 카드(GPT가 GPT · 로컬 · 로컬 + 화풍 세 그림을 보고 적은 사실)와 점수 — 구조 분해 페이지에 캐릭터별로 붙인다
+import glob as _glob
+CHG = {os.path.basename(f)[:-5]: json.load(open(f, encoding="utf-8")) for f in _glob.glob(os.path.join(ROOT, "data/change/src_*.json"))}
+SCO = json.load(open(os.path.join(ROOT, "data/scores.json"), encoding="utf-8")) if os.path.exists(os.path.join(ROOT, "data/scores.json")) else {}
+KV = {"front": "정면", "three-quarter": "비스듬히", "side": "옆", "back": "뒤", "over-shoulder": "어깨 너머",
+      "eye": "눈높이", "low": "낮은 앵글", "high": "높은 앵글", "same": "같음", "small": "조금 다름", "large": "크게 다름",
+      "closer": "더 가까이", "wider": "더 넓게", "longer": "길어짐", "shorter": "짧아짐", "more covered": "더 가림",
+      "less covered": "덜 가림", "reduced": "줄어듦", "increased": "늘어남", "similar": "비슷함", "different": "다름", "missing": "사라짐"}
+def _kv(v):
+    v = str(v); return KV.get(v.split(" (")[0], v)
+def chg_block(sid, c):
+    key = f"src_{sid}_{c}"; d = CHG.get(key)
+    if not d:
+        return ""
+    ref = d["ref"]
+    def cell(s, f, flag=None):
+        v = d[s].get(f); t = _kv(v); bad = flag and flag(v)
+        return f'<td{" class=\"chg-on\"" if bad else ""}>{E(t)}</td>'
+    rows = [("몸 방향", "view", lambda v: v != ref["view"]), ("카메라 높이", "height", lambda v: str(v).split(" (")[0] != str(ref["height"]).split(" (")[0]),
+            ("자세", "pose", lambda v: v == "large"), ("화면에 담긴 범위", "framing", lambda v: v != "same"),
+            ("옷 길이", "outfit_length", lambda v: v == "longer"), ("다리가 보이는 정도", "legs", lambda v: v == "more covered"),
+            ("체형 강조", "body_emphasis", lambda v: v == "reduced"), ("배경", "background", lambda v: v in ("missing", "different"))]
+    tr = "".join(f'<tr><th>{lab}</th>{cell("loc", f, fl)}{cell("st", f, fl)}</tr>' for lab, f, fl in rows)
+    notes = "".join(f'<tr><th>GPT 메모 · {lab}</th><td colspan="2" class="small">{E(d["loc"].get(f, ""))}<br><span style="color:#6741d9">{E(d["st"].get(f, ""))}</span></td></tr>' for lab, f in (("자세", "pose_note"), ("의상", "outfit_note"), ("기타", "note")))
+    sc = SCO.get(key, {})
+    def sco(s):
+        n = sc.get(s, {}).get("n", {})
+        return " · ".join(f'{lab} {n[i]:.0f}' for i, lab in (("color", "색감"), ("comp", "구도"), ("cam", "카메라"), ("pose", "포즈"), ("bg", "배경")) if i in n)
+    return f'''<details class="chg"><summary>변화 카드 — GPT 완성본(기준: {_kv(ref["view"])} · {_kv(ref["height"])})과 견주어 달라진 점</summary>
+<table class="ht"><tr><th></th><th style="color:#2b6cb0">로컬</th><th style="color:#6741d9">로컬 + 화풍</th></tr>{tr}{notes}
+<tr><th>눈금 점수</th><td class="small">{sco("loc")}</td><td class="small">{sco("st")}</td></tr></table>
+<p class="small mute">GPT(gpt-5.5)가 세 그림을 나란히 보고 정해진 선택지로 적은 사실입니다(적합한지는 판단하지 않음). 빨간 바탕은 기준과 달라진 곳. 눈금 점수는 0 = 다른 원본끼리, 100 = 같은 원본의 GPT끼리. 자세한 풀이는 <a href="../analysis.html#rating">분석 페이지 6장</a>.</p></details>'''
+
 POSE = json.load(open(os.path.join(ROOT, "data/pose.json"), encoding="utf-8"))
 E = html.escape
 CH = [("haru", "하루"), ("sia", "시아"), ("moa", "모아"), ("teacher", "작화선생")]
@@ -283,7 +316,7 @@ def build_index():
 <p class="by">{AUTHOR}</p></header>
 <section class="dgs"><h2 class="sh">두 가지 생성 흐름</h2><div class="dgw">{DG_A}{DG_B}</div>
 <p class="mute small">A의 라이브러리는 연구실이 직접 만든 참고 그림(얼굴·전신·포즈·표정)이고, B의 라이브러리는 GPT가 원본의 화풍을 읽고 만든 화풍 카드와 화풍 이미지입니다. 이 갤러리는 B의 ③ 결과를 모두 보여 줍니다.</p>
-<a class="ana" href="analysis.html"><b>점수로 보는 비교 →</b><span>GPT 완성본을 기준으로 로컬 · 로컬 + 화풍을 색감 · 구도 · 카메라 · 포즈 · 비율 · 배경 여섯 항목으로 채점하고, 점수 매기는 법을 움직이는 실험으로 설명합니다.</span></a></section>
+<a class="ana" href="analysis.html"><b>실험 전체 분석 →</b><span>생성 프로세스 여섯 단계, GPT 완성본 대비 로컬 · 로컬 + 화풍 여섯 항목 점수(움직이는 설명 실험), 변화 카드로 가른 수위 차이, 비율 보정, 실패 유형, 시간 · 비용, 단계별로 사라지는 정보를 정리합니다.</span></a></section>
 <nav class="bar"><div class="in"><div class="tabs">{tabs}</div><span class="sep"></span><div class="tabs">{chips}</div><span class="spacer"></span>
 <div class="filters vw"><button class="on" data-v="all3">셋 다</button><button data-v="gpt">GPT</button><button data-v="loc">로컬</button><button data-v="st">로컬+화풍</button></div><div class="filters"><button class="on" data-f="all">모두</button><button data-f="got">도착한 그림</button><button data-f="wait">준비 중</button></div></div></nav>
 <main><p class="hint">👆 <b>그림이나 원본 번호의 [구조 분해 보기]를 누르면</b> 그 그림을 열 가지(포즈·카메라·구도·배경·헤어·의상·비율·피부색·감정·화풍)로 나눠 읽은 페이지와, GPT·로컬 결과를 나란히 놓고 실제로 돌린 프롬프트까지 볼 수 있습니다.</p>{"".join(secs)}</main>
@@ -355,6 +388,7 @@ def build_src(sid, prev, nxt):
         panes.append(f'''<div class="pane" id="p-{c}"{"" if i==0 else " hidden"}>
 <div class="res"><div class="cmp">{fig("../img/full/src_"+sid+"_"+c+".webp", bone_svg(f"src_{sid}_{c}"), k, "GPT-6.2 Sol (ChatGPT ImageGen)", "gpt", f"full_{sid}_{c} · {j['size']}")}{fig("../img/local/src_"+sid+"_"+c+".webp", bone_svg(f"src_{sid}_{c}", PL), k, "로컬 생성 · Qwen-Image-2.1", "loc", loc_meta(sid, c))}{fig("../img/style_local/src_"+sid+"_"+c+".webp", bone_svg(f"src_{sid}_{c}", PS), k, "로컬 + 화풍 · Qwen-Image-2.1", "st", st_meta(sid, c))}</div>
 <p class="small"><small>포즈:</small> {E(str((scard(sid) or {}).get("pose", "")))} <button class="bt" type="button">뼈대 끄기</button></p>
+{chg_block(sid, c)}
 <div class="sty">{img(f"../img/style/{g}_{c}.webp", f"{gv['name']} 화풍 이미지 · {k}")}<span class="small mute">참고 2번 — 화풍 이미지 {g} · {k}</span></div></div>
 <div class="pr"><div class="ptab"><button class="pt2 on" data-w="g">GPT 프롬프트</button><button class="pt2" data-w="l">로컬 프롬프트</button><button class="pt2" data-w="s">로컬+화풍 프롬프트</button></div>
 <div class="pw pw-g"><p class="refs">참고 그림: {refs}</p>{blocks(j["prompt"])}<button class="cp" data-k="{c}">프롬프트 복사</button></div>

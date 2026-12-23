@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """점수 분석 페이지 analysis.html 빌드.   python3 tools/build_analysis.py
 점수는 tools/score.py 가 만든 data/scores.json, 사실값은 data/analysis_facts.json 을 쓴다."""
-import html, json, math, os, re
+import collections, html, json, math, os, re
 import numpy as np, cv2
 from PIL import Image
 
@@ -281,6 +281,141 @@ def rf(lab, s):
 k556 = "src_556_haru"
 HEAD556 = f'<div class="three">{pic("gpt", k556, lambda w, h: bones("gpt", k556, w, h, COL["gpt"]))}{pic("loc", k556, lambda w, h: bones("loc", k556, w, h, COL["loc"]))}{pic("st", k556, lambda w, h: bones("st", k556, w, h, COL["st"]))}</div>'
 
+
+# ---------------------------------------------------------------- 실험 전체(1 · 8 · 9 · 10장)
+GAL = J("gallery.json")
+RT = J("ratio_test.json") if os.path.exists(os.path.join(ROOT, "data/ratio_test.json")) else {}
+LOC = J("local.json")
+GROUPS = GAL["groups"]
+def grp_of(sid): return GAL["src"][sid]["group"]
+
+def flow_html():
+    st = [("① 원본 분석", "관절점 17개 · 장면 카드(GPT) · 화풍 묶음 11개", "#868e96"),
+          ("② 구조 라이브러리", "얼굴 그림 · 전신 · 막대 인형 · GPT 화풍 이미지 44장 · 화풍 카드", "#868e96"),
+          ("③ 프롬프트 구조화", "GPT: 참고 그림 순서 지시 / 로컬: 8줄 구조 문장", "#868e96"),
+          ("④ 생성", "GPT 완성본 · 로컬 · 로컬 + 화풍(같은 시드)", "#868e96"),
+          ("⑤ 평가 · 피드백", "여섯 항목 점수 · 변화 카드(GPT) · 비율 보정 다시 그리기", "#868e96"),
+          ("⑥ 검증", "독립 재계산 · 공식 단위 시험 · 온톨로지", "#868e96")]
+    boxes = "".join(f'<div class="fb"><b>{a}</b><span>{b}</span></div>' + ('<div class="fa">→</div>' if i < len(st) - 1 else "") for i, (a, b, c) in enumerate(st))
+    grows = "".join(f'<tr><td>{g}</td><td>{E(v["name"])}</td><td>{len(v["members"])}</td><td>{" · ".join(v["reps"])}</td></tr>' for g, v in GROUPS.items())
+    ten = [("포즈", "관절점 17개(YOLO11-pose). 못 잡은 4장은 사람이 짚어 보충"), ("카메라", "장면 카드: 샷 · 몸 방향 · 카메라 높이"), ("구도", "관절점: 얼굴의 3분할 위치, 인물이 차지하는 높이·너비"),
+           ("배경", "장면 카드"), ("헤어", "장면 카드(색 제외)"), ("의상", "장면 카드(옷과 색)"), ("비율", "관절점: 어깨 ÷ 엉덩이, 다리 ÷ 상체"),
+           ("피부색 비율", "색으로 잰 값 / 관절점 영역 안에서 잰 값"), ("감정", "장면 카드: 표정 · 세기 · 시선"), ("화풍", "화풍 카드: 선 · 명암 · 빛 · 질감 · 색 코드")]
+    tenr = "".join(f"<tr><td>{i+1}</td><td>{a}</td><td>{b}</td></tr>" for i, (a, b) in enumerate(ten))
+    return f'''<div class="flow">{boxes}</div>
+<h3>실험 설계</h3>
+<ul><li><b>원본:</b> 85파일에서 내용이 같은 3파일을 뺀 82장(src_509~590). 같은 원본이 두 번 들어간 549 · 579 · 589는 로컬 결과를 함께 씁니다. 두 명이 나오는 원본 3장(537 · 557 · 573)은 한 작업에 두 캐릭터를 그려, 작업은 322개 · 자리는 328개입니다. 원본 그림은 싣지 않습니다.</li>
+<li><b>캐릭터:</b> 하루 · 시아 · 모아 · 작화선생 네 명 × 원본 82장 = 328자리.</li>
+<li><b>세 방식:</b> GPT 완성본(참고 그림 1 원본 · 2 화풍 이미지 · 3 얼굴) / 로컬(Qwen-Image-2.1, 8줄 구조 문장 + 얼굴 · 전신 · 막대 인형) / 로컬 + 화풍(로컬과 같은 문장·시드에 GPT 화풍 이미지와 화풍 카드 문장을 더함).</li>
+<li><b>두 흐름:</b> 갤러리 첫 화면의 다이어그램 A(연구실이 만든 구조 라이브러리 → 로컬)와 B(GPT가 만든 구조 라이브러리 → GPT 완성본 → 로컬 + 화풍). 이 분석은 B 흐름의 결과를 잽니다.</li></ul>
+<h3>화풍 묶음 11개 — 원본 픽셀의 대표색 · 채도 · 밝기 · 대비로 묶음</h3>
+<table class="tb small"><thead><tr><th>묶음</th><th>이름</th><th>원본 수</th><th>대표 원본(화풍 이미지에 씀)</th></tr></thead>{grows}</table>
+<h3>구조 분해 열 가지 — 원본마다 이렇게 나눠 읽었습니다 (<a href="src/src_509.html">예: src_509</a>)</h3>
+<table class="tb small"><thead><tr><th>번호</th><th>항목</th><th>얻은 방법</th></tr></thead>{tenr}</table>
+<p class="small mute">장면 카드 82장과 화풍 카드 93장은 GPT가 원본을 읽고 적은 글입니다. GPT 완성본 프롬프트에는 화풍 카드 글을 넣지 않고 "2번 그림의 화풍을 따르라"는 지시만 넣었습니다.</p>'''
+
+def group_html():
+    rows = []
+    for g, v in GROUPS.items():
+        keys = {k for k in S if grp_of(k.split("_")[1]) == g}
+        c = {s: med(s, "color", keys=keys)[0] for s in ("loc", "st")}
+        o = {s: overall(s, keys=keys)[0] for s in ("loc", "st")}
+        better = np.mean([S[k]["st"]["raw"]["color"] > S[k]["loc"]["raw"]["color"] for k in keys])
+        rows.append((g, v["name"], len(keys), c, o, better))
+    tr = "".join(f'<tr><td>{g}</td><td>{E(n)}</td><td>{k}</td><td>{c["loc"]:.1f}</td><td><b>{c["st"]:.1f}</b></td><td>{b*100:.0f}%</td><td>{o["loc"]:.1f}</td><td>{o["st"]:.1f}</td></tr>' for g, n, k, c, o, b in rows)
+    best = max(rows, key=lambda r: r[3]["st"] - r[3]["loc"]); worst = min(rows, key=lambda r: r[3]["st"] - r[3]["loc"])
+    return f'''<h3>화풍 묶음별 — 화풍 참고 그림이 어디서 잘 듣나</h3>
+<table class="tb small"><thead><tr><th>묶음</th><th>이름</th><th>자리</th><th class="c-loc">색감 로컬</th><th class="c-st">색감 로컬 + 화풍</th><th>로컬 + 화풍이 더 높은 비율</th><th class="c-loc">전체 로컬</th><th class="c-st">전체 로컬 + 화풍</th></tr></thead>{tr}</table>
+<p class="small mute">눈금 점수 중앙값. 색감이 가장 많이 오른 묶음은 {best[0]} {E(best[1])}(+{best[3]["st"]-best[3]["loc"]:.1f}), 가장 적게 오른(또는 내린) 묶음은 {worst[0]} {E(worst[1])}({worst[3]["st"]-worst[3]["loc"]:+.1f})입니다. 묶음마다 자리가 16~48개라 묶음별 값은 흔들림이 큽니다.</p>'''
+
+def ratio_html():
+    if not RT:
+        return '<div class="todo">비율 보정 결과가 오면 채웁니다.</div>'
+    n = len(RT); first = sum(len(v["tries"]) == 1 for v in RT.values()); tries = sum(len(v["tries"]) for v in RT.values())
+    why = collections.Counter(t["verdict"] for v in RT.values() for t in v["tries"] if not t["chosen"])
+    hours = sum(t["sec"] for v in RT.values() for t in v["tries"]) / 3600
+    bef = [(k, S[v["gallery_key"]]["st"]["head_sh"]) for k, v in RT.items()]
+    aft = [(k, v["yolo"]["head_sh"] if v["yolo"] else None) for k, v in RT.items()]
+    pas = lambda xs: (sum(.8 <= x <= 1.3 for _, x in xs if x is not None), sum(x is not None for _, x in xs))
+    bp, ap = pas(bef), pas(aft)
+    both = [(b, a) for (_, b), (_, a) in zip(bef, aft) if a is not None and b is not None]
+    out_b = sum(not (.8 <= b <= 1.3) for b, a in both); out_a = sum(not (.8 <= a <= 1.3) for b, a in both)
+    redo = [k for k, v in RT.items() if len(v["tries"]) > 1]
+    pics = "".join(f'<div class="exg"><h4>{E(k)} · {" → ".join(f"{t["head_sh_server"]:.2f} {E(t["verdict"])}" for t in RT[k]["tries"])}</h4><div class="two">{pic("st", RT[k]["gallery_key"], cap="<b style=\"color:#6741d9\">로컬 + 화풍(보정 전)</b>")}{rpic(k)}</div></div>' for k in redo)
+    return f'''<h3>비율 보정 시험 — 화풍 묶음 대표 44장</h3>
+<p>머리 점이 빠진 가이드에 머리를 어림해 넣고(연회색 타원), "가이드의 머리 = 성인 머리 크기(키의 약 1/7)" 문장을 더한 뒤, 그린 그림의 머리/어깨를 재서 0.80~1.30을 벗어나면 "머리를 더 작게/크게" 문장과 새 시드로 다시 그렸습니다(최대 3번). 프롬프트 나머지·화풍 이미지·첫 시드는 로컬 + 화풍과 같습니다.</p>
+<table class="tb"><thead><tr><th></th><th class="c-st">보정 전(로컬 + 화풍)</th><th style="color:#2b8a3e">보정 후</th></tr></thead>
+<tr><td>머리/어깨를 잴 수 있었던 그림</td><td>{bp[1]}/{n}</td><td>{ap[1]}/{n}</td></tr>
+<tr><td>기준 통과</td><td>{bp[0]}/{bp[1]} = {bp[0]/bp[1]*100:.0f}%</td><td>{ap[0]}/{ap[1]} = {ap[0]/ap[1]*100:.0f}%</td></tr>
+<tr><td>둘 다 잰 {len(both)}장 중 기준 밖</td><td>{out_b}</td><td>{out_a}</td></tr>
+<tr><td>머리/어깨 중앙값</td><td>{np.median([b for b, a in both]):.3f}</td><td>{np.median([a for b, a in both]):.3f}</td></tr>
+<tr><td>한 번에 통과 · 다시 그린 그림</td><td>—</td><td>{first} · {n-first} (시도 모두 {tries}번, 머리 작음 {why.get("머리 작음",0)} · 머리 큼 {why.get("머리 큼",0)})</td></tr>
+<tr><td>걸린 시간</td><td>—</td><td>{hours:.1f}시간 (시도 한 번 중앙값 {np.median([t["sec"] for v in RT.values() for t in v["tries"]]):.0f}초)</td></tr></table>
+<p class="small mute">보정 전후 모두 갤러리와 같은 관절점 도구(YOLO11-pose)로 다시 재서 견줬습니다. 서버의 판정(rtmlib 관절점)으로는 44장 모두 통과입니다.</p>
+<ul><li><b>효과는 작습니다.</b> 원래 로컬 + 화풍도 머리 크기는 대부분 기준 안이었습니다. 다시 그리는 고리가 움직인 그림은 {n-first}장뿐이고, 머리가 조금 작아지는 쪽으로 옮겨 갔습니다.</li>
+<li>잴 수 있었던 그림이 {bp[1]}장에서 {ap[1]}장으로 늘었습니다. 얼굴·어깨가 더 또렷해졌을 수 있지만, 44장으로는 우연과 가르기 어렵습니다.</li>
+<li>src_556처럼 어색해 보이는 그림은 머리 <b>크기</b>보다 머리 위치·목 길이 쪽 문제로 보여, 이 고리로는 고쳐지지 않습니다. 정보가 사라지는 곳은 앞 단계(①·③)라는 10장의 정리와 같은 결론입니다.</li></ul>
+<h4>다시 그린 {len(redo)}장 — 왼쪽 보정 전, 오른쪽 보정 후(시도별 서버 판정)</h4>{pics}
+<div class="todo"><b>전체판(진행 중):</b> 나머지 278작업(원본 82장 모두의 머리 넣은 가이드, 처음에 가이드가 없던 529 · 549 포함)을 로컬 서버에서 그리고 있습니다. 결과가 오면 이 표를 328자리로 바꿉니다.</div>'''
+
+def rpic(k):
+    v = RT[k]; p = os.path.join(ROOT, "img/thumb/ratio", k + ".webp"); w, h = Image.open(p).size
+    y = v["yolo"]; ov = ""
+    if y:
+        kk = [[a / y["w"] * w, b / y["h"] * h, c] for a, b, c in y["kp"]]
+        ov = "".join(f'<line x1="{kk[i][0]:.1f}" y1="{kk[i][1]:.1f}" x2="{kk[j][0]:.1f}" y2="{kk[j][1]:.1f}" stroke="#2b8a3e" stroke-width="3"/>' for i, j in LIMBS if kk[i][2] > .3 and kk[j][2] > .3)
+    return f'<figure class="pic"><svg viewBox="0 0 {w} {h}"><image href="img/thumb/ratio/{k}.webp" width="{w}" height="{h}"/>{ov}</svg><figcaption><b style="color:#2b8a3e">비율 보정 후</b> · {E(k)}</figcaption></figure>'
+
+def fail_html():
+    cat = [("배경이 사라짐(흰 바탕)", "배경", "화풍 이미지의 빈 배경이 따라옴", "② 구조 라이브러리"),
+           ("장면 카드 오류", "plain white", "GPT 장면 카드가 배경을 잘못 적음", "① 원본 분석"),
+           ("바닥 없이 떠 있음", "허공", "앉을 곳이 문장에 없음", "③ 프롬프트"),
+           ("콜라주 · 인물 중복", "콜라주|세 명", "화풍 이미지 여러 장이 장면을 나눔", "② 구조 라이브러리"),
+           ("팔 · 소품이 빠짐", "우산|팔 하나", "생성 중 신체·소품 누락", "④ 생성"),
+           ("다리 해부가 어색함", "다리가", "생성 중 해부 오류", "④ 생성")]
+    red = {k: v["redo"] for k, v in SL.items() if v.get("redo")}
+    used, rows = set(), []
+    for nm, pat, why, stage in cat:
+        ks = [k for k, r in red.items() if re.search(pat, r) and k not in used and not (nm.startswith("배경") and "plain white" in r)]
+        used |= set(ks)
+        fix = red[ks[0]].split("→")[-1].strip() if ks and "→" in red[ks[0]] else "배경 줄 강화 + 화풍 이미지의 배경은 무시하라는 문장"
+        rows.append(f'<tr><td>{nm}</td><td>{" · ".join(f"<a href=\"src/src_{k.split("_")[1]}.html#{k.split("_")[2]}\">{k[4:]}</a>" for k in ks)}</td><td>{why}</td><td>{E(fix)}</td><td>{stage}</td></tr>')
+    left = [k for k in red if k not in used]
+    return f'''<p>로컬 + 화풍에서 결함이 있어 시드를 바꿔 다시 그린 기록 {len(red)}자리를 유형으로 나눴습니다. 결함 그림은 지우고 쓰지 않았습니다. GPT 쪽은 완성본 6장(541 네 명, 513 · 548 작화선생)을 다시 그렸습니다.</p>
+<table class="tb small"><thead><tr><th>실패 유형</th><th>자리</th><th>원인</th><th>고친 방법</th><th>생긴 단계</th></tr></thead>{"".join(rows)}</table>
+{"<p class='small mute'>유형에 넣지 못한 자리: " + ", ".join(left) + "</p>" if left else ""}
+<ul><li>배경 손실과 콜라주는 <b>화풍 참고 그림을 더할 때 생기는 부작용</b>입니다. 색감은 지켜 주지만 장면 구성을 흔들 수 있어, 화풍 이미지는 배경이 있는 것으로 만들거나 "배경은 무시" 문장을 함께 써야 합니다.</li>
+<li>장면 카드 오류(526)는 GPT가 원본을 잘못 읽은 경우로, ① 단계의 오류가 끝까지 전해진 사례입니다.</li></ul>'''
+
+def cost_html():
+    ls = [float(v["sec"]) for v in LOC.values() if v.get("sec")]; ss = [float(v["sec"]) for v in SL.values() if v.get("sec")]
+    tin = sum(c.get("_usage", {}).get("input", 0) for c in CHG.values()); tout = sum(c.get("_usage", {}).get("output", 0) for c in CHG.values())
+    rts = [t["sec"] for v in RT.values() for t in v["tries"]]
+    rows = [("② 로컬 그리기", f"{np.median(ls):.0f}초", f"{sum(ls)/3600:.1f}시간 · {len(ls)}자리", "RTX 5060 Ti, Qwen-Image-2.1 25단계, 장당 요금 없음"),
+            ("④ 로컬 + 화풍 그리기", f"{np.median(ss):.0f}초", f"{sum(ss)/3600:.1f}시간 · {len(ss)}자리", "참고 그림 한 장이 더해져 약 1.8배"),
+            ("⑤ 비율 보정(시험 44장)", f"{np.median(rts):.0f}초/시도" if rts else "—", f"{sum(rts)/3600:.1f}시간 · 시도 {len(rts)}번" if rts else "—", "재기(관절점 + 얼굴) 포함"),
+            ("⑤ 변화 카드(GPT, 328쌍)", "약 15~26초", f"입력 {tin:,} · 출력 {tout:,} 토큰", "gpt-5.5, 그림 작게 보기(detail low)"),
+            ("③ GPT 완성본(372장)", "—", "그림 생성 API(장당 요금)", "gpt-image 계열, 금액은 사용량 화면 기준")]
+    tr = "".join(f"<tr><td>{a}</td><td>{b}</td><td>{c}</td><td class='small'>{d}</td></tr>" for a, b, c, d in rows)
+    return f'''<table class="tb"><thead><tr><th>단계</th><th>한 장(중앙값)</th><th>전체</th><th>조건</th></tr></thead>{tr}</table>
+<p class="small mute">로컬 시간은 생성 기록(초)에서 그대로 모았습니다. 같은 카드에서 그림 한 장을 25단계로 그리는 순수 시간은 약 43초입니다(생성형 AI 시리즈 03 실측). 이 실험은 참고 그림이 여러 장이라 더 걸립니다.</p>'''
+
+def loss_html():
+    cs = lambda f, s: sum(f(CHG[k][s]) for k in CHG)
+    hc = [k for k in CHG if CHG[k]["ref"]["height"] != "eye"]
+    rows = [("① 원본 분석", f'머리 점 2개 미만 {FACT["head_missing"]}/{FACT["n_src"]}, 코를 찾은 원본 {FACT["nose_found"]}장, 손으로 보충 {len(FACT["manual"])}장, 장면 카드 오류 1건', "관절점 검출기를 그림 속 인물에 맞추기, 머리 어림"),
+            ("② 구조 라이브러리", f'포즈 가이드 없음 2원본(8자리), 화풍 이미지 부작용(배경 손실 4 · 콜라주·중복 4자리)', "배경이 있는 화풍 이미지, 가이드 보충"),
+            ("③ 프롬프트", f'"정면 눈높이" {eye}/{n_sl}, 앵글이 눈높이로 바뀜 {sum(CHG[k]["st"]["height"]=="eye" for k in hc)}/{len(hc)}, 포즈 문장 단순화', "장면 카드의 카메라·포즈를 그대로 넣기(다음 실험)"),
+            ("④ 생성", f'포즈 눈금 {M["loc"]["pose"][0]:.1f} / {M["st"]["pose"][0]:.1f}, 체형 강조 줄어듦 {cs(lambda c: c["body_emphasis"]=="reduced","st")}/328, 옷 길어짐 {cs(lambda c: c["outfit_length"]=="longer","st")}/328', "모델 성향 — 문장으로 고치기 어려움"),
+            ("⑤ 평가 · 피드백", "비율 보정: 통과율 거의 그대로, 다시 그린 그림 6/44", "머리 위치·목 길이까지 재는 고리"),
+            ("⑥ 검증", "관절점 신뢰도 반올림 오류 발견(14쌍 포즈 최대 6.1점)", "독립 재계산을 기본 단계로")]
+    tr = "".join(f"<tr><td><b>{a}</b></td><td>{b}</td><td>{c}</td></tr>" for a, b, c in rows)
+    return f'''<table class="tb"><thead><tr><th>단계</th><th>사라지거나 흔들린 정보(근거)</th><th>고칠 방향</th></tr></thead>{tr}</table>
+<div class="three3"><b>정리:</b> 원본의 포즈·앵글 정보는 주로 <b>① 원본 분석(관절점 누락)</b>과 <b>③ 프롬프트(정면 눈높이 고정)</b>에서 사라지고, <b>④ 생성</b>에서는 체형 강조가 줄고 옷이 길어지는 모델 성향이 더해집니다. 화풍(색감)은 <b>② 구조 라이브러리</b>에 화풍 참고 그림을 더하면 지켜집니다. 뒤 단계(⑤)의 머리 크기 보정만으로는 앞에서 사라진 정보를 되살리기 어렵습니다. 그래서 다음 실험은 ③의 카메라·포즈 문장을 원본대로 되살려 다시 그리는 것입니다.</div>'''
+
+FLOW_HTML, GROUP_HTML, FAIL_HTML, COST_HTML = flow_html(), group_html(), fail_html(), cost_html()
+
+RATIO_HTML, LOSS_HTML = ratio_html(), loss_html()
 # ---------------------------------------------------------------- 본문
 CSS = open(os.path.join(ROOT, "tools/site.css"), encoding="utf-8").read()
 PAGE_CSS = r"""
@@ -316,7 +451,7 @@ h3{font-size:18px;margin:22px 0 8px}h4{font-size:14px;margin:12px 0 6px}
 .exg{margin:10px 0 16px}.hist{width:100%;max-width:560px;height:auto}
 .case{border-top:1px dashed var(--line);padding-top:8px;margin-top:12px}.case h4 a{font-weight:400;color:var(--link);font-size:13px}
 .pulse{animation:pl 1.6s ease-in-out infinite}@keyframes pl{50%{opacity:.35}}
-.sig{color:#e03131}.todo{background:#e7f5ff;border:1px dashed #1971c2;border-radius:10px;padding:10px 14px;font-size:14px}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:stretch;margin:10px 0}.fb{flex:1 1 140px;border:2px solid var(--st);border-radius:10px;padding:8px 10px;background:#f8f6ff;display:flex;flex-direction:column;gap:4px}.fb b{font-size:14px}.fb span{font-size:12px;color:var(--mute)}.fa{align-self:center;color:var(--st);font-weight:700}.sig{color:#e03131}.todo{background:#e7f5ff;border:1px dashed #1971c2;border-radius:10px;padding:10px 14px;font-size:14px}
 .refs li{margin:6px 0;font-size:13.5px}.refs a{color:var(--link);word-break:break-all}
 .toc{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.toc a{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:13px;text-decoration:none}.toc a:hover{border-color:var(--st)}
 @media(max-width:760px){.wrap{padding:0 14px}.lab{grid-template-columns:1fr}.three{grid-template-columns:1fr 1fr}.tb{font-size:12px}.tb th,.tb td{padding:5px 4px}header.ah h1{font-size:24px}}
@@ -328,10 +463,10 @@ HEAD = ('<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="
 
 BODY = f'''<div class="wrap"><header class="ah"><p class="nav"><a href="index.html">← 갤러리로</a></p>
 <div class="eyebrow">Fruit Fly Lab · Score Analysis</div>
-<h1>점수로 보는 비교 — GPT 완성본 대비 로컬 · 로컬 + 화풍</h1>
+<h1>실험 전체 분석 — 생성 프로세스와 GPT 완성본 대비 로컬 · 로컬 + 화풍</h1>
 <p class="lede">GPT 완성본 328장을 <b>기준(정답)</b>으로 두고, 같은 원본·같은 캐릭터를 로컬 Qwen-Image-2.1로 그린 그림(로컬)과 화풍 이미지를 참고 그림으로 더해 그린 그림(로컬 + 화풍)이 얼마나 같은지 여섯 항목으로 채점했습니다.</p>
 <p class="by">{AUTHOR}</p>
-<nav class="toc"><a href="#sum">세 줄 요약</a><a href="#how">점수 매기는 법</a><a href="#items">여섯 항목</a><a href="#res">결과</a><a href="#pose">포즈가 낮은 까닭</a><a href="#rating">수위 차이로 달라진 점</a><a href="#head">머리 점과 비율</a><a href="#refs">참고 문헌</a></nav></header>
+<nav class="toc"><a href="#sum">세 줄 요약</a><a href="#flow">생성 프로세스</a><a href="#how">점수 매기는 법</a><a href="#items">여섯 항목</a><a href="#res">결과</a><a href="#pose">포즈가 낮은 까닭</a><a href="#rating">수위 차이로 달라진 점</a><a href="#head">머리 점과 비율</a><a href="#fail">실패 유형</a><a href="#cost">시간·비용</a><a href="#loss">단계별 정리</a><a href="#refs">참고 문헌</a></nav></header>
 
 <section class="s" id="sum"><h2><b>0</b>처음 오신 분께 — 세 줄 요약</h2>
 <ol class="three3"><li><b>무엇을:</b> GPT 그림을 정답으로 두고, 로컬 그림이 색감·구도·카메라·포즈·배경에서 얼마나 같은지 점수로 잽니다. 머리 크기 비율은 통과/불통과로 셉니다.</li>
@@ -339,7 +474,9 @@ BODY = f'''<div class="wrap"><header class="ah"><p class="nav"><a href="index.ht
 <li><b>까닭:</b> 관절점 추출의 한계, 포즈 가이드 없이 그린 그림, 프롬프트의 "정면 눈높이" 문장이 포즈 점수를 깎습니다. 변화 카드로 보면 체형 강조 줄어듦 · 옷 길어짐 · 다리 가림 같은 수위 관련 변화가 로컬 그림 대부분에서 일어났고, 이 변화는 포즈보다 <b>구도</b> 점수를 깎습니다. 앵글이 정면 눈높이로 바뀐 것은 프롬프트 탓, 체형 강조가 줄고 옷이 길어지는 것은 <b>모델 자체 성향</b>으로 보입니다.</li></ol>
 {TOP}</section>
 
-<section class="s" id="how"><h2><b>1</b>점수 매기는 법 — 회귀와 분류</h2>
+<section class="s" id="flow"><h2><b>1</b>생성 프로세스 전체 — 여섯 단계와 실험 설계</h2>{FLOW_HTML}</section>
+
+<section class="s" id="how"><h2><b>2</b>점수 매기는 법 — 회귀와 분류</h2>
 <p>지도학습 모델을 평가하는 두 가지 방식과 짝을 지으면 이해하기 쉽습니다. GPT 그림이 <b>정답</b>, 로컬 그림이 <b>예측</b>입니다.</p>
 <table class="tb"><thead><tr><th></th><th>회귀형 — 차이가 얼마나 큰가</th><th>분류형 — 통과했나</th></tr></thead>
 <tr><th>항목</th><td>화풍(색감) · 구도 · 카메라 · 포즈 · 배경</td><td>비율(머리/어깨), 변화 카드(바뀜/안 바뀜)</td></tr>
@@ -358,7 +495,7 @@ BODY = f'''<div class="wrap"><header class="ah"><p class="nav"><a href="index.ht
 {num3([f"포즈: 다른 원본끼리 {SCALE['pose'][0]:.1f}점, 같은 원본 GPT끼리 {SCALE['pose'][1]:.1f}점", f"로컬 원점수 {R['loc']['pose'][0]:.1f}점이면", f"({R['loc']['pose'][0]:.1f} − {SCALE['pose'][0]:.1f}) ÷ ({SCALE['pose'][1]:.1f} − {SCALE['pose'][0]:.1f}) × 100 = {(R['loc']['pose'][0]-SCALE['pose'][0])/(SCALE['pose'][1]-SCALE['pose'][0])*100:.1f}점"])}
 <p class="small mute">0점보다 낮으면 "다른 원본의 그림보다도 덜 비슷하다", 100점보다 높으면 "GPT끼리보다 더 비슷하다"는 뜻입니다. 0점·100점 기준은 원본 82장 × 캐릭터 짝 4쌍(328쌍)으로 쟀습니다(카메라는 관절점을 잡은 쌍만).</p></section>
 
-<section class="s" id="items"><h2><b>2</b>여섯 항목 — 무엇을, 어떻게 재나</h2>
+<section class="s" id="items"><h2><b>3</b>여섯 항목 — 무엇을, 어떻게 재나</h2>
 <p>항목마다 ① 무엇을 재나 ② 움직여 보는 실험 ③ 숫자로 한 번 해 보기 ④ 실제 그림 두 쌍 ⑤ 근거 문헌 ⑥ 주의할 점 순서로 봅니다.</p>
 
 <div class="item" id="i-color"><h3><span class="no">①</span>화풍(색감) — 색 분포가 겹치는 넓이</h3>
@@ -415,13 +552,13 @@ BODY = f'''<div class="wrap"><header class="ah"><p class="nav"><a href="index.ht
 {ref("mix", "색 차이는 표준 공식 CIEDE2000(Sharma·Wu·Dalal 2005, 참고 문헌 3). 가장자리 띠를 배경으로 보는 것과 30·20에서 0점이 되게 한 값은 자체 방식(예시값)입니다.")}
 <div class="warn">인물이 화면 끝까지 차 있으면 띠에 인물이 들어갑니다. 배경을 따로 오려 내는 방법(분할 모델)을 쓰면 더 정확해집니다.</div></div></section>
 
-<section class="s" id="res"><h2><b>3</b>결과 — 항목별 · 캐릭터별</h2>
+<section class="s" id="res"><h2><b>4</b>결과 — 항목별 · 캐릭터별</h2>
 <h3>항목별 눈금 점수(중앙값)</h3>{legend()}{CHART_ALL}
 <p class="small mute">빨간 바탕은 0점 아래(다른 원본의 그림보다도 덜 비슷함). 색감은 로컬 + 화풍이 높고, 나머지 항목은 둘이 비슷합니다.</p>
 <h3>포즈 눈금 점수 — 캐릭터별</h3>{legend()}{CHART_CH}
-<h3>비율 통과율 (분류)</h3>{CHART_RATIO}</section>
+<h3>비율 통과율 (분류)</h3>{CHART_RATIO}{GROUP_HTML}</section>
 
-<section class="s" id="pose"><h2><b>4</b>포즈 점수가 낮게 나오는 까닭</h2>
+<section class="s" id="pose"><h2><b>5</b>포즈 점수가 낮게 나오는 까닭</h2>
 <h3>① 애니 그림에서는 관절점을 뽑기가 어렵습니다</h3>
 <ul><li>원본 {fm['n_src']}장 중 코를 찾은 그림(신뢰도 0.3 이상)은 <b>{fm['nose_found']}장</b>, 머리 점(코·눈·귀)이 2개 미만인 그림이 <b>{fm['head_missing']}장({fm['head_missing']/fm['n_src']*100:.0f}%)</b>입니다.</li>
 <li>{len(fm['manual'])}장(src_{", src_".join(fm['manual'])})은 손으로 점을 보충했습니다.</li>
@@ -432,7 +569,7 @@ BODY = f'''<div class="wrap"><header class="ah"><p class="nav"><a href="index.ht
 <p>로컬 + 화풍 프롬프트 {n_sl}개 중 <b>{eye}개</b>에 <code>eye-level camera, facing the camera</code>(눈높이, 정면)가 들어 있습니다. 처음 로컬 작업 문장의 기본값이 그대로 따라온 것입니다. 포즈 문장도 장면 카드보다 단순해졌습니다.</p>
 <table class="tb"><thead><tr><th>그림</th><th>장면 카드(원본)</th><th>로컬 프롬프트</th></tr></thead>{"".join(f"<tr><td>src_{a}</td><td>{b}</td><td>{c}</td></tr>" for a, b, c in ex3)}</table></section>
 
-<section class="s" id="rating"><h2><b>5</b>수위 차이로 달라진 점</h2>
+<section class="s" id="rating"><h2><b>6</b>수위 차이로 달라진 점</h2>
 <p>원본과 GPT 완성본에는 낮은 앵글, 뒷모습, 무릎 세우기, 짧은 치마처럼 체형을 강조하는 구도가 있습니다. 로컬 그림에서는 이런 부분이 정면 눈높이·평범한 자세·긴 옷으로 바뀐 경우가 많고, 그만큼 포즈·구도·카메라 점수가 깎입니다. 이 갤러리는 수위를 따로 판단하지 않고, <b>무엇이 달라졌는지</b>만 셉니다.</p>
 <table class="tb"><thead><tr><th>변화 유형</th><th>예</th><th>깎이는 항목</th></tr></thead>
 <tr><td>① 체형 강조가 줄어듦</td><td>과장된 체형·몸에 붙는 옷 → 보통 체형·여유 있는 옷</td><td>비율 · 구도</td></tr>
@@ -442,16 +579,22 @@ BODY = f'''<div class="wrap"><header class="ah"><p class="nav"><a href="index.ht
 {CHG_HTML}
 <h3>작화선생 다섯 장</h3><p class="small mute">왼쪽부터 GPT · 로컬 · 로컬 + 화풍. 다섯 장 모두 원본의 특이한 앵글·자세가 로컬 프롬프트에서 정면 눈높이와 단순한 자세로 바뀌었습니다.</p>{CASES_HTML}</section>
 
-<section class="s" id="head"><h2><b>6</b>머리 점이 빠진 포즈 가이드와 신체 비율</h2>
+<section class="s" id="head"><h2><b>7</b>머리 점이 빠진 포즈 가이드와 신체 비율</h2>
 <p>원본에서 머리 점을 못 잡으면 막대 인형에 머리가 없습니다. 머리 크기(머리/어깨)가 기준을 벗어난 비율을 견줘 보면 다음과 같습니다.</p>
 <table class="tb"><thead><tr><th>원본의 머리 점</th><th class="c-loc">로컬 불통과</th><th class="c-st">로컬 + 화풍 불통과</th></tr></thead>
 <tr><td>빠짐 ({fm['head_missing']}장)</td><td>{rf('miss','loc')}</td><td>{rf('miss','st')}</td></tr>
 <tr><td>있음 ({fm['n_src']-fm['head_missing']}장)</td><td>{rf('have','loc')}</td><td>{rf('have','st')}</td></tr></table>
 <p>머리 <b>크기</b>만 보면 머리 점이 빠진 쪽이 더 나쁘지 않았습니다. src_556 하루처럼 어색해 보이는 그림은 머리 크기보다 <b>머리 위치·목 길이·몸 길이</b>가 달라진 경우로 보입니다. 지금 방법으로는 등신(키 ÷ 머리)이 앉은 자세와 관절점 오차 때문에 크게 흔들려 판정하지 못했습니다.</p>
 {HEAD556}
-<div class="todo"><b>다음 실험(진행 중):</b> 머리 점이 빠진 가이드에 어깨 위치로 머리를 추정해 그려 넣고, 그린 뒤 머리/어깨를 재서 벗어나면 고쳐 다시 그리는 "비율 보정" 세트(묶음 대표 44장)를 돌리고 있습니다. 결과가 오면 보정 전후를 여기에 싣습니다.</div></section>
+{RATIO_HTML}</section>
 
-<section class="s" id="refs"><h2><b>7</b>참고 문헌과 도구</h2><ol class="refs">
+<section class="s" id="fail"><h2><b>8</b>다시 그린 기록 — 프로세스 실패 유형</h2>{FAIL_HTML}</section>
+
+<section class="s" id="cost"><h2><b>9</b>단계별 시간 · 비용</h2>{COST_HTML}</section>
+
+<section class="s" id="loss"><h2><b>10</b>단계별로 사라지는 정보 — 정리</h2>{LOSS_HTML}</section>
+
+<section class="s" id="refs"><h2><b>11</b>참고 문헌과 도구</h2><ol class="refs">
 <li>COCO Keypoint Evaluation — OKS 정의와 관절점별 허용 폭. <a href="https://cocodataset.org/#keypoints-eval">cocodataset.org/#keypoints-eval</a></li>
 <li>Lin, T.-Y. 외 (2014). Microsoft COCO: Common Objects in Context. ECCV. — IoU 기반 검출 평가. <a href="https://arxiv.org/abs/1405.0312">arXiv:1405.0312</a></li>
 <li>Sharma, G., Wu, W., Dalal, E. N. (2005). The CIEDE2000 Color-Difference Formula. Color Research and Application 30(1), 21–30. <a href="https://hajim.rochester.edu/ece/sites/gsharma/ciede2000/">구현 노트</a></li>

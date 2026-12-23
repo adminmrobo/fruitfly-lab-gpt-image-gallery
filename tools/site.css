@@ -112,3 +112,8 @@ body.view-loc .v-st{display:none}body.view-gpt .v-st{display:none}
 .badge .bg-gpt{color:#ffa94d}.badge .bg-loc{color:#74c0fc}.badge .bg-st{color:#b197fc}
 
 .ana{display:flex;flex-direction:column;gap:4px;margin:14px 0 4px;padding:14px 18px;border:2px solid var(--st);border-radius:12px;background:#f3f0ff;text-decoration:none;color:var(--fg)}.ana b{color:var(--st);font-size:17px}.ana span{font-size:13.5px;color:var(--mute)}.ana:hover{background:#e5dbff}
+
+.chg{margin:8px 0;border:1px solid var(--line);border-radius:10px;padding:6px 12px;background:#fff}.chg summary{cursor:pointer;font-weight:700;font-size:14px}.chg .ht td,.chg .ht th{font-size:12.5px}.chg-on{background:#fff0f0;color:#c92a2a;font-weight:700}
+
+.ph,.res figure{overflow:hidden}.ph svg{overflow:hidden}
+@media(max-width:760px){.pane{grid-template-columns:1fr!important;display:block}.pane>*{min-width:0;max-width:100%}.pr{margin-top:10px}}
