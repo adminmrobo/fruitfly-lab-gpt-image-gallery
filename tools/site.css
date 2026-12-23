@@ -109,3 +109,4 @@ body.view-st .v-st{display:block}body.view-st .v-gpt,body.view-st .v-loc{display
 body.view-loc .v-st{display:none}body.view-gpt .v-st{display:none}
 .cmp{grid-template-columns:1fr 1fr 1fr}.pane{grid-template-columns:minmax(320px,640px) 1fr}
 @media(max-width:900px){.cmp{grid-template-columns:1fr 1fr}}
+.badge .bg-gpt{color:#ffa94d}.badge .bg-loc{color:#74c0fc}.badge .bg-st{color:#b197fc}

@@ -273,11 +273,11 @@ def build_index():
 <div class="row st"><div class="rl"><b>화풍 이미지</b><span>참고 그림 2번</span></div>{srow}</div>
 {"".join(rows)}</section>''')
     total = 44 + 328
-    body = f'''<header class="top"><div class="eyebrow">Fruit Fly Lab · GPT Image Gallery v0.1 · 시안</div>
-<div class="badge">이 갤러리의 그림 {total}장은 모두 <b>GPT-6.2 Sol (ChatGPT ImageGen)</b>로 생성했습니다</div>
-<h1>초파리 연구실 GPT 이미지 갤러리</h1>
-<p class="lede">새 원본 82장을 화풍 묶음 11개로 나누고, GPT로 만든 <b>화풍 이미지</b>를 참고 그림 삼아 하루·시아·모아·작화선생 네 명을 원본의 포즈·구도·배경 그대로 다시 그렸습니다. 원본 그림은 싣지 않습니다. 원본 번호를 누르면 열 가지로 나눠 읽은 구조 분해 페이지로 갑니다.</p>
-<div class="stats"><div><b>82</b>원본</div><div><b>11</b>화풍 묶음</div><div><b>44</b>화풍 이미지</div><div><b>328</b>완성본</div><div><b id="got">0</b>도착 / {total}</div></div>
+    body = f'''<header class="top"><div class="eyebrow">Fruit Fly Lab · Image Generation Comparison Gallery v1.0</div>
+<div class="badge"><b class="bg-gpt">GPT-6.2 Sol (ChatGPT ImageGen)</b> 372장 · <b class="bg-loc">로컬 생성 · Qwen-Image-2.1</b> 322장 · <b class="bg-st">로컬 + 화풍 · Qwen-Image-2.1</b> 322장</div>
+<h1>초파리 연구실 이미지 생성 비교 갤러리 — GPT · 로컬 · 로컬 + 화풍</h1>
+<p class="lede">새 원본 82장을 화풍 묶음 11개로 나누고, 하루·시아·모아·작화선생 네 명을 원본의 포즈·구도·배경 그대로 세 가지 방법으로 다시 그렸습니다. <b>GPT</b>는 GPT가 만든 화풍 이미지를 참고 그림으로 썼고, <b>로컬</b>은 연구실 참고 그림과 포즈 막대 인형으로 Qwen-Image-2.1에서 그렸으며, <b>로컬 + 화풍</b>은 같은 로컬 그림에 GPT의 화풍 이미지와 화풍 카드를 더해 같은 시드로 다시 그렸습니다. 원본 그림은 싣지 않습니다.</p>
+<div class="stats"><div><b>82</b>원본</div><div><b>11</b>화풍 묶음</div><div><b>44</b>화풍 이미지(GPT)</div><div><b>328</b>GPT 완성본</div><div><b>322</b>로컬</div><div><b>322</b>로컬 + 화풍</div><div><b>1,016</b>그림 모두</div></div>
 <p class="by">{AUTHOR}</p></header>
 <section class="dgs"><h2 class="sh">두 가지 생성 흐름</h2><div class="dgw">{DG_A}{DG_B}</div>
 <p class="mute small">A의 라이브러리는 연구실이 직접 만든 참고 그림(얼굴·전신·포즈·표정)이고, B의 라이브러리는 GPT가 원본의 화풍을 읽고 만든 화풍 카드와 화풍 이미지입니다. 이 갤러리는 B의 ③ 결과를 모두 보여 줍니다.</p></section>
@@ -287,13 +287,13 @@ def build_index():
 <footer><p>그림은 모두 GPT 이미지 API로 생성(라벨 <span class="lb gpt">GPT-6.2 Sol (ChatGPT ImageGen)</span>). 참고 그림은 1 원본(포즈·카메라·구도·배경·의상) · 2 같은 묶음의 화풍 이미지 · 3 캐릭터 얼굴 그림, 두 명 원본(src_537·557·573)은 4 짝 캐릭터 얼굴 그림을 더했습니다. 색 코드·채도·밝기·대비는 원본 픽셀에서 계산한 값입니다. 앞선 원본 508장은 <a href="{SRC_SITE}index.html">그림 한 장 구조 분해</a>에 있습니다.</p><p>{AUTHOR}</p></footer>
 <script>{JS_INDEX}</script></body></html>'''
     open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write(
-        page_head(t="초파리 연구실 GPT 이미지 갤러리", d="GPT로 만든 화풍 이미지와 완성본 372장을 화풍 묶음별로 보여 줍니다.") + body)
+        page_head(t="초파리 연구실 이미지 생성 비교 갤러리", d="같은 원본을 GPT · 로컬 Qwen · 로컬 + 화풍 세 가지로 다시 그린 1,016장을 화풍 묶음별로 비교합니다.") + body)
 
 
 JS_INDEX = r"""
 const $=(s,r=document)=>[...r.querySelectorAll(s)];
-function count(){document.getElementById('got').textContent=$('.ph.got').length}
-setInterval(count,800);
+
+
 let G='all',F='all';const C=new Set(['haru','sia','moa','teacher']);
 function apply(){$('.grp').forEach(s=>s.hidden=!(G==='all'||s.dataset.g===G));
  ['haru','sia','moa','teacher'].forEach(c=>$('.c-'+c).forEach(e=>e.hidden=!C.has(c)));
@@ -376,7 +376,7 @@ document.querySelectorAll('.bt').forEach(b=>b.onclick=()=>{{const on=document.bo
 document.querySelectorAll('.cp').forEach(b=>b.onclick=()=>{{navigator.clipboard.writeText(b.dataset.s?SP[b.dataset.s]:b.dataset.l?LP[b.dataset.l]:P[b.dataset.k]).then(()=>{{b.textContent='복사했습니다';setTimeout(()=>b.textContent='프롬프트 복사',1400)}})}});</script></body></html>'''
     os.makedirs(os.path.join(ROOT, "src"), exist_ok=True)
     open(os.path.join(ROOT, "src", f"src_{sid}.html"), "w", encoding="utf-8").write(
-        page_head(t=f"src_{sid} 구조 분해 — GPT 이미지 갤러리", d=f"원본 src_{sid}를 열 가지로 나눠 읽고 GPT 결과 네 장을 함께 보여 줍니다.") + body)
+        page_head(t=f"src_{sid} 구조 분해 — 이미지 생성 비교 갤러리", d=f"원본 src_{sid}를 열 가지로 나눠 읽고 GPT 결과 네 장을 함께 보여 줍니다.") + body)
 
 
 build_index()
