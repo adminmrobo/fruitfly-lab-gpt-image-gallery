@@ -35,10 +35,11 @@ def feats(s, key):
     b = max(2, round(.08 * sm.shape[1]))
     ring = np.ones(sm.shape[:2], bool); ring[b:-b, b:-b] = False
     L = cv2.cvtColor(sm, cv2.COLOR_BGR2LAB).astype(np.float32)
-    f["bg"] = [round(float(x), 1) for x in L[ring].mean(0)]; f["bg_detail"] = float(g[ring].std() / 2.55)
+    f["bg"] = [float(x) for x in L[ring].mean(0)]   # 반올림하지 않음(검증에서 찾은 문제: 중간 반올림이 점수를 바꿈)
+    f["bg_detail"] = float(g[ring].std() / 2.55)
     if v and v["people"]:
         kp = [[a * w / v["w"], c_ * h / v["h"], cf] for a, c_, cf in v["people"][0]]
-        f["kp"] = [[round(a / w, 4), round(c_ / h, 4), round(cf, 2)] for a, c_, cf in kp]
+        f["kp"] = [[a / w, c_ / h, cf] for a, c_, cf in kp]   # 신뢰도를 반올림하면 0.304가 0.30이 되어 문턱 0.3에서 빠짐 → 반올림 안 함
         pts = [p for p in kp if ok(p)]
         if len(pts) >= 5:
             xs, ys = [p[0] / w for p in pts], [p[1] / h for p in pts]
@@ -94,22 +95,22 @@ def score(G, X):
     sc, why = {}, {}
     # 1 화풍(색감): 색상 18 × 채도 8 묶음 색 분포가 겹치는 넓이 (Swain & Ballard 1991 히스토그램 교집합)
     inter = float(cv2.compareHist(G["hs"], X["hs"], cv2.HISTCMP_INTERSECT))
-    sc["color"] = round(inter * 100, 1); why["color"] = {"overlap": round(inter, 3)}
+    sc["color"] = inter * 100; why["color"] = {"overlap": round(inter, 3)}
     # 2 구도: 인물 상자 IoU (겹친 넓이 ÷ 합친 넓이, COCO 검출 평가와 같은 계산)
     if "box" in G and "box" in X:
         g, x = G["box"], X["box"]
         iw = max(0, min(g[2], x[2]) - max(g[0], x[0])); ih = max(0, min(g[3], x[3]) - max(g[1], x[1]))
         A = lambda b: (b[2] - b[0]) * (b[3] - b[1])
         iou = iw * ih / max(1e-6, A(g) + A(x) - iw * ih)
-        sc["comp"] = round(iou * 100, 1); why["comp"] = {"iou": round(iou, 3)}
+        sc["comp"] = iou * 100; why["comp"] = {"iou": round(iou, 3)}
     # 3 카메라(자체 방식): 몸을 돌린 정도(어깨너비÷몸통 길이, 차이 0.6이면 0점) 절반 + 어깨선 기울기(30°면 0점) 절반
     if "turn" in G and "turn" in X:
         dt = abs(G["turn"] - X["turn"]); dl = abs(G["tilt"] - X["tilt"]); dl = min(dl, 360 - dl)
-        sc["cam"] = round(.5 * lin(dt, .6) + .5 * lin(dl, 30), 1); why["cam"] = {"turn": round(dt, 2), "tilt": round(dl, 1)}
+        sc["cam"] = .5 * lin(dt, .6) + .5 * lin(dl, 30); why["cam"] = {"turn": round(dt, 2), "tilt": round(dl, 1)}
     # 4 포즈: COCO OKS × 100, 보조로 뼈 방향 차이
     o = oks(G, X)
     if o is not None:
-        sc["pose"] = round(o * 100, 1); why["pose"] = {"oks": round(o, 3)}
+        sc["pose"] = o * 100; why["pose"] = {"oks": round(o, 3)}
         ag, ax = angles(G.get("kp_px")), angles(X.get("kp_px"))
         if ag and ax:
             com = [k for k in ag if k in ax]
@@ -118,7 +119,7 @@ def score(G, X):
                 why["pose"]["deg"] = round(float(np.mean(ds)), 1); why["pose"]["bones"] = len(com)
     # 6 배경(자체 방식): 가장자리 띠 평균 색 CIEDE2000(30이면 0점) 절반 + 무늬 정도 차이(20이면 0점) 절반
     bde = ciede(G["bg"], X["bg"]); bdt = abs(G["bg_detail"] - X["bg_detail"])
-    sc["bg"] = round(.5 * lin(bde, 30) + .5 * lin(bdt, 20), 1); why["bg"] = {"dE00": round(bde, 1), "detail": round(bdt, 1)}
+    sc["bg"] = .5 * lin(bde, 30) + .5 * lin(bdt, 20); why["bg"] = {"dE00": round(bde, 1), "detail": round(bdt, 1)}
     return sc, why
 
 ITEMS = ["color", "comp", "cam", "pose", "bg"]
@@ -146,7 +147,7 @@ def scale(keys):
                 for i, v in score(A, B)[0].items(): hi[i].append(v)
             if A and C:
                 for i, v in score(A, C)[0].items(): lo[i].append(v)
-    return {i: [round(float(np.median(lo[i])), 1), round(float(np.median(hi[i])), 1), len(lo[i]), len(hi[i])] for i in ITEMS}
+    return {i: [round(float(np.median(lo[i])), 4), round(float(np.median(hi[i])), 4), len(lo[i]), len(hi[i])] for i in ITEMS}
 
 def main():
     keys = list(POSE["gpt"])
@@ -160,7 +161,8 @@ def main():
             X = prep(s, key, F[s])
             if G and X:
                 sc, why = score(G, X)
-                nz = {i: round((v - SC[i][0]) / (SC[i][1] - SC[i][0]) * 100, 1) for i, v in sc.items()}
+                nz = {i: round((v - SC[i][0]) / (SC[i][1] - SC[i][0]) * 100, 4) for i, v in sc.items()}
+                sc = {i: round(v, 4) for i, v in sc.items()}   # 저장할 때만 반올림
                 r = X.get("head_sh")
                 row[s] = {"raw": sc, "n": nz, "why": why, "box": X.get("box"), "head_sh": r,
                           "ratio_pass": None if r is None else bool(.8 <= r <= 1.3)}

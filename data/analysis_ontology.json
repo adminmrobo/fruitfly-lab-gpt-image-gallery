@@ -1,0 +1,645 @@
+{
+ "@context": {
+  "@vocab": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/ontology#",
+  "label": "http://www.w3.org/2000/01/rdf-schema#label"
+ },
+ "@graph": [
+  {
+   "@id": "Data:img_gpt",
+   "@type": "Dataset",
+   "label": "GPT 완성본 그림",
+   "desc": "img/full/*.webp, 328장 — 정답(기준) 역할"
+  },
+  {
+   "@id": "Data:img_loc",
+   "@type": "Dataset",
+   "label": "로컬 그림",
+   "desc": "img/local/*.webp — 예측 1"
+  },
+  {
+   "@id": "Data:img_st",
+   "@type": "Dataset",
+   "label": "로컬 + 화풍 그림",
+   "desc": "img/style_local/*.webp — 예측 2"
+  },
+  {
+   "@id": "Data:pose",
+   "@type": "Dataset",
+   "label": "관절점 JSON",
+   "desc": "data/pose_full|pose_local|pose_style_local.json, COCO 17점 [x,y,신뢰도]"
+  },
+  {
+   "@id": "Data:pose_src",
+   "@type": "Dataset",
+   "label": "원본 관절점",
+   "desc": "data/pose.json — 원본 82장(원본 그림은 싣지 않음)"
+  },
+  {
+   "@id": "Data:prompts",
+   "@type": "Dataset",
+   "label": "로컬 프롬프트 기록",
+   "desc": "data/style_local.json · data/local.json"
+  },
+  {
+   "@id": "Data:scores",
+   "@type": "Dataset",
+   "label": "저장된 점수",
+   "desc": "data/scores.json — tools/score.py 결과(대조 대상)"
+  },
+  {
+   "@id": "Data:page",
+   "@type": "Dataset",
+   "label": "분석 페이지",
+   "desc": "analysis.html — 대조 대상"
+  },
+  {
+   "@id": "Feat:hs",
+   "@type": "Feature",
+   "label": "색상 × 채도 분포",
+   "desc": "128px 폭으로 줄인 뒤 HSV 색상 18 × 채도 8 = 144묶음 히스토그램, 합 1",
+   "derivedFrom": [
+    "Data:img_gpt",
+    "Data:img_loc",
+    "Data:img_st"
+   ]
+  },
+  {
+   "@id": "Feat:box",
+   "@type": "Feature",
+   "label": "인물 상자",
+   "desc": "신뢰도 0.3 넘는 관절점 5개 이상을 감싸는 상자(그림 크기로 나눈 0~1 좌표)",
+   "derivedFrom": [
+    "Data:pose"
+   ]
+  },
+  {
+   "@id": "Feat:turn",
+   "@type": "Feature",
+   "label": "몸 돌림 · 어깨 기울기",
+   "desc": "어깨너비 ÷ (어깨 가운데~엉덩이 가운데 길이), 어깨선 각도",
+   "derivedFrom": [
+    "Data:pose"
+   ]
+  },
+  {
+   "@id": "Feat:kp",
+   "@type": "Feature",
+   "label": "관절점(픽셀)",
+   "desc": "관절점 JSON 좌표를 그림 픽셀 크기로 옮긴 값",
+   "derivedFrom": [
+    "Data:pose"
+   ]
+  },
+  {
+   "@id": "Feat:face",
+   "@type": "Feature",
+   "label": "얼굴 높이 · 어깨너비",
+   "desc": "lbpcascade_animeface 로 찾은 가장 큰 얼굴 상자 높이, 두 어깨점 거리",
+   "derivedFrom": [
+    "Data:img_gpt",
+    "Data:img_loc",
+    "Data:img_st",
+    "Data:pose"
+   ]
+  },
+  {
+   "@id": "Feat:ring",
+   "@type": "Feature",
+   "label": "가장자리 띠",
+   "desc": "64px 폭 그림의 바깥 8% 띠 — 평균 Lab 색, 밝기 표준편차",
+   "derivedFrom": [
+    "Data:img_gpt",
+    "Data:img_loc",
+    "Data:img_st"
+   ]
+  },
+  {
+   "@id": "Feat:set_gpt",
+   "@type": "Feature",
+   "label": "GPT 특징 묶음",
+   "desc": "위 특징을 그림마다 모은 것",
+   "derivedFrom": [
+    "Feat:hs",
+    "Feat:box",
+    "Feat:turn",
+    "Feat:kp",
+    "Feat:face",
+    "Feat:ring"
+   ]
+  },
+  {
+   "@id": "Feat:set_loc",
+   "@type": "Feature",
+   "label": "로컬 특징 묶음",
+   "desc": "위 특징을 그림마다 모은 것",
+   "derivedFrom": [
+    "Feat:hs",
+    "Feat:box",
+    "Feat:turn",
+    "Feat:kp",
+    "Feat:face",
+    "Feat:ring"
+   ]
+  },
+  {
+   "@id": "Feat:set_st",
+   "@type": "Feature",
+   "label": "로컬 + 화풍 특징 묶음",
+   "desc": "위 특징을 그림마다 모은 것",
+   "derivedFrom": [
+    "Feat:hs",
+    "Feat:box",
+    "Feat:turn",
+    "Feat:kp",
+    "Feat:face",
+    "Feat:ring"
+   ]
+  },
+  {
+   "@id": "Eval:regression",
+   "@type": "EvalType",
+   "label": "회귀형 평가",
+   "desc": "정답과 예측의 차이 크기를 0~100점으로 바꿔 중앙값"
+  },
+  {
+   "@id": "Eval:classification",
+   "@type": "EvalType",
+   "label": "분류형 평가",
+   "desc": "통과/불통과로 나눠 통과한 장 수 ÷ 전체"
+  },
+  {
+   "@id": "Kind:std",
+   "@type": "MethodKind",
+   "label": "표준 방식",
+   "desc": "문헌 정의를 그대로 씀"
+  },
+  {
+   "@id": "Kind:mix",
+   "@type": "MethodKind",
+   "label": "표준 + 조정",
+   "desc": "표준 공식에 이 갤러리의 범위·기준을 더함"
+  },
+  {
+   "@id": "Kind:own",
+   "@type": "MethodKind",
+   "label": "자체 방식",
+   "desc": "이 갤러리에서 정한 방법·예시값"
+  },
+  {
+   "@id": "Ref:swain1991",
+   "@type": "Reference",
+   "label": "Swain & Ballard 1991, Color Indexing",
+   "desc": "IJCV 7(1) 11–32, 색 히스토그램 교집합"
+  },
+  {
+   "@id": "Ref:coco_iou",
+   "@type": "Reference",
+   "label": "Lin 외 2014, Microsoft COCO",
+   "desc": "IoU 기반 검출 평가"
+  },
+  {
+   "@id": "Ref:coco_oks",
+   "@type": "Reference",
+   "label": "COCO Keypoint Evaluation",
+   "desc": "OKS 정의, 관절점별 허용 폭 σ"
+  },
+  {
+   "@id": "Ref:humansd",
+   "@type": "Reference",
+   "label": "Ju 외 2023, HumanSD",
+   "desc": "생성 그림에서 포즈를 다시 뽑아 평가"
+  },
+  {
+   "@id": "Ref:readout",
+   "@type": "Reference",
+   "label": "Luo 외 2024, Readout Guidance",
+   "desc": "생성 그림 포즈를 PCK로 평가"
+  },
+  {
+   "@id": "Ref:humanart",
+   "@type": "Reference",
+   "label": "Ju 외 2023, Human-Art",
+   "desc": "그림 속 인물에서 관절점 모델 성능 저하"
+  },
+  {
+   "@id": "Ref:ciede",
+   "@type": "Reference",
+   "label": "Sharma·Wu·Dalal 2005, CIEDE2000",
+   "desc": "Color Res. Appl. 30(1) 21–30, 색 차이 공식과 시험 자료"
+  },
+  {
+   "@id": "Ref:animeface",
+   "@type": "Reference",
+   "label": "nagadomi, lbpcascade_animeface",
+   "desc": "애니 얼굴 검출기(MIT)"
+  },
+  {
+   "@id": "M:hist_inter",
+   "@type": "Method",
+   "label": "히스토그램 교집합 × 100",
+   "desc": "Σ min(GPT 분포, 예측 분포) × 100",
+   "basedOn": [
+    "Ref:swain1991"
+   ],
+   "derivedFrom": [
+    "Feat:hs",
+    "Feat:set_gpt",
+    "Feat:set_loc",
+    "Feat:set_st"
+   ],
+   "kindOf": [
+    "Kind:std"
+   ],
+   "limitedBy": [
+    "Lim:color_only"
+   ]
+  },
+  {
+   "@id": "M:iou",
+   "@type": "Method",
+   "label": "인물 상자 IoU × 100",
+   "desc": "겹친 넓이 ÷ 합친 넓이 × 100",
+   "basedOn": [
+    "Ref:coco_iou"
+   ],
+   "derivedFrom": [
+    "Feat:box",
+    "Feat:set_gpt",
+    "Feat:set_loc",
+    "Feat:set_st"
+   ],
+   "kindOf": [
+    "Kind:std"
+   ],
+   "limitedBy": [
+    "Lim:kp_missing"
+   ]
+  },
+  {
+   "@id": "M:turn_tilt",
+   "@type": "Method",
+   "label": "몸 돌림·기울기 차이",
+   "desc": "½(100 − Δ돌림/0.6×100) + ½(100 − Δ기울기/30°×100), 0 아래는 0",
+   "derivedFrom": [
+    "Feat:turn",
+    "Feat:set_gpt",
+    "Feat:set_loc",
+    "Feat:set_st"
+   ],
+   "kindOf": [
+    "Kind:own"
+   ],
+   "limitedBy": [
+    "Lim:no_pitch",
+    "Lim:kp_missing"
+   ]
+  },
+  {
+   "@id": "M:oks",
+   "@type": "Method",
+   "label": "OKS × 100 (위치·크기 맞춘 뒤)",
+   "desc": "예측 인물을 GPT 인물 상자의 가운데·키에 맞춘 뒤 COCO OKS",
+   "basedOn": [
+    "Ref:coco_oks",
+    "Ref:humansd",
+    "Ref:readout"
+   ],
+   "derivedFrom": [
+    "Feat:kp",
+    "Feat:set_gpt",
+    "Feat:set_loc",
+    "Feat:set_st"
+   ],
+   "kindOf": [
+    "Kind:std"
+   ],
+   "limitedBy": [
+    "Lim:oks_strict",
+    "Lim:pose_input"
+   ]
+  },
+  {
+   "@id": "M:head_ratio",
+   "@type": "Method",
+   "label": "얼굴 높이 ÷ 어깨너비 판정",
+   "desc": "0.80~1.30 안이면 통과",
+   "basedOn": [
+    "Ref:animeface"
+   ],
+   "derivedFrom": [
+    "Feat:face",
+    "Feat:set_gpt",
+    "Feat:set_loc",
+    "Feat:set_st"
+   ],
+   "kindOf": [
+    "Kind:own"
+   ],
+   "limitedBy": [
+    "Lim:sit_side"
+   ]
+  },
+  {
+   "@id": "M:ring_ciede",
+   "@type": "Method",
+   "label": "가장자리 CIEDE2000 + 무늬 차이",
+   "desc": "½(100 − ΔE00/30×100) + ½(100 − Δ무늬/20×100)",
+   "basedOn": [
+    "Ref:ciede"
+   ],
+   "derivedFrom": [
+    "Feat:ring",
+    "Feat:set_gpt",
+    "Feat:set_loc",
+    "Feat:set_st"
+   ],
+   "kindOf": [
+    "Kind:mix"
+   ],
+   "limitedBy": [
+    "Lim:ring_person"
+   ]
+  },
+  {
+   "@id": "Lim:color_only",
+   "@type": "Limitation",
+   "label": "색만 봄",
+   "desc": "선·질감 화풍은 들어가지 않음(CSD 등 별도)"
+  },
+  {
+   "@id": "Lim:kp_missing",
+   "@type": "Limitation",
+   "label": "관절점 누락",
+   "desc": "손·발을 못 잡으면 상자가 작아지고, 두 명이면 앞쪽 한 명만 봄"
+  },
+  {
+   "@id": "Lim:no_pitch",
+   "@type": "Limitation",
+   "label": "카메라 높이 못 잡음",
+   "desc": "올려다보는 앵글은 이 방법으로 잘 안 잡힘 → 변화 카드로 보충"
+  },
+  {
+   "@id": "Lim:oks_strict",
+   "@type": "Limitation",
+   "label": "OKS가 엄격함",
+   "desc": "같은 원본 GPT끼리도 원점수 50 안팎 → 눈금 점수로 봄"
+  },
+  {
+   "@id": "Lim:pose_input",
+   "@type": "Limitation",
+   "label": "관절점은 입력 데이터",
+   "desc": "이 코드는 관절점을 다시 뽑지 않음"
+  },
+  {
+   "@id": "Lim:sit_side",
+   "@type": "Limitation",
+   "label": "앉은 자세·옆모습",
+   "desc": "어깨너비가 줄어 비율이 커질 수 있음, 못 찾은 그림은 세지 않음"
+  },
+  {
+   "@id": "Lim:ring_person",
+   "@type": "Limitation",
+   "label": "띠에 인물이 들어감",
+   "desc": "인물이 화면 끝까지 차면 배경이 아님"
+  },
+  {
+   "@id": "Item:color",
+   "@type": "Item",
+   "label": "화풍(색감)",
+   "desc": "",
+   "calibratedBy": [
+    "Scale:calib"
+   ],
+   "derivedFrom": [
+    "M:hist_inter"
+   ],
+   "evalType": [
+    "Eval:regression"
+   ],
+   "measuredBy": [
+    "M:hist_inter"
+   ]
+  },
+  {
+   "@id": "Item:comp",
+   "@type": "Item",
+   "label": "구도",
+   "desc": "",
+   "calibratedBy": [
+    "Scale:calib"
+   ],
+   "derivedFrom": [
+    "M:iou"
+   ],
+   "evalType": [
+    "Eval:regression"
+   ],
+   "measuredBy": [
+    "M:iou"
+   ]
+  },
+  {
+   "@id": "Item:cam",
+   "@type": "Item",
+   "label": "카메라",
+   "desc": "",
+   "calibratedBy": [
+    "Scale:calib"
+   ],
+   "derivedFrom": [
+    "M:turn_tilt"
+   ],
+   "evalType": [
+    "Eval:regression"
+   ],
+   "measuredBy": [
+    "M:turn_tilt"
+   ]
+  },
+  {
+   "@id": "Item:pose",
+   "@type": "Item",
+   "label": "포즈",
+   "desc": "",
+   "calibratedBy": [
+    "Scale:calib"
+   ],
+   "derivedFrom": [
+    "M:oks"
+   ],
+   "evalType": [
+    "Eval:regression"
+   ],
+   "measuredBy": [
+    "M:oks"
+   ]
+  },
+  {
+   "@id": "Item:bg",
+   "@type": "Item",
+   "label": "배경",
+   "desc": "",
+   "calibratedBy": [
+    "Scale:calib"
+   ],
+   "derivedFrom": [
+    "M:ring_ciede"
+   ],
+   "evalType": [
+    "Eval:regression"
+   ],
+   "measuredBy": [
+    "M:ring_ciede"
+   ]
+  },
+  {
+   "@id": "Item:ratio",
+   "@type": "Item",
+   "label": "비율",
+   "desc": "",
+   "derivedFrom": [
+    "M:head_ratio"
+   ],
+   "evalType": [
+    "Eval:classification"
+   ],
+   "measuredBy": [
+    "M:head_ratio"
+   ]
+  },
+  {
+   "@id": "Scale:calib",
+   "@type": "Scale",
+   "label": "0점·100점 눈금",
+   "desc": "0점 = 다른 원본 GPT끼리 중앙값, 100점 = 같은 원본·다른 캐릭터 GPT끼리 중앙값",
+   "derivedFrom": [
+    "Feat:set_gpt",
+    "M:hist_inter",
+    "M:iou",
+    "M:turn_tilt",
+    "M:oks",
+    "M:ring_ciede"
+   ]
+  },
+  {
+   "@id": "Agg:median_raw",
+   "@type": "Aggregate",
+   "label": "원점수 중앙값",
+   "desc": "항목·묶음별",
+   "derivedFrom": [
+    "Item:color",
+    "Item:comp",
+    "Item:cam",
+    "Item:pose",
+    "Item:bg"
+   ]
+  },
+  {
+   "@id": "Agg:median_n",
+   "@type": "Aggregate",
+   "label": "눈금 점수 중앙값",
+   "desc": "(원점수 − 0점값) ÷ (100점값 − 0점값) × 100 의 중앙값",
+   "derivedFrom": [
+    "Agg:median_raw",
+    "Scale:calib"
+   ],
+   "supports": [
+    "Find:lowest_item",
+    "Find:color_st_better"
+   ]
+  },
+  {
+   "@id": "Agg:overall",
+   "@type": "Aggregate",
+   "label": "전체 점수",
+   "desc": "그림마다 잴 수 있었던 눈금 항목의 평균 → 중앙값",
+   "derivedFrom": [
+    "Agg:median_n"
+   ]
+  },
+  {
+   "@id": "Agg:pass_rate",
+   "@type": "Aggregate",
+   "label": "비율 통과율",
+   "desc": "통과 ÷ 잴 수 있었던 장 수",
+   "derivedFrom": [
+    "Item:ratio"
+   ]
+  },
+  {
+   "@id": "Fact:head_missing",
+   "@type": "Fact",
+   "label": "머리 점이 빠진 원본",
+   "desc": "원본 관절점에서 코·눈·귀 중 신뢰도 0.3 넘는 점이 2개 미만",
+   "derivedFrom": [
+    "Data:pose_src"
+   ],
+   "supports": [
+    "Find:pose_reasons"
+   ]
+  },
+  {
+   "@id": "Fact:eye_level",
+   "@type": "Fact",
+   "label": "'정면 눈높이' 문장 수",
+   "desc": "로컬 + 화풍 프롬프트에 'eye-level camera, facing the camera'",
+   "derivedFrom": [
+    "Data:prompts"
+   ],
+   "supports": [
+    "Find:pose_reasons"
+   ]
+  },
+  {
+   "@id": "Fact:no_guide",
+   "@type": "Fact",
+   "label": "포즈 가이드 없이 그린 그림",
+   "desc": "로컬 작업의 참고 그림에 pose 가 없는 원본",
+   "derivedFrom": [
+    "Data:prompts"
+   ],
+   "supports": [
+    "Find:pose_reasons"
+   ]
+  },
+  {
+   "@id": "Find:color_st_better",
+   "@type": "Finding",
+   "label": "색감은 로컬 + 화풍이 더 높다",
+   "desc": "중앙값이 높고, 더 높은 그림이 60% 넘음",
+   "derivedFrom": [
+    "Item:color",
+    "Agg:median_n"
+   ]
+  },
+  {
+   "@id": "Find:lowest_item",
+   "@type": "Finding",
+   "label": "가장 낮은 항목",
+   "desc": "로컬 = 색감, 로컬 + 화풍 = 포즈 (눈금 점수)",
+   "derivedFrom": [
+    "Agg:median_n"
+   ]
+  },
+  {
+   "@id": "Find:pose_reasons",
+   "@type": "Finding",
+   "label": "포즈가 낮은 까닭 세 가지",
+   "desc": "관절점 추출 한계 · 가이드 없음 · 정면 눈높이 문장",
+   "derivedFrom": [
+    "Fact:head_missing",
+    "Fact:eye_level",
+    "Fact:no_guide"
+   ]
+  },
+  {
+   "@id": "Find:rating_change",
+   "@type": "Finding",
+   "label": "수위 차이로 달라진 점",
+   "desc": "변화 카드가 오면 검증(지금은 보류)",
+   "derivedFrom": [
+    "Find:pose_reasons"
+   ]
+  }
+ ]
+}

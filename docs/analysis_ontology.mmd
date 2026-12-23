@@ -1,0 +1,171 @@
+flowchart LR
+  Data_img_gpt[("Dataset: GPT 완성본 그림")]
+  Data_img_loc[("Dataset: 로컬 그림")]
+  Data_img_st[("Dataset: 로컬 + 화풍 그림")]
+  Data_pose[("Dataset: 관절점 JSON")]
+  Data_pose_src[("Dataset: 원본 관절점")]
+  Data_prompts[("Dataset: 로컬 프롬프트 기록")]
+  Data_scores[("Dataset: 저장된 점수")]
+  Data_page[("Dataset: 분석 페이지")]
+  Feat_hs["Feature: 색상 × 채도 분포"]
+  Feat_box["Feature: 인물 상자"]
+  Feat_turn["Feature: 몸 돌림 · 어깨 기울기"]
+  Feat_kp["Feature: 관절점(픽셀)"]
+  Feat_face["Feature: 얼굴 높이 · 어깨너비"]
+  Feat_ring["Feature: 가장자리 띠"]
+  Feat_set_gpt["Feature: GPT 특징 묶음"]
+  Feat_set_loc["Feature: 로컬 특징 묶음"]
+  Feat_set_st["Feature: 로컬 + 화풍 특징 묶음"]
+  Eval_regression["EvalType: 회귀형 평가"]
+  Eval_classification["EvalType: 분류형 평가"]
+  Kind_std["MethodKind: 표준 방식"]
+  Kind_mix["MethodKind: 표준 + 조정"]
+  Kind_own["MethodKind: 자체 방식"]
+  Ref_swain1991[/"Reference: Swain & Ballard 1991, Color Indexing"/]
+  Ref_coco_iou[/"Reference: Lin 외 2014, Microsoft COCO"/]
+  Ref_coco_oks[/"Reference: COCO Keypoint Evaluation"/]
+  Ref_humansd[/"Reference: Ju 외 2023, HumanSD"/]
+  Ref_readout[/"Reference: Luo 외 2024, Readout Guidance"/]
+  Ref_humanart[/"Reference: Ju 외 2023, Human-Art"/]
+  Ref_ciede[/"Reference: Sharma·Wu·Dalal 2005, CIEDE2000"/]
+  Ref_animeface[/"Reference: nagadomi, lbpcascade_animeface"/]
+  M_hist_inter["Method: 히스토그램 교집합 × 100"]
+  M_iou["Method: 인물 상자 IoU × 100"]
+  M_turn_tilt["Method: 몸 돌림·기울기 차이"]
+  M_oks["Method: OKS × 100 (위치·크기 맞춘 뒤)"]
+  M_head_ratio["Method: 얼굴 높이 ÷ 어깨너비 판정"]
+  M_ring_ciede["Method: 가장자리 CIEDE2000 + 무늬 차이"]
+  Lim_color_only["Limitation: 색만 봄"]
+  Lim_kp_missing["Limitation: 관절점 누락"]
+  Lim_no_pitch["Limitation: 카메라 높이 못 잡음"]
+  Lim_oks_strict["Limitation: OKS가 엄격함"]
+  Lim_pose_input["Limitation: 관절점은 입력 데이터"]
+  Lim_sit_side["Limitation: 앉은 자세·옆모습"]
+  Lim_ring_person["Limitation: 띠에 인물이 들어감"]
+  Item_color(["Item: 화풍(색감)"])
+  Item_comp(["Item: 구도"])
+  Item_cam(["Item: 카메라"])
+  Item_pose(["Item: 포즈"])
+  Item_bg(["Item: 배경"])
+  Item_ratio(["Item: 비율"])
+  Scale_calib["Scale: 0점·100점 눈금"]
+  Agg_median_raw["Aggregate: 원점수 중앙값"]
+  Agg_median_n["Aggregate: 눈금 점수 중앙값"]
+  Agg_overall["Aggregate: 전체 점수"]
+  Agg_pass_rate["Aggregate: 비율 통과율"]
+  Fact_head_missing["Fact: 머리 점이 빠진 원본"]
+  Fact_eye_level["Fact: '정면 눈높이' 문장 수"]
+  Fact_no_guide["Fact: 포즈 가이드 없이 그린 그림"]
+  Find_color_st_better{{"Finding: 색감은 로컬 + 화풍이 더 높다"}}
+  Find_lowest_item{{"Finding: 가장 낮은 항목"}}
+  Find_pose_reasons{{"Finding: 포즈가 낮은 까닭 세 가지"}}
+  Find_rating_change{{"Finding: 수위 차이로 달라진 점"}}
+  Data_img_gpt --> Feat_hs
+  Data_img_loc --> Feat_hs
+  Data_img_st --> Feat_hs
+  Data_img_gpt --> Feat_ring
+  Data_img_loc --> Feat_ring
+  Data_img_st --> Feat_ring
+  Data_img_gpt --> Feat_face
+  Data_img_loc --> Feat_face
+  Data_img_st --> Feat_face
+  Data_pose --> Feat_box
+  Data_pose --> Feat_turn
+  Data_pose --> Feat_kp
+  Data_pose --> Feat_face
+  Feat_hs --> Feat_set_gpt
+  Feat_box --> Feat_set_gpt
+  Feat_turn --> Feat_set_gpt
+  Feat_kp --> Feat_set_gpt
+  Feat_face --> Feat_set_gpt
+  Feat_ring --> Feat_set_gpt
+  Feat_hs --> Feat_set_loc
+  Feat_box --> Feat_set_loc
+  Feat_turn --> Feat_set_loc
+  Feat_kp --> Feat_set_loc
+  Feat_face --> Feat_set_loc
+  Feat_ring --> Feat_set_loc
+  Feat_hs --> Feat_set_st
+  Feat_box --> Feat_set_st
+  Feat_turn --> Feat_set_st
+  Feat_kp --> Feat_set_st
+  Feat_face --> Feat_set_st
+  Feat_ring --> Feat_set_st
+  Item_color -. measuredBy .-> M_hist_inter
+  M_hist_inter -. basedOn .-> Ref_swain1991
+  Feat_hs --> M_hist_inter
+  Feat_set_gpt --> M_hist_inter
+  Feat_set_loc --> M_hist_inter
+  Feat_set_st --> M_hist_inter
+  M_hist_inter --> Item_color
+  Item_color -. calibratedBy .-> Scale_calib
+  Item_comp -. measuredBy .-> M_iou
+  M_iou -. basedOn .-> Ref_coco_iou
+  Feat_box --> M_iou
+  Feat_set_gpt --> M_iou
+  Feat_set_loc --> M_iou
+  Feat_set_st --> M_iou
+  M_iou --> Item_comp
+  Item_comp -. calibratedBy .-> Scale_calib
+  Item_cam -. measuredBy .-> M_turn_tilt
+  Feat_turn --> M_turn_tilt
+  Feat_set_gpt --> M_turn_tilt
+  Feat_set_loc --> M_turn_tilt
+  Feat_set_st --> M_turn_tilt
+  M_turn_tilt --> Item_cam
+  Item_cam -. calibratedBy .-> Scale_calib
+  Item_pose -. measuredBy .-> M_oks
+  M_oks -. basedOn .-> Ref_coco_oks
+  M_oks -. basedOn .-> Ref_humansd
+  M_oks -. basedOn .-> Ref_readout
+  Feat_kp --> M_oks
+  Feat_set_gpt --> M_oks
+  Feat_set_loc --> M_oks
+  Feat_set_st --> M_oks
+  M_oks --> Item_pose
+  Item_pose -. calibratedBy .-> Scale_calib
+  Item_bg -. measuredBy .-> M_ring_ciede
+  M_ring_ciede -. basedOn .-> Ref_ciede
+  Feat_ring --> M_ring_ciede
+  Feat_set_gpt --> M_ring_ciede
+  Feat_set_loc --> M_ring_ciede
+  Feat_set_st --> M_ring_ciede
+  M_ring_ciede --> Item_bg
+  Item_bg -. calibratedBy .-> Scale_calib
+  Item_ratio -. measuredBy .-> M_head_ratio
+  M_head_ratio -. basedOn .-> Ref_animeface
+  Feat_face --> M_head_ratio
+  Feat_set_gpt --> M_head_ratio
+  Feat_set_loc --> M_head_ratio
+  Feat_set_st --> M_head_ratio
+  M_head_ratio --> Item_ratio
+  Feat_set_gpt --> Scale_calib
+  M_hist_inter --> Scale_calib
+  Item_color --> Agg_median_raw
+  M_iou --> Scale_calib
+  Item_comp --> Agg_median_raw
+  M_turn_tilt --> Scale_calib
+  Item_cam --> Agg_median_raw
+  M_oks --> Scale_calib
+  Item_pose --> Agg_median_raw
+  M_ring_ciede --> Scale_calib
+  Item_bg --> Agg_median_raw
+  Agg_median_raw --> Agg_median_n
+  Scale_calib --> Agg_median_n
+  Agg_median_n --> Agg_overall
+  Item_ratio --> Agg_pass_rate
+  Data_pose_src --> Fact_head_missing
+  Data_prompts --> Fact_eye_level
+  Data_prompts --> Fact_no_guide
+  Item_color --> Find_color_st_better
+  Agg_median_n --> Find_color_st_better
+  Agg_median_n --> Find_lowest_item
+  Fact_head_missing --> Find_pose_reasons
+  Fact_head_missing -. supports .-> Find_pose_reasons
+  Fact_eye_level --> Find_pose_reasons
+  Fact_eye_level -. supports .-> Find_pose_reasons
+  Fact_no_guide --> Find_pose_reasons
+  Fact_no_guide -. supports .-> Find_pose_reasons
+  Find_pose_reasons --> Find_rating_change
+  Agg_median_n -. supports .-> Find_lowest_item
+  Agg_median_n -. supports .-> Find_color_st_better

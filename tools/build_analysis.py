@@ -402,7 +402,10 @@ BODY = f'''<div class="wrap"><header class="ah"><p class="nav"><a href="index.ht
 <li>Somepalli, G. 외 (2024). Measuring Style Similarity in Diffusion Models. — 선·질감까지 보는 화풍 유사도(CSD), 다음 과제. <a href="https://arxiv.org/abs/2404.01292">arXiv:2404.01292</a></li>
 <li>관절점 도구: Ultralytics YOLO11 pose(갤러리 그림), rtmlib · RTMPose(로컬 서버). <a href="https://arxiv.org/abs/2303.07399">RTMPose arXiv:2303.07399</a></li>
 <li>애니 얼굴 검출: nagadomi, lbpcascade_animeface (MIT). <a href="https://github.com/nagadomi/lbpcascade_animeface">github.com/nagadomi/lbpcascade_animeface</a></li></ol>
-<p class="small mute">점수 계산 코드: 저장소의 <code>tools/score.py</code>(점수), <code>tools/measure.py</code>(머리/어깨), <code>tools/build_analysis.py</code>(이 페이지). 0점·100점이 되는 값(30, 20, 0.6 등)과 비율 기준 0.80~1.30은 모두 이 갤러리에서 정한 예시값입니다.</p></section>
+<h3>검증 코드 — 이 페이지의 숫자를 처음부터 다시 계산하기</h3>
+<p><a href="https://github.com/adminmrobo/fruitfly-lab-gpt-image-gallery/blob/main/tools/verify_analysis.py"><code>tools/verify_analysis.py</code></a>는 <code>score.py</code>를 가져다 쓰지 않고 같은 정의로 공식을 새로 짜서 328쌍을 다시 잽니다. 분석에 나오는 개념(데이터 · 특징 · 항목 · 방법 · 근거 문헌 · 눈금 · 집계 · 사실 · 결론 · 한계) 61개를 노드로, 관계 129개를 엣지로 선언한 <b>온톨로지 그래프</b>가 코드의 뼈대이고, 계산 단계는 "무엇에서 만들어지나" 엣지를 따라 정한 순서로 돕니다. 공식 단위 시험 15개(CIEDE2000은 Sharma 외 2005의 공개 시험값), 저장된 점수와의 대조, 이 페이지 숫자와의 대조 결과는 <a href="https://github.com/adminmrobo/fruitfly-lab-gpt-image-gallery/blob/main/docs/verify_report.md">검증 보고서</a>에 있고, 그래프는 <a href="data/analysis_ontology.json">JSON-LD</a> · <a href="https://github.com/adminmrobo/fruitfly-lab-gpt-image-gallery/blob/main/docs/analysis_ontology.mmd">Mermaid</a>로 내보냅니다.</p>
+<div class="warn"><b>검증으로 찾아 고친 점:</b> 처음 계산에서는 관절점 신뢰도를 소수 둘째 자리로 반올림한 뒤 문턱 0.3과 견줘서, 0.304 같은 점이 '안 보이는 점'으로 빠졌습니다. 이 때문에 14쌍의 포즈 점수가 최대 6.1점 달랐고, 중간 반올림 때문에 눈금 점수가 0.1~0.2 어긋났습니다. 반올림을 저장할 때만 하도록 고쳐 다시 계산했고, 지금 페이지의 숫자는 검증 코드의 재계산과 일치합니다.</div>
+<p class="small mute">점수 계산 코드: 저장소의 <code>tools/score.py</code>(점수), <code>tools/measure.py</code>(머리/어깨), <code>tools/build_analysis.py</code>(이 페이지), <code>tools/verify_analysis.py</code>(검증). 0점·100점이 되는 값(30, 20, 0.6 등)과 비율 기준 0.80~1.30은 모두 이 갤러리에서 정한 예시값입니다.</p></section>
 <footer><p class="nav"><a href="index.html">← 갤러리로</a></p><p>{AUTHOR}</p></footer></div>'''
 
 JS = r"""
