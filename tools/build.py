@@ -91,6 +91,8 @@ def st_meta(sid, c):
     d = SL.get(f"src_{sid}_{c}")
     if not d:
         return '<span class="mute">그림 없음</span>'
+    if d.get("removed"):
+        return '<span class="mute">하자가 있어 지움 — 다시 만드는 중</span>'
     t = f'{E(d["key"])} · 시드 {d["seed"]} (로컬과 같음)' + (f' · {E(d["sec"])}초' if d.get("sec") else '') + f' · 화풍 {E(d["group"])}'
     if d["pair"]:
         t += " · 두 명을 한 장에 함께 그림"
