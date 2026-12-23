@@ -193,11 +193,13 @@ def img(path, alt, cls="ph", strip=False):
 def flow(title, sub, steps, color):
     """steps: (제목, 설명, [칩...], 강조여부)"""
     W, y, out = 520, 14, []
-    for i, (t, d, chips, hi) in enumerate(steps):
+    for i, st in enumerate(steps):
+        t, d, chips, hi = st[:4]
+        sc = st[4] if len(st) > 4 else color
         h = 58 + (30 if chips else 0)
-        fill = color if hi else "#fff"
+        fill = sc if hi else "#fff"
         tc = "#fff" if hi else "#1d1b20"
-        out.append(f'<rect x="10" y="{y}" width="{W-20}" height="{h}" rx="12" fill="{fill}" stroke="{color}" stroke-width="1.5"/>')
+        out.append(f'<rect x="10" y="{y}" width="{W-20}" height="{h}" rx="12" fill="{fill}" stroke="{sc}" stroke-width="1.5"/>')
         out.append(f'<text x="28" y="{y+24}" font-size="15" font-weight="700" fill="{tc}">{E(t)}</text>')
         out.append(f'<text x="28" y="{y+45}" font-size="12.5" fill="{tc}" opacity=".85">{E(d)}</text>')
         if chips:
@@ -226,8 +228,8 @@ DG_B = flow("B · GPT로 만든 이미지 구조 라이브러리로 생성", "�
     ("원본 그림", "분석용으로만 쓰고 싣지 않는다", [], False),
     ("① 화풍 묶음 11개", "비슷한 화풍끼리 묶고 원본에서 색 5개·채도·밝기·대비를 계산", ["G01~G11", "색 코드"], False),
     ("② GPT 이미지 구조 라이브러리", "GPT가 만든 화풍 참고 자료", ["화풍 카드(글)", "화풍 이미지 44장"], True),
-    ("③ GPT 완성본", "참고 1 원본(포즈·구도·배경) + 2 화풍 이미지 + 3 얼굴 그림", ["82 × 4명 = 328장"], False),
-    ("④ 로컬 Qwen으로도 생성 (로컬 + 화풍)", "화풍 이미지를 참고 그림으로, 화풍 카드를 화풍 줄로 붙였다", ["322장 완료"], False),
+    ("③ GPT 완성본 · GPT-6.2 Sol (ChatGPT ImageGen)", "참고 1 원본(포즈·구도·배경) + 2 화풍 이미지 + 3 얼굴 그림", ["82 × 4명 = 328장"], True, "#e8590c"),
+    ("④ 로컬 + 화풍 · Qwen-Image-2.1", "로컬 그림에 GPT 화풍 이미지(참고 그림)와 화풍 카드(화풍 줄)를 더해 같은 시드로 그림", ["322장", "시드 같음", "다시 만든 13장은 시드 다름"], True, "#6741d9"),
     ("결과 — GPT · 로컬 · 로컬+화풍 비교", "같은 원본, 같은 캐릭터, 같은 시드로 세 결과를 견준다", [], False)], "#e8590c")
 
 CSS = open(os.path.join(ROOT, "tools/site.css"), encoding="utf-8").read()
