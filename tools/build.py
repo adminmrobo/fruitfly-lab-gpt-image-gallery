@@ -282,7 +282,8 @@ def build_index():
 <div class="stats"><div><b>82</b>원본</div><div><b>11</b>화풍 묶음</div><div><b>44</b>화풍 이미지(GPT)</div><div><b>328</b>GPT 완성본</div><div><b>322</b>로컬</div><div><b>322</b>로컬 + 화풍</div><div><b>1,016</b>그림 모두</div></div>
 <p class="by">{AUTHOR}</p></header>
 <section class="dgs"><h2 class="sh">두 가지 생성 흐름</h2><div class="dgw">{DG_A}{DG_B}</div>
-<p class="mute small">A의 라이브러리는 연구실이 직접 만든 참고 그림(얼굴·전신·포즈·표정)이고, B의 라이브러리는 GPT가 원본의 화풍을 읽고 만든 화풍 카드와 화풍 이미지입니다. 이 갤러리는 B의 ③ 결과를 모두 보여 줍니다.</p></section>
+<p class="mute small">A의 라이브러리는 연구실이 직접 만든 참고 그림(얼굴·전신·포즈·표정)이고, B의 라이브러리는 GPT가 원본의 화풍을 읽고 만든 화풍 카드와 화풍 이미지입니다. 이 갤러리는 B의 ③ 결과를 모두 보여 줍니다.</p>
+<a class="ana" href="analysis.html"><b>점수로 보는 비교 →</b><span>GPT 완성본을 기준으로 로컬 · 로컬 + 화풍을 색감 · 구도 · 카메라 · 포즈 · 비율 · 배경 여섯 항목으로 채점하고, 점수 매기는 법을 움직이는 실험으로 설명합니다.</span></a></section>
 <nav class="bar"><div class="in"><div class="tabs">{tabs}</div><span class="sep"></span><div class="tabs">{chips}</div><span class="spacer"></span>
 <div class="filters vw"><button class="on" data-v="all3">셋 다</button><button data-v="gpt">GPT</button><button data-v="loc">로컬</button><button data-v="st">로컬+화풍</button></div><div class="filters"><button class="on" data-f="all">모두</button><button data-f="got">도착한 그림</button><button data-f="wait">준비 중</button></div></div></nav>
 <main><p class="hint">👆 <b>그림이나 원본 번호의 [구조 분해 보기]를 누르면</b> 그 그림을 열 가지(포즈·카메라·구도·배경·헤어·의상·비율·피부색·감정·화풍)로 나눠 읽은 페이지와, GPT·로컬 결과를 나란히 놓고 실제로 돌린 프롬프트까지 볼 수 있습니다.</p>{"".join(secs)}</main>
@@ -321,7 +322,7 @@ def blocks(prompt):
         tag = next(((k, c) for p, k, c in TAGS if line.startswith(p)), ("기타", "t0"))
         out.append(f'<div class="pb"><span class="tg {tag[1]}">{tag[0]}</span><code>{E(line)}</code></div>')
         if line.startswith("Art style"):
-            out.append('<div class="pnote">이 실행에서는 화풍을 글로 쓰지 않고 <b>참고 그림 2번(화풍 이미지)</b>으로 넘겼습니다. 그래서 이 줄은 "2번 그림의 화풍을 따르라"는 지시만 있습니다. 위 10번 칸의 화풍 카드(선·명암·빛…)는 그림을 만든 <b>뒤에</b> GPT가 원본을 읽고 적은 기록이라, 이 프롬프트에는 들어가지 않았습니다.</div>')
+            out.append('<div class="pnote">이 실행에서는 화풍을 글로 쓰지 않고 <b>참고 그림 2번(화풍 이미지)</b>으로 넘겼습니다. 그래서 이 줄은 "2번 그림의 화풍을 따르라"는 지시만 있습니다. 위 10번 카드의 화풍 카드(선·명암·빛…)는 그림을 만든 <b>뒤에</b> GPT가 원본을 읽고 적은 기록이라, 이 프롬프트에는 들어가지 않았습니다.</div>')
     return "".join(out)
 
 

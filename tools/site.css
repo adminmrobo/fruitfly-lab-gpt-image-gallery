@@ -110,3 +110,5 @@ body.view-loc .v-st{display:none}body.view-gpt .v-st{display:none}
 .cmp{grid-template-columns:1fr 1fr 1fr}.pane{grid-template-columns:minmax(320px,640px) 1fr}
 @media(max-width:900px){.cmp{grid-template-columns:1fr 1fr}}
 .badge .bg-gpt{color:#ffa94d}.badge .bg-loc{color:#74c0fc}.badge .bg-st{color:#b197fc}
+
+.ana{display:flex;flex-direction:column;gap:4px;margin:14px 0 4px;padding:14px 18px;border:2px solid var(--st);border-radius:12px;background:#f3f0ff;text-decoration:none;color:var(--fg)}.ana b{color:var(--st);font-size:17px}.ana span{font-size:13.5px;color:var(--mute)}.ana:hover{background:#e5dbff}
