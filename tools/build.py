@@ -93,7 +93,7 @@ def st_meta(sid, c):
         return '<span class="mute">그림 없음</span>'
     if d.get("removed"):
         return '<span class="mute">하자가 있어 지움 — 다시 만드는 중</span>'
-    t = f'{E(d["key"])} · 시드 {d["seed"]} (로컬과 같음)' + (f' · {E(d["sec"])}초' if d.get("sec") else '') + f' · 화풍 {E(d["group"])}'
+    t = f'{E(d["key"])} · 시드 {d["seed"]}' + (' (다시 만든 그림 · 시드 다름)' if d.get("redo") else ' (로컬과 같음)') + (f' · {E(d["sec"])}초' if d.get("sec") else '') + f' · 화풍 {E(d["group"])}'
     if d["pair"]:
         t += " · 두 명을 한 장에 함께 그림"
     return t
@@ -112,7 +112,8 @@ def st_prompt(sid, c):
                 return n, cl
         return "기타", "t0"
     lines = "".join(f'<div class="pb"><span class="tg {tag(l)[1]}">{tag(l)[0]}</span><code>{E(l)}</code></div>' for l in d["prompt"].split("\n") if l.strip())
-    note = ('<p class="small mute">로컬 프롬프트와 달라진 곳: ① 참고 그림에 GPT 화풍 이미지(refs/style) 추가 ② 화풍 줄을 GPT 화풍 카드 문장으로 교체 '
+    redo = f'<p class="pnote">다시 만든 그림: {E(d["redo"])}</p>' if d.get("redo") else ""
+    note = redo + ('<p class="small mute">로컬 프롬프트와 달라진 곳: ① 참고 그림에 GPT 화풍 이미지(refs/style) 추가 ② 화풍 줄을 GPT 화풍 카드 문장으로 교체 '
             '③ 라이브러리 그림에서는 비율만 가져오게 함. 시드·나머지 줄은 로컬과 같습니다(수위 프리셋 one).</p>')
     return f'<p class="refs">참고 그림: {refs}</p>{lines}{note}<button class="cp" data-s="{c}">프롬프트 복사</button>'
 
