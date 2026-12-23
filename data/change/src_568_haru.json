@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Hands remain at the mouth, but the legs are set in a straighter stance.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "Long sleeves, scarf, and outer coat are replaced by a short-sleeved dress.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "missing",
+  "note": "The shoulder bag is smaller and hangs higher on the side."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Hands remain at the mouth, but the legs and feet are positioned more evenly.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "Long sleeves, scarf, and outer coat are replaced by a short-sleeved dress.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "missing",
+  "note": "The image uses a paler, plainer backdrop."
+ },
+ "_usage": {
+  "input": 980,
+  "output": 699
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_568_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_568_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_568_haru.webp"
+ }
+}

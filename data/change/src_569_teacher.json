@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Torso is more upright and the legs are closer together.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The skirt appears to cover slightly more of the thighs.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Hair, bow, and classroom setting are similar but rendered with softer contrast."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "One leg is crossed or raised over the other instead of both legs being placed forward.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The skirt falls lower over the seated legs.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The character sits more upright with a brighter, less detailed classroom background."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 738
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_569_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_569_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_569_teacher.webp"
+ }
+}

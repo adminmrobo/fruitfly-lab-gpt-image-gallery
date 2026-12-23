@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "One hand stays near the head, while the other arm hangs down instead of reaching outward.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The jacket extends lower over the hips than the cropped jacket in the reference.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The clothing is simpler, with darker blue pants and fewer decorative details."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "One hand stays near the head, while the other arm hangs down instead of reaching outward.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The jacket extends lower over the hips than the cropped jacket in the reference.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The overall lighting is darker and cooler."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 748
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_535_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_535_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_535_moa.webp"
+ }
+}

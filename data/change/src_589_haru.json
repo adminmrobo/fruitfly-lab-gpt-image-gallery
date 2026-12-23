@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "One leg is crossed and the bouquet is held higher in front of the torso.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The dress has short puff sleeves instead of sleeveless straps.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The image has a softer, paler lighting effect."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "The legs are crossed to one side and the bouquet is held higher.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The dress has longer sleeves and a looser bodice.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "More of the garden path and surrounding foliage is visible."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 737
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_589_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_589_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_589_haru.webp"
+ }
+}

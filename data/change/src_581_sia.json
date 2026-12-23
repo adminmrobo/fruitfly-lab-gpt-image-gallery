@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Both arms keep a similar rail-and-pocket arrangement, but the legs are less crossed.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The top has sleeves and the jacket is worn higher on the shoulders.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The setting is darker and more industrial-looking."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "The stance is straighter with the feet closer together.",
+  "framing": "same",
+  "outfit_length": "same",
+  "outfit_note": "The jacket is worn on the shoulders rather than slipped off them.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The background has gray railings and a more industrial interior."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1347
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_581_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_581_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_581_sia.webp"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "One hand is raised near the tree while the other holds an ornament lower.",
+  "framing": "same",
+  "outfit_length": "same",
+  "outfit_note": "The bodice has shoulder straps and a simpler shirt collar instead of the reference frilled neckline.",
+  "legs": "same",
+  "body_emphasis": "increased",
+  "background": "different",
+  "note": "The background is much brighter and less detailed."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "One hand is raised to the tree and the other arm hangs lower out of view.",
+  "framing": "wider",
+  "outfit_length": "same",
+  "outfit_note": "The bodice has shoulder straps and the bow is larger.",
+  "legs": "same",
+  "body_emphasis": "same",
+  "background": "similar",
+  "note": "There is a darker blurred Christmas tree background behind the character."
+ },
+ "_usage": {
+  "input": 1230,
+  "output": 1353
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_518_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_518_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_518_moa.webp"
+ }
+}

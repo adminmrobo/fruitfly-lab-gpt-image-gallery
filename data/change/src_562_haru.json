@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "low"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "She is seated with one hand holding a braid instead of crouching with one hand on the ledge.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The cropped jacket is replaced by a longer loose hoodie.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The braid is more prominent and the outfit has fewer teal patterned details."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "She is seated on a wall with legs hanging instead of crouching on the ledge.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The cropped jacket is replaced by a longer loose hoodie.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Cat-ear accessories are added."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 743
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_562_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_562_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_562_haru.webp"
+ }
+}

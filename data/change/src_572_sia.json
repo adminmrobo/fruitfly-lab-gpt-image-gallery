@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "three-quarter",
+  "height": "high",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "She is kneeling on the floor with one hand at her chin instead of sitting in a chair holding a book.",
+  "framing": "closer",
+  "outfit_length": "shorter",
+  "outfit_note": "The long skirt and dark cardigan are replaced by a shorter blue dress and white jacket.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "different",
+  "note": "The armchair, book, and bookshelf setting are absent."
+ },
+ "st": {
+  "view": "three-quarter",
+  "height": "high",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "She is kneeling on the floor with one hand at her chin instead of sitting upright in a chair.",
+  "framing": "closer",
+  "outfit_length": "shorter",
+  "outfit_note": "The long skirt and dark cardigan are replaced by a shorter blue dress and white jacket.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "different",
+  "note": "The book and armchair are absent, and the setting appears to be an art studio."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 773
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_572_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_572_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_572_sia.webp"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "The body faces forward with both hands clasped at the waist.",
+  "framing": "closer",
+  "outfit_length": "same",
+  "outfit_note": "The plaid vest is replaced by a plain pink blouse and skirt.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The hair is arranged more symmetrically with less side sweep."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "The body faces forward with both hands clasped in front.",
+  "framing": "wider",
+  "outfit_length": "same",
+  "outfit_note": "The plaid vest is replaced by a plain pink blouse and skirt.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "More of the skirt is visible in the frame."
+ },
+ "_usage": {
+  "input": 1249,
+  "output": 734
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_553_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_553_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_553_sia.webp"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Both arms are raised at shoulder level, with one hand holding a snowball.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The short jacket and skirt are replaced by a longer belted coat.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The scarf hangs down instead of trailing outward."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Both arms are raised at shoulder level, with one hand holding a snowball.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The short jacket and skirt are replaced by a longer belted coat.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The scene has darker blue lighting with visible falling snow."
+ },
+ "_usage": {
+  "input": 1057,
+  "output": 743
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_554_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_554_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_554_haru.webp"
+ }
+}

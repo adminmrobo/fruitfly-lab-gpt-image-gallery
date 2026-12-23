@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Right arm is not raised and is mostly out of frame.",
+  "framing": "closer",
+  "outfit_length": "longer",
+  "outfit_note": "White short shirt is replaced by a blue off-shoulder dress.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Expression changes from open-mouth smile to neutral closed mouth."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Right arm is lowered or hidden instead of raised beside the body.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "White short shirt is replaced by a longer blue off-shoulder dress with longer sleeves.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Dress skirt flares outward and the character is more centered in the doorway."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 746
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_558_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_558_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_558_moa.webp"
+ }
+}

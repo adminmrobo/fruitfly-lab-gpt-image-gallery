@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Hands still cup the face, but the body is shown seated without leaning on the table.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "A long pink dress and skirt are visible instead of only the upper outfit.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The tabletop desserts in the foreground are mostly absent."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Hands still cup the face, but the seated lower body is included in frame.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "A long pink skirt is visible compared with the cropped upper outfit in the reference.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The foreground table is absent and the image is brighter."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 747
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_549_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_549_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_549_haru.webp"
+ }
+}

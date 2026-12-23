@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Both characters stand upright facing the camera with arms down instead of angled close together.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The short dark bottom and cardigan look changed to longer skirts and jackets or long sleeves.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The dark-haired character has a tied-back hairstyle and earrings."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Both characters stand side by side front-facing rather than angled toward each other.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "Both wear longer dark skirts and more formal tops or jackets compared with the reference.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The dark-haired character wears a ponytail and drop earrings."
+ },
+ "_usage": {
+  "input": 1019,
+  "output": 750
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_573_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_573_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_573_haru.webp"
+ }
+}

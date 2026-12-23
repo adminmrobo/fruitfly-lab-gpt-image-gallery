@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "The free hand holds a handbag instead of hanging down.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "A red beret is added and the skirt has no visible front slit.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "The setting changes to an indoor room with tables and silhouettes."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "The free hand holds the bag strap near the shoulder instead of hanging down.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "A red beret is added and the skirt is fuller with no visible front slit.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The outdoor cafe background is darker and more blurred."
+ },
+ "_usage": {
+  "input": 980,
+  "output": 743
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_584_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_584_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_584_sia.webp"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "One hand stays on the hip, but the body faces forward and the other hand holds the bag lower.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The blouse sleeves are full length instead of rolled up, and the pleated skirt hem is visible.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "A red beret is added and the handbag is held by hand instead of worn on the shoulder."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "One hand stays on the hip, but the body faces forward and the other hand holds the bag.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The blouse sleeves are full length instead of rolled up, and the skirt hem is visible.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "A red beret is added and the character looks toward the camera."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1295
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_578_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_578_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_578_moa.webp"
+ }
+}

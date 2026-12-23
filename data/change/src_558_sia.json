@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She stands more upright with one hand on the doorknob instead of posing in the doorway with one hand raised.",
+  "framing": "closer",
+  "outfit_length": "longer",
+  "outfit_note": "The loose white short shirt is replaced by a blue off-shoulder dress with a longer lower section.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Her expression is more neutral and the image is cropped higher."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She stands centered with one hand on the doorknob and the other lowered instead of leaning with a raised hand.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The outfit is a longer light-blue off-shoulder dress with puff sleeves.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "More of the doorway and room are visible around her."
+ },
+ "_usage": {
+  "input": 999,
+  "output": 1289
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_558_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_558_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_558_sia.webp"
+ }
+}

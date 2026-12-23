@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "One hand holds the coat instead of touching the hair, and the bag arm hangs lower at the side.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "The coat and skirt are shorter than in the reference.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The hair is styled with a bun, and the street decorations are less prominent."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "One hand holds the coat instead of touching the hair, and the bag is held at the side.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "The coat and skirt are shorter than in the reference.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The scene is a wider snowy shopping street with darker storefronts."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 755
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_547_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_547_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_547_moa.webp"
+ }
+}

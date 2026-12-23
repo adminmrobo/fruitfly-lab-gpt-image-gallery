@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Arms hang closer to the sides and the legs are posed less symmetrically.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "Skirt is longer and the front bodice details are simplified.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "missing",
+  "note": "Expression is more neutral with a closed mouth."
+ },
+ "st": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Body is turned slightly with crossed legs instead of a straight front-facing stance.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "Skirt is longer and the front bodice details are simplified.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "missing",
+  "note": "Expression is more neutral with a closed mouth."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 738
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_540_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_540_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_540_moa.webp"
+ }
+}

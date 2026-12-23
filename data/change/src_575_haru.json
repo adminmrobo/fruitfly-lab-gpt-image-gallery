@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She faces forward with both arms down instead of holding the skirt out in an angled stance.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "Short puff sleeves replace the sleeveless bodice; the skirt length is similar.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The belt and waist pouch are replaced by a small handbag."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She stands front-facing with arms lowered and legs straighter instead of the reference's angled skirt-holding pose.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "Short puff sleeves replace the sleeveless bodice; the skirt length is similar.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The shoes and handbag differ from the reference."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1274
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_575_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_575_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_575_haru.webp"
+ }
+}

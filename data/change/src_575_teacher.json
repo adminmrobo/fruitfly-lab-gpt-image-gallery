@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Arms hang down with one hand holding a handbag instead of one hand lifting the skirt.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "Dress has long sleeves and a knee-length hem instead of a sleeveless shorter skirt.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Black heels replace the platform shoes and frilled socks."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Body faces forward with arms down and legs crossed instead of turning sideways and lifting the skirt.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "Dress has long sleeves and a longer hem than the reference.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Small handbag is held at the side."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 674
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_575_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_575_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_575_teacher.webp"
+ }
+}

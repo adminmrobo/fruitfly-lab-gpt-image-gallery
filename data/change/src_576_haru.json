@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Same peace sign and pocket pose with a more upright stance.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "Shorts are longer and cuffed; shirt is looser and longer.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "A small pink letter mark appears on the shirt."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Same hand poses, with the full standing legs and feet visible.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "Shorts are longer and cuffed; shirt is looser and longer.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Bare feet are visible."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1088
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_576_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_576_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_576_haru.webp"
+ }
+}

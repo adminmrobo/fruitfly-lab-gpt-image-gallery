@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "The body faces forward with crossed legs instead of the reference's angled seated pose.",
+  "framing": "wider",
+  "outfit_length": "same",
+  "outfit_note": "The dress is plainer with no turtleneck or central cable-knit detail.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "same",
+  "note": "The expression is more neutral and the chair is more centered."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "The body faces forward with one arm folded across the waist and the legs crossed.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The sweater dress has a simpler round neck and a longer hem.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "same",
+  "note": "The stool appears darker and more of it is visible."
+ },
+ "_usage": {
+  "input": 999,
+  "output": 1081
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_574_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_574_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_574_sia.webp"
+ }
+}

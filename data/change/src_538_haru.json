@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "high"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "The character is upright instead of leaning forward, with one hand holding the coat at the side.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The outer coat is longer and darker than the reference jacket.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "The lighting is softer and the sparkly floor setting is replaced by an industrial interior."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "The character stands upright with one arm down and one hand holding the coat, instead of leaning forward.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The outer coat is longer and covers more of the torso and sides.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "The image has warmer lighting and a darker industrial background."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 755
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_538_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_538_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_538_haru.webp"
+ }
+}

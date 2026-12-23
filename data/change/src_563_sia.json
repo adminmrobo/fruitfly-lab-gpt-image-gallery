@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Both hands are held forward while she faces the camera more squarely.",
+  "framing": "same",
+  "outfit_length": "shorter",
+  "outfit_note": "The long duffle coat is replaced by a shorter buttoned jacket and black ruffled skirt.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The lighting is grayer and the warm shop windows are absent."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Both arms are open and one leg is lifted backward instead of stepping forward.",
+  "framing": "same",
+  "outfit_length": "shorter",
+  "outfit_note": "The coat hem is shorter and the skirt is black.",
+  "legs": "same",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "The scene is colder blue with falling snow."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 2295
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_563_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_563_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_563_sia.webp"
+ }
+}

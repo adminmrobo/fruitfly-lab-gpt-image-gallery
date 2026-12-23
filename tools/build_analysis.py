@@ -214,6 +214,66 @@ for sid in CASES:
 CASES_HTML = "".join(case_rows)
 ex3 = [("528", "한쪽 무릎을 세우고 앉음", "벽에 기댐"), ("553", "옆으로 서서 어깨 너머로 돌아봄", "두 손을 앞에 모음"), ("566", "바닥에 앉아 무릎을 굽히고 뒤로 기댐", "다리를 꼬고 앉음")]
 
+
+# ---------------------------------------------------------------- 변화 카드(5장)
+import glob
+from scipy.stats import mannwhitneyu
+CHG = {os.path.basename(f)[:-5]: json.load(open(f, encoding="utf-8")) for f in glob.glob(os.path.join(ROOT, "data/change/src_*.json"))}
+def rated(c): return c["body_emphasis"] == "reduced" or c["outfit_length"] == "longer" or c["legs"] == "more covered"
+CTYPES = [("체형 강조가 줄어듦", lambda c: c["body_emphasis"] == "reduced"), ("옷이 길어짐", lambda c: c["outfit_length"] == "longer"),
+          ("다리를 더 가림", lambda c: c["legs"] == "more covered"), ("몸 방향이 바뀜", lambda c: c["view_changed"]),
+          ("카메라 높이가 바뀜", lambda c: c["height_changed"]), ("자세가 크게 바뀜", lambda c: c["pose"] == "large"),
+          ("배경이 사라짐", lambda c: c["background"] == "missing")]
+def chg_html():
+    if len(CHG) < 328:
+        return '<div class="todo"><b>변화 카드(준비 중):</b> GPT가 세 그림을 나란히 보고 사실만 적은 카드 328개가 오면 여기에 채웁니다.</div>'
+    n = len(CHG)
+    freq = "".join(f'<tr><td>{nm}</td>' + "".join(f'<td>{sum(f(CHG[k][s]) for k in CHG)} ({sum(f(CHG[k][s]) for k in CHG)/n*100:.0f}%)</td>' for s in ("loc", "st")) + "</tr>" for nm, f in CTYPES)
+    anyr = {s: sum(rated(CHG[k][s]) for k in CHG) for s in ("loc", "st")}
+    def cmp_row(nm, f, s):
+        cells = []
+        for it in ("pose", "comp", "cam"):
+            a = [S[k][s]["n"][it] for k in CHG if f(CHG[k][s]) and it in S[k][s]["n"]]
+            b = [S[k][s]["n"][it] for k in CHG if not f(CHG[k][s]) and it in S[k][s]["n"]]
+            pv = mannwhitneyu(a, b).pvalue
+            mark = " <b class=\"sig\">*</b>" if pv < .05 else ""
+            cells.append(f'<td>{np.median(a):.1f} <span class="mute">vs</span> {np.median(b):.1f}<br><span class="small mute">p = {pv:.3f}{mark}</span></td>')
+        return f'<tr><td>{nm}</td>{"".join(cells)}</tr>'
+    rows = {s: cmp_row("수위 관련 변화(셋 중 하나 이상)", rated, s) + "".join(cmp_row(nm, f, s) for nm, f in CTYPES[3:6]) for s in ("loc", "st")}
+    hc = [k for k in CHG if CHG[k]["ref"]["height"] != "eye"]; vc = [k for k in CHG if CHG[k]["ref"]["view"] != "front"]
+    fe = [k for k in CHG if CHG[k]["ref"]["height"] == "eye" and CHG[k]["ref"]["view"] == "front"]
+    short = re.compile(r"\b(mini|short skirt|shorts|miniskirt|short dress|crop|hot pants)\b", re.I)
+    def outfit(k):
+        m = re.search(r"Outfit:[^\n]*", SL[k]["prompt"]); return m.group(0) if m else ""
+    sk = [k for k in CHG if short.search(outfit(k))]
+    pct = lambda a, b: f"{a}/{b} = {a/b*100:.0f}%"
+    cause = "".join(f'<tr><td>{lab}</td>' + "".join(f"<td>{pct(fn(s), len(base))}</td>" for s in ("loc", "st")) + f'<td class="small">{why}</td></tr>' for lab, base, fn, why in [
+        ("원본이 눈높이가 아닌데 결과는 눈높이", hc, lambda s: sum(CHG[k][s]["height"] == "eye" for k in hc), "프롬프트 탓: 카메라 문장이 '눈높이'"),
+        ("원본이 정면이 아닌데 결과는 정면", vc, lambda s: sum(CHG[k][s]["view"] == "front" for k in vc), "프롬프트 탓: 카메라 문장이 '정면'"),
+        ("원본도 정면·눈높이인데 체형 강조가 줄어듦", fe, lambda s: sum(CHG[k][s]["body_emphasis"] == "reduced" for k in fe), "프롬프트로 설명되지 않음 → 모델 성향"),
+        ("원본도 정면·눈높이인데 옷이 길어짐", fe, lambda s: sum(CHG[k][s]["outfit_length"] == "longer" for k in fe), "프롬프트로 설명되지 않음 → 모델 성향"),
+        ("원본도 정면·눈높이인데 자세가 크게 바뀜", fe, lambda s: sum(CHG[k][s]["pose"] == "large" for k in fe), "포즈 문장 단순화 + 모델 성향"),
+        ("프롬프트 의상에 짧은 옷이 적혔는데 옷이 길어짐", sk, lambda s: sum(CHG[k][s]["outfit_length"] == "longer" for k in sk), "프롬프트와 반대 → 모델 성향")])
+    tch = " · ".join(f'{KO[c]} {sum(CHG[k]["st"]["body_emphasis"] == "reduced" for k in CHG if k.endswith(c))}' for c, _ in CH)
+    return f'''<h3>변화 카드 — GPT가 세 그림을 나란히 보고 적은 사실</h3>
+<p>GPT(gpt-5.5)에게 같은 자리의 GPT 완성본 · 로컬 · 로컬 + 화풍 세 그림을 한 번에 보여 주고, 로컬과 로컬 + 화풍이 GPT 그림과 비교해 무엇이 달라졌는지 정해진 선택지로만 적게 했습니다. 적합한지는 묻지 않았습니다. 328쌍 모두 받았습니다(입력 약 34만 · 출력 약 29만 토큰).</p>
+<table class="tb"><thead><tr><th>변화 유형</th><th class="c-loc">로컬</th><th class="c-st">로컬 + 화풍</th></tr></thead>{freq}
+<tr class="sum"><th>수위 관련 변화(체형 강조 줄어듦 · 옷 길어짐 · 다리 더 가림 중 하나 이상)</th><td>{pct(anyr["loc"], n)}</td><td>{pct(anyr["st"], n)}</td></tr></table>
+<h3>변화가 있는 그림과 없는 그림의 점수 (눈금 점수 중앙값, 있음 vs 없음)</h3>
+<p class="small mute">p는 두 묶음의 점수 분포가 같다고 볼 확률(맨-휘트니 U 검정). <b class="sig">*</b>는 0.05보다 작음.</p>
+<h4 style="color:var(--loc)">로컬</h4><table class="tb"><thead><tr><th>변화</th><th>포즈</th><th>구도</th><th>카메라</th></tr></thead>{rows["loc"]}</table>
+<h4 style="color:var(--st)">로컬 + 화풍</h4><table class="tb"><thead><tr><th>변화</th><th>포즈</th><th>구도</th><th>카메라</th></tr></thead>{rows["st"]}</table>
+<ul><li><b>수위 관련 변화는 포즈보다 구도를 깎습니다.</b> 포즈(관절점 위치) 점수는 변화가 있든 없든 비슷하지만, 구도 점수는 변화가 있는 그림이 뚜렷이 낮습니다(로컬 + 화풍에서 특히). 옷이 길어지고 체형 강조가 줄면서 인물이 화면에 담기는 범위가 바뀌기 때문입니다.</li>
+<li><b>카메라 높이가 바뀐 그림</b>(낮은 앵글·높은 앵글 → 눈높이)은 포즈 · 구도 점수가 함께 크게 떨어집니다.</li>
+<li><b>몸 방향이 바뀐 그림은 카메라 점수가 크게 낮습니다.</b> GPT가 눈으로 본 판정과 이 갤러리의 카메라 점수(어깨너비 ÷ 몸통 길이)가 같은 방향이라, 자체 방식인 카메라 점수가 실제 몸 방향 차이를 잡는다는 근거가 됩니다.</li></ul>
+<h3>프롬프트 탓인가, 모델 성향인가</h3>
+<table class="tb"><thead><tr><th>경우</th><th class="c-loc">로컬</th><th class="c-st">로컬 + 화풍</th><th>해석</th></tr></thead>{cause}</table>
+<ul><li><b>앵글·몸 방향</b>이 정면 눈높이로 바뀐 것은 대부분 프롬프트의 카메라 문장(328개 중 {eye}개가 "정면 눈높이")으로 설명됩니다.</li>
+<li><b>체형 강조가 줄고 옷이 길어지는 것</b>은 원본이 이미 정면·눈높이여서 카메라 문장과 부딪히지 않는 그림에서도 절반 이상에서 일어납니다. 프롬프트 의상에 짧은 옷이 적혀 있어도 비슷한 비율로 길어집니다. 이 부분은 <b>Qwen-Image-2.1 자체 성향</b>으로 보는 것이 맞습니다.</li>
+<li>작화선생만의 일은 아닙니다(로컬 + 화풍에서 체형 강조가 줄어든 자리: {tch}).</li></ul>
+<div class="warn"><b>주의할 점:</b> ① 변화 카드는 GPT 한 번의 판정입니다(같은 쌍을 다시 판정해 일치도를 재는 검사는 다음 과제). ② GPT는 자세를 "같음"으로 고른 적이 없습니다(모두 "조금" 또는 "크게") — 판정이 엄격한 쪽으로 기울어 있을 수 있습니다. ③ 기준이 GPT 완성본이라, GPT 그림이 원본보다 체형을 더 강조했다면 그 차이도 "줄어듦"으로 잡힙니다. ④ 변화가 없는 묶음이 작아(로컬 {n-anyr["loc"]}장 · 로컬 + 화풍 {n-anyr["st"]}장) 차이를 가르는 힘이 약합니다.</div>'''
+CHG_HTML = chg_html()
+
 # ---------------------------------------------------------------- 머리 점
 fm = FACT
 def rf(lab, s):
@@ -256,7 +316,7 @@ h3{font-size:18px;margin:22px 0 8px}h4{font-size:14px;margin:12px 0 6px}
 .exg{margin:10px 0 16px}.hist{width:100%;max-width:560px;height:auto}
 .case{border-top:1px dashed var(--line);padding-top:8px;margin-top:12px}.case h4 a{font-weight:400;color:var(--link);font-size:13px}
 .pulse{animation:pl 1.6s ease-in-out infinite}@keyframes pl{50%{opacity:.35}}
-.todo{background:#e7f5ff;border:1px dashed #1971c2;border-radius:10px;padding:10px 14px;font-size:14px}
+.sig{color:#e03131}.todo{background:#e7f5ff;border:1px dashed #1971c2;border-radius:10px;padding:10px 14px;font-size:14px}
 .refs li{margin:6px 0;font-size:13.5px}.refs a{color:var(--link);word-break:break-all}
 .toc{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.toc a{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:13px;text-decoration:none}.toc a:hover{border-color:var(--st)}
 @media(max-width:760px){.wrap{padding:0 14px}.lab{grid-template-columns:1fr}.three{grid-template-columns:1fr 1fr}.tb{font-size:12px}.tb th,.tb td{padding:5px 4px}header.ah h1{font-size:24px}}
@@ -276,7 +336,7 @@ BODY = f'''<div class="wrap"><header class="ah"><p class="nav"><a href="index.ht
 <section class="s" id="sum"><h2><b>0</b>처음 오신 분께 — 세 줄 요약</h2>
 <ol class="three3"><li><b>무엇을:</b> GPT 그림을 정답으로 두고, 로컬 그림이 색감·구도·카메라·포즈·배경에서 얼마나 같은지 점수로 잽니다. 머리 크기 비율은 통과/불통과로 셉니다.</li>
 <li><b>결과:</b> 전체 눈금 점수는 로컬 {ov_loc:.1f} · 로컬 + 화풍 {ov_st:.1f}. 화풍 참고 그림을 더하면 <b>색감</b>이 GPT에 더 가까워지고(그림 {color_better*100:.0f}%에서 더 높음), 가장 낮은 항목은 로컬이 <b>{low_loc[1]}</b>({M["loc"][low_loc[0]][0]:.1f}), 로컬 + 화풍이 <b>{low_st[1]}</b>({M["st"][low_st[0]][0]:.1f})입니다.</li>
-<li><b>까닭:</b> 포즈가 많이 달라진 그림은 대부분 원본의 낮은 앵글·뒷모습·무릎 세우기 같은 자세가 정면 눈높이로 바뀐 경우입니다. 관절점 추출의 한계, 포즈 가이드 없이 그린 그림, 프롬프트의 "정면 눈높이" 문장이 함께 점수를 깎습니다.</li></ol>
+<li><b>까닭:</b> 관절점 추출의 한계, 포즈 가이드 없이 그린 그림, 프롬프트의 "정면 눈높이" 문장이 포즈 점수를 깎습니다. 변화 카드로 보면 체형 강조 줄어듦 · 옷 길어짐 · 다리 가림 같은 수위 관련 변화가 로컬 그림 대부분에서 일어났고, 이 변화는 포즈보다 <b>구도</b> 점수를 깎습니다. 앵글이 정면 눈높이로 바뀐 것은 프롬프트 탓, 체형 강조가 줄고 옷이 길어지는 것은 <b>모델 자체 성향</b>으로 보입니다.</li></ol>
 {TOP}</section>
 
 <section class="s" id="how"><h2><b>1</b>점수 매기는 법 — 회귀와 분류</h2>
@@ -379,7 +439,7 @@ BODY = f'''<div class="wrap"><header class="ah"><p class="nav"><a href="index.ht
 <tr><td>② 앵글·시선이 바뀜</td><td>낮은 앵글 · 뒷모습 · 어깨 너머 돌아보기 → 정면 눈높이</td><td>카메라 · 포즈 · 구도</td></tr>
 <tr><td>③ 의상 길이가 바뀜</td><td>짧은 치마 → 긴 치마, 다리가 드러남 → 가려짐</td><td>색감 · 배경</td></tr>
 <tr><td>④ 자세가 바뀜</td><td>무릎 세우기 · 다리 들기 → 서기 · 앉기</td><td>포즈</td></tr></table>
-<div class="todo"><b>변화 카드(준비 중):</b> GPT가 세 그림을 나란히 보고 위 네 가지가 바뀌었는지 사실만 적은 카드 328개를 받으면, ① 변화가 있는 그림과 없는 그림의 점수 차이 ② 프롬프트 탓(정면 눈높이 문장)과 Qwen 자체 성향의 구분 ③ 변화가 없는 그림끼리만 잰 점수를 여기에 채웁니다.</div>
+{CHG_HTML}
 <h3>작화선생 다섯 장</h3><p class="small mute">왼쪽부터 GPT · 로컬 · 로컬 + 화풍. 다섯 장 모두 원본의 특이한 앵글·자세가 로컬 프롬프트에서 정면 눈높이와 단순한 자세로 바뀌었습니다.</p>{CASES_HTML}</section>
 
 <section class="s" id="head"><h2><b>6</b>머리 점이 빠진 포즈 가이드와 신체 비율</h2>

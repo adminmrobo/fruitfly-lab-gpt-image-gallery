@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Similar standing pose, with one leg stepped forward and the skirt held lower.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "Dress has no visible belt or white collar, and the skirt falls closer to the knees.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Hair is shorter and blown to one side."
+ },
+ "st": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Body is angled more to the side with legs crossed and weight shifted.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "Dress has a lower neckline and a longer sheer skirt layer.",
+  "legs": "more covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "Lighting is warmer and the house is no longer visible."
+ },
+ "_usage": {
+  "input": 961,
+  "output": 742
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_577_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_577_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_577_teacher.webp"
+ }
+}

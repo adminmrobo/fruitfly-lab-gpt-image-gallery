@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "high"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "One hand supports the chin and the legs are crossed instead of the arms being crossed with a hand on the cheek.",
+  "framing": "wider",
+  "outfit_length": "same",
+  "outfit_note": "Tie, name badge, and dark vest replace the bow and pink plaid vest.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Hair is tied to one side with a ribbon instead of being loose."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "One hand is near the chin and the legs are crossed instead of the reference arm-crossed seated pose.",
+  "framing": "closer",
+  "outfit_length": "same",
+  "outfit_note": "Pink tie, name badge, and plain pink vest replace the bow and plaid vest.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Hair is tied to one side with a ribbon instead of being loose."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1284
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_570_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_570_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_570_moa.webp"
+ }
+}

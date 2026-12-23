@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Both characters stand upright facing the camera instead of leaning close and turning toward each other.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The left cardigan and right ribbon are absent, and the skirts appear longer.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The aisle background is softer and less brightly lit."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Both characters stand more straight-on with less head tilt and less interaction.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The left cardigan and right ribbon are absent, and the right character has a longer pleated skirt.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The characters are more centered and evenly spaced."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1360
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_573_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_573_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_573_moa.webp"
+ }
+}

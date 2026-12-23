@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Raised hand remains, but the other hand is in a pocket and one leg is bent.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "Short jacket changed to a long open trench coat.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The train and platform are more blurred."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She is shown in a full-body walking stance with the raised hand on the opposite side.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "Short jacket changed to a long belted trench coat.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The scene includes trees and a different platform angle."
+ },
+ "_usage": {
+  "input": 1057,
+  "output": 1140
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_531_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_531_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_531_sia.webp"
+ }
+}

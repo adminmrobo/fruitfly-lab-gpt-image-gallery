@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Hands are separated, with one on the chair arm and one near the lap instead of clasped on the knee.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The blouse has long sleeves and a higher bow-covered front.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The lighting is softer and the background is more blurred."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "One hand rests on the chair arm and the other on the lap instead of both hands clasped on the knee.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The blouse has long sleeves and a high bow collar.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The scene has warmer backlighting and a darker office interior."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1274
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_571_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_571_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_571_teacher.webp"
+ }
+}

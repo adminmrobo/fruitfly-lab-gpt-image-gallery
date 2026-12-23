@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Seated without the chair, hands placed on the knees and legs apart instead of together on a chair.",
+  "framing": "closer",
+  "outfit_length": "shorter",
+  "outfit_note": "Short pleated skirt replaces the longer plaid dress, and the small hat is replaced by an animal-ear cap.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "different",
+  "note": "Chair and shoes are not visible."
+ },
+ "st": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Body is turned three-quarter while seated on a pink surface with hands forward on the legs.",
+  "framing": "closer",
+  "outfit_length": "shorter",
+  "outfit_note": "Short pleated skirt and sailor-style blouse replace the longer plaid dress outfit.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "different",
+  "note": "Chair, tights, and shoes are not visible."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 757
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_567_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_567_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_567_haru.webp"
+ }
+}

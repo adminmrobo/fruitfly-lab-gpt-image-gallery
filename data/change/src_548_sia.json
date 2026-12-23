@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "over-shoulder",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She faces the camera, raises one hand, and bends one leg back.",
+  "framing": "same",
+  "outfit_length": "same",
+  "outfit_note": "none",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The balcony railing is absent and the city background is more blurred."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She faces forward with one hand raised and a walking stance.",
+  "framing": "same",
+  "outfit_length": "same",
+  "outfit_note": "none",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "The setting is a bright plain interior-like space with a window instead of a sunset balcony."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 631
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_548_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_548_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_548_sia.webp"
+ }
+}

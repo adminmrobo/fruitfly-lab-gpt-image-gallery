@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "low"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "Both stand facing forward; pink-haired girl makes a peace sign and black-haired girl holds a camera instead of reaching upward and using binoculars.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "Long sleeves replace the short sleeves, and the skirt hems appear lower.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The paper airplane and fence are absent."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "Both stand facing forward; pink-haired girl makes a peace sign and black-haired girl rests one arm down while holding a camera strap.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "Long sleeves replace the short sleeves, and the black outfits extend lower.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The paper airplane, fence, and binoculars are absent."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 763
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_537_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_537_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_537_haru.webp"
+ }
+}

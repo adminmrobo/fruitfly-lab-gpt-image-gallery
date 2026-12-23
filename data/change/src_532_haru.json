@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "The cup is held near the lap with one hand while the other hand rests lower, instead of both hands holding it near the chest.",
+  "framing": "wider",
+  "outfit_length": "same",
+  "outfit_note": "The sweater is looser, while the plaid skirt length is similar.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The setting changes from a night window scene to a brighter indoor window scene."
+ },
+ "st": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "The cup is held low near the knees and the other hand rests on the lap instead of both hands holding the cup near the chest.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "The skirt hem appears shorter and more flared.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The lighting changes from nighttime city lights to a soft daytime interior."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 771
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_532_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_532_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_532_haru.webp"
+ }
+}

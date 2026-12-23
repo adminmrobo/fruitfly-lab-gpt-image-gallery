@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "low"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "Arms are crossed with one hand at the chin instead of one hand on the cheek and the other held low.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The dress has a higher neckline and a longer skirt hem.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "missing",
+  "note": "Expression changes from a wink to both eyes open."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "Arms are crossed with one hand near the mouth instead of one hand on the cheek and the other held low.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The skirt is fuller and longer, with a less exposed neckline.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Expression changes from a wink to both eyes open."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 845
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_551_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_551_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_551_moa.webp"
+ }
+}

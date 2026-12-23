@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She faces forward with a walking stance and arms lowered, one hand holding a bag.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The skirt falls below the knees and the waist pouch is absent.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The handbag is carried in the hand instead of worn at the waist."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She faces forward with legs crossed and both arms lowered.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The dress has long sleeves and a below-knee skirt instead of a short skirt with detached gloves.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The outfit is plainer black with less visible white trim."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 749
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_575_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_575_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_575_sia.webp"
+ }
+}

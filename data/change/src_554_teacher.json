@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Both arms are raised, with the snowball held near shoulder height instead of low at the side.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The coat is knee-length with a belt, replacing the shorter jacket and skirt.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The scarf is darker blue and shorter."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "The snowball hand is lifted higher while the other hand remains raised.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The coat extends to about knee length and no skirt is visible.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The lighting is darker and bluer."
+ },
+ "_usage": {
+  "input": 1057,
+  "output": 1258
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_554_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_554_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_554_teacher.webp"
+ }
+}

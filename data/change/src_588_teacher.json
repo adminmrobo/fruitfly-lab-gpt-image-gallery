@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Both arms hang down instead of one hand holding a flower near the chest.",
+  "framing": "same",
+  "outfit_length": "shorter",
+  "outfit_note": "The skirt appears shorter and the jacket is simpler without the longer hooded outer layer.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "missing",
+  "note": "The flower field and handheld flower are absent."
+ },
+ "st": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Both arms are lowered and the stance is shifted with one leg angled.",
+  "framing": "same",
+  "outfit_length": "shorter",
+  "outfit_note": "The skirt appears shorter and the jacket is simpler without the longer hooded outer layer.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "missing",
+  "note": "The flower field and handheld flower are absent."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 836
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_588_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_588_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_588_teacher.webp"
+ }
+}

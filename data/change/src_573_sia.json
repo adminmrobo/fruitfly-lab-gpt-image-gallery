@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Both characters stand upright facing forward instead of the angled close pose in the reference.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The pink-haired character wears a white long-sleeve top and dark skirt instead of the tan jacket and bow outfit.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The characters have swapped left-right positions compared with the reference."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Both characters stand upright facing forward instead of the angled close pose in the reference.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The pink-haired character wears a white long-sleeve top and dark skirt, and the black-haired character wears a cardigan and button shirt.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The characters have swapped left-right positions compared with the reference."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1570
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_573_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_573_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_573_sia.webp"
+ }
+}

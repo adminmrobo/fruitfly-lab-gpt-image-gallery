@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "The body is upright with legs closer together instead of leaning diagonally with a wide stance.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The shirt has long sleeves and the visible belt is absent.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Hair falls more vertically with less side spread."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "The body is upright with a narrower leg stance instead of the reference's diagonal lean.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The shirt has long sleeves and the visible belt is absent.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Hair is straighter and less spread outward."
+ },
+ "_usage": {
+  "input": 1134,
+  "output": 736
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_515_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_515_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_515_haru.webp"
+ }
+}

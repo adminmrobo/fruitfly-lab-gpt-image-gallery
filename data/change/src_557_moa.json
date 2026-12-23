@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Both characters face the camera; the left character reaches a hand forward instead of leaning sideways with a hand near her mouth.",
+  "framing": "closer",
+  "outfit_length": "same",
+  "outfit_note": "School uniforms remain long-sleeved with pleated skirts.",
+  "legs": "more covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "The curtain and green board are not visible, and the desk items differ."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Both characters face the camera; the left character gestures with a low open hand and the right character rests a hand on the desk.",
+  "framing": "closer",
+  "outfit_length": "same",
+  "outfit_note": "School uniforms remain long-sleeved with pleated skirts.",
+  "legs": "more covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "The window layout and desk items differ from the reference."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 762
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_557_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_557_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_557_moa.webp"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "over-shoulder",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Faces the camera with one hand raised and one leg lifted instead of leaning on the railing.",
+  "framing": "same",
+  "outfit_length": "same",
+  "outfit_note": "A jacket is draped over one shoulder.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The balcony railing is absent and the city is blurred through a window."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Faces forward with one hand raised and legs crossed in a walking pose.",
+  "framing": "same",
+  "outfit_length": "same",
+  "outfit_note": "none",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "The setting is an interior room with a window instead of an outdoor balcony."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 825
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_548_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_548_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_548_teacher.webp"
+ }
+}

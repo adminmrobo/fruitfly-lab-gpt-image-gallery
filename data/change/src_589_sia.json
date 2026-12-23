@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "She sits with one leg crossed instead of both knees together.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The dress has long sleeves and a higher neckline.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The bouquet is larger and held higher."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "She sits with one leg crossed and holds the bouquet higher.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The dress has long sleeves and a longer, fuller skirt.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The background has taller flowering bushes and tree branches overhead."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 728
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_589_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_589_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_589_sia.webp"
+ }
+}

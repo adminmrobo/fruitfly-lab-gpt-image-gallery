@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Hand moves from cheek to under chin and torso is more upright.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "Sweater dress hem appears lower on the thighs and neckline is less plunging.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "missing",
+  "note": "Dark tufted chair is absent and the background is plain white."
+ },
+ "st": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Hand moves from cheek to under chin and torso is more upright.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "Sweater dress hem appears lower on the thighs and neckline is less plunging.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "missing",
+  "note": "Dark tufted chair is absent and the background is plain white."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 750
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_514_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_514_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_514_teacher.webp"
+ }
+}

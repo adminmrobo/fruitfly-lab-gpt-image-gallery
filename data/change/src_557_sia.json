@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "They sit side by side facing the camera instead of facing each other across a desk.",
+  "framing": "closer",
+  "outfit_length": "same",
+  "outfit_note": "none",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "The pink-haired and black-haired characters have swapped left-right positions."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "They sit side by side, with the pink-haired character leaning forward and pointing upward.",
+  "framing": "closer",
+  "outfit_length": "same",
+  "outfit_note": "none",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The foreground tabletop covers more of the lower body area."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1760
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_557_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_557_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_557_sia.webp"
+ }
+}

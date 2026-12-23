@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "high"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "She stands upright with one hand waving and the other on her hip instead of leaning forward with one arm reaching toward the camera.",
+  "framing": "closer",
+  "outfit_length": "shorter",
+  "outfit_note": "The long cardigan and collared shirt are replaced by a green blouse with shorter sleeves.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The hair length and hairclip are similar, but the clothing colors are changed."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "She stands upright with one hand waving and the other on her hip instead of leaning forward with one arm reaching toward the camera.",
+  "framing": "closer",
+  "outfit_length": "shorter",
+  "outfit_note": "The long cardigan and collared shirt are replaced by a green blouse with shorter sleeves.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The image has a softer, paler rendering style."
+ },
+ "_usage": {
+  "input": 1249,
+  "output": 775
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_530_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_530_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_530_teacher.webp"
+ }
+}

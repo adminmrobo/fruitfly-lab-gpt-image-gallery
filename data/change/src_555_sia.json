@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "One hand is on the hip and the legs are less crossed.",
+  "framing": "same",
+  "outfit_length": "shorter",
+  "outfit_note": "The skirt hem is higher above the knees.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Hair is partly tied up instead of fully loose."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "One hand is on the hip and the feet are set more apart.",
+  "framing": "same",
+  "outfit_length": "shorter",
+  "outfit_note": "The top has short sleeves instead of long sleeves.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The skirt slit is not visible."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 817
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_555_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_555_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_555_sia.webp"
+ }
+}

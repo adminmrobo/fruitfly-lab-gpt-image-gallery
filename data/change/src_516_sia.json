@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Hands are clasped at the chest and one leg crosses in front instead of mittens raised to the mouth.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "Long open fur-trimmed coat over a dress replaces the shorter closed duffle coat view.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "Rooftop setting with boxes and a clearer city skyline is visible."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Hands are clasped below the chin with a full standing stance instead of mittens covering the mouth.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "Long dark fur-trimmed coat and dress extend farther than the visible coat in the reference.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "Color palette is darker and the rooftop floor and crates are visible."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 771
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_516_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_516_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_516_sia.webp"
+ }
+}

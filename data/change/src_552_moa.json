@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Raised hand wave replaces holding the pole, and the lifted leg is bent forward instead of back.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The pink coat is longer and worn open over a shirt.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "The lamppost and scarf are absent."
+ },
+ "st": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "One hand waves while the other hangs down, with no pole being held.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The pink coat is longer and worn open.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The scarf and foreground lamppost are absent."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 832
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_552_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_552_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_552_moa.webp"
+ }
+}

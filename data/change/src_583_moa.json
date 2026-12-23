@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Both arms are raised outward with peace signs instead of hands framing the face.",
+  "framing": "same",
+  "outfit_length": "shorter",
+  "outfit_note": "The ornate maid dress is replaced by a shorter, plainer black dress with long gold gloves.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "The hair appears lighter and the accessories are simplified."
+ },
+ "st": {
+  "view": "front",
+  "height": "low",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "Both arms are raised outward with peace signs instead of hands framing the face.",
+  "framing": "same",
+  "outfit_length": "shorter",
+  "outfit_note": "The dress is darker and shorter with long gold gloves and less visible trim.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "The lighting is darker and more directional."
+ },
+ "_usage": {
+  "input": 961,
+  "output": 1048
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_583_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_583_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_583_moa.webp"
+ }
+}

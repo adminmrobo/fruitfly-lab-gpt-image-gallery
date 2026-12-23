@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She is stepping forward with crossed legs and holds the skirt out on one side.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The dress has a longer flowing skirt and no prominent front belt buckle.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "The setting is a bright indoor or covered walkway with snowy trees and boxes."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She is stepping forward with crossed legs and lifts the skirt on one side.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The dress has a longer flowing skirt and a simpler waist detail.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The background is a snowy outdoor scene with lit trees but lacks the close storefront and foreground Christmas tree."
+ },
+ "_usage": {
+  "input": 961,
+  "output": 756
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_577_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_577_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_577_sia.webp"
+ }
+}

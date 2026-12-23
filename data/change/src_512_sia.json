@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "over-shoulder",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She faces the camera with crossed legs instead of sitting turned away with knees raised.",
+  "framing": "wider",
+  "outfit_length": "same",
+  "outfit_note": "The white collar is absent and the cardigan has a visible V-neck with buttons.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "The background is more blurred and the distant mountains are less distinct."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She faces the camera with crossed legs instead of sitting turned away with knees raised.",
+  "framing": "wider",
+  "outfit_length": "same",
+  "outfit_note": "The white collar is absent and the cardigan has a visible V-neck with buttons.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "The image has softer contrast and a more muted background."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 752
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_512_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_512_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_512_sia.webp"
+ }
+}

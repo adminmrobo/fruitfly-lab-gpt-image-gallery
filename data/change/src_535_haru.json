@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Right hand is held near the chest instead of extended outward.",
+  "framing": "closer",
+  "outfit_length": "longer",
+  "outfit_note": "Cropped jacket is replaced by a longer open blue jacket.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Pants are darker blue and less reflective."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Right hand holds the jacket near the chest instead of extending outward.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "Cropped jacket is replaced by a longer open blue jacket.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Lighting is darker and cooler."
+ },
+ "_usage": {
+  "input": 999,
+  "output": 725
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_535_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_535_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_535_haru.webp"
+ }
+}

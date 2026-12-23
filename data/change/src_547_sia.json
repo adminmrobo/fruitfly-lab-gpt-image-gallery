@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Legs are straighter and the right hand holds the coat lapel instead of touching the hair area.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "The black skirt is shorter, exposing more thigh above the boots.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "The image has a softer, more blurred street background."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Legs are straighter in a walking stance and the right hand holds the coat lapel.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "The black skirt is shorter, exposing more thigh above the boots.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "The street is less snow-covered in the foreground."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 750
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_547_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_547_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_547_sia.webp"
+ }
+}

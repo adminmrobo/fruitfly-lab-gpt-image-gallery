@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Feet are planted apart instead of one leg crossing forward, and the raised hand holds the coat rather than the hair.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "The dress hem and coat hem are shorter than in the reference.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "An extra small shoulder bag is visible on the right side."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Feet are planted apart and the raised hand holds the coat instead of touching the hair.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "The dress hem and coat hem are shorter than in the reference.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "The bridge railing is absent and storefronts line the left side."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1272
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_547_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_547_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_547_haru.webp"
+ }
+}

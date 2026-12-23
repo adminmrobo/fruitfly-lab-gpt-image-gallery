@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She faces forward and holds an umbrella handle with one hand instead of holding a transparent umbrella low with both hands.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The blouse sleeves and skirt appear longer than in the reference.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The umbrella canopy is mostly out of frame."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She faces forward under an open umbrella with one arm down instead of standing sideways holding the umbrella low.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The sleeves are full length and the skirt reaches lower on the knees.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "An open umbrella is visible above her head."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 748
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_542_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_542_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_542_sia.webp"
+ }
+}

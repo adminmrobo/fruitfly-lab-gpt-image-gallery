@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "high"
+ },
+ "loc": {
+  "view": "front",
+  "height": "high",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Hands remain on cheeks, but elbows are not on the table and the lap is visible.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The outfit is a longer pink dress with a visible skirt and ruffled hem.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The foreground table is replaced by a wider seated setting with dessert props around her."
+ },
+ "st": {
+  "view": "front",
+  "height": "high",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Hands remain on cheeks, but elbows are not on the table and one leg is visible.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The outfit is a longer pink dress with a visible skirt and ruffled hem.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The table in front is mostly absent, with a cup and pastries placed to the sides."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1283
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_549_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_549_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_549_sia.webp"
+ }
+}

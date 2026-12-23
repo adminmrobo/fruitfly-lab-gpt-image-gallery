@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "over-shoulder",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "The body faces front with one arm holding a hanger instead of turning back over the shoulder.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The outfit is a loose long-sleeve pajama top with full-length pants instead of the shorter fitted lower garment.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The blue garment is absent and only the hanger is held."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "The body faces front in a relaxed standing pose with one arm holding a hanger.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The outfit has a longer pajama top and full-length pants.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The setting is plainer with a wall and balcony/window area visible."
+ },
+ "_usage": {
+  "input": 999,
+  "output": 755
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_521_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_521_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_521_haru.webp"
+ }
+}

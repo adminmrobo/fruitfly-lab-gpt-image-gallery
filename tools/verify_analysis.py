@@ -165,6 +165,7 @@ def build_ontology():
     N("Data:prompts", "Dataset", "로컬 프롬프트 기록", "data/style_local.json · data/local.json")
     N("Data:scores", "Dataset", "저장된 점수", "data/scores.json — tools/score.py 결과(대조 대상)")
     N("Data:page", "Dataset", "분석 페이지", "analysis.html — 대조 대상")
+    N("Data:change", "Dataset", "변화 카드", "data/change/src_*.json 328개 — GPT(gpt-5.5)가 GPT · 로컬 · 로컬 + 화풍 세 그림을 보고 적은 사실")
     # --- 그림 한 장에서 뽑는 특징 -------------------------------------------------------
     N("Feat:hs", "Feature", "색상 × 채도 분포", "128px 폭으로 줄인 뒤 HSV 색상 18 × 채도 8 = 144묶음 히스토그램, 합 1")
     N("Feat:box", "Feature", "인물 상자", "신뢰도 0.3 넘는 관절점 5개 이상을 감싸는 상자(그림 크기로 나눈 0~1 좌표)")
@@ -221,7 +222,7 @@ def build_ontology():
     N("Find:color_st_better", "Finding", "색감은 로컬 + 화풍이 더 높다", "중앙값이 높고, 더 높은 그림이 60% 넘음")
     N("Find:lowest_item", "Finding", "가장 낮은 항목", "로컬 = 색감, 로컬 + 화풍 = 포즈 (눈금 점수)")
     N("Find:pose_reasons", "Finding", "포즈가 낮은 까닭 세 가지", "관절점 추출 한계 · 가이드 없음 · 정면 눈높이 문장")
-    N("Find:rating_change", "Finding", "수위 차이로 달라진 점", "변화 카드가 오면 검증(지금은 보류)")
+    N("Find:rating_change", "Finding", "수위 차이로 달라진 점", "변화 카드로 검증: 구도 점수 차이, 앵글은 프롬프트 탓, 체형·옷 길이는 모델 성향")
 
     E = O.edge
     # 특징은 데이터에서 계산된다
@@ -261,7 +262,8 @@ def build_ontology():
     E("Find:lowest_item", "derivedFrom", "Agg:median_n")
     for f in ("Fact:head_missing", "Fact:eye_level", "Fact:no_guide"):
         E("Find:pose_reasons", "derivedFrom", f); E(f, "supports", "Find:pose_reasons")
-    E("Find:rating_change", "derivedFrom", "Find:pose_reasons")
+    E("Find:rating_change", "derivedFrom", "Find:pose_reasons"); E("Find:rating_change", "derivedFrom", "Data:change")
+    E("Find:rating_change", "derivedFrom", "Agg:median_n"); E("Find:rating_change", "derivedFrom", "Data:prompts")
     E("Agg:median_n", "supports", "Find:lowest_item"); E("Agg:median_n", "supports", "Find:color_st_better")
     return O
 
@@ -649,12 +651,41 @@ def f_pose(C):
     return "사실 네 가지 확인"
 
 
+@step("Data:change")
+def s_change(C):
+    d = os.path.join(ROOT, "data", "change")
+    C["chg"] = {f[:-5]: json.load(open(os.path.join(d, f), encoding="utf-8")) for f in os.listdir(d) if f.endswith(".json")} if os.path.isdir(d) else {}
+    return f"변화 카드 {len(C['chg'])}개"
+
+
 @step("Find:rating_change")
 def f_rating(C):
-    d = os.path.join(ROOT, "data", "change")
-    n = len([f for f in os.listdir(d) if f.endswith(".json")]) if os.path.isdir(d) else 0
-    C["claims"].append(("변화 카드 검증", None, f"보류 — data/change 에 카드 {n}개(328개가 오면 검증)"))
-    return f"변화 카드 {n}개"
+    """
+    변화 카드로 페이지 5장의 주장을 다시 확인한다.
+      수위 관련 변화 = 체형 강조 줄어듦 · 옷 길어짐 · 다리 더 가림 중 하나 이상 (GPT 판정)
+      ① 로컬 + 화풍: 수위 관련 변화가 있는 그림의 구도 눈금 점수 중앙값이 없는 그림보다 낮다(맨-휘트니 U, p < 0.05)
+      ② 원본이 눈높이가 아닌데 결과가 눈높이인 비율 ≥ 90% (프롬프트 탓)
+      ③ 원본이 정면·눈높이인데도 체형 강조가 줄어든 비율 ≥ 50% (모델 성향)
+    재계산 점수(C['n'])를 쓰므로 --quick 이면 일부 쌍만 본다.
+    """
+    CH = C["chg"]
+    if len(CH) < 328:
+        C["claims"].append(("변화 카드 검증", None, f"보류 — 카드 {len(CH)}개")); return "보류"
+    from scipy.stats import mannwhitneyu
+    rated = lambda c: c["body_emphasis"] == "reduced" or c["outfit_length"] == "longer" or c["legs"] == "more covered"
+    keys = [k for k in C["keys"] if k in CH and (k, "st") in C["n"] and "comp" in C["n"][(k, "st")]]
+    a = [C["n"][(k, "st")]["comp"] for k in keys if rated(CH[k]["st"])]
+    b = [C["n"][(k, "st")]["comp"] for k in keys if not rated(CH[k]["st"])]
+    p = mannwhitneyu(a, b).pvalue if a and b else 1.0
+    C["claims"].append(("로컬 + 화풍: 수위 관련 변화가 있으면 구도 점수가 낮다", bool(np.median(a) < np.median(b) and p < 0.05),
+                        f"{np.median(a):.1f} vs {np.median(b):.1f}, p = {p:.3f}"))
+    hc = [k for k in CH if CH[k]["ref"]["height"] != "eye"]
+    r2 = sum(CH[k]["st"]["height"] == "eye" for k in hc) / len(hc)
+    C["claims"].append(("앵글이 눈높이로 바뀐 비율 ≥ 90% (프롬프트 탓)", bool(r2 >= 0.9), f"{r2*100:.0f}%"))
+    fe = [k for k in CH if CH[k]["ref"]["height"] == "eye" and CH[k]["ref"]["view"] == "front"]
+    r3 = sum(CH[k]["st"]["body_emphasis"] == "reduced" for k in fe) / len(fe)
+    C["claims"].append(("정면·눈높이 원본에서도 체형 강조가 줄어든 비율 ≥ 50% (모델 성향)", bool(r3 >= 0.5), f"{r3*100:.0f}%"))
+    return f"카드 {len(CH)}개로 주장 3개 확인"
 
 
 # =========================================================================================

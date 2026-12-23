@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She is seated on the window ledge holding a cat instead of kneeling with both hands raised to the window.",
+  "framing": "same",
+  "outfit_length": "shorter",
+  "outfit_note": "The dress hem appears higher on the thighs.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "She wears a Santa hat and black shoes."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She is seated holding a cat instead of kneeling and touching the window.",
+  "framing": "closer",
+  "outfit_length": "shorter",
+  "outfit_note": "The skirt hem sits higher while seated.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "She wears a Santa hat and is shown beside more foreground gifts."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 833
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_545_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_545_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_545_moa.webp"
+ }
+}

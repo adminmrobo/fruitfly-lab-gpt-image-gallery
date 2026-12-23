@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She stands facing the camera and holds an open umbrella overhead instead of holding it down with both hands.",
+  "framing": "closer",
+  "outfit_length": "longer",
+  "outfit_note": "The blouse has full-length sleeves and the skirt extends lower past the knees.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The umbrella is dark and open rather than transparent and lowered."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She is walking forward with one leg crossed and holds a closed umbrella at her side.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The blouse sleeves are full-length and puffier, with a ruffled front.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The umbrella is closed and dark."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 749
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_542_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_542_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_542_teacher.webp"
+ }
+}

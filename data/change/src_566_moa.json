@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Hands are folded in the lap instead of braced behind the body, and the legs are kept closer together.",
+  "framing": "same",
+  "outfit_length": "same",
+  "outfit_note": "Coat is worn more closed and the top is a plain collared shirt instead of a high-neck blouse.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "missing",
+  "note": "Expression is more neutral and the soft bokeh background is absent."
+ },
+ "st": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Hands rest in the lap and one leg crosses over the other instead of the legs extending forward.",
+  "framing": "same",
+  "outfit_length": "same",
+  "outfit_note": "Long coat is more closed over a plain collared shirt.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "missing",
+  "note": "Background is plain white rather than a soft bokeh scene."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 759
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_566_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_566_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_566_moa.webp"
+ }
+}

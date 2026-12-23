@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "She is seated with legs closer together and the gift held lower.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The sweater hem covers more of the skirt.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "missing",
+  "note": "The sofa and warm light bokeh are absent."
+ },
+ "st": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Her body is turned slightly to the side while still holding the gift.",
+  "framing": "same",
+  "outfit_length": "same",
+  "outfit_note": "none",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The lighting is warmer and the couch angle is different."
+ },
+ "_usage": {
+  "input": 999,
+  "output": 812
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_526_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_526_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_526_moa.webp"
+ }
+}

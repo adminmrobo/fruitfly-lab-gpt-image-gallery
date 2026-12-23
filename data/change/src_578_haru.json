@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "She faces forward with one hand on her hip and the bag at her side.",
+  "framing": "same",
+  "outfit_length": "shorter",
+  "outfit_note": "The skirt hem appears higher than in the reference.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The bow is larger and the shoulder straps are absent."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "She faces forward and holds the handbag down at her side.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "The skirt is shorter than in the reference.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "More of the lower body is visible."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1246
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_578_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_578_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_578_haru.webp"
+ }
+}

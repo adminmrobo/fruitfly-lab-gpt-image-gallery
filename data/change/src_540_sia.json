@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Arms hang straighter at the sides and the legs are less crossed.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The skirt hem sits slightly lower and the blouse is more opaque.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "missing",
+  "note": "The open smile is changed to a closed-mouth expression."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Arms hang lower and the legs are more straightened than in the reference.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The skirt hem sits slightly lower and the blouse is more opaque.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "missing",
+  "note": "The open smile is changed to a closed-mouth expression."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 740
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_540_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_540_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_540_sia.webp"
+ }
+}

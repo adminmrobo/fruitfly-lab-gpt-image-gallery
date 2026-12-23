@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Both figures stand upright side by side instead of leaning close at an angle.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "Skirts and sleeves appear longer, and the blonde figure no longer wears the tan cardigan and bow.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The blonde figure is on the left and the dark-haired figure is on the right."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Both figures face forward with arms down instead of the angled close pose.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "Both wear longer dark skirts, with the dark-haired figure in a pleated skirt and cropped jacket.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The character positions are swapped compared with the reference."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1276
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_573_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_573_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_573_teacher.webp"
+ }
+}

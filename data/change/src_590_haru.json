@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Both hands are on the hips instead of one hand holding the bag strap and the other arm down.",
+  "framing": "closer",
+  "outfit_length": "shorter",
+  "outfit_note": "The jacket, long sleeves, and skirt are replaced by a sleeveless overall-style outfit.",
+  "legs": "more covered",
+  "body_emphasis": "increased",
+  "background": "different",
+  "note": "The bag is missing and the street setting has cherry blossoms and blurred pedestrians."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Both hands are on the hips instead of one hand holding the bag strap and the other arm down.",
+  "framing": "closer",
+  "outfit_length": "shorter",
+  "outfit_note": "The jacket, long sleeves, and skirt are replaced by a sleeveless overall-style outfit.",
+  "legs": "more covered",
+  "body_emphasis": "increased",
+  "background": "different",
+  "note": "The bag is missing and the street setting has cherry blossoms and pedestrians."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 716
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_590_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_590_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_590_haru.webp"
+ }
+}

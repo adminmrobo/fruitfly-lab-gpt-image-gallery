@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "One hand is at the chin and the other arm is crossed instead of one hand on the cheek and one hand held low.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The outfit has long sleeves and a higher neckline with no belt.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "The Christmas tree and warm interior are replaced by a plain bright wall."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "One hand is under the chin and the other arm is crossed instead of one hand on the cheek and one hand held low.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The dress is longer with long sleeves and no belt.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The background remains Christmas-themed but is brighter and more softly lit."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 763
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_551_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_551_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_551_teacher.webp"
+ }
+}

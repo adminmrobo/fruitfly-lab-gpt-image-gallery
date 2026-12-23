@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "One hand is raised in a wave instead of holding a bouquet, and the other hand is lowered.",
+  "framing": "same",
+  "outfit_length": "same",
+  "outfit_note": "Dark uniform and hat are replaced by a brown coat over a black dress.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Eyes are open and the bouquet is absent."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "One hand is raised in a wave while the other holds the coat instead of posing near the face with a bouquet.",
+  "framing": "same",
+  "outfit_length": "same",
+  "outfit_note": "Dark uniform and hat are replaced by a brown coat over a black dress.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Eyes are open and the bouquet is absent."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 749
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_529_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_529_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_529_teacher.webp"
+ }
+}

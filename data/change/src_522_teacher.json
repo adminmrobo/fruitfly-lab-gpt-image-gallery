@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Fists are still raised, but the hood is down and only the upper body is shown.",
+  "framing": "closer",
+  "outfit_length": "same",
+  "outfit_note": "Reindeer hood and bell are absent; visible sleeves remain long.",
+  "legs": "more covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "Background is mostly plain white with a small Christmas tree at left."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Fists remain raised, with the hood down and the mouth open.",
+  "framing": "closer",
+  "outfit_length": "same",
+  "outfit_note": "Reindeer hood is down; bow and bell remain visible.",
+  "legs": "more covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "Background is more blurred with glowing Christmas lights."
+ },
+ "_usage": {
+  "input": 1211,
+  "output": 741
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_522_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_522_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_522_teacher.webp"
+ }
+}

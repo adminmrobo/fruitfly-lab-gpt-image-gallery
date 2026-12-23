@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "over-shoulder",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She faces forward with hands on her lap instead of looking back over her shoulder with one hand behind her.",
+  "framing": "same",
+  "outfit_length": "same",
+  "outfit_note": "Cardigan and dark short skirt remain similar in length.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Hair is tied higher and the headband is centered more frontally."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She sits facing forward with legs extended downward and one hand braced to the side.",
+  "framing": "wider",
+  "outfit_length": "same",
+  "outfit_note": "Cardigan and dark short skirt remain similar in length.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The background includes pale flowering branches on the left."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 746
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_512_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_512_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_512_moa.webp"
+ }
+}

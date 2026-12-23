@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She stands upright with one hand waving and the other on her hip instead of leaning forward and reaching toward the camera.",
+  "framing": "closer",
+  "outfit_length": "longer",
+  "outfit_note": "The cardigan is replaced by a green blouse, and the plaid skirt appears longer.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "The image uses a mostly white background with small blue flower details."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She stands upright with one hand raised and the other on her hip instead of leaning forward and reaching toward the camera.",
+  "framing": "closer",
+  "outfit_length": "longer",
+  "outfit_note": "The cardigan is replaced by a green blouse, and the plaid skirt appears longer.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "missing",
+  "note": "The rendering is softer and lower contrast than the reference."
+ },
+ "_usage": {
+  "input": 1230,
+  "output": 1074
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_530_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_530_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_530_haru.webp"
+ }
+}

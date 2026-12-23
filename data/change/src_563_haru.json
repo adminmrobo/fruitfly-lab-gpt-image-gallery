@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Both arms reach forward toward the camera instead of one arm forward and one arm out to the side.",
+  "framing": "same",
+  "outfit_length": "shorter",
+  "outfit_note": "The outer jacket is shorter and lacks the longer duffle-coat hem.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The scene is a plainer snowy street with softer daylight."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Both arms reach forward toward the camera instead of the asymmetrical running pose.",
+  "framing": "same",
+  "outfit_length": "shorter",
+  "outfit_note": "The outer jacket is shorter than the reference coat.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The background has a darker blue tone and a visible JR sign."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 747
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_563_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_563_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_563_haru.webp"
+ }
+}

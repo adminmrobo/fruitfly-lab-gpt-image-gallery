@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "low"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "Legs are crossed and hands are clasped in the lap instead of set to the sides.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "Long-sleeve blouse and coat cover more of the torso and arms than the sleeveless turtleneck.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "missing",
+  "note": "Hair falls more straight with less outward spread."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "Legs are crossed and hands are clasped in the lap instead of set to the sides.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "Long-sleeve collared shirt and coat cover more of the torso and arms than the sleeveless turtleneck.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "missing",
+  "note": "The image has a plainer white setting and softer shadows."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1804
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_566_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_566_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_566_haru.webp"
+ }
+}

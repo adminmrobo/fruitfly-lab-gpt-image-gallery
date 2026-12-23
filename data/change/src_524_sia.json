@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "high"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "She sits upright facing forward with both hands on the armrests instead of reclining sideways with one hand at her face.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The outfit has longer sleeves and a fur collar covering the shoulders.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "The ice throne is replaced by a wooden chair in a bright indoor hall."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "She sits upright facing forward with both hands on the armrests instead of reclining sideways with one hand at her face.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The outfit has longer sleeves and a fur collar covering the shoulders.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The chair is ornate gold and the background is warmer with wrapped gifts."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 856
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_524_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_524_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_524_sia.webp"
+ }
+}

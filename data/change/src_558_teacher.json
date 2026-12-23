@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "The right arm is lowered and the body stands straighter instead of leaning in the doorway.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The short white shirt is replaced by a longer blue off-shoulder dress with longer sleeves.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The hair is slightly wind-swept to one side."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "The right arm is lowered while the left hand remains near the door handle.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The short white shirt is replaced by a longer blue off-shoulder dress with long puff sleeves.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The facial expression is more neutral."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 752
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_558_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_558_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_558_teacher.webp"
+ }
+}

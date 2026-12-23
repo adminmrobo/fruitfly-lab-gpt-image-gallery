@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Hands make peace signs lower and farther from the face.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "Dress has longer sleeves and a straighter fitted hem instead of the short ruffled skirt.",
+  "legs": "more covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "Gold gloves and a simpler black dress replace the ruffled gold-trim outfit."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Hands make peace signs lower and wider, with a slight leg shift.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "Outfit has long sleeves and long flowing side panels over a short hem.",
+  "legs": "same",
+  "body_emphasis": "same",
+  "background": "similar",
+  "note": "The costume is darker with more ornate long coat-like panels."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 746
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_583_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_583_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_583_sia.webp"
+ }
+}

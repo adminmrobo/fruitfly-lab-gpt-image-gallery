@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "low"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "Standing with both hands holding cans instead of seated with one knee raised.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "Dark skirt appears longer and blouse sleeves are rolled up.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Lighting is softer with a city skyline visible behind the wall."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "Standing with both hands holding cans instead of seated with one knee raised.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "Dark skirt appears longer and blouse sleeves are rolled up.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Scene has cooler blue lighting and a snowy city background."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 736
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_528_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_528_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_528_teacher.webp"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Right hand is on the hip instead of raised near the head, and the legs are straighter rather than crossed.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The short jacket is replaced by a longer coat.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The background is more blurred."
+ },
+ "st": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Right hand is on the hip instead of raised near the head, with a straighter standing stance.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The short jacket is replaced by a longer coat.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The street setting has trees and darker brick buildings."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 687
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_561_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_561_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_561_teacher.webp"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "high"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "She faces forward and holds an umbrella instead of gripping both jacket lapels.",
+  "framing": "same",
+  "outfit_length": "same",
+  "outfit_note": "Jacket pattern is plainer than the reference houndstooth.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Expression changes from downcast to smiling."
+ },
+ "st": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "She holds an umbrella with one hand and rests the other near her chest.",
+  "framing": "wider",
+  "outfit_length": "same",
+  "outfit_note": "Jacket pattern is plainer than the reference houndstooth.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The umbrella is overhead rather than off to the side."
+ },
+ "_usage": {
+  "input": 1057,
+  "output": 737
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_546_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_546_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_546_haru.webp"
+ }
+}

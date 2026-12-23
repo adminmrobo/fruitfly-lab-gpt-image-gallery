@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She is walking forward with crossed legs and the sword held low instead of standing with the sword upright.",
+  "framing": "same",
+  "outfit_length": "shorter",
+  "outfit_note": "The dress has long sleeves and a shorter skirt without the long back hem.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The sword is slimmer, unlit, and partly cropped at the left edge."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She is stepping or running forward with one knee raised and the sword angled down.",
+  "framing": "same",
+  "outfit_length": "shorter",
+  "outfit_note": "The outfit has long sleeves and a shorter layered skirt instead of the long asymmetric hem.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The visible rain and blue glowing shoreline lights are absent or much less visible."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1203
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_580_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_580_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_580_moa.webp"
+ }
+}

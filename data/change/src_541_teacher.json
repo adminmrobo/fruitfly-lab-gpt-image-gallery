@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "high"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "Upright seated in a box with both hands on knees instead of reclining with one hand near the face.",
+  "framing": "closer",
+  "outfit_length": "shorter",
+  "outfit_note": "The skirt hem is much higher and the outfit has a shorter coat-like shape.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "Eyes are open and the gift box is plain cardboard rather than a red lined gift box."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "Upright seated in a box with hands folded between the knees instead of reclining.",
+  "framing": "closer",
+  "outfit_length": "shorter",
+  "outfit_note": "The dress hem is higher with more ruffled trim and a belt detail.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "different",
+  "note": "Plain white background and cardboard box replace the glowing ribboned gift setting."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 765
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_541_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_541_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_541_teacher.webp"
+ }
+}

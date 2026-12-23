@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Torso is upright with one hand in the lap instead of braced on the floor.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The fur collar and trim are larger, and the bow with pom-poms is absent.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The antlers are darker and larger."
+ },
+ "st": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "The body is turned sideways with one hand on the thigh instead of on the floor.",
+  "framing": "closer",
+  "outfit_length": "longer",
+  "outfit_note": "The green bow and white pom-poms are absent, with a small bell at the neckline.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Pearl-like earrings are added."
+ },
+ "_usage": {
+  "input": 1019,
+  "output": 1854
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_533_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_533_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_533_teacher.webp"
+ }
+}

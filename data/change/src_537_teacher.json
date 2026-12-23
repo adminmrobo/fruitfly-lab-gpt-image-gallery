@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "low"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "The reaching arm and raised binoculars are replaced by a peace sign and a camera held at the waist.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "Sleeves are longer and the skirts appear slightly longer.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The characters have switched sides, and the fence and paper airplane are absent."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "Both characters stand upright, with one giving a peace sign and the other holding a camera in front.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "Both wear long-sleeved blouses and longer-looking uniform tops.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "The background changes to a tree-lined outdoor path."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 754
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_537_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_537_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_537_teacher.webp"
+ }
+}

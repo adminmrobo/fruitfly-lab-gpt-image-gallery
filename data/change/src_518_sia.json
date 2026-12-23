@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Arms are spread apart instead of both hands held together near the tree.",
+  "framing": "wider",
+  "outfit_length": "same",
+  "outfit_note": "Ruffled high collar and lace shoulder detail are replaced by a plain shirt collar.",
+  "legs": "same",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "Background is brighter with more window light and a blurred tree behind."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Arms are spread apart, with one hand near the tree and the other holding hair.",
+  "framing": "wider",
+  "outfit_length": "same",
+  "outfit_note": "Ruffled high collar and lace shoulder detail are replaced by a plain shirt collar.",
+  "legs": "same",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "Tree lights fill more of the background behind the character."
+ },
+ "_usage": {
+  "input": 1230,
+  "output": 1267
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_518_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_518_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_518_sia.webp"
+ }
+}

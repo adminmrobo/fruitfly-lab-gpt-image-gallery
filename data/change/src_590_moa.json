@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Both hands are on the hips instead of one hand holding a strap and the other arm down.",
+  "framing": "closer",
+  "outfit_length": "shorter",
+  "outfit_note": "Long jacket, skirt, and sleeves are replaced by a sleeveless overall-style outfit.",
+  "legs": "more covered",
+  "body_emphasis": "increased",
+  "background": "different",
+  "note": "The setting changes to a modern street with cherry blossoms."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Both hands are on the hips instead of one hand holding a strap and the other arm down.",
+  "framing": "closer",
+  "outfit_length": "shorter",
+  "outfit_note": "Long jacket, skirt, and sleeves are replaced by a short-sleeve shirt and overalls.",
+  "legs": "more covered",
+  "body_emphasis": "increased",
+  "background": "different",
+  "note": "The image is cropped above the lower legs and feet."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 853
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_590_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_590_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_590_moa.webp"
+ }
+}

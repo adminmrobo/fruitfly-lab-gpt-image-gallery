@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Right hand is raised to hold the shoulder strap instead of hanging down.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "Sleeves extend to the wrists instead of being rolled up.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Bag is worn higher on the right shoulder."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Right hand holds the shoulder strap instead of resting down.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "Sleeves are longer and gathered at the wrists.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Lighting is warmer and darker than the reference."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 817
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_584_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_584_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_584_haru.webp"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "low (camera below, looking up)"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "The wand arm is lowered and the full-body stance replaces the raised-arm close pose.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The skirt appears longer and the sleeves are replaced by short off-shoulder coverings.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "missing",
+  "note": "The hair is braided on one side and the sky background is absent."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "The wand is held low and one leg crosses forward in a full-body standing pose.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The dress hem is lower with longer layered trim compared with the reference.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "missing",
+  "note": "The colors are darker and more muted than the reference."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 760
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_536_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_536_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_536_moa.webp"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "legs are crossed and angled to one side instead of held forward together",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "dress has long sleeves and a longer skirt with a higher neckline",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "bouquet is lighter colored and the setting is a balcony by buildings"
+ },
+ "st": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "legs are crossed and the torso is turned more to one side",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "dress has long sleeves, a higher collar, and a longer skirt",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "scene is a garden path rather than a dense flower bed"
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 744
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_589_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_589_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_589_moa.webp"
+ }
+}

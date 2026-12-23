@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "over-shoulder",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She faces the camera with one hand raised and one leg bent instead of leaning on the railing and looking back.",
+  "framing": "same",
+  "outfit_length": "same",
+  "outfit_note": "The skirt has an angled front hem.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The city balcony setting remains but the buildings and lighting angle differ."
+ },
+ "st": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She stands facing the camera with a raised hand and crossed legs instead of leaning on the railing.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The skirt hem is lower, and a dark bow is added at the collar.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The railing and city background are shown from a different balcony angle."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 849
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_548_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_548_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_548_moa.webp"
+ }
+}

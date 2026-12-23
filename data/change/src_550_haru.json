@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She faces forward with crossed legs and one hand on her cheek instead of leaning sideways on a desk.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The shirt has long sleeves instead of short sleeves.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The lighting is cooler and less sunset-colored."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She faces forward with crossed legs and one hand on her cheek instead of leaning sideways on a desk.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The shirt has longer sleeves than the reference.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The lighting is brighter and less warm than the reference."
+ },
+ "_usage": {
+  "input": 1019,
+  "output": 738
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_550_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_550_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_550_haru.webp"
+ }
+}

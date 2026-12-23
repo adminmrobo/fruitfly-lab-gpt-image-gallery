@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Legs are closer together with one knee slightly bent while holding the skirt similarly.",
+  "framing": "wider",
+  "outfit_length": "same",
+  "outfit_note": "Black waist belt and white front bodice panel are absent.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Background is brighter and more blurred, with no close tree or building visible."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Leg stance is shifted with one foot angled forward while holding the skirt similarly.",
+  "framing": "same",
+  "outfit_length": "same",
+  "outfit_note": "Black waist belt and white front bodice panel are absent.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Mouth is open in a smile and the background lacks the close decorated tree and building."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 748
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_577_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_577_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_577_moa.webp"
+ }
+}

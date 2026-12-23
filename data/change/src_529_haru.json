@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Bouquet is absent and both hands are raised in greeting gestures.",
+  "framing": "closer",
+  "outfit_length": "longer",
+  "outfit_note": "Tan coat over a black dress replaces the dark uniform-like outfit.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Eyes are open instead of winking."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Bouquet is absent and one hand is raised while the other is near the waist.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "Tan coat over a black dress replaces the dark uniform-like outfit.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Lighting is cooler and less bright."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 686
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_529_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_529_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_529_haru.webp"
+ }
+}

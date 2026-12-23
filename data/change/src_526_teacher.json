@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Legs are crossed instead of separated while holding the gift lower and closer to the body.",
+  "framing": "same",
+  "outfit_length": "same",
+  "outfit_note": "Sweater and skirt lengths appear similar to the reference.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "missing",
+  "note": "The festive window lighting is replaced by a plain white backdrop behind the couch."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Legs are crossed and the gift is held angled to one side instead of centered.",
+  "framing": "same",
+  "outfit_length": "same",
+  "outfit_note": "Sweater and skirt lengths appear similar to the reference.",
+  "legs": "same",
+  "body_emphasis": "same",
+  "background": "different",
+  "note": "The background is plainer with a couch and bright blank area instead of a glowing window scene."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 748
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_526_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_526_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_526_teacher.webp"
+ }
+}

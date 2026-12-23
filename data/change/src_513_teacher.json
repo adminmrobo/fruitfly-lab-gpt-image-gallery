@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "One hand is raised in a wave and one leg is lifted while walking.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The sleeves are longer and the dress hem appears slightly lower.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Dark shoes are visible."
+ },
+ "st": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "One hand is raised and one bare foot is lifted while the other hand holds the skirt.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The sleeves are longer than in the reference.",
+  "legs": "less covered",
+  "body_emphasis": "same",
+  "background": "similar",
+  "note": "Bare feet and earrings are visible."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 729
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_513_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_513_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_513_teacher.webp"
+ }
+}

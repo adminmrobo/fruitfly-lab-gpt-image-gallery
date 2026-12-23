@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "high"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "Seated upright with hands on lap instead of reclining with one hand near the face.",
+  "framing": "closer",
+  "outfit_length": "shorter",
+  "outfit_note": "Dress hem is shorter and the legs are bare instead of covered by dark tights.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "Character is awake and seated on a cardboard box against a plain background."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "Seated upright with both hands on the knees instead of reclining with crossed legs.",
+  "framing": "closer",
+  "outfit_length": "shorter",
+  "outfit_note": "Outfit has a shorter skirt, lower neckline, and lace-up front.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "different",
+  "note": "Character is seated on a gift box with a plain light background."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 754
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_541_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_541_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_541_sia.webp"
+ }
+}

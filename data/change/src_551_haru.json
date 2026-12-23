@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Arms are crossed with one hand at the chin instead of one hand on the cheek and the other lowered.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The dress hem is lower and the black belt is absent.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "missing",
+  "note": "Both eyes are open instead of one eye winking."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Arms are crossed with one hand at the mouth instead of one hand on the cheek and the other lowered.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The skirt is fuller and the black belt is absent.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Both eyes are open instead of one eye winking."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 752
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_551_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_551_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_551_haru.webp"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She is sitting cross-legged instead of kneeling with legs folded to the side.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "Full-length pants replace the short hem that leaves the thighs visible.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The hood is absent or down, with antlers and ears visible on top of the head."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She is sitting cross-legged instead of kneeling with legs folded to the side.",
+  "framing": "closer",
+  "outfit_length": "longer",
+  "outfit_note": "Full-length pants replace the short hem that leaves the thighs visible.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The hood is absent or down, and the Christmas tree fills more of the background."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 756
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_564_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_564_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_564_haru.webp"
+ }
+}

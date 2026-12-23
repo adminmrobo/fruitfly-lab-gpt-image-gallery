@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Hands remain on the cheeks, but the elbows and forearms are positioned closer together in front.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "The white long-sleeve blouse is replaced by a pink dress with shorter puff sleeves.",
+  "legs": "same",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "The foreground table items are replaced by more side desserts and a teddy-bear cup."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Hands remain on the cheeks, with the arms more vertical and closer to the face.",
+  "framing": "closer",
+  "outfit_length": "shorter",
+  "outfit_note": "The white long-sleeve blouse is replaced by a pink dress with shorter sheer sleeves.",
+  "legs": "same",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "The table foreground is mostly absent and the background is brighter and more washed out."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1284
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_549_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_549_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_549_teacher.webp"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "The body faces front with a straighter standing stance while one hand waves and the other holds the dress.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "The reference swimsuit and wrap are replaced by a short blue dress with sleeves and a bow.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The character is shown farther back with more of the legs visible."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "The body faces front with legs together, one hand raised and the other holding the skirt.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The reference swimsuit and wrap are replaced by a long-sleeved light dress with a dark bow.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Black shoes are visible in this version."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 762
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_587_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_587_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_587_sia.webp"
+ }
+}

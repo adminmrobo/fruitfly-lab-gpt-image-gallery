@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "One hand holds the phone while the other rests across the lap, and the legs are crossed differently.",
+  "framing": "closer",
+  "outfit_length": "same",
+  "outfit_note": "The turtleneck sweater and short skirt are similar in length.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Hair, earrings, and cafe setting remain similar but the expression is more smiling."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "One hand holds the phone lower while the other rests on the lap, unlike the two-hand phone hold in the reference.",
+  "framing": "closer",
+  "outfit_length": "same",
+  "outfit_note": "The sweater sleeves and skirt length appear similar to the reference.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Lighting is warmer and the character is more centered in the frame."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 760
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_556_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_556_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_556_haru.webp"
+ }
+}

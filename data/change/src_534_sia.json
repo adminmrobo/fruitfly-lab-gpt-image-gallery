@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "One hand rests on a raised knee instead of both hands folded on the lap.",
+  "framing": "closer",
+  "outfit_length": "same",
+  "outfit_note": "The pink top has a lower neckline and lace texture instead of a turtleneck knit.",
+  "legs": "more covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "The crop shows less of the lower body."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "The torso faces more forward and one hand rests on the knee.",
+  "framing": "closer",
+  "outfit_length": "same",
+  "outfit_note": "The pink top has a lower neckline and lace texture instead of a turtleneck knit.",
+  "legs": "more covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "The face and torso are centered more prominently."
+ },
+ "_usage": {
+  "input": 1057,
+  "output": 746
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_534_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_534_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_534_sia.webp"
+ }
+}

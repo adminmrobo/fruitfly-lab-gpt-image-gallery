@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Raised leg and pointing hand change to a walking stance with a raised wave.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "Long coat replaces the shorter jacket and scarf.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "No lamppost is held."
+ },
+ "st": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Raised leg and pointing hand change to a walking stance with a raised wave.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "Long coat replaces the shorter jacket and scarf.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "No lamppost is held."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 726
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_552_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_552_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_552_teacher.webp"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "low"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "She sits upright with legs crossed and hands in her lap instead of leaning back on her hands.",
+  "framing": "closer",
+  "outfit_length": "longer",
+  "outfit_note": "The outer coat is longer and worn over both shoulders.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "The boots are partly cropped at the bottom."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "She sits upright on a seat with legs crossed and hands in her lap instead of leaning back on her hands.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The outer coat is much longer and covers more of the sides.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "The figure appears smaller with more blank space around it."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1028
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_566_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_566_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_566_teacher.webp"
+ }
+}

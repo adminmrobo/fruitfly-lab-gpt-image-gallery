@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She faces forward and holds a closed umbrella at her side instead of opening it with both hands.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The blouse sleeves are full length instead of rolled up.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "A blue neck bow and a different hairstyle are visible."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She stands front-facing and holds a closed umbrella upright in front of her body.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The blouse sleeves are full length and the skirt is flared rather than fitted.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The umbrella is closed and the street setting is more open."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 745
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_542_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_542_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_542_moa.webp"
+ }
+}

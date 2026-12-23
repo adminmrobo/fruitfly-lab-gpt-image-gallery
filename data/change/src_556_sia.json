@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Body faces the camera more directly, phone is held lower, and one leg is crossed in front.",
+  "framing": "same",
+  "outfit_length": "same",
+  "outfit_note": "Sweater appears smoother and less ribbed, but sleeve and skirt lengths are similar.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Cafe background is more blurred and darker."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Phone is held in one hand while the other hand rests on the lap.",
+  "framing": "same",
+  "outfit_length": "same",
+  "outfit_note": "Sweater is plainer with less visible cable-knit texture.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Lighting is warmer and the table/window arrangement differs."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 740
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_556_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_556_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_556_sia.webp"
+ }
+}

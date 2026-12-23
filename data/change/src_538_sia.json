@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "high"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "She stands more upright with one hand holding the coat lower instead of near the shoulder.",
+  "framing": "wider",
+  "outfit_length": "same",
+  "outfit_note": "She wears a black coat more fully on the shoulders instead of a gray draped outer layer.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "The setting changes from a reflective tiled walkway to a blurred urban street scene."
+ },
+ "st": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "Her body is turned and both arms are held in front while holding the outer garment.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "She wears black shorts with a blazer instead of the reference skirt and draped jacket.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "The setting is a blurred indoor or street-like space rather than the reflective walkway."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1281
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_538_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_538_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_538_sia.webp"
+ }
+}

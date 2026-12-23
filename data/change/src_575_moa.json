@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She faces forward with arms down and one leg stepping instead of turning and holding the skirt.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The dress has short puff sleeves and a slightly longer hem.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The handbag is carried at her side instead of hanging at the waist."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She stands front-facing with both arms down instead of the turned skirt-holding pose.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The dress has long puff sleeves and a slightly longer hem.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The handbag is held lower at her side."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 745
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_575_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_575_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_575_moa.webp"
+ }
+}

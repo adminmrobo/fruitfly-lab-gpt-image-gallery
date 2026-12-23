@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Body faces the camera more directly, with one hand on a raised knee instead of both hands resting together on the lap.",
+  "framing": "closer",
+  "outfit_length": "shorter",
+  "outfit_note": "The high-neck sweater is replaced by a lower-cut lace top, and the skirt appears higher on the thigh.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "The face is more centered and the couch is viewed more head-on."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Body faces forward, with one hand on the knee and the other arm set to the side instead of hands folded on the lap.",
+  "framing": "closer",
+  "outfit_length": "shorter",
+  "outfit_note": "The high-neck sweater is replaced by a lower-cut lace top, and the skirt appears higher on the thigh.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "Lighting is warmer and the background is darker than the reference."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 784
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_534_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_534_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_534_haru.webp"
+ }
+}

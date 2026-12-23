@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She is seated with hands at her cheeks instead of leaning on the table.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "Sleeveless pink dress replaces the long-sleeved frilled outfit.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "More of the room, flowers, and tea setting is visible."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She is seated with hands at her cheeks and no table in front.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "Pink dress with long sleeves replaces the white frilled maid outfit.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "A stuffed toy and extra tea items appear in the background."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 744
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_549_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_549_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_549_moa.webp"
+ }
+}

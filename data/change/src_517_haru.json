@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "low"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "Seated facing the camera instead of leaning sideways on the desk.",
+  "framing": "same",
+  "outfit_length": "same",
+  "outfit_note": "Pink blouse replaces the white blouse; skirt remains short.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Expression is more neutral and the image is less tilted."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "Standing or sitting upright front-facing with one hand on the desk instead of leaning sideways.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "Skirt appears longer and the blouse is pink instead of white.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Lighting is warmer and softer."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 732
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_517_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_517_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_517_haru.webp"
+ }
+}

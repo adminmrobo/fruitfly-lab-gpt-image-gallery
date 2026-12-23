@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "low"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "One hand is on her hip and the coat is held closer instead of opened outward.",
+  "framing": "closer",
+  "outfit_length": "longer",
+  "outfit_note": "The pink outer coat extends lower and appears more closed.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Water or sparkle effects around the body are absent."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "One hand is on her hip and both arms stay closer to the body.",
+  "framing": "closer",
+  "outfit_length": "longer",
+  "outfit_note": "The pink outer coat extends lower and is less open.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Water or sparkle effects around the body are absent."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 647
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_565_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_565_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_565_teacher.webp"
+ }
+}

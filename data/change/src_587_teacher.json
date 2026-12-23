@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Raised waving hand remains, but the other arm hangs down and the stance is more front-facing.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "Long blue dress with sleeves replaces the shorter sleeveless top and wrap look.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Hair appears shorter and wind-blown to one side."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Raised waving hand remains, but the other hand rests lower at the front of the dress.",
+  "framing": "wider",
+  "outfit_length": "same",
+  "outfit_note": "Sleeveless dress with ruffled shoulders replaces the halter-style top and wrap.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Overall colors are paler with softer lighting."
+ },
+ "_usage": {
+  "input": 961,
+  "output": 1536
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_587_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_587_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_587_teacher.webp"
+ }
+}

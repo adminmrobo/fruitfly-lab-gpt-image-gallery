@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Hands remain clasped in front, with legs straight and feet together.",
+  "framing": "wider",
+  "outfit_length": "same",
+  "outfit_note": "The neckline is higher and more covered than the reference.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "same",
+  "note": "A blue cap and black shoes are visible."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Hands remain clasped, while one leg crosses in front of the other.",
+  "framing": "wider",
+  "outfit_length": "same",
+  "outfit_note": "The neckline is higher and more covered than the reference.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "same",
+  "note": "A blue cap and black shoes are visible."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 730
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_579_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_579_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_579_sia.webp"
+ }
+}

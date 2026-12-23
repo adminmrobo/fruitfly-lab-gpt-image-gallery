@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Legs are crossed and one hand rests at the chin instead of the arm-on-knee pose.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The shirt has long sleeves instead of short sleeves.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "Hair is lighter and the foreground desk is absent."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Legs are crossed and one hand rests at the chin instead of the arm-on-knee pose.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The shirt has long sleeves instead of short sleeves.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "Hair is lighter and more of the windowed background is visible."
+ },
+ "_usage": {
+  "input": 1019,
+  "output": 1265
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_550_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_550_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_550_moa.webp"
+ }
+}

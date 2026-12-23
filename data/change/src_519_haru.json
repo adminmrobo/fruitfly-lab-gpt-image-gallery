@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Legs are crossed and the raised hand rests on the head.",
+  "framing": "wider",
+  "outfit_length": "same",
+  "outfit_note": "Skirt color and pattern differ from the reference.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "Both boots are fully visible."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "One leg is crossed over the other and the raised arm is bent behind the head.",
+  "framing": "same",
+  "outfit_length": "shorter",
+  "outfit_note": "The plaid skirt appears shorter and darker than the reference skirt.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "different",
+  "note": "The image is softer and brighter overall."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 726
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_519_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_519_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_519_haru.webp"
+ }
+}

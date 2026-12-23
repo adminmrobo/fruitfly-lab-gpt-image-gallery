@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Hand moves from ear to chin and the torso is more upright.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "Sweater dress hem reaches lower on the thighs.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "missing",
+  "note": "Black tufted sofa is not shown."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Hand moves from ear to chin with a more centered seated posture.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "Sweater dress is darker and the hem reaches lower on the thighs.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "missing",
+  "note": "Black tufted sofa is not shown."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1230
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_514_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_514_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_514_sia.webp"
+ }
+}

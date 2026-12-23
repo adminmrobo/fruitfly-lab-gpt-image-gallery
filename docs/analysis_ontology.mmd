@@ -7,6 +7,7 @@ flowchart LR
   Data_prompts[("Dataset: 로컬 프롬프트 기록")]
   Data_scores[("Dataset: 저장된 점수")]
   Data_page[("Dataset: 분석 페이지")]
+  Data_change[("Dataset: 변화 카드")]
   Feat_hs["Feature: 색상 × 채도 분포"]
   Feat_box["Feature: 인물 상자"]
   Feat_turn["Feature: 몸 돌림 · 어깨 기울기"]
@@ -167,5 +168,8 @@ flowchart LR
   Fact_no_guide --> Find_pose_reasons
   Fact_no_guide -. supports .-> Find_pose_reasons
   Find_pose_reasons --> Find_rating_change
+  Data_change --> Find_rating_change
+  Agg_median_n --> Find_rating_change
+  Data_prompts --> Find_rating_change
   Agg_median_n -. supports .-> Find_lowest_item
   Agg_median_n -. supports .-> Find_color_st_better

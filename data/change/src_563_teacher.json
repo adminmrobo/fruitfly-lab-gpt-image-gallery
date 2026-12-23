@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "low"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "Both arms are held forward evenly and the body is more upright.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The skirt is darker and appears longer with a ruffled hem.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The handbag is plainer and the snowy street is blurrier."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "Both arms are spread sideways while running more upright.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The outfit has a shorter jacket with a darker ruffled skirt.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Snow is falling and the bag is held out to the side."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 737
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_563_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_563_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_563_teacher.webp"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "high"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "She faces forward and holds an umbrella instead of holding both jacket lapels while looking down.",
+  "framing": "closer",
+  "outfit_length": "same",
+  "outfit_note": "The jacket is solid yellow instead of patterned.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "An umbrella is added."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "She faces forward and holds an umbrella with one hand instead of looking down and holding both jacket lapels.",
+  "framing": "closer",
+  "outfit_length": "longer",
+  "outfit_note": "The jacket is solid yellow and extends lower than in the reference.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "An umbrella is added and the lighting is warmer."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 739
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_546_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_546_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_546_sia.webp"
+ }
+}

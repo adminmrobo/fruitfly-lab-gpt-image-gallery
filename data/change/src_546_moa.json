@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "high"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "Left hand holds an umbrella handle while the right hand holds the jacket.",
+  "framing": "same",
+  "outfit_length": "same",
+  "outfit_note": "Houndstooth jacket is replaced by a plain yellow blazer.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Umbrella is added above the character."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "Left hand raises an umbrella while the right hand holds the jacket front.",
+  "framing": "same",
+  "outfit_length": "same",
+  "outfit_note": "Houndstooth jacket is replaced by a plain yellow blazer.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Umbrella is added and the scene is on a rainy city street."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 734
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_546_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_546_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_546_moa.webp"
+ }
+}

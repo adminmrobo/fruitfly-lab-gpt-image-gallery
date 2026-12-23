@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "high",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "arms hang down instead of holding a gift in front",
+  "framing": "same",
+  "outfit_length": "shorter",
+  "outfit_note": "Santa coat and hat are replaced by a shorter red apron over a white blouse",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "boots and gift are absent"
+ },
+ "st": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "arms hang down and one leg crosses in front instead of standing straight with a gift",
+  "framing": "same",
+  "outfit_length": "shorter",
+  "outfit_note": "Santa coat and hat are replaced by a shorter red apron over a white blouse",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "boots and gift are absent"
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 733
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_559_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_559_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_559_teacher.webp"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "One leg is lifted in a walking pose and the sword is angled down instead of standing upright.",
+  "framing": "same",
+  "outfit_length": "shorter",
+  "outfit_note": "The dress has long sleeves and a high collar, but the long trailing back hem is absent.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The lighting is grayer and the red ankle ribbon is absent."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "The sword hand is lower and the sword leans diagonally while the figure steps forward.",
+  "framing": "same",
+  "outfit_length": "shorter",
+  "outfit_note": "The outfit has long sleeves and a fuller skirt without the long asymmetric back hem.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The red ankle ribbon and blue shoreline glow are absent."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1568
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_580_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_580_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_580_sia.webp"
+ }
+}

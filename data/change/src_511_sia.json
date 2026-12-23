@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "One hand is in a coat pocket instead of holding the scarf near the face.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The short jacket and scarf are replaced by a longer coat over a dress.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The character faces forward with a different expression and no scarf."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Both arms are lowered, with a hand in a pocket, instead of one hand holding the scarf.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The short jacket and scarf are replaced by a longer coat over a top and skirt.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The character faces forward and the scarf is absent."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 845
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_511_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_511_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_511_sia.webp"
+ }
+}

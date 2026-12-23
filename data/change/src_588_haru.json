@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Walking forward with both arms down instead of standing while holding a flower.",
+  "framing": "same",
+  "outfit_length": "shorter",
+  "outfit_note": "The skirt is shorter than in the reference.",
+  "legs": "more covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "The hand-held flower is absent."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Walking forward with both arms down instead of standing while holding a flower.",
+  "framing": "same",
+  "outfit_length": "shorter",
+  "outfit_note": "The skirt is shorter than in the reference.",
+  "legs": "more covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "The hand-held flower is absent."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 721
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_588_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_588_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_588_haru.webp"
+ }
+}

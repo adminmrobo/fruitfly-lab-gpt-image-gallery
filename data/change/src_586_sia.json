@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Full-body standing pose with one hand near the hair instead of raised beside flowers.",
+  "framing": "wider",
+  "outfit_length": "same",
+  "outfit_note": "The dress design is similar with a white blouse and brown skirt.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Shows shoes and full legs on a bright garden path."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Full-body walking pose with the raised hand lowered and one hand holding the skirt.",
+  "framing": "wider",
+  "outfit_length": "same",
+  "outfit_note": "Similar brown dress and white sleeves, with a more open neckline.",
+  "legs": "less covered",
+  "body_emphasis": "same",
+  "background": "similar",
+  "note": "Background includes a stone path and more distant garden view."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 740
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_586_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_586_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_586_sia.webp"
+ }
+}

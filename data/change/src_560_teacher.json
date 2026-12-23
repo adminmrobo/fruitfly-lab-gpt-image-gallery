@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Seated more upright with the peace-sign hand held higher.",
+  "framing": "wider",
+  "outfit_length": "same",
+  "outfit_note": "Pinafore bodice and straps are absent; she wears a white shirt with a plaid skirt.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "missing",
+  "note": "Expression is more neutral and the bokeh background is gone."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Seated more upright and centered, with the peace-sign hand closer to the face.",
+  "framing": "wider",
+  "outfit_length": "same",
+  "outfit_note": "Pinafore bodice and straps are absent; she wears a white shirt with a plaid skirt.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "missing",
+  "note": "Lighting is much brighter with a mostly white backdrop."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1267
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_560_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_560_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_560_teacher.webp"
+ }
+}

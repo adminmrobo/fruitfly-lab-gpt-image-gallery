@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Hands are clasped under the chin instead of covering the mouth, and the full standing legs are visible.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "Coat is open, showing a short white dress.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "missing",
+  "note": "Fireworks and city lights are replaced by a plain white background."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Hands are clasped under the chin instead of covering the mouth.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "Long coat is open over a top and full-length pants.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "More of the city scene and full body are visible."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 744
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_516_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_516_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_516_haru.webp"
+ }
+}

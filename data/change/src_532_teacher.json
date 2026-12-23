@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Cup is held lower in one hand, the other hand rests on the lap, and the legs are crossed.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The plaid skirt reaches lower on the legs and the sweater is looser.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Lighting changes from warm night city lights to a brighter pale interior."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Cup is held low near the lap, one arm rests down, and the legs are crossed.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The skirt hem sits lower and the sweater appears looser.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The pearl earring visible in the reference is absent."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1273
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_532_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_532_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_532_teacher.webp"
+ }
+}

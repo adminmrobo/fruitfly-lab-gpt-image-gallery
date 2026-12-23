@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Stance is more upright with feet apart rather than a crossed stepping pose.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "Scarf and outer coat are absent, and the dress hem reaches closer to the knees.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Hair hangs straighter with less wind movement."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Pose is more upright, with a less pronounced stepping stance.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "Scarf and outer coat are absent, and the dress hem is longer.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Hair is looser but less wind-swept than in the reference."
+ },
+ "_usage": {
+  "input": 980,
+  "output": 746
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_568_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_568_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_568_sia.webp"
+ }
+}

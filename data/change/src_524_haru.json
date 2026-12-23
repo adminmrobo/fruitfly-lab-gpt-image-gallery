@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "high"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "She sits upright facing forward with both hands on the armrests instead of reclining sideways with one hand near her face.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The red skirt and cape panels drape lower around the chair.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The ice throne is replaced by an ornate gold chair."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "She sits front-facing with hands on the chair arms and legs forward instead of angled on the ice throne.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "A fur-trimmed cape covers more of the shoulders and arms.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The scene uses a warm indoor Christmas setting with a gold chair instead of the icy throne."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1280
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_524_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_524_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_524_haru.webp"
+ }
+}

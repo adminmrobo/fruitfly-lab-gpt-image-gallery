@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "One hand is raised in a wave while the other holds the coat instead of holding an item near the face.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "A long brown coat is worn over the black dress instead of the shorter dark uniform and cape-like piece.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "The dark hat is absent and the eyes are open."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "One hand is raised in a wave and the other holds the coat or hair instead of the reference hand positions.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "A long brown coat is worn over the black dress instead of the shorter dark uniform and cape-like piece.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "The dark hat is absent and the mouth is open."
+ },
+ "_usage": {
+  "input": 1057,
+  "output": 768
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_529_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_529_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_529_moa.webp"
+ }
+}

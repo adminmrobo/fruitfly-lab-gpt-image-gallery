@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Both arms and legs change from a one-legged pose with a peace sign and hand on pole to a walking wave.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The short jacket and skirt are replaced by a longer coat over a dark dress.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The scarf and foreground lamp post are absent."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "The pose changes from one raised leg with a peace sign and hand on pole to walking forward while waving.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The outfit has a longer pink coat over a dark dress instead of the short jacket and skirt.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The scarf and foreground lamp post are absent."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 758
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_552_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_552_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_552_sia.webp"
+ }
+}

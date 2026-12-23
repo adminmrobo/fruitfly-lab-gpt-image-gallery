@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "The characters sit side by side facing the viewer instead of facing each other at the desk.",
+  "framing": "closer",
+  "outfit_length": "longer",
+  "outfit_note": "The dark-haired character has long sleeves instead of the short sleeves seen in the reference.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The characters' left-right positions are swapped compared with the reference."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "The characters sit side by side facing the viewer instead of facing each other at the desk.",
+  "framing": "closer",
+  "outfit_length": "longer",
+  "outfit_note": "The dark-haired character has long sleeves, and the light-haired character has a red necktie.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The characters' left-right positions are swapped compared with the reference."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 714
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_557_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_557_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_557_teacher.webp"
+ }
+}

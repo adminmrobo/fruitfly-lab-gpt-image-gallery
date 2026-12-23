@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "She holds the umbrella handle lower with one hand instead of both hands in front.",
+  "framing": "closer",
+  "outfit_length": "longer",
+  "outfit_note": "The outer cardigan has full sleeves instead of a loose shawl-like drape.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "The umbrella canopy and neck bow are not visible."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "One hand holds the umbrella shaft while the other is in a pocket.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The outer cardigan has full sleeves instead of a loose shawl-like drape.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "The umbrella canopy and neck bow are not visible."
+ },
+ "_usage": {
+  "input": 1230,
+  "output": 836
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_527_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_527_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_527_moa.webp"
+ }
+}

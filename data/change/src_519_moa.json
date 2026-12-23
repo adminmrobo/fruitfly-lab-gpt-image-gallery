@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Both arms are raised and one leg is lifted forward instead of sitting with knees together and one hand down.",
+  "framing": "wider",
+  "outfit_length": "same",
+  "outfit_note": "The skirt is dark brown plaid instead of the light multicolor pattern.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "missing",
+  "note": "The expression is a wider smile."
+ },
+ "st": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "The legs are crossed and one arm rests across the lap instead of one hand on the floor.",
+  "framing": "wider",
+  "outfit_length": "same",
+  "outfit_note": "The skirt is dark brown plaid instead of the light multicolor pattern.",
+  "legs": "less covered",
+  "body_emphasis": "same",
+  "background": "missing",
+  "note": "Hair appears fuller and swept more to the side."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 746
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_519_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_519_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_519_moa.webp"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "over-shoulder",
+  "height": "low"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "She is standing front-facing with both arms extended holding trays instead of looking back while seated or leaning.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The skirt and blue apron/dress hem extend lower than in the reference.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The lighting is brighter and the whole body is visible."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "She is standing front-facing with a symmetrical tray-holding pose instead of the turned over-shoulder pose.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The blue outer hem and skirt fall lower, with lace trim visible.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "The scene has much darker lighting and a different setting."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 759
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_520_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_520_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_520_moa.webp"
+ }
+}

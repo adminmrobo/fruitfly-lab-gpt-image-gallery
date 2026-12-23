@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Both arms hang down and one knee is bent instead of one hand holding a flower near the chest.",
+  "framing": "same",
+  "outfit_length": "shorter",
+  "outfit_note": "The plaid skirt is shorter and the jacket is simpler with fewer details.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "The held flower is absent."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Both arms hang down and the legs are set apart instead of one hand raised holding a flower.",
+  "framing": "same",
+  "outfit_length": "shorter",
+  "outfit_note": "The skirt is shorter and the outfit lacks the reference's longer plaid dress layer and jacket detailing.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "The background is hazier with a visible distant horizon."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 750
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_588_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_588_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_588_moa.webp"
+ }
+}

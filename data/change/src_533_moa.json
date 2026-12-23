@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She sits upright with one hand near the antler headband and the other on her lap instead of leaning on one hand while kneeling.",
+  "framing": "closer",
+  "outfit_length": "longer",
+  "outfit_note": "The dress has a longer fur-trimmed hem and a lower neckline, with antler headband added.",
+  "legs": "more covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "The green bow and white pom-poms are absent."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She sits upright with one hand raised to the headband and the other resting on her lap.",
+  "framing": "closer",
+  "outfit_length": "longer",
+  "outfit_note": "The dress has a longer fur-trimmed hem and a bell at the collar instead of the green bow and pom-poms.",
+  "legs": "more covered",
+  "body_emphasis": "same",
+  "background": "similar",
+  "note": "Antler headband is added and the tree is more prominent behind her."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 784
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_533_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_533_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_533_moa.webp"
+ }
+}

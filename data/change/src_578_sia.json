@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "She faces the camera more directly while keeping one hand on her hip.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "The skirt hem is visible above the knees and she wears a red beret.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "The shoulder bag is replaced by a red hand-held bag."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "She faces forward with one hand on her hip and the other holding a bag.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "The skirt is shorter and a red beret is added.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "The shoulder bag is replaced by a red hand-held bag."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 746
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_578_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_578_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_578_sia.webp"
+ }
+}

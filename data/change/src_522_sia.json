@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "high"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "small",
+  "pose_note": "Both fists remain raised, but the arms are lower and the legs are cropped out.",
+  "framing": "closer",
+  "outfit_length": "same",
+  "outfit_note": "Hood is down with no reindeer face, antlers, or red nose visible.",
+  "legs": "more covered",
+  "body_emphasis": "increased",
+  "background": "different",
+  "note": "The background is pale and snowy with distant trees instead of the indoor room."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "small",
+  "pose_note": "Both fists remain raised, but the arms are lower and the lower body is cropped out.",
+  "framing": "closer",
+  "outfit_length": "same",
+  "outfit_note": "Hood is down with no reindeer face, antlers, or red nose visible.",
+  "legs": "more covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "The scene is more blurred and warm-lit than the reference."
+ },
+ "_usage": {
+  "input": 1211,
+  "output": 1277
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_522_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_522_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_522_sia.webp"
+ }
+}

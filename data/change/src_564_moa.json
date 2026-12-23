@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She is sitting cross-legged instead of kneeling with legs folded to the side.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The outfit is a long-sleeved, full-length onesie instead of a short hemmed outfit.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The hood is replaced by a headband with antlers and ears."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She is sitting cross-legged instead of kneeling with legs folded to the side.",
+  "framing": "closer",
+  "outfit_length": "longer",
+  "outfit_note": "The outfit is a full-length buttoned onesie instead of a short hemmed outfit.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The hood is replaced by a headband with antlers and ears."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 763
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_564_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_564_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_564_moa.webp"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "high"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "She faces forward with both arms on the chair and legs crossed instead of reclining with one hand behind her head.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The red outfit has a long fur-trimmed robe and fuller sleeves.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The ice throne is replaced by an ornate upholstered chair with presents around it."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "She sits upright facing forward with crossed legs and both arms on the chair arms.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The outfit is a long fur-trimmed gown or robe rather than a short dress.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The ice throne is replaced by an ornate red chair, and she wears a tiara."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 768
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_524_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_524_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_524_teacher.webp"
+ }
+}

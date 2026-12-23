@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "over-shoulder",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Seated facing front with legs crossed instead of side-sitting and looking back.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "Buttoned V-neck cardigan hangs lower over the hips than the reference sweater.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Hairstyle changes to two side buns with hair hanging forward."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Seated facing front with crossed legs instead of an over-shoulder side pose.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "Loose buttoned cardigan covers more of the skirt than in the reference.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Colors and lighting appear more muted."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1263
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_512_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_512_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_512_haru.webp"
+ }
+}

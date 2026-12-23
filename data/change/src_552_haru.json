@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Reference has one leg kicked back and one hand on a lamppost; this version is walking with one hand raised.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "Short jacket and scarf are replaced by a longer open coat over a sweater.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "No foreground lamppost is being held."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Reference has one leg kicked back and one hand on a lamppost; this version is walking with a raised waving hand.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "Short jacket is replaced by a longer open coat.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Lighting is cooler and darker than the reference."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 738
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_552_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_552_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_552_haru.webp"
+ }
+}

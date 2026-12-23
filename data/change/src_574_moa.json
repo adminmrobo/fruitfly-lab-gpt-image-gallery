@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Both legs are held together lower, and the left hand rests on the lap instead of behind the body.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The sweater dress is simpler, looser, and reaches lower on the thighs.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "Outdoor balcony and building scenery replaces the plain background."
+ },
+ "st": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "The legs are closer together and the left hand rests visibly on the stool.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The dress is simpler and slightly longer than the reference.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The belt and dress details are plainer than in the reference."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 752
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_574_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_574_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_574_moa.webp"
+ }
+}

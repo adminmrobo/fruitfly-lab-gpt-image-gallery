@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "over-shoulder",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She faces the camera with legs lowered instead of looking back over her shoulder with knees raised.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "Short dark skirt is replaced by a longer brown skirt and cardigan.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "A gold hairpin is visible, and earrings are not visible."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She faces the camera with hands forward on the rock instead of twisting back over her shoulder.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "Short dark skirt is replaced by a longer dark brown skirt and cardigan.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "A gold hairpin is visible, and earrings are not visible."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 666
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_512_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_512_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_512_teacher.webp"
+ }
+}

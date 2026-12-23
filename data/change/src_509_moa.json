@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "low"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "The body is upright with one hand waving and one knee lifted instead of a wide leaping pose with an arm extended.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The dress has long sleeves and a longer skirt than the reference outfit.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "The outfit colors are changed to red, white, and blue."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "The body is upright with one hand raised and one leg bent down instead of a more horizontal leaping pose.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The dress has long sleeves, an apron, and a longer hem than the reference outfit.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "The footwear changes from ankle boots to taller white boots."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1283
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_509_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_509_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_509_moa.webp"
+ }
+}

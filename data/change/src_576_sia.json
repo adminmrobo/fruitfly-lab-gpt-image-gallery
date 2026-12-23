@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Peace-sign hand and pocket hand are similar, with slight changes in arm angles.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "Shirt is looser and longer, and the shorts have longer rolled cuffs.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The shirt is plain white with a small pink chest mark instead of pink raglan sleeves."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Similar peace-sign and pocket pose, with a slightly different hip tilt and arm placement.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "Shirt is looser with longer sleeves, and the shorts have rolled hems.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The shirt has a small pink chest graphic instead of pink raglan sleeves."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 761
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_576_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_576_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_576_sia.webp"
+ }
+}

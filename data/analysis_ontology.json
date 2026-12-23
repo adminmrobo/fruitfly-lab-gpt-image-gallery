@@ -53,6 +53,12 @@
    "desc": "analysis.html — 대조 대상"
   },
   {
+   "@id": "Data:change",
+   "@type": "Dataset",
+   "label": "변화 카드",
+   "desc": "data/change/src_*.json 328개 — GPT(gpt-5.5)가 GPT · 로컬 · 로컬 + 화풍 세 그림을 보고 적은 사실"
+  },
+  {
    "@id": "Feat:hs",
    "@type": "Feature",
    "label": "색상 × 채도 분포",
@@ -636,9 +642,12 @@
    "@id": "Find:rating_change",
    "@type": "Finding",
    "label": "수위 차이로 달라진 점",
-   "desc": "변화 카드가 오면 검증(지금은 보류)",
+   "desc": "변화 카드로 검증: 구도 점수 차이, 앵글은 프롬프트 탓, 체형·옷 길이는 모델 성향",
    "derivedFrom": [
-    "Find:pose_reasons"
+    "Find:pose_reasons",
+    "Data:change",
+    "Agg:median_n",
+    "Data:prompts"
    ]
   }
  ]

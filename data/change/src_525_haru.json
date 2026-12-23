@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "high"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "Body faces the camera more directly, head is upright, and one hand is in a pocket.",
+  "framing": "wider",
+  "outfit_length": "same",
+  "outfit_note": "Turtleneck collar is higher and the outer coat is more open.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Hair spreads wider to both sides."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "Body faces the camera more directly, head is upright, and one hand is in a pocket.",
+  "framing": "wider",
+  "outfit_length": "same",
+  "outfit_note": "Turtleneck collar is higher and the outer coat is more open.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Expression is more neutral."
+ },
+ "_usage": {
+  "input": 1230,
+  "output": 738
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_525_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_525_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_525_haru.webp"
+ }
+}

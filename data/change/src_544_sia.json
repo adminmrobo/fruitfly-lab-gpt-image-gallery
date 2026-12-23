@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "high"
+ },
+ "loc": {
+  "view": "front",
+  "height": "high",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She is standing bent forward with hands near her knees instead of kneeling on the floor.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The sailor top has long sleeves instead of short sleeves.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Hair appears shorter and less spread out."
+ },
+ "st": {
+  "view": "front",
+  "height": "high",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She is standing with hands behind her back and one leg forward instead of kneeling.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The top has long sleeves instead of short sleeves.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Hair is tied back rather than worn loose."
+ },
+ "_usage": {
+  "input": 1134,
+  "output": 1255
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_544_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_544_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_544_sia.webp"
+ }
+}

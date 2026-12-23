@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Legs are crossed and one hand rests on the raised knee instead of both hands folded on the lap.",
+  "framing": "closer",
+  "outfit_length": "shorter",
+  "outfit_note": "The pink top has a lower neckline and the skirt appears shorter than in the reference.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "The sofa and office-like setting remain, but the composition is more tightly cropped."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Legs are crossed with one hand on the knee instead of the side-seated pose with hands folded.",
+  "framing": "closer",
+  "outfit_length": "shorter",
+  "outfit_note": "The top neckline is lower and the skirt hem appears shorter than in the reference.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "Lighting is warmer and the background is more blurred."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 765
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_534_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_534_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_534_teacher.webp"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "high"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "She is kneeling upright facing forward instead of leaning forward at an angle.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "The top is a shorter cropped long-sleeve shirt instead of a longer off-shoulder sweater.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "same",
+  "note": "Hair falls mostly downward rather than flowing strongly to the side."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "She is kneeling upright facing forward instead of leaning forward at an angle.",
+  "framing": "wider",
+  "outfit_length": "same",
+  "outfit_note": "Long sleeves and short denim shorts are similar in length, but the top sits on both shoulders.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "same",
+  "note": "Hair falls mostly downward rather than sweeping out to the side."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 986
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_523_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_523_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_523_sia.webp"
+ }
+}

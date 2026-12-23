@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "low"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "She is leaning forward with her arms held behind her back.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "The skirt hem appears slightly higher on the thighs.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "The setting changes from an indoor office window view to an outdoor city backdrop."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "She is leaning forward with one hand visible and the other arm behind her back.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "The skirt is shorter and has a visible side slit.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "The background is an outdoor city scene rather than an office interior."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 740
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_510_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_510_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_510_sia.webp"
+ }
+}

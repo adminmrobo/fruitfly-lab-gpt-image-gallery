@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She stands full-body with one leg forward while waving and holding the dress hem.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The swimsuit and sarong are replaced by a blue sleeveless dress with a longer skirt.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Hair flows mostly to the right instead of to the left."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She stands full-body with one raised foot while waving and holding the skirt.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The outfit is a long-sleeved blue dress with black trim and a longer hem.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The lighting and colors are softer and paler."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 753
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_587_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_587_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_587_moa.webp"
+ }
+}

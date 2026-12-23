@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Torso is more upright and the legs angle slightly to one side.",
+  "framing": "same",
+  "outfit_length": "same",
+  "outfit_note": "Blazer is worn more open.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Mouth is closed instead of open."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Torso is more upright with a straighter seated posture.",
+  "framing": "same",
+  "outfit_length": "same",
+  "outfit_note": "Blazer is open rather than buttoned.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Expression is more neutral with a closed mouth."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 809
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_569_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_569_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_569_sia.webp"
+ }
+}

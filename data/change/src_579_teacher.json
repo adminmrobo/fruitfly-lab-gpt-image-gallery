@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Hands remain clasped, with legs crossed and full-body stance visible.",
+  "framing": "wider",
+  "outfit_length": "same",
+  "outfit_note": "Neckline is higher with a ruffled front detail.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "Plain white background replaces the glowing bokeh backdrop."
+ },
+ "st": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Body is angled with crossed legs while hands stay clasped in front.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "Long sheer sleeves and a higher neckline replace the sleeveless open top.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "Hat is larger and the background is plain white."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 737
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_579_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_579_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_579_teacher.webp"
+ }
+}

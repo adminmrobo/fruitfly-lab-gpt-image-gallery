@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "three-quarter",
+  "height": "high",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "The character is crouching/kneeling with one hand under the chin instead of sitting upright holding a book.",
+  "framing": "closer",
+  "outfit_length": "shorter",
+  "outfit_note": "The long skirt and cardigan are replaced by a short dark dress with a white blazer.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "different",
+  "note": "The book and armchair are absent."
+ },
+ "st": {
+  "view": "three-quarter",
+  "height": "high",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "The character is kneeling on the floor with one hand under the chin instead of sitting upright holding a book.",
+  "framing": "same",
+  "outfit_length": "shorter",
+  "outfit_note": "The long skirt and cardigan are replaced by a short dark dress with a white blazer.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "different",
+  "note": "An easel appears at the left side."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 759
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_572_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_572_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_572_teacher.webp"
+ }
+}

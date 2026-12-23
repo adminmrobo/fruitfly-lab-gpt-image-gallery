@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Both arms are extended sideways instead of one hand reaching toward the camera.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "The top has short ruffled sleeves instead of long sleeves.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The doorway and interior are shown in a wider horizontal composition."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Both arms are extended sideways instead of one hand reaching toward the camera.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "The top has short ruffled sleeves instead of long sleeves.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The image has softer, more muted lighting and colors."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 736
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_543_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_543_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_543_moa.webp"
+ }
+}

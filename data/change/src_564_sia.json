@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She is sitting cross-legged instead of kneeling with legs folded to the side.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The outfit has full-length pants and the hood is down.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The setting is a bright indoor room with a Christmas tree rather than a warm fireplace scene."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She is sitting cross-legged with one hand near her mouth instead of kneeling with one hand by her chin.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The outfit has full-length pants and no raised hood.",
+  "legs": "more covered",
+  "body_emphasis": "same",
+  "background": "similar",
+  "note": "The tree fills more of the background and the fireplace is not visible."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 847
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_564_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_564_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_564_sia.webp"
+ }
+}

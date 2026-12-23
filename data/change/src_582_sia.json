@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She is standing with both arms raised instead of seated with one hand lifted.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "The long ornate gown is replaced by a short sleeveless dress.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The version has a mostly white backdrop with flowers near the bottom."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She is standing with one hand on her hip instead of seated.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "The long gown is replaced by a shorter dress with sheer sleeves.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "The garden path setting is more open and full-body."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 741
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_582_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_582_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_582_sia.webp"
+ }
+}

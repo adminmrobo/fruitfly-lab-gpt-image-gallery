@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Hands are clasped in front instead of one arm bent in a side-facing pose.",
+  "framing": "closer",
+  "outfit_length": "same",
+  "outfit_note": "Layered white blouse and plaid vest are replaced by a solid pink long-sleeve outfit.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Mouth is closed and the pearl earring is not visible."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Hands are clasped low in front instead of the reference's side-facing arm position.",
+  "framing": "closer",
+  "outfit_length": "same",
+  "outfit_note": "Layered white blouse and plaid vest are replaced by a solid pink long-sleeve dress.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Mouth is closed and the pearl earring is not visible."
+ },
+ "_usage": {
+  "input": 1249,
+  "output": 1276
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_553_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_553_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_553_teacher.webp"
+ }
+}

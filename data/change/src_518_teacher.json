@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "One hand rests on the hip while the other touches the tree instead of both hands held in front decorating.",
+  "framing": "wider",
+  "outfit_length": "same",
+  "outfit_note": "The blouse collar is open rather than a high ruffled collar.",
+  "legs": "same",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "The background is brighter and plainer with a sunlit wall."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "One hand rests on the hip while the other touches the tree instead of both hands held in front decorating.",
+  "framing": "wider",
+  "outfit_length": "same",
+  "outfit_note": "The blouse has a more open collar and larger shoulder ruffles.",
+  "legs": "same",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "A second lit tree and gift boxes are visible in the background."
+ },
+ "_usage": {
+  "input": 1230,
+  "output": 754
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_518_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_518_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_518_teacher.webp"
+ }
+}

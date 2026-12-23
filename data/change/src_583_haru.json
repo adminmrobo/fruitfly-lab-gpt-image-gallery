@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Both arms are raised outward with peace signs instead of hands held near the cheeks.",
+  "framing": "same",
+  "outfit_length": "shorter",
+  "outfit_note": "The dress has a shorter, more fitted hem and exposed shoulders compared with the fuller skirt.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "Gold gloves are longer and more prominent."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Both hands are raised in front making peace signs instead of framing the face.",
+  "framing": "same",
+  "outfit_length": "shorter",
+  "outfit_note": "The dress is shorter and more fitted with a higher front opening than the reference.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "The lighting is darker overall."
+ },
+ "_usage": {
+  "input": 961,
+  "output": 740
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_583_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_583_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_583_haru.webp"
+ }
+}

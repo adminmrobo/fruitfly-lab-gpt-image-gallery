@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "The free arm rests across the lap instead of down at the side.",
+  "framing": "same",
+  "outfit_length": "same",
+  "outfit_note": "The dress is plain with a crew neck instead of a cable turtleneck.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The lighting is flatter and the window-like highlights are absent."
+ },
+ "st": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "The legs are crossed more directly and the lower hand hangs beside the stool.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The sweater dress extends lower over the thighs.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "missing",
+  "note": "More of the stool and lower body are visible."
+ },
+ "_usage": {
+  "input": 999,
+  "output": 739
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_574_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_574_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_574_teacher.webp"
+ }
+}

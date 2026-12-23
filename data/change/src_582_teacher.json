@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "The character is standing with both hands raised instead of seated with one hand raised.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "The dress is knee-length rather than a long seated gown.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The hat and dark corset details are absent."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "The character is standing with one arm lowered instead of seated.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "The dress ends around the knees instead of extending as a long gown.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The hat and dark corset details are absent."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 737
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_582_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_582_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_582_teacher.webp"
+ }
+}

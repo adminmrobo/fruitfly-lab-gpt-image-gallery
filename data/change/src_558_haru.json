@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "The raised hand by the doorway is lowered, and the other hand holds the door handle.",
+  "framing": "closer",
+  "outfit_length": "longer",
+  "outfit_note": "The white oversized shirt is replaced by a longer light-blue off-shoulder dress.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The lighting is softer and the doorway is less open."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "One hand holds the door handle while the other arm rests down instead of being raised.",
+  "framing": "closer",
+  "outfit_length": "longer",
+  "outfit_note": "The white oversized shirt is replaced by a longer light-blue off-shoulder dress with puff sleeves.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The image has warmer, dimmer lighting."
+ },
+ "_usage": {
+  "input": 999,
+  "output": 755
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_558_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_558_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_558_haru.webp"
+ }
+}

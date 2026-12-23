@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "low"
+ },
+ "loc": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "small",
+  "pose_note": "Both hands rest on the desk, but the torso is less arched toward the camera.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The skirt hem covers slightly more of the upper thighs.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The lighting is softer and the office background is more blurred."
+ },
+ "st": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "The figure is more upright with one hand on the desk instead of leaning forward on both hands.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The high-waisted skirt appears longer and covers more of the thighs.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "A chair is more prominently visible on the right."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 842
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_517_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_517_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_517_teacher.webp"
+ }
+}

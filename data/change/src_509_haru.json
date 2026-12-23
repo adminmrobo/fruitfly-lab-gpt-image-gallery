@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "low"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "The jump with an outstretched arm changes to a front-facing raised-knee singing pose.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The cropped idol outfit changes to a longer long-sleeved dress.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "The background changes to a bright snowy outdoor scene with trees."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "The side-leaping pose changes to a front-facing raised-knee pose with a bent free arm.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The cropped top and short skirt change to a long-sleeved dress with a fuller skirt.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The stage-light setting is replaced by a pale sparkling backdrop."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1201
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_509_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_509_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_509_haru.webp"
+ }
+}

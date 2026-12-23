@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Both characters face the camera side by side instead of leaning toward each other across the desk.",
+  "framing": "closer",
+  "outfit_length": "longer",
+  "outfit_note": "The sailor tops have longer sleeves than the reference.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "The curtain, chalkboard, and desk arrangement from the reference are not visible."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Both characters sit facing the camera, with the pink-haired character pointing instead of resting her hand near her mouth.",
+  "framing": "closer",
+  "outfit_length": "longer",
+  "outfit_note": "The sailor tops have longer sleeves than the reference.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "A tabletop fills the foreground and partly blocks the lower bodies."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1270
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_557_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_557_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_557_haru.webp"
+ }
+}

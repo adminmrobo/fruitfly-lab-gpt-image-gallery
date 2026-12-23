@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Cup is held in one hand and the legs are crossed instead of holding the cup with both hands.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "The plaid bottom appears as a shorter skirt, and the sweater fit is looser.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Lighting is cooler and the cup has no visible steam."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Cup is held in one hand and the legs are crossed prominently in front.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "The plaid bottom appears as a shorter skirt with a higher hem.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Lighting is softer and more muted."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1264
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_532_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_532_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_532_moa.webp"
+ }
+}

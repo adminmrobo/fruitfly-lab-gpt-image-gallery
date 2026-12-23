@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Hands are clasped in front instead of one hand raised at the side.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The sleeveless pinafore and white blouse are replaced by a longer pink dress with pink sleeves.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Expression changes from open mouth to a closed smile."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Hands are clasped low in front instead of one hand raised at the side.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The outfit is a longer pink dress rather than a sleeveless pinafore over a white blouse.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The bow and dress color are pinker and the lower skirt is more visible."
+ },
+ "_usage": {
+  "input": 1230,
+  "output": 757
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_553_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_553_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_553_moa.webp"
+ }
+}

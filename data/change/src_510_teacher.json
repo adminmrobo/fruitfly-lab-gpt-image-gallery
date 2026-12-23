@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "low"
+ },
+ "loc": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "small",
+  "pose_note": "She stands more upright with one hand resting in front of the skirt.",
+  "framing": "wider",
+  "outfit_length": "same",
+  "outfit_note": "The jacket-like vest is replaced by a simpler sleeveless black top.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The image has a softer, more blurred city view through the windows."
+ },
+ "st": {
+  "view": "three-quarter",
+  "height": "low",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Her body is turned more sideways with one leg set forward.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "The skirt has a more angled, slit-like hem.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "The scene shows an open blue-sky city backdrop rather than an office interior."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1409
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_510_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_510_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_510_teacher.webp"
+ }
+}

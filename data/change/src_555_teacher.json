@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Her right hand is on her hip instead of resting near the waist.",
+  "framing": "same",
+  "outfit_length": "shorter",
+  "outfit_note": "The top has shorter, rolled sleeves and a looser fit.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The necklace is absent and the storefront background is more blurred."
+ },
+ "st": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "The body is turned to the side with one hand on the hip.",
+  "framing": "same",
+  "outfit_length": "shorter",
+  "outfit_note": "The sleeves are shorter while the skirt length is similar.",
+  "legs": "same",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "The handbag is smaller and held farther to the side."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 735
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_555_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_555_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_555_teacher.webp"
+ }
+}

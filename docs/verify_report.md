@@ -1,6 +1,6 @@
 # 점수 분석 검증 보고서
 
-- 실행: `python3 tools/verify_analysis.py` · 2026-12-23 19:28
+- 실행: `python3 tools/verify_analysis.py` · 2026-12-23 22:01
 - 재계산한 쌍: 328 × 2(로컬, 로컬 + 화풍)
 
 ## 요약
@@ -18,7 +18,8 @@
 
 | 노드 | 이름 | 결과 | 초 |
 |---|---|---|---|
-| `Data:page` | 분석 페이지 | analysis.html 101,235자 | 0.0 |
+| `Data:change` | 변화 카드 | 변화 카드 328개 | 0.0 |
+| `Data:page` | 분석 페이지 | analysis.html 107,061자 | 0.0 |
 | `Data:pose` | 관절점 JSON | 관절점 기록 328장씩 3묶음, 이번에 재계산할 쌍 328 | 0.0 |
 | `Data:pose_src` | 원본 관절점 | 원본 관절점 82장 | 0.0 |
 | `Data:prompts` | 로컬 프롬프트 기록 | 로컬 + 화풍 프롬프트 328 · 로컬 작업 328 | 0.0 |
@@ -26,11 +27,10 @@
 | `Fact:eye_level` | '정면 눈높이' 문장 수 | &#x27;정면 눈높이&#x27; 문장 324/328 | 0.0 |
 | `Fact:head_missing` | 머리 점이 빠진 원본 | 코를 찾은 원본 29/82, 머리 점 2개 미만 59 | 0.0 |
 | `Fact:no_guide` | 포즈 가이드 없이 그린 그림 | 포즈 가이드 없는 원본 [&#x27;529&#x27;, &#x27;549&#x27;] | 0.0 |
-| `Feat:set_gpt` | GPT 특징 묶음 | GPT 특징 328장 (46초) | 45.7 |
-| `Feat:set_loc` | 로컬 특징 묶음 | 로컬 특징 328장 (44초) | 44.4 |
-| `Feat:set_st` | 로컬 + 화풍 특징 묶음 | 로컬 + 화풍 특징 328장 (41초) | 40.9 |
+| `Feat:set_gpt` | GPT 특징 묶음 | GPT 특징 328장 (47초) | 46.5 |
+| `Feat:set_loc` | 로컬 특징 묶음 | 로컬 특징 328장 (45초) | 44.8 |
+| `Feat:set_st` | 로컬 + 화풍 특징 묶음 | 로컬 + 화풍 특징 328장 (41초) | 41.1 |
 | `Find:pose_reasons` | 포즈가 낮은 까닭 세 가지 | 사실 네 가지 확인 | 0.0 |
-| `Find:rating_change` | 수위 차이로 달라진 점 | 변화 카드 0개 | 0.0 |
 | `M:head_ratio` | 얼굴 높이 ÷ 어깨너비 판정 | 머리/어깨를 잰 그림 514장 | 0.0 |
 | `Agg:pass_rate` | 비율 통과율 | loc 244/272  st 207/242 | 0.0 |
 | `M:hist_inter` | 히스토그램 교집합 × 100 | color: 잰 쌍 656, 원점수 중앙값 35.8 | 0.0 |
@@ -44,6 +44,7 @@
 | `Agg:overall` | 전체 점수 | 로컬 16.5 · 로컬 + 화풍 19.4 | 0.0 |
 | `Find:color_st_better` | 색감은 로컬 + 화풍이 더 높다 | 색감 더 높은 비율 65% | 0.0 |
 | `Find:lowest_item` | 가장 낮은 항목 | 로컬 화풍(색감) · 로컬 + 화풍 포즈 | 0.0 |
+| `Find:rating_change` | 수위 차이로 달라진 점 | 카드 328개로 주장 3개 확인 | 0.5 |
 
 ## 2. 공식 단위 시험
 
@@ -120,11 +121,13 @@
 | 코를 찾은 원본 29장 | ✓ | 29 |
 | 포즈 가이드 없는 원본 = 529, 549 | ✓ | 529,549 |
 | '정면 눈높이' 문장 324/328 | ✓ | 324 |
-| 변화 카드 검증 | 보류 | 보류 — data/change 에 카드 0개(328개가 오면 검증) |
 | 색감은 로컬 + 화풍이 더 높다(중앙값) | ✓ | 10.5 > -7.0 |
 | 로컬 + 화풍 색감이 더 높은 그림이 60% 넘는다 | ✓ | 65% |
 | 가장 낮은 항목: 로컬 = 색감 | ✓ | 화풍(색감) |
 | 가장 낮은 항목: 로컬 + 화풍 = 포즈 | ✓ | 포즈 |
+| 로컬 + 화풍: 수위 관련 변화가 있으면 구도 점수가 낮다 | ✓ | 14.6 vs 36.1, p = 0.001 |
+| 앵글이 눈높이로 바뀐 비율 ≥ 90% (프롬프트 탓) | ✓ | 96% |
+| 정면·눈높이 원본에서도 체형 강조가 줄어든 비율 ≥ 50% (모델 성향) | ✓ | 63% |
 
 ## 6. 이 코드가 확인하지 못하는 것
 
@@ -146,6 +149,7 @@ flowchart LR
   Data_prompts[("Dataset: 로컬 프롬프트 기록")]
   Data_scores[("Dataset: 저장된 점수")]
   Data_page[("Dataset: 분석 페이지")]
+  Data_change[("Dataset: 변화 카드")]
   Feat_hs["Feature: 색상 × 채도 분포"]
   Feat_box["Feature: 인물 상자"]
   Feat_turn["Feature: 몸 돌림 · 어깨 기울기"]
@@ -306,6 +310,9 @@ flowchart LR
   Fact_no_guide --> Find_pose_reasons
   Fact_no_guide -. supports .-> Find_pose_reasons
   Find_pose_reasons --> Find_rating_change
+  Data_change --> Find_rating_change
+  Agg_median_n --> Find_rating_change
+  Data_prompts --> Find_rating_change
   Agg_median_n -. supports .-> Find_lowest_item
   Agg_median_n -. supports .-> Find_color_st_better
 ```

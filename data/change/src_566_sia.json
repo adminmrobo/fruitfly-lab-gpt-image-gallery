@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Legs are crossed and hands rest in the lap instead of the more open seated pose.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The outer coat is worn fully and extends lower around the legs.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The top changes from a sleeveless high-neck shirt to a collared blouse."
+ },
+ "st": {
+  "view": "front",
+  "height": "high",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "Body is upright with hands folded and legs kept closer together.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The outer coat is longer and more closed around the seated body.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The figure appears smaller in the frame with a plainer white background."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 748
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_566_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_566_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_566_sia.webp"
+ }
+}

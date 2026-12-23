@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "One hand rests on the chair arm instead of both hands folded on the lap.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The blouse has long sleeves and a higher neckline.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The lighting is dimmer and the office appears less bright."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "One hand rests on the chair side while the legs remain crossed.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The blouse has long sleeves and a higher neckline.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The scene is darker with more of the room and chair visible."
+ },
+ "_usage": {
+  "input": 999,
+  "output": 1092
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_571_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_571_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_571_haru.webp"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "over-shoulder",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She is standing front-facing with arms extended to both sides instead of turned back while seated or leaning.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "The long-sleeved outer layer is replaced by a sleeveless dress.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Full shoes and both hair buns are visible."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She is standing front-facing holding trays instead of turned back while seated or leaning.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The outfit has a high collar, long sleeves, and layered skirt details.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The lighting is darker and the room furnishings are more ornate."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1271
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_520_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_520_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_520_haru.webp"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Legs are straight and close together instead of one leg crossing forward.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The dress hem reaches the knees and the scarf is absent.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "missing",
+  "note": "The shoulder bag hangs at the side rather than across the front."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "One leg crosses forward more narrowly while the upper-body hand pose stays similar.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The dress hem is longer and the scarf is absent.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "missing",
+  "note": "The shoulder bag is positioned at the side instead of across the front."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 721
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_568_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_568_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_568_teacher.webp"
+ }
+}

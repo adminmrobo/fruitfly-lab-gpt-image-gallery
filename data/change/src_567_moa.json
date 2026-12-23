@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Seated on a pink surface with knees raised toward the camera instead of sitting upright on a chair with feet down.",
+  "framing": "closer",
+  "outfit_length": "shorter",
+  "outfit_note": "The long plaid dress and tights are replaced by a sailor blouse and shorter plaid skirt.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "different",
+  "note": "The cap is replaced by a maid-style headband with round ears."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Seated on a pink surface with legs bent forward and hands lower on the lap instead of full-body chair sitting.",
+  "framing": "closer",
+  "outfit_length": "shorter",
+  "outfit_note": "The outfit changes to a sailor blouse with a shorter plaid skirt and no visible tights.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "different",
+  "note": "The cap is replaced by a maid-style headband with round ears."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1289
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_567_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_567_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_567_moa.webp"
+ }
+}

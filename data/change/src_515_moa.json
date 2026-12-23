@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "The body is upright and symmetrical instead of leaning diagonally with one leg extended.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The top has long sleeves instead of short sailor-style sleeves.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The hair hangs more downward with less outward motion."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "The figure stands upright instead of leaning diagonally with a wide offset stance.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The top has long sleeves instead of short sailor-style sleeves.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The hair is less spread out than in the reference."
+ },
+ "_usage": {
+  "input": 1134,
+  "output": 1240
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_515_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_515_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_515_moa.webp"
+ }
+}

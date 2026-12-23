@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "high",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "The character is standing with hands behind the back instead of kneeling on hands and knees.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The skirt hangs lower over the thighs than in the reference pose.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The hair is less spread out and falls closer to the body."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "The character is standing with hands behind the back and crossed legs instead of kneeling.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The skirt appears longer and less lifted than in the reference.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The figure is centered with a full-body view."
+ },
+ "_usage": {
+  "input": 1134,
+  "output": 1265
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_544_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_544_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_544_moa.webp"
+ }
+}

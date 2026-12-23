@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "One hand is in a coat pocket and the scarf-holding pose is gone.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "A longer beige coat, white blouse, and blue bow replace the short jacket and scarf.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The phone is held at the side instead of hanging from the lower hand."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "One hand is in a pocket and the other holds the phone upright instead of holding the scarf.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "A longer beige coat and white blouse replace the short jacket and scarf.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The street is brighter and more washed out than the reference."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1154
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_511_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_511_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_511_moa.webp"
+ }
+}

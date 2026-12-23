@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She faces forward with legs centered and one arm across the lap instead of sitting angled with one leg raised to the side.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The sweater dress is plainer and extends lower over the thighs.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The stool is more centered and the hair falls more symmetrically."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She faces forward with legs together/crossed and one arm across the lap instead of the angled seated pose.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The sweater dress is plainer and longer over the thighs.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The composition is more centered with a straighter front-facing posture."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 762
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_574_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_574_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_574_haru.webp"
+ }
+}

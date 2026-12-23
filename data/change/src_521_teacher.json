@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "over-shoulder",
+  "height": "low"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "The character faces forward and stands full-body while holding an empty hanger to the side.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "Loose long-sleeve pajama top and full-length pants replace the tighter one-piece outfit.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The blue dress on the hanger is absent."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "The character faces forward with crossed legs and holds the hanger with both hands.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "Loose long-sleeve pajama top and full-length pants replace the tighter one-piece outfit.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "The scene is a bright plain room instead of a nighttime bedroom."
+ },
+ "_usage": {
+  "input": 999,
+  "output": 758
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_521_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_521_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_521_teacher.webp"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "The right hand is raised to hold the shoulder strap instead of hanging lower.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The sleeves reach the wrists and a red beret is added.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The handbag is worn on the shoulder at the right side."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "The right arm hangs down holding a handbag, while the left hand remains near the head.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "The skirt hem is visible above the knees and a red beret is added.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "More of the lower body and the café seating are visible."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1265
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_584_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_584_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_584_moa.webp"
+ }
+}

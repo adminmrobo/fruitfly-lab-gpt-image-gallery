@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She is sitting upright with crossed legs instead of leaning forward with one knee close to the camera.",
+  "framing": "wider",
+  "outfit_length": "same",
+  "outfit_note": "The plaid jumper is replaced by a white shirt and plaid skirt.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "same",
+  "note": "Hair is styled in twin ponytails instead of loose long hair."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She is sitting upright with legs crossed instead of leaning forward at an angle.",
+  "framing": "wider",
+  "outfit_length": "same",
+  "outfit_note": "The plaid jumper is replaced by a white shirt and plaid skirt.",
+  "legs": "same",
+  "body_emphasis": "same",
+  "background": "same",
+  "note": "Hair is styled in twin ponytails instead of loose long hair."
+ },
+ "_usage": {
+  "input": 1019,
+  "output": 1263
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_560_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_560_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_560_sia.webp"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Similar wave, but the body faces front and one leg is placed forward.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "Blue dress with sleeves replaces the shorter wrap skirt and sleeveless top.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Black neck accessory and waist details from the reference are absent or less visible."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Similar raised hand and lowered other hand, but the body faces front.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "Loose blue dress with sleeves covers more of the torso and hips.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Overall colors and lighting appear softer and paler."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 745
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_587_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_587_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_587_haru.webp"
+ }
+}

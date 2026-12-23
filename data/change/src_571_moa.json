@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "She remains seated with crossed legs, but one arm rests on the chair arm instead of both hands resting on the knee.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The blouse has long sleeves and a higher front coverage than the reference.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Hair color appears lighter and the office background has bookshelves."
+ },
+ "st": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "She remains seated with crossed legs, with one arm on the chair arm and the other near her lap.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The blouse has long sleeves and a higher front coverage than the reference.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The lighting is warmer and the chair base and shoes are visible."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1282
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_571_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_571_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_571_moa.webp"
+ }
+}

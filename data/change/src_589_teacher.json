@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "legs are crossed and the bouquet is held to one side instead of centered between both knees",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "thin straps are replaced by long sleeves and a higher ruffled neckline",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "the lighting is paler and more diffuse"
+ },
+ "st": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "body is turned sideways with crossed legs and the bouquet held at the side",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "long sleeves and a front ruffle are added compared with the sleeveless reference dress",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "the surrounding flowers are denser and more shrub-like"
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 745
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_589_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_589_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_589_teacher.webp"
+ }
+}

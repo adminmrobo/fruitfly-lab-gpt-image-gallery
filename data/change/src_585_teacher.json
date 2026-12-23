@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "She faces the camera more squarely with a straighter stance.",
+  "framing": "closer",
+  "outfit_length": "same",
+  "outfit_note": "none",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "missing",
+  "note": "Reference accessories such as the choker, earrings, and bracelets are not visible."
+ },
+ "st": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "She stands more upright with less side lean.",
+  "framing": "wider",
+  "outfit_length": "same",
+  "outfit_note": "none",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "missing",
+  "note": "Reference accessories such as the choker, earrings, and bracelets are not visible."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 719
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_585_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_585_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_585_teacher.webp"
+ }
+}

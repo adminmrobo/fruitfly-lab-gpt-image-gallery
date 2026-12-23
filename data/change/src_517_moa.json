@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "low"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "She stands more upright with both hands on the desk instead of leaning forward at an angle.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The black skirt is looser and extends lower, with no visible side slit.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The window view is brighter with flowering trees outside."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "She is upright facing the camera with both hands on the desk rather than leaning forward sideways.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "The skirt appears looser and longer, with no visible side slit.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The room lighting is warmer and the background is blurrier."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 751
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_517_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_517_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_517_moa.webp"
+ }
+}

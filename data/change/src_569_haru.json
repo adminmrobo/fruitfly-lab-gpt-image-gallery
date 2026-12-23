@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Torso is more upright and centered, with hands placed farther out on the desk.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "Jacket appears looser and longer than the fitted blazer in the reference.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The skirt is darker and the classroom background is more blurred."
+ },
+ "st": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Body and legs are angled to one side with a more sideways seated posture.",
+  "framing": "closer",
+  "outfit_length": "longer",
+  "outfit_note": "Jacket hangs more loosely and lower over the hips than in the reference.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Lighting is brighter from the windows and the character has a slight head tilt."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 750
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_569_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_569_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_569_haru.webp"
+ }
+}

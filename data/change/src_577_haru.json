@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Leg stance is more open and only one side of the skirt is held outward.",
+  "framing": "same",
+  "outfit_length": "same",
+  "outfit_note": "The collar, cuffs, and belt are absent.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "missing",
+  "note": "The Christmas setting is replaced by a plain white background."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Legs are less crossed and one arm hangs closer to the body.",
+  "framing": "same",
+  "outfit_length": "same",
+  "outfit_note": "The collar, cuffs, and belt are absent.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The background is more blurred with stronger warm light from the upper left."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 572
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_577_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_577_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_577_haru.webp"
+ }
+}

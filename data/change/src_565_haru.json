@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "low"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "small",
+  "pose_note": "One hand is on the hip instead of both arms hanging outward.",
+  "framing": "closer",
+  "outfit_length": "same",
+  "outfit_note": "The jacket appears puffier and more closed at the front.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Rain streaks visible in the reference are absent."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "small",
+  "pose_note": "One hand is on the hip instead of the arms hanging outward.",
+  "framing": "closer",
+  "outfit_length": "longer",
+  "outfit_note": "The dress looks looser and extends below the visible frame.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Lighting is warmer and the window background is less rainy."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 733
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_565_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_565_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_565_haru.webp"
+ }
+}

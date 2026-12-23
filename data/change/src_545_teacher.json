@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "side",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She is seated facing the camera more and holding a cat instead of kneeling with hands on the window.",
+  "framing": "closer",
+  "outfit_length": "same",
+  "outfit_note": "The capelet is replaced by a fur-trimmed robe-style top.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "A cat is added in her arms."
+ },
+ "st": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She is seated with legs forward and holding a cat instead of kneeling at the window.",
+  "framing": "closer",
+  "outfit_length": "shorter",
+  "outfit_note": "The Santa hat and capelet are absent, and the skirt hem appears higher.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "The image has warmer lighting and a larger tree area behind her."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 848
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_545_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_545_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_545_teacher.webp"
+ }
+}

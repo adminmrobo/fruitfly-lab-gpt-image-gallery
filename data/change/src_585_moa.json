@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "low"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "small",
+  "pose_note": "She faces the camera more directly with both hands still in the pockets.",
+  "framing": "closer",
+  "outfit_length": "same",
+  "outfit_note": "Maid headband and choker are replaced by a baseball cap, and the top is smoother.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "The strong wall shadow from the reference is absent."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "small",
+  "pose_note": "She stands more front-facing and upright with both hands still in the pockets.",
+  "framing": "same",
+  "outfit_length": "same",
+  "outfit_note": "Maid headband and choker are replaced by a baseball cap.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "The strong wall shadow from the reference is absent."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 742
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_585_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_585_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_585_moa.webp"
+ }
+}

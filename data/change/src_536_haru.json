@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "low"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "Wand hand is lowered and the other arm hangs down instead of the more angled raised pose.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "The long coat-like skirt panels are replaced by a shorter pink sheer dress.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "Hair includes a front braid and the wings appear lighter and more transparent."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "Wand hand is lower and the opposite arm is relaxed at the side instead of the raised angled stance.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "The outfit is a shorter pink dress without the longer coat panels of the reference.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "Hair includes a front braid and the wings are smaller and more transparent."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1571
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_536_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_536_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_536_haru.webp"
+ }
+}

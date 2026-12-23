@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "The body is upright and centered rather than leaning with an angled hip.",
+  "framing": "closer",
+  "outfit_length": "same",
+  "outfit_note": "The top and pants are similar in length, but accessories are absent.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The wall shadow is absent."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "The stance is straighter and more centered, with both hands in pockets.",
+  "framing": "same",
+  "outfit_length": "same",
+  "outfit_note": "The cropped tank and long pants have similar lengths.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The choker, bracelets, pocket detail, and wall shadow are absent."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1251
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_585_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_585_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_585_haru.webp"
+ }
+}

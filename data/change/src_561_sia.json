@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Hand is in coat pocket and legs are straight instead of a hair-touching pose with crossed legs.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "Short blazer is replaced by a knee-length coat.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Expression is more neutral and the setting is a blurrier brick street."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Hand is in coat pocket and stance is straighter instead of crossed legs and raised hand.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "Short blazer is replaced by a knee-length coat.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Lighting is darker with stronger street shadows."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 654
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_561_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_561_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_561_sia.webp"
+ }
+}

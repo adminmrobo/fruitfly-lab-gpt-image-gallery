@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "One hand is on the hip and the other holds the skirt instead of one hand lifting the skirt and the other raised.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "The skirt is shorter and mostly white with a brown bodice instead of the longer brown skirt.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Full shoes and socks are visible."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "One hand is on the hip and the other holds the skirt instead of one hand lifting the skirt and the other raised.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "The skirt is shorter with a white apron front and brown side panels.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The scene shows a garden path and full-body standing view."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 763
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_586_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_586_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_586_moa.webp"
+ }
+}

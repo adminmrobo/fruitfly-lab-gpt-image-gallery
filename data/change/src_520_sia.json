@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "over-shoulder",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "standing front-facing with both arms extended instead of seated and looking back",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "simpler blue dress with a longer skirt and no corset-like waist piece",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "tray placement changes to one in each hand"
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "standing front-facing with trays held to both sides instead of seated and turned back",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "fitted blue-and-red dress has longer hems and black lace trim",
+  "legs": "more covered",
+  "body_emphasis": "same",
+  "background": "different",
+  "note": "hairstyle remains long but the outfit detailing is darker and more formal"
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1266
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_520_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_520_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_520_sia.webp"
+ }
+}

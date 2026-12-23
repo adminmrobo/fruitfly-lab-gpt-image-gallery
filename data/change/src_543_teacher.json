@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Left arm is lowered outward instead of reaching toward the camera.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "Sleeves are short instead of long puffed sleeves.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The hair shape is slightly flatter and the foreground hand is absent."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "Left arm is extended low to the side instead of reaching forward.",
+  "framing": "wider",
+  "outfit_length": "same",
+  "outfit_note": "Long puffed sleeves remain, with a wider off-shoulder neckline.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The lighting is softer and the room appears cooler in tone."
+ },
+ "_usage": {
+  "input": 1000,
+  "output": 829
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_543_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_543_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_543_teacher.webp"
+ }
+}

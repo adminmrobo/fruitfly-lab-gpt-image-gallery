@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Peace-sign hand is held lower and the torso is straighter.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The shirt is longer and white, and the shorts have rolled cuffs.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "The soft bokeh background is replaced by a plain light background."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "The upper-body pose is similar, with the full standing leg stance visible.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The shirt and shorts are longer, with socks and shoes added.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "The character is shown full-body with an open-mouth expression."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1261
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_576_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_576_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_576_moa.webp"
+ }
+}

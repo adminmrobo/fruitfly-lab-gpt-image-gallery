@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She faces the camera more directly and holds the phone in one hand while the other rests on her lap.",
+  "framing": "same",
+  "outfit_length": "same",
+  "outfit_note": "The sweater is plainer and less textured, but the garment lengths are similar.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The table and cup are mostly absent compared with the reference."
+ },
+ "st": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "One hand holds the phone while the other rests across her lap instead of both hands being near the phone.",
+  "framing": "same",
+  "outfit_length": "same",
+  "outfit_note": "The sweater is plainer and less textured, but the skirt and sleeves are similar in length.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The table and cup from the reference are not visible."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 854
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_556_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_556_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_556_teacher.webp"
+ }
+}

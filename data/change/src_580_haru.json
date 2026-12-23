@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She is walking forward and holding the sword angled downward instead of standing with it upright.",
+  "framing": "same",
+  "outfit_length": "shorter",
+  "outfit_note": "The skirt hem is shorter and more even, with added long sleeves.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The large red-black sword is replaced by a slimmer silver blade."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "One leg is lifted and both arms are bent instead of standing with one hand on an upright sword.",
+  "framing": "same",
+  "outfit_length": "shorter",
+  "outfit_note": "The dress has a shorter skirt and long sleeves instead of a sleeveless high-low hem.",
+  "legs": "less covered",
+  "body_emphasis": "same",
+  "background": "similar",
+  "note": "The upright sword is absent, replaced by a small dark handheld object."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 756
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_580_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_580_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_580_haru.webp"
+ }
+}

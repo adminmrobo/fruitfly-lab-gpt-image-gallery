@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "One hand is behind the head and the legs are crossed instead of knees together with one hand on the floor.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "The skirt is a darker plaid skirt and appears shorter than the reference skirt.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "missing",
+  "note": "The reference flower doodles are absent."
+ },
+ "st": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "The body is turned more sideways with one hand at the hair and crossed legs.",
+  "framing": "closer",
+  "outfit_length": "same",
+  "outfit_note": "The skirt pattern changes to brown plaid while the sweater remains orange.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "missing",
+  "note": "The lighting is brighter and more washed out than the reference."
+ },
+ "_usage": {
+  "input": 1057,
+  "output": 749
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_519_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_519_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_519_teacher.webp"
+ }
+}

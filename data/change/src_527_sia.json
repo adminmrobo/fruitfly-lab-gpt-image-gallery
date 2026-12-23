@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "She faces the camera more directly, with one hand holding the umbrella and the other down by her side.",
+  "framing": "closer",
+  "outfit_length": "same",
+  "outfit_note": "The beige shawl is replaced by a brown cardigan, and the black neck bow is absent.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The umbrella is plain light beige instead of dark lace-trimmed."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "She faces forward with one hand holding the umbrella and the other in a pocket.",
+  "framing": "wider",
+  "outfit_length": "same",
+  "outfit_note": "The beige shawl is replaced by a brown cardigan, and the black neck bow is absent.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "The setting changes to a snowy urban street."
+ },
+ "_usage": {
+  "input": 1230,
+  "output": 1248
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_527_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_527_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_527_sia.webp"
+ }
+}

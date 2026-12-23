@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "One hand is on the hip, the bag is in the opposite hand, and the legs are in a different stance.",
+  "framing": "same",
+  "outfit_length": "shorter",
+  "outfit_note": "The long sleeves are replaced by short off-shoulder sleeves, and the skirt has a high slit.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Lighting is dimmer and the street scene is less decorated with lights."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "One hand is on the hip, the bag is in the opposite hand, and the legs are in a different stance.",
+  "framing": "same",
+  "outfit_length": "shorter",
+  "outfit_note": "The long sleeves are replaced by short off-shoulder sleeves, and the skirt has a high slit.",
+  "legs": "less covered",
+  "body_emphasis": "same",
+  "background": "similar",
+  "note": "Lighting is warmer and dimmer than the reference."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 774
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_555_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_555_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_555_haru.webp"
+ }
+}

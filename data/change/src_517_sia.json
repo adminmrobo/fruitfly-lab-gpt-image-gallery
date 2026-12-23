@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "low"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "She is seated or leaning calmly at the desk instead of bending forward with hips turned back.",
+  "framing": "same",
+  "outfit_length": "same",
+  "outfit_note": "Blouse and black skirt are similar in length.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The office background is blurrier and the monitor placement differs."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "She sits on the desk facing forward with one hand resting beside her instead of leaning forward over it.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The black skirt extends lower on the thighs.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Lighting is warmer and the desk and monitor arrangement differs."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 742
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_517_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_517_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_517_sia.webp"
+ }
+}

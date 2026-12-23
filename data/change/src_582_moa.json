@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "changed from seated with one hand down and one raised to standing with arms bent at the sides",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "the dress skirt is knee-length instead of a long seated gown",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "the hair accessory is a purple flower instead of a large white side bow"
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "changed from seated to standing with the arms held closer to the body",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "the dress is shorter with a wide ruffled hem",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "the expression is open-mouthed and smiling"
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 744
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_582_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_582_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_582_moa.webp"
+ }
+}

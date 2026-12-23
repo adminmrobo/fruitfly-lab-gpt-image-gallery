@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "high"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "She is kneeling upright and waving while holding a jacket instead of leaning forward.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The top covers both shoulders and the shorts are longer.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Her mouth is open in a broad smile."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "She is kneeling upright with one hand raised instead of leaning forward.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The top covers both shoulders and a draped garment covers part of one side.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Her mouth is open in a smile."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1131
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_523_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_523_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_523_teacher.webp"
+ }
+}

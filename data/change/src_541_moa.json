@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "high"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "Sitting upright with both hands on the knees instead of reclining with one hand near the face.",
+  "framing": "closer",
+  "outfit_length": "shorter",
+  "outfit_note": "The skirt is shorter and shows more of the thighs.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "different",
+  "note": "Eyes are open and the gift box is plain cardboard."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "Sitting upright with both hands on the knees instead of reclining with one hand near the face.",
+  "framing": "closer",
+  "outfit_length": "shorter",
+  "outfit_note": "The skirt is shorter and shows more of the thighs.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "Eyes are open and the box is gold with ribbon accents."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 746
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_541_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_541_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_541_moa.webp"
+ }
+}

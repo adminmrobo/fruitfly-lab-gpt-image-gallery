@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "high"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "small",
+  "pose_note": "She faces forward with crossed legs instead of sitting angled to the side.",
+  "framing": "closer",
+  "outfit_length": "longer",
+  "outfit_note": "The skirt appears longer and covers more of the thighs.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "A name badge and takeaway cup are visible."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "small",
+  "pose_note": "She faces forward with her legs toward the camera instead of angled to the side.",
+  "framing": "closer",
+  "outfit_length": "longer",
+  "outfit_note": "The skirt appears longer and the vest has a simpler front.",
+  "legs": "more covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "The tie is looser and the desk objects are less prominent."
+ },
+ "_usage": {
+  "input": 999,
+  "output": 1118
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_570_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_570_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_570_haru.webp"
+ }
+}

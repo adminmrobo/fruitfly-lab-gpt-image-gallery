@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She is walking with one leg raised and one hand waving instead of standing with both arms down.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "The dress is sleeveless instead of short-sleeved.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Brown shoes are visible."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She is walking with one leg crossed forward and one hand waving instead of standing with both arms down.",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "The blue dress appears shorter and less fitted than the white reference dress.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Purple sneakers are visible."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 738
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_513_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_513_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_513_haru.webp"
+ }
+}

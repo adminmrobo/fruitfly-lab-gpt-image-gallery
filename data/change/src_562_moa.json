@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "low"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "Seated with crossed legs instead of a low crouch with knees raised.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "Loose hooded top replaces the fitted jacket and short visible hem.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Cat ears are added to the headband."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "Seated on the ground with one hand supporting behind instead of crouching.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "Loose hooded top replaces the fitted jacket and short visible hem.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Cat ears are added to the headband."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1253
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_562_moa.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_562_moa.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_562_moa.webp"
+ }
+}

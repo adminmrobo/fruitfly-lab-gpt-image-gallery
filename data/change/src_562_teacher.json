@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "low"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "She is seated cross-legged instead of crouching with one hand lowered.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "A longer translucent coat and looser hoodie replace the cropped fitted jacket look.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "Cat ears are added."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "She is seated with legs crossed instead of crouching.",
+  "framing": "same",
+  "outfit_length": "longer",
+  "outfit_note": "A longer draped coat is worn over the hoodie and shorts.",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The teal gloves and patterned details are absent."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 730
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_562_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_562_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_562_teacher.webp"
+ }
+}

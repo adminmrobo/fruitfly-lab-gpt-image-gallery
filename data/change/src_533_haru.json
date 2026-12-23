@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She is kneeling upright with one hand on her lap instead of leaning forward with one hand on the floor.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The skirt hem appears lower, the neckline is off-shoulder, and the bow with pom-poms is absent.",
+  "legs": "more covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "The background is a brighter Christmas interior with the tree farther to the side."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "She is kneeling upright with one hand on her lap instead of leaning forward with one hand on the floor.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The hem appears lower, with a fitted fur-trim dress replacing the collared outfit and bow.",
+  "legs": "more covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "The lighting is warmer and darker, with the fireplace and tree still visible."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 2130
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_533_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_533_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_533_haru.webp"
+ }
+}

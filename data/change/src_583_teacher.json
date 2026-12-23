@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Both hands make peace signs, but the hands are held farther from the face.",
+  "framing": "same",
+  "outfit_length": "shorter",
+  "outfit_note": "The frilled dress is replaced by a fitted short black dress with long gold gloves.",
+  "legs": "same",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "Hair is shorter and the gold hair accessory is longer."
+ },
+ "st": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "The body is angled with one leg crossed forward while the hands are held out to the sides.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "The frilled skirt is replaced by a fitted black dress with longer sheer side panels.",
+  "legs": "same",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "The cathedral floor is more visible and reflective."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 750
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_583_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_583_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_583_teacher.webp"
+ }
+}

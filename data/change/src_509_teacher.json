@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "low (camera below, looking up)"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "Standing with one knee raised instead of a sideways jump with an outstretched arm.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "Dress has longer sleeves and a longer layered skirt.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "Color scheme changes from white and pink idol outfit to red, white, and blue dress."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "Standing with one knee raised and a peace sign instead of a sideways jump.",
+  "framing": "wider",
+  "outfit_length": "longer",
+  "outfit_note": "Dress has longer sleeves and a longer skirt.",
+  "legs": "more covered",
+  "body_emphasis": "reduced",
+  "background": "different",
+  "note": "Stage-light background is replaced by a soft purple interior-like glow."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 753
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_509_teacher.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_509_teacher.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_509_teacher.webp"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Lower body is cropped, with one leg bent back rather than crossed forward.",
+  "framing": "closer",
+  "outfit_length": "same",
+  "outfit_note": "Cropped tank, jacket, and jeans are similar in length.",
+  "legs": "same",
+  "body_emphasis": "increased",
+  "background": "different",
+  "note": "The setting is a darker industrial interior."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Both feet are planted apart instead of one leg crossing forward.",
+  "framing": "same",
+  "outfit_length": "shorter",
+  "outfit_note": "Jeans are cuffed above the ankles instead of covering more of the shoes.",
+  "legs": "same",
+  "body_emphasis": "same",
+  "background": "different",
+  "note": "The railing and gray interior differ from the bright corridor in the reference."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 736
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_581_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_581_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_581_haru.webp"
+ }
+}

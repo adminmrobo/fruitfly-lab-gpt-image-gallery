@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "arms hang more relaxed and legs are closer together",
+  "framing": "same",
+  "outfit_length": "same",
+  "outfit_note": "blouse is light blue with a larger bow and fewer front button details",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "cast shadow is much lighter or absent"
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "one leg is angled inward and arms rest more loosely at the sides",
+  "framing": "same",
+  "outfit_length": "same",
+  "outfit_note": "blouse is light blue with a larger bow and the skirt has less visible trim",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "shoes are plain black heels instead of strap shoes"
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 731
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_540_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_540_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_540_haru.webp"
+ }
+}

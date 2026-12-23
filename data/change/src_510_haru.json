@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "low"
+ },
+ "loc": {
+  "view": "three-quarter",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "Torso leans forward and to the side with the hands held farther back.",
+  "framing": "same",
+  "outfit_length": "same",
+  "outfit_note": "The navy jacket is replaced by a black sleeveless dress or vest over the white shirt.",
+  "legs": "same",
+  "body_emphasis": "same",
+  "background": "similar",
+  "note": "The interior ceiling and window frame details are not visible."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "Torso leans forward with one arm hanging lower and the other set back.",
+  "framing": "wider",
+  "outfit_length": "same",
+  "outfit_note": "The navy jacket is replaced by a black vest and skirt over the white shirt.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The character appears smaller in frame with more sky and city visible."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 1359
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_510_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_510_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_510_haru.webp"
+ }
+}

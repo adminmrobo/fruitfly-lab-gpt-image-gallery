@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Hands are clenched higher and the mouth is open.",
+  "framing": "closer",
+  "outfit_length": "shorter",
+  "outfit_note": "The full hooded onesie and pants are not visible; only an upper hoodie and shirt are shown.",
+  "legs": "more covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "The reindeer hood with antlers is absent."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "Hands are clenched near the shoulders and the mouth is open.",
+  "framing": "closer",
+  "outfit_length": "shorter",
+  "outfit_note": "The full hooded onesie and pants are not visible; only an upper hoodie and shirt are shown.",
+  "legs": "more covered",
+  "body_emphasis": "increased",
+  "background": "similar",
+  "note": "The reindeer hood with antlers is absent."
+ },
+ "_usage": {
+  "input": 1211,
+  "output": 749
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_522_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_522_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_522_haru.webp"
+ }
+}

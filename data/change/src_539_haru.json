@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "high"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "standing with one leg crossed instead of kneeling and leaning forward",
+  "framing": "wider",
+  "outfit_length": "same",
+  "outfit_note": "open white cardigan and shirt are visible instead of a closed cream sweater",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "full shoes and bare lower legs are visible"
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "standing upright with crossed legs instead of kneeling forward",
+  "framing": "wider",
+  "outfit_length": "same",
+  "outfit_note": "open cardigan and shirt replace the closed sweater look",
+  "legs": "less covered",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "overall colors are paler and the floor shadow is absent"
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 730
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_539_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_539_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_539_haru.webp"
+ }
+}

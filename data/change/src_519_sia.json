@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "legs are crossed and one hand rests by the ear instead of raised above the head",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "skirt appears shorter and has a darker plaid pattern",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "missing",
+  "note": "full boots and more of the lower body are visible"
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": false,
+  "pose": "large",
+  "pose_note": "legs are crossed and one hand is by the hair instead of above the head",
+  "framing": "wider",
+  "outfit_length": "shorter",
+  "outfit_note": "skirt appears shorter and darker plaid",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "missing",
+  "note": "image has a paler, lower-contrast look"
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 736
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_519_sia.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_519_sia.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_519_sia.webp"
+ }
+}

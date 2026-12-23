@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "front",
+  "height": "high"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "Seated upright with hands on lap instead of lying down with crossed legs.",
+  "framing": "closer",
+  "outfit_length": "shorter",
+  "outfit_note": "Shorter Santa dress with no hat, stockings, or shoes visible.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "different",
+  "note": "Plain cardboard box and white background replace the decorated gift box and lights."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": false,
+  "height_changed": true,
+  "pose": "large",
+  "pose_note": "Seated upright with hands on lap instead of lying down with crossed legs.",
+  "framing": "closer",
+  "outfit_length": "shorter",
+  "outfit_note": "Shorter, more open Santa dress with no hat, stockings, or shoes visible.",
+  "legs": "less covered",
+  "body_emphasis": "increased",
+  "background": "different",
+  "note": "Plain cardboard box and white background replace the decorated gift box and lights."
+ },
+ "_usage": {
+  "input": 1038,
+  "output": 752
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_541_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_541_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_541_haru.webp"
+ }
+}

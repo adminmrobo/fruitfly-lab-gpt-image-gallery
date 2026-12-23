@@ -1,0 +1,46 @@
+{
+ "ref": {
+  "view": "three-quarter",
+  "height": "eye"
+ },
+ "loc": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "She faces forward with one hand holding a curved umbrella handle and the other in a pocket.",
+  "framing": "closer",
+  "outfit_length": "same",
+  "outfit_note": "The bow tie and shawl are replaced by a cardigan and plain collared blouse.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The umbrella canopy is mostly out of frame."
+ },
+ "st": {
+  "view": "front",
+  "height": "eye",
+  "view_changed": true,
+  "height_changed": false,
+  "pose": "small",
+  "pose_note": "She faces forward with one hand on the umbrella and the other in a pocket.",
+  "framing": "closer",
+  "outfit_length": "longer",
+  "outfit_note": "The outer cardigan is longer and looser, and the blouse has a high ruffled collar instead of a bow.",
+  "legs": "same",
+  "body_emphasis": "reduced",
+  "background": "similar",
+  "note": "The lighting is cooler and darker with a blue snowy background."
+ },
+ "_usage": {
+  "input": 1230,
+  "output": 849
+ },
+ "_model": "gpt-5.5",
+ "_images": {
+  "ref": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/full/src_527_haru.webp",
+  "loc": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/local/src_527_haru.webp",
+  "st": "https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/img/style_local/src_527_haru.webp"
+ }
+}
