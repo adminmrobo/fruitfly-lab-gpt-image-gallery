@@ -6,8 +6,8 @@ sys.path.insert(0, os.path.dirname(__file__))
 from measure import measure
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 J = lambda f: json.load(open(os.path.join(ROOT, "data", f), encoding="utf-8"))
-SETS = {"gpt": ("pose_full", "full"), "loc": ("pose_local", "local"), "st": ("pose_style_local", "style_local")}
-POSE = {s: J(v[0] + ".json") for s, v in SETS.items()}
+SETS = {"gpt": ("pose_full", "full"), "loc": ("pose_local", "local"), "st": ("pose_style_local", "style_local"), "rt": ("pose_ratio", "ratio")}
+POSE = {s: (J(v[0] + ".json") if os.path.exists(os.path.join(ROOT, "data", v[0] + ".json")) else {}) for s, v in SETS.items()}
 LIMB = [(5, 7), (7, 9), (6, 8), (8, 10), (11, 13), (13, 15), (12, 14), (14, 16), (5, 11), (6, 12)]
 ok = lambda p: p[2] > .3
 lin = lambda d, full: max(0.0, 100 - d / full * 100)      # 차이 0 = 100점, 차이 full = 0점
@@ -157,7 +157,7 @@ def main():
     for n, key in enumerate(keys):
         G = prep("gpt", key, F["gpt"])
         row = {"gpt_hs": G.get("head_sh") if G else None, "gpt_box": G.get("box") if G else None}
-        for s in ("loc", "st"):
+        for s in ("loc", "st", "rt"):
             X = prep(s, key, F[s])
             if G and X:
                 sc, why = score(G, X)

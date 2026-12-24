@@ -1,0 +1,6204 @@
+{
+"rt_519_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 890631934,
+"sec": 80.4,
+"head_sh_server": 0.962,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.938,
+"gallery_keys": [
+"src_519_haru"
+]
+},
+"rt_519_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 2058132696,
+"sec": 129.2,
+"head_sh_server": 0.811,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.956,
+"gallery_keys": [
+"src_519_sia"
+]
+},
+"rt_519_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1981684471,
+"sec": 82.4,
+"head_sh_server": 0.973,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.959,
+"gallery_keys": [
+"src_519_moa"
+]
+},
+"rt_519_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 331346651,
+"sec": 184.8,
+"head_sh_server": 0.911,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.98,
+"gallery_keys": [
+"src_519_teacher"
+]
+},
+"rt_515_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 369963819,
+"sec": 82.6,
+"head_sh_server": 0.967,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.043,
+"gallery_keys": [
+"src_515_haru"
+]
+},
+"rt_515_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1711203929,
+"sec": 97.8,
+"head_sh_server": 0.826,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.896,
+"gallery_keys": [
+"src_515_sia"
+]
+},
+"rt_515_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 529783255,
+"sec": 108.6,
+"head_sh_server": 1.066,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.045,
+"gallery_keys": [
+"src_515_moa"
+]
+},
+"rt_515_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1107640224,
+"sec": 114.2,
+"head_sh_server": 0.895,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.016,
+"gallery_keys": [
+"src_515_teacher"
+]
+},
+"rt_534_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 2084551531,
+"sec": 78.3,
+"head_sh_server": 0.914,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.915,
+"gallery_keys": [
+"src_534_haru"
+]
+},
+"rt_534_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1356651238,
+"sec": 108.4,
+"head_sh_server": 0.885,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.944,
+"gallery_keys": [
+"src_534_sia"
+]
+},
+"rt_534_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 770912552,
+"sec": 209.3,
+"head_sh_server": 0.859,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.86,
+"gallery_keys": [
+"src_534_moa"
+]
+},
+"rt_534_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 2058506259,
+"sec": 82.8,
+"head_sh_server": 0.842,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.82,
+"gallery_keys": [
+"src_534_teacher"
+]
+},
+"rt_518_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 156245346,
+"sec": 214.4,
+"head_sh_server": 0.908,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.945,
+"gallery_keys": [
+"src_518_haru"
+]
+},
+"rt_518_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 386376263,
+"sec": 162.3,
+"head_sh_server": 0.965,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.066,
+"gallery_keys": [
+"src_518_sia"
+]
+},
+"rt_518_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 635622528,
+"sec": 88.8,
+"head_sh_server": 0.951,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.933,
+"gallery_keys": [
+"src_518_moa"
+]
+},
+"rt_518_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 530997296,
+"sec": 147.8,
+"head_sh_server": 1.344,
+"verdict": "머리 큼",
+"chosen": false
+},
+{
+"try": 2,
+"seed": 847036214,
+"sec": 115.6,
+"head_sh_server": 0.998,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.13,
+"gallery_keys": [
+"src_518_teacher"
+]
+},
+"rt_513_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 2091144129,
+"sec": 80.0,
+"head_sh_server": 1.038,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.48,
+"gallery_keys": [
+"src_513_haru"
+]
+},
+"rt_513_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 2136218589,
+"sec": 228.6,
+"head_sh_server": 0.949,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.163,
+"gallery_keys": [
+"src_513_sia"
+]
+},
+"rt_513_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 512241200,
+"sec": 426.1,
+"head_sh_server": 0.922,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.144,
+"gallery_keys": [
+"src_513_moa"
+]
+},
+"rt_513_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1642476625,
+"sec": 168.3,
+"head_sh_server": 1.29,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.497,
+"gallery_keys": [
+"src_513_teacher"
+]
+},
+"rt_554_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 1634804260,
+"sec": 84.7,
+"head_sh_server": 0.874,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.932,
+"gallery_keys": [
+"src_554_haru"
+]
+},
+"rt_554_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 572293554,
+"sec": 152.0,
+"head_sh_server": 0.772,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 2,
+"seed": 801199700,
+"sec": 120.0,
+"head_sh_server": 0.833,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.963,
+"gallery_keys": [
+"src_554_sia"
+]
+},
+"rt_554_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 498184608,
+"sec": 91.6,
+"head_sh_server": 0.824,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.86,
+"gallery_keys": [
+"src_554_moa"
+]
+},
+"rt_554_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 559749363,
+"sec": 117.0,
+"head_sh_server": 0.887,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.867,
+"gallery_keys": [
+"src_554_teacher"
+]
+},
+"rt_531_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 771537884,
+"sec": 97.5,
+"head_sh_server": 0.791,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 2,
+"seed": 322937235,
+"sec": 83.9,
+"head_sh_server": 0.843,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.938,
+"gallery_keys": [
+"src_531_haru"
+]
+},
+"rt_531_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1366512141,
+"sec": 121.7,
+"head_sh_server": 0.761,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 2,
+"seed": 1337374473,
+"sec": 100.6,
+"head_sh_server": 0.826,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.881,
+"gallery_keys": [
+"src_531_sia"
+]
+},
+"rt_531_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 578236667,
+"sec": 77.6,
+"head_sh_server": 0.861,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.957,
+"gallery_keys": [
+"src_531_moa"
+]
+},
+"rt_531_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1881718937,
+"sec": 105.0,
+"head_sh_server": 0.924,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.943,
+"gallery_keys": [
+"src_531_teacher"
+]
+},
+"rt_583_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 785056121,
+"sec": 79.6,
+"head_sh_server": 0.779,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 2,
+"seed": 917270464,
+"sec": 97.8,
+"head_sh_server": 0.891,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.977,
+"gallery_keys": [
+"src_583_haru"
+]
+},
+"rt_583_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 290207311,
+"sec": 79.8,
+"head_sh_server": 0.797,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 2,
+"seed": 619977637,
+"sec": 121.2,
+"head_sh_server": 0.893,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.14,
+"gallery_keys": [
+"src_583_sia"
+]
+},
+"rt_583_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 605220069,
+"sec": 78.2,
+"head_sh_server": 0.902,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.983,
+"gallery_keys": [
+"src_583_moa"
+]
+},
+"rt_583_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1407777378,
+"sec": 620.0,
+"head_sh_server": 0.969,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.322,
+"gallery_keys": [
+"src_583_teacher"
+]
+},
+"rt_575_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 1109597609,
+"sec": 84.0,
+"head_sh_server": 0.898,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.953,
+"gallery_keys": [
+"src_575_haru"
+]
+},
+"rt_575_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1392132547,
+"sec": 96.0,
+"head_sh_server": 0.899,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.99,
+"gallery_keys": [
+"src_575_sia"
+]
+},
+"rt_575_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 111590114,
+"sec": 78.7,
+"head_sh_server": 0.93,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.008,
+"gallery_keys": [
+"src_575_moa"
+]
+},
+"rt_575_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1296883845,
+"sec": 94.7,
+"head_sh_server": 1.036,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.078,
+"gallery_keys": [
+"src_575_teacher"
+]
+},
+"rt_550_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 1674597313,
+"sec": 83.5,
+"head_sh_server": 0.918,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.03,
+"gallery_keys": [
+"src_550_haru"
+]
+},
+"rt_550_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1972251419,
+"sec": 100.9,
+"head_sh_server": 0.87,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.974,
+"gallery_keys": [
+"src_550_sia"
+]
+},
+"rt_550_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 554756235,
+"sec": 114.1,
+"head_sh_server": 0.895,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.082,
+"gallery_keys": [
+"src_550_moa"
+]
+},
+"rt_550_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1402602645,
+"sec": 134.0,
+"head_sh_server": 0.903,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.066,
+"gallery_keys": [
+"src_550_teacher"
+]
+},
+"rt_532_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 111667352,
+"sec": 86.4,
+"head_sh_server": 0.925,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.935,
+"gallery_keys": [
+"src_532_haru"
+]
+},
+"rt_532_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 911467979,
+"sec": 128.3,
+"head_sh_server": 0.826,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.834,
+"gallery_keys": [
+"src_532_sia"
+]
+},
+"rt_532_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1557559375,
+"sec": 81.3,
+"head_sh_server": 0.8,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.846,
+"gallery_keys": [
+"src_532_moa"
+]
+},
+"rt_532_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 695233898,
+"sec": 159.5,
+"head_sh_server": 0.99,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.091,
+"gallery_keys": [
+"src_532_teacher"
+]
+},
+"rt_509_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 1069765929,
+"sec": 116.0,
+"head_sh_server": 0.915,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.225,
+"gallery_keys": [
+"src_509_haru"
+]
+},
+"rt_509_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1612510083,
+"sec": 81.1,
+"head_sh_server": 0.956,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.171,
+"gallery_keys": [
+"src_509_sia"
+]
+},
+"rt_509_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1416072525,
+"sec": 118.4,
+"head_sh_server": 0.922,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.153,
+"gallery_keys": [
+"src_509_moa"
+]
+},
+"rt_509_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 662024505,
+"sec": 125.7,
+"head_sh_server": 1.003,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.294,
+"gallery_keys": [
+"src_509_teacher"
+]
+},
+"rt_510_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 1446727884,
+"sec": 81.2,
+"head_sh_server": 0.956,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.116,
+"gallery_keys": [
+"src_510_haru"
+]
+},
+"rt_510_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 778135276,
+"sec": 79.2,
+"head_sh_server": 0.871,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.991,
+"gallery_keys": [
+"src_510_sia"
+]
+},
+"rt_510_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1503848322,
+"sec": 90.0,
+"head_sh_server": 0.955,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.073,
+"gallery_keys": [
+"src_510_moa"
+]
+},
+"rt_510_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 432139370,
+"sec": 81.5,
+"head_sh_server": 1.163,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.225,
+"gallery_keys": [
+"src_510_teacher"
+]
+},
+"rt_511_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 1781213886,
+"sec": 141.7,
+"head_sh_server": 0.895,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.938,
+"gallery_keys": [
+"src_511_haru"
+]
+},
+"rt_511_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1572058337,
+"sec": 82.1,
+"head_sh_server": 0.86,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.924,
+"gallery_keys": [
+"src_511_sia"
+]
+},
+"rt_511_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1692252749,
+"sec": 106.9,
+"head_sh_server": 0.8,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.883,
+"gallery_keys": [
+"src_511_moa"
+]
+},
+"rt_511_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1256182278,
+"sec": 80.8,
+"head_sh_server": 0.947,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.965,
+"gallery_keys": [
+"src_511_teacher"
+]
+},
+"rt_512_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 464919156,
+"sec": 103.9,
+"head_sh_server": 0.917,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.903,
+"gallery_keys": [
+"src_512_haru"
+]
+},
+"rt_512_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 750526567,
+"sec": 79.6,
+"head_sh_server": 0.898,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.97,
+"gallery_keys": [
+"src_512_sia"
+]
+},
+"rt_512_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 172819604,
+"sec": 96.3,
+"head_sh_server": 1.149,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.162,
+"gallery_keys": [
+"src_512_moa"
+]
+},
+"rt_512_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 887341053,
+"sec": 79.7,
+"head_sh_server": 0.941,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.959,
+"gallery_keys": [
+"src_512_teacher"
+]
+},
+"rt_514_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 242464102,
+"sec": 117.4,
+"head_sh_server": 0.845,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.892,
+"gallery_keys": [
+"src_514_haru"
+]
+},
+"rt_514_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 832153614,
+"sec": 78.0,
+"head_sh_server": 0.909,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.056,
+"gallery_keys": [
+"src_514_sia"
+]
+},
+"rt_514_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1686572437,
+"sec": 800.1,
+"head_sh_server": 0.872,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.969,
+"gallery_keys": [
+"src_514_moa"
+]
+},
+"rt_514_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 2074194189,
+"sec": 105.4,
+"head_sh_server": 0.86,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.949,
+"gallery_keys": [
+"src_514_teacher"
+]
+},
+"rt_516_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 510204927,
+"sec": 81.0,
+"head_sh_server": 0.736,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 2,
+"seed": 827063224,
+"sec": 111.8,
+"head_sh_server": 0.766,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 3,
+"seed": 1019044738,
+"sec": 82.4,
+"head_sh_server": 0.806,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.883,
+"gallery_keys": [
+"src_516_haru"
+]
+},
+"rt_516_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1150824427,
+"sec": 123.3,
+"head_sh_server": 0.825,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.896,
+"gallery_keys": [
+"src_516_sia"
+]
+},
+"rt_516_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 175014651,
+"sec": 100.8,
+"head_sh_server": 0.752,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 2,
+"seed": 1060722815,
+"sec": 79.7,
+"head_sh_server": 0.859,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": "배경이 사라짐",
+"redo_of_defect": null,
+"yolo_head_sh": 1.031,
+"gallery_keys": [
+"src_516_moa"
+]
+},
+"rt_516_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1636434858,
+"sec": 126.4,
+"head_sh_server": 0.916,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.93,
+"gallery_keys": [
+"src_516_teacher"
+]
+},
+"rt_517_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 1872222674,
+"sec": 79.2,
+"head_sh_server": 0.847,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.838,
+"gallery_keys": [
+"src_517_haru"
+]
+},
+"rt_517_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 111793325,
+"sec": 259.3,
+"head_sh_server": 0.99,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.032,
+"gallery_keys": [
+"src_517_sia"
+]
+},
+"rt_517_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1754914908,
+"sec": 81.1,
+"head_sh_server": 0.997,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.994,
+"gallery_keys": [
+"src_517_moa"
+]
+},
+"rt_517_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1236012745,
+"sec": 208.0,
+"head_sh_server": 1.029,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.164,
+"gallery_keys": [
+"src_517_teacher"
+]
+},
+"rt_520_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 1543805199,
+"sec": 81.1,
+"head_sh_server": 0.943,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.057,
+"gallery_keys": [
+"src_520_haru"
+]
+},
+"rt_520_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 890756049,
+"sec": 99.3,
+"head_sh_server": 0.896,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.074,
+"gallery_keys": [
+"src_520_sia"
+]
+},
+"rt_520_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 223513487,
+"sec": 77.3,
+"head_sh_server": 0.991,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": "배경이 사라짐",
+"redo_of_defect": null,
+"yolo_head_sh": 1.057,
+"gallery_keys": [
+"src_520_moa"
+]
+},
+"rt_520_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 2017362523,
+"sec": 976.7,
+"head_sh_server": 0.942,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.007,
+"gallery_keys": [
+"src_520_teacher"
+]
+},
+"rt_521_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 644127647,
+"sec": 81.0,
+"head_sh_server": 0.864,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.876,
+"gallery_keys": [
+"src_521_haru"
+]
+},
+"rt_521_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1319244537,
+"sec": 168.5,
+"head_sh_server": 0.873,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.904,
+"gallery_keys": [
+"src_521_sia"
+]
+},
+"rt_521_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1729021525,
+"sec": 79.9,
+"head_sh_server": 0.743,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 2,
+"seed": 1320884386,
+"sec": 369.0,
+"head_sh_server": 0.809,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.861,
+"gallery_keys": [
+"src_521_moa"
+]
+},
+"rt_521_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 957306237,
+"sec": 78.1,
+"head_sh_server": 0.858,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.942,
+"gallery_keys": [
+"src_521_teacher"
+]
+},
+"rt_522_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 949553810,
+"sec": 184.9,
+"head_sh_server": 0.831,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.889,
+"gallery_keys": [
+"src_522_haru"
+]
+},
+"rt_522_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 2126835306,
+"sec": 225.9,
+"head_sh_server": 0.937,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.99,
+"gallery_keys": [
+"src_522_sia"
+]
+},
+"rt_522_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 2113467546,
+"sec": 422.0,
+"head_sh_server": 0.896,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.889,
+"gallery_keys": [
+"src_522_moa"
+]
+},
+"rt_522_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1920625148,
+"sec": 81.6,
+"head_sh_server": 1.025,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.022,
+"gallery_keys": [
+"src_522_teacher"
+]
+},
+"rt_523_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 911697033,
+"sec": 135.5,
+"head_sh_server": 0.96,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.116,
+"gallery_keys": [
+"src_523_haru"
+]
+},
+"rt_523_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1622648106,
+"sec": 76.4,
+"head_sh_server": 0.891,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.956,
+"gallery_keys": [
+"src_523_sia"
+]
+},
+"rt_523_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1317601240,
+"sec": 85.4,
+"head_sh_server": 0.869,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.984,
+"gallery_keys": [
+"src_523_moa"
+]
+},
+"rt_523_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1502668665,
+"sec": 78.1,
+"head_sh_server": 0.967,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.03,
+"gallery_keys": [
+"src_523_teacher"
+]
+},
+"rt_524_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 1794322191,
+"sec": 221.4,
+"head_sh_server": 0.828,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.108,
+"gallery_keys": [
+"src_524_haru"
+]
+},
+"rt_524_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 125688866,
+"sec": 79.9,
+"head_sh_server": 0.739,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 2,
+"seed": 197553207,
+"sec": 93.1,
+"head_sh_server": 0.858,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.997,
+"gallery_keys": [
+"src_524_sia"
+]
+},
+"rt_524_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1128720296,
+"sec": 81.2,
+"head_sh_server": 0.955,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.985,
+"gallery_keys": [
+"src_524_moa"
+]
+},
+"rt_524_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 351925339,
+"sec": 158.2,
+"head_sh_server": 0.903,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.873,
+"gallery_keys": [
+"src_524_teacher"
+]
+},
+"rt_525_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 1134557783,
+"sec": 126.4,
+"head_sh_server": 0.771,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 2,
+"seed": 810014288,
+"sec": 117.4,
+"head_sh_server": 0.778,
+"verdict": "머리 작음",
+"chosen": true
+},
+{
+"try": 3,
+"seed": 194511710,
+"sec": 82.6,
+"head_sh_server": 0.743,
+"verdict": "머리 작음",
+"chosen": false
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.799,
+"gallery_keys": [
+"src_525_haru"
+]
+},
+"rt_525_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1867634172,
+"sec": 100.7,
+"head_sh_server": 0.767,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 2,
+"seed": 1551192038,
+"sec": 79.5,
+"head_sh_server": 0.741,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 3,
+"seed": 1951091739,
+"sec": 99.3,
+"head_sh_server": 0.874,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.872,
+"gallery_keys": [
+"src_525_sia"
+]
+},
+"rt_525_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 880599413,
+"sec": 84.1,
+"head_sh_server": 0.806,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.834,
+"gallery_keys": [
+"src_525_moa"
+]
+},
+"rt_525_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1732398650,
+"sec": 398.3,
+"head_sh_server": 0.908,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.913,
+"gallery_keys": [
+"src_525_teacher"
+]
+},
+"rt_526_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 2146674922,
+"sec": 79.6,
+"head_sh_server": 0.859,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.903,
+"gallery_keys": [
+"src_526_haru"
+]
+},
+"rt_526_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 771213666,
+"sec": 98.0,
+"head_sh_server": 0.84,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.86,
+"gallery_keys": [
+"src_526_sia"
+]
+},
+"rt_526_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1632652021,
+"sec": 79.9,
+"head_sh_server": 0.876,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.88,
+"gallery_keys": [
+"src_526_moa"
+]
+},
+"rt_526_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1071512069,
+"sec": 97.7,
+"head_sh_server": 0.865,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.87,
+"gallery_keys": [
+"src_526_teacher"
+]
+},
+"rt_527_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 1556313946,
+"sec": 82.9,
+"head_sh_server": 0.949,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.928,
+"gallery_keys": [
+"src_527_haru"
+]
+},
+"rt_527_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1438467203,
+"sec": 84.2,
+"head_sh_server": 0.792,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 2,
+"seed": 2112836599,
+"sec": 81.8,
+"head_sh_server": 0.792,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 3,
+"seed": 373273349,
+"sec": 81.1,
+"head_sh_server": 0.906,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.929,
+"gallery_keys": [
+"src_527_sia"
+]
+},
+"rt_527_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 859717968,
+"sec": 81.4,
+"head_sh_server": 0.914,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.992,
+"gallery_keys": [
+"src_527_moa"
+]
+},
+"rt_527_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 240313919,
+"sec": 88.9,
+"head_sh_server": 0.835,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.876,
+"gallery_keys": [
+"src_527_teacher"
+]
+},
+"rt_528_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 1510176313,
+"sec": 78.2,
+"head_sh_server": 0.885,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.979,
+"gallery_keys": [
+"src_528_haru"
+]
+},
+"rt_528_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 188649902,
+"sec": 102.2,
+"head_sh_server": 0.87,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.89,
+"gallery_keys": [
+"src_528_sia"
+]
+},
+"rt_528_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1919365956,
+"sec": 78.8,
+"head_sh_server": 0.921,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.968,
+"gallery_keys": [
+"src_528_moa"
+]
+},
+"rt_528_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 2100956120,
+"sec": 96.4,
+"head_sh_server": 1.105,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.092,
+"gallery_keys": [
+"src_528_teacher"
+]
+},
+"rt_529_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 86846301,
+"sec": 79.6,
+"head_sh_server": 0.806,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.858,
+"gallery_keys": [
+"src_529_haru"
+]
+},
+"rt_529_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1449141645,
+"sec": 98.0,
+"head_sh_server": 0.777,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 2,
+"seed": 1525170469,
+"sec": 76.0,
+"head_sh_server": 0.865,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.924,
+"gallery_keys": [
+"src_529_sia"
+]
+},
+"rt_529_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1794099427,
+"sec": 97.7,
+"head_sh_server": 0.902,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.059,
+"gallery_keys": [
+"src_529_moa"
+]
+},
+"rt_529_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 90942102,
+"sec": 76.0,
+"head_sh_server": 0.774,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 2,
+"seed": 804172463,
+"sec": 102.2,
+"head_sh_server": 0.863,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.894,
+"gallery_keys": [
+"src_529_teacher"
+]
+},
+"rt_530_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 1995559449,
+"sec": 84.2,
+"head_sh_server": 0.97,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.984,
+"gallery_keys": [
+"src_530_haru"
+]
+},
+"rt_530_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 64645119,
+"sec": 108.5,
+"head_sh_server": 0.964,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.978,
+"gallery_keys": [
+"src_530_sia"
+]
+},
+"rt_530_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 95938883,
+"sec": 82.6,
+"head_sh_server": 1.06,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.073,
+"gallery_keys": [
+"src_530_moa"
+]
+},
+"rt_530_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1545808831,
+"sec": 97.6,
+"head_sh_server": 0.937,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.997,
+"gallery_keys": [
+"src_530_teacher"
+]
+},
+"rt_533_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 397101210,
+"sec": 79.9,
+"head_sh_server": 0.886,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.966,
+"gallery_keys": [
+"src_533_haru"
+]
+},
+"rt_533_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 376638590,
+"sec": 93.6,
+"head_sh_server": 0.962,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.049,
+"gallery_keys": [
+"src_533_sia"
+]
+},
+"rt_533_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1145749154,
+"sec": 127.9,
+"head_sh_server": 0.952,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.937,
+"gallery_keys": [
+"src_533_moa"
+]
+},
+"rt_533_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 948672724,
+"sec": 105.4,
+"head_sh_server": 0.969,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.994,
+"gallery_keys": [
+"src_533_teacher"
+]
+},
+"rt_535_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 378791355,
+"sec": 80.3,
+"head_sh_server": 0.848,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.862,
+"gallery_keys": [
+"src_535_haru"
+]
+},
+"rt_535_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 859940937,
+"sec": 98.0,
+"head_sh_server": 0.858,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.875,
+"gallery_keys": [
+"src_535_sia"
+]
+},
+"rt_535_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1512335623,
+"sec": 81.5,
+"head_sh_server": 0.876,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.876,
+"gallery_keys": [
+"src_535_moa"
+]
+},
+"rt_535_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 291811498,
+"sec": 96.2,
+"head_sh_server": 0.877,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.931,
+"gallery_keys": [
+"src_535_teacher"
+]
+},
+"rt_536_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 129965649,
+"sec": 81.3,
+"head_sh_server": 0.838,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.113,
+"gallery_keys": [
+"src_536_haru"
+]
+},
+"rt_536_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1009711684,
+"sec": 93.2,
+"head_sh_server": 0.911,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.169,
+"gallery_keys": [
+"src_536_sia"
+]
+},
+"rt_536_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 2053238478,
+"sec": 81.6,
+"head_sh_server": 0.785,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 2,
+"seed": 372399995,
+"sec": 386.6,
+"head_sh_server": 0.873,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.103,
+"gallery_keys": [
+"src_536_moa"
+]
+},
+"rt_536_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1668820803,
+"sec": 116.4,
+"head_sh_server": 1.072,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.281,
+"gallery_keys": [
+"src_536_teacher"
+]
+},
+"rt_537_haru_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1986834282,
+"sec": 217.8,
+"head_sh_server": 0.917,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.06,
+"gallery_keys": [
+"src_537_haru",
+"src_537_sia"
+]
+},
+"rt_537_moa_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1833771580,
+"sec": 886.2,
+"head_sh_server": 1.079,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.192,
+"gallery_keys": [
+"src_537_moa",
+"src_537_teacher"
+]
+},
+"rt_538_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 1132850193,
+"sec": 73.7,
+"head_sh_server": 0.886,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.861,
+"gallery_keys": [
+"src_538_haru"
+]
+},
+"rt_538_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 930436081,
+"sec": 73.5,
+"head_sh_server": 0.973,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.007,
+"gallery_keys": [
+"src_538_sia"
+]
+},
+"rt_538_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 448366206,
+"sec": 73.6,
+"head_sh_server": 0.875,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.981,
+"gallery_keys": [
+"src_538_moa"
+]
+},
+"rt_538_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 118848833,
+"sec": 72.3,
+"head_sh_server": 0.818,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.868,
+"gallery_keys": [
+"src_538_teacher"
+]
+},
+"rt_539_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 1056498401,
+"sec": 73.7,
+"head_sh_server": 0.893,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.981,
+"gallery_keys": [
+"src_539_haru"
+]
+},
+"rt_539_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 2094531957,
+"sec": 73.7,
+"head_sh_server": 0.853,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.956,
+"gallery_keys": [
+"src_539_sia"
+]
+},
+"rt_539_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 19783075,
+"sec": 73.7,
+"head_sh_server": 0.985,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.053,
+"gallery_keys": [
+"src_539_moa"
+]
+},
+"rt_539_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1953947356,
+"sec": 72.5,
+"head_sh_server": 1.058,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.084,
+"gallery_keys": [
+"src_539_teacher"
+]
+},
+"rt_540_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 445429971,
+"sec": 72.3,
+"head_sh_server": 0.784,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 2,
+"seed": 45660431,
+"sec": 72.4,
+"head_sh_server": 0.851,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.931,
+"gallery_keys": [
+"src_540_haru"
+]
+},
+"rt_540_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1024462584,
+"sec": 73.8,
+"head_sh_server": 0.879,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.92,
+"gallery_keys": [
+"src_540_sia"
+]
+},
+"rt_540_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 834112171,
+"sec": 72.3,
+"head_sh_server": 0.856,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.023,
+"gallery_keys": [
+"src_540_moa"
+]
+},
+"rt_540_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1377653398,
+"sec": 72.6,
+"head_sh_server": 0.924,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.953,
+"gallery_keys": [
+"src_540_teacher"
+]
+},
+"rt_541_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 1604693065,
+"sec": 72.5,
+"head_sh_server": 0.973,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.055,
+"gallery_keys": [
+"src_541_haru"
+]
+},
+"rt_541_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1994477782,
+"sec": 72.4,
+"head_sh_server": 0.985,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.047,
+"gallery_keys": [
+"src_541_sia"
+]
+},
+"rt_541_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 998288852,
+"sec": 72.6,
+"head_sh_server": 0.999,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.042,
+"gallery_keys": [
+"src_541_moa"
+]
+},
+"rt_541_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1211869133,
+"sec": 73.7,
+"head_sh_server": 0.859,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.892,
+"gallery_keys": [
+"src_541_teacher"
+]
+},
+"rt_542_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 54159608,
+"sec": 74.5,
+"head_sh_server": 0.853,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.897,
+"gallery_keys": [
+"src_542_haru"
+]
+},
+"rt_542_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1358163534,
+"sec": 73.7,
+"head_sh_server": 0.858,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.935,
+"gallery_keys": [
+"src_542_sia"
+]
+},
+"rt_542_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1502110287,
+"sec": 73.8,
+"head_sh_server": 0.815,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.943,
+"gallery_keys": [
+"src_542_moa"
+]
+},
+"rt_542_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1324456672,
+"sec": 73.7,
+"head_sh_server": 1.138,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": "포즈 가이드가 그림에 그려짐",
+"redo_of_defect": null,
+"yolo_head_sh": 1.133,
+"gallery_keys": [
+"src_542_teacher"
+]
+},
+"rt_543_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 98387040,
+"sec": 75.2,
+"head_sh_server": 0.874,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.043,
+"gallery_keys": [
+"src_543_haru"
+]
+},
+"rt_543_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 899074504,
+"sec": 73.8,
+"head_sh_server": 0.881,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.902,
+"gallery_keys": [
+"src_543_sia"
+]
+},
+"rt_543_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1151110512,
+"sec": 73.9,
+"head_sh_server": 0.985,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.125,
+"gallery_keys": [
+"src_543_moa"
+]
+},
+"rt_543_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 972449789,
+"sec": 73.9,
+"head_sh_server": 0.892,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.003,
+"gallery_keys": [
+"src_543_teacher"
+]
+},
+"rt_544_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 985795425,
+"sec": 74.6,
+"head_sh_server": 1.073,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.188,
+"gallery_keys": [
+"src_544_haru"
+]
+},
+"rt_544_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 136148643,
+"sec": 73.8,
+"head_sh_server": 0.958,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.079,
+"gallery_keys": [
+"src_544_sia"
+]
+},
+"rt_544_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 539625527,
+"sec": 73.7,
+"head_sh_server": 1.037,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.038,
+"gallery_keys": [
+"src_544_moa"
+]
+},
+"rt_544_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 2115112371,
+"sec": 72.5,
+"head_sh_server": 1.126,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.287,
+"gallery_keys": [
+"src_544_teacher"
+]
+},
+"rt_545_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 1207268470,
+"sec": 72.5,
+"head_sh_server": 0.967,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.046,
+"gallery_keys": [
+"src_545_haru"
+]
+},
+"rt_545_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1628980685,
+"sec": 73.6,
+"head_sh_server": 0.876,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.972,
+"gallery_keys": [
+"src_545_sia"
+]
+},
+"rt_545_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1591188171,
+"sec": 72.4,
+"head_sh_server": 1.054,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.79,
+"gallery_keys": [
+"src_545_moa"
+]
+},
+"rt_545_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1303072620,
+"sec": 73.7,
+"head_sh_server": 1.05,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.163,
+"gallery_keys": [
+"src_545_teacher"
+]
+},
+"rt_546_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 909400787,
+"sec": 74.0,
+"head_sh_server": 0.874,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.919,
+"gallery_keys": [
+"src_546_haru"
+]
+},
+"rt_546_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1876097892,
+"sec": 73.8,
+"head_sh_server": 0.782,
+"verdict": "머리 작음",
+"chosen": true
+},
+{
+"try": 2,
+"seed": 1001051067,
+"sec": 73.9,
+"head_sh_server": 0.763,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 3,
+"seed": 80993325,
+"sec": 76.6,
+"head_sh_server": 0.767,
+"verdict": "머리 작음",
+"chosen": false
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.828,
+"gallery_keys": [
+"src_546_sia"
+]
+},
+"rt_546_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 804172,
+"sec": 73.9,
+"head_sh_server": 0.759,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 2,
+"seed": 1200363787,
+"sec": 73.7,
+"head_sh_server": 0.823,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.847,
+"gallery_keys": [
+"src_546_moa"
+]
+},
+"rt_546_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 280504693,
+"sec": 81.4,
+"head_sh_server": 0.88,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.92,
+"gallery_keys": [
+"src_546_teacher"
+]
+},
+"rt_547_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 1680587966,
+"sec": 77.0,
+"head_sh_server": 0.784,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 2,
+"seed": 313641303,
+"sec": 76.8,
+"head_sh_server": 0.776,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 3,
+"seed": 257124446,
+"sec": 75.5,
+"head_sh_server": 0.81,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.819,
+"gallery_keys": [
+"src_547_haru"
+]
+},
+"rt_547_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 751510085,
+"sec": 75.4,
+"head_sh_server": 0.83,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.856,
+"gallery_keys": [
+"src_547_sia"
+]
+},
+"rt_547_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1034379195,
+"sec": 72.3,
+"head_sh_server": 0.784,
+"verdict": "머리 작음",
+"chosen": true
+},
+{
+"try": 2,
+"seed": 113401769,
+"sec": 78.4,
+"head_sh_server": 0.761,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 3,
+"seed": 1661146482,
+"sec": 78.2,
+"head_sh_server": 0.741,
+"verdict": "머리 작음",
+"chosen": false
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.802,
+"gallery_keys": [
+"src_547_moa"
+]
+},
+"rt_547_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1202733546,
+"sec": 76.9,
+"head_sh_server": 0.864,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.875,
+"gallery_keys": [
+"src_547_teacher"
+]
+},
+"rt_548_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 917533509,
+"sec": 76.8,
+"head_sh_server": 0.958,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.173,
+"gallery_keys": [
+"src_548_haru"
+]
+},
+"rt_548_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 714354154,
+"sec": 75.6,
+"head_sh_server": 0.828,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": "배경이 사라짐",
+"redo_of_defect": null,
+"yolo_head_sh": 1.088,
+"gallery_keys": [
+"src_548_sia"
+]
+},
+"rt_548_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1795574504,
+"sec": 75.5,
+"head_sh_server": 0.867,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.1,
+"gallery_keys": [
+"src_548_moa"
+]
+},
+"rt_548_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 900916950,
+"sec": 76.8,
+"head_sh_server": 0.928,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.234,
+"gallery_keys": [
+"src_548_teacher"
+]
+},
+"rt_549_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 1577794419,
+"sec": 78.3,
+"head_sh_server": 1.035,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.111,
+"gallery_keys": [
+"src_549_haru"
+]
+},
+"rt_549_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1968821841,
+"sec": 78.2,
+"head_sh_server": 0.861,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.048,
+"gallery_keys": [
+"src_549_sia"
+]
+},
+"rt_549_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 236739377,
+"sec": 76.7,
+"head_sh_server": 0.845,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.995,
+"gallery_keys": [
+"src_549_moa"
+]
+},
+"rt_549_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 2051154118,
+"sec": 78.4,
+"head_sh_server": 0.977,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.096,
+"gallery_keys": [
+"src_549_teacher"
+]
+},
+"rt_551_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 1340286805,
+"sec": 75.5,
+"head_sh_server": 0.98,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.07,
+"gallery_keys": [
+"src_551_haru"
+]
+},
+"rt_551_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 718765848,
+"sec": 78.4,
+"head_sh_server": 0.836,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.972,
+"gallery_keys": [
+"src_551_sia"
+]
+},
+"rt_551_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 44480409,
+"sec": 78.3,
+"head_sh_server": 0.857,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.057,
+"gallery_keys": [
+"src_551_moa"
+]
+},
+"rt_551_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1678104419,
+"sec": 76.9,
+"head_sh_server": 0.83,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.985,
+"gallery_keys": [
+"src_551_teacher"
+]
+},
+"rt_552_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 1857846372,
+"sec": 76.7,
+"head_sh_server": 0.753,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 2,
+"seed": 2105653952,
+"sec": 76.8,
+"head_sh_server": 0.876,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.887,
+"gallery_keys": [
+"src_552_haru"
+]
+},
+"rt_552_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1484550474,
+"sec": 72.8,
+"head_sh_server": 0.862,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.986,
+"gallery_keys": [
+"src_552_sia"
+]
+},
+"rt_552_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1740396098,
+"sec": 74.0,
+"head_sh_server": 0.872,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.844,
+"gallery_keys": [
+"src_552_moa"
+]
+},
+"rt_552_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 2134281893,
+"sec": 75.3,
+"head_sh_server": 1.012,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.03,
+"gallery_keys": [
+"src_552_teacher"
+]
+},
+"rt_553_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 1185898530,
+"sec": 78.4,
+"head_sh_server": 0.988,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": "배경이 사라짐",
+"redo_of_defect": null,
+"yolo_head_sh": 1.014,
+"gallery_keys": [
+"src_553_haru"
+]
+},
+"rt_553_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1796552221,
+"sec": 79.9,
+"head_sh_server": 0.888,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.953,
+"gallery_keys": [
+"src_553_sia"
+]
+},
+"rt_553_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1538639834,
+"sec": 80.0,
+"head_sh_server": 0.959,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.007,
+"gallery_keys": [
+"src_553_moa"
+]
+},
+"rt_553_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1546843950,
+"sec": 75.3,
+"head_sh_server": 1.015,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.129,
+"gallery_keys": [
+"src_553_teacher"
+]
+},
+"rt_555_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 1259842569,
+"sec": 74.3,
+"head_sh_server": 0.978,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.95,
+"gallery_keys": [
+"src_555_haru"
+]
+},
+"rt_555_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 32288007,
+"sec": 73.7,
+"head_sh_server": 0.907,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.871,
+"gallery_keys": [
+"src_555_sia"
+]
+},
+"rt_555_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 438696619,
+"sec": 78.5,
+"head_sh_server": 0.951,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.991,
+"gallery_keys": [
+"src_555_moa"
+]
+},
+"rt_555_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1440566374,
+"sec": 77.1,
+"head_sh_server": 1.006,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.013,
+"gallery_keys": [
+"src_555_teacher"
+]
+},
+"rt_556_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 2070323804,
+"sec": 76.9,
+"head_sh_server": 0.869,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.905,
+"gallery_keys": [
+"src_556_haru"
+]
+},
+"rt_556_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1374021719,
+"sec": 73.8,
+"head_sh_server": 0.841,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.929,
+"gallery_keys": [
+"src_556_sia"
+]
+},
+"rt_556_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 38285410,
+"sec": 104.9,
+"head_sh_server": 0.842,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.968,
+"gallery_keys": [
+"src_556_moa"
+]
+},
+"rt_556_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 144559969,
+"sec": 86.0,
+"head_sh_server": 0.907,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.979,
+"gallery_keys": [
+"src_556_teacher"
+]
+},
+"rt_557_haru_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1796904133,
+"sec": 132.9,
+"head_sh_server": 0.937,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.096,
+"gallery_keys": [
+"src_557_haru",
+"src_557_sia"
+]
+},
+"rt_557_moa_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 2121156206,
+"sec": 130.2,
+"head_sh_server": 1.068,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": "인물 중복",
+"redo_of_defect": null,
+"yolo_head_sh": 1.16,
+"gallery_keys": [
+"src_557_moa",
+"src_557_teacher"
+]
+},
+"rt_558_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 882522222,
+"sec": 96.7,
+"head_sh_server": 0.987,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.065,
+"gallery_keys": [
+"src_558_haru"
+]
+},
+"rt_558_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 2104762754,
+"sec": 76.9,
+"head_sh_server": 0.837,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.952,
+"gallery_keys": [
+"src_558_sia"
+]
+},
+"rt_558_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1205966005,
+"sec": 83.2,
+"head_sh_server": 0.933,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.931,
+"gallery_keys": [
+"src_558_moa"
+]
+},
+"rt_558_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 904365822,
+"sec": 86.1,
+"head_sh_server": 0.906,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.971,
+"gallery_keys": [
+"src_558_teacher"
+]
+},
+"rt_559_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 1913244715,
+"sec": 87.7,
+"head_sh_server": 0.991,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.04,
+"gallery_keys": [
+"src_559_haru"
+]
+},
+"rt_559_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 478311258,
+"sec": 90.6,
+"head_sh_server": 0.85,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.987,
+"gallery_keys": [
+"src_559_sia"
+]
+},
+"rt_559_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 289439400,
+"sec": 85.8,
+"head_sh_server": 0.985,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.041,
+"gallery_keys": [
+"src_559_moa"
+]
+},
+"rt_559_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1739860611,
+"sec": 92.0,
+"head_sh_server": 0.98,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.064,
+"gallery_keys": [
+"src_559_teacher"
+]
+},
+"rt_560_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 740561369,
+"sec": 82.8,
+"head_sh_server": 1.027,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.143,
+"gallery_keys": [
+"src_560_haru"
+]
+},
+"rt_560_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 325821672,
+"sec": 84.8,
+"head_sh_server": 0.928,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.976,
+"gallery_keys": [
+"src_560_sia"
+]
+},
+"rt_560_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1281630876,
+"sec": 81.4,
+"head_sh_server": 0.963,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.072,
+"gallery_keys": [
+"src_560_moa"
+]
+},
+"rt_560_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 647401605,
+"sec": 87.8,
+"head_sh_server": 0.923,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.064,
+"gallery_keys": [
+"src_560_teacher"
+]
+},
+"rt_561_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 226812326,
+"sec": 87.6,
+"head_sh_server": 0.777,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 2,
+"seed": 863096865,
+"sec": 83.0,
+"head_sh_server": 0.695,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 3,
+"seed": 1248008699,
+"sec": 82.8,
+"head_sh_server": 0.79,
+"verdict": "머리 작음",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.839,
+"gallery_keys": [
+"src_561_haru"
+]
+},
+"rt_561_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 561419436,
+"sec": 84.5,
+"head_sh_server": 0.737,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 2,
+"seed": 573049478,
+"sec": 82.9,
+"head_sh_server": 0.771,
+"verdict": "머리 작음",
+"chosen": true
+},
+{
+"try": 3,
+"seed": 266761117,
+"sec": 85.8,
+"head_sh_server": 0.759,
+"verdict": "머리 작음",
+"chosen": false
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.779,
+"gallery_keys": [
+"src_561_sia"
+]
+},
+"rt_561_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1295619683,
+"sec": 81.4,
+"head_sh_server": 0.748,
+"verdict": "머리 작음",
+"chosen": true
+},
+{
+"try": 2,
+"seed": 1851793339,
+"sec": 85.8,
+"head_sh_server": 0.708,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 3,
+"seed": 2016943961,
+"sec": 81.4,
+"head_sh_server": 0.728,
+"verdict": "머리 작음",
+"chosen": false
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.746,
+"gallery_keys": [
+"src_561_moa"
+]
+},
+"rt_561_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 424846156,
+"sec": 86.0,
+"head_sh_server": 0.966,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.881,
+"gallery_keys": [
+"src_561_teacher"
+]
+},
+"rt_562_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 1361594982,
+"sec": 81.6,
+"head_sh_server": 1.026,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.94,
+"gallery_keys": [
+"src_562_haru"
+]
+},
+"rt_562_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 713869108,
+"sec": 84.8,
+"head_sh_server": 1.003,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.008,
+"gallery_keys": [
+"src_562_sia"
+]
+},
+"rt_562_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 55187051,
+"sec": 84.5,
+"head_sh_server": 0.993,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.08,
+"gallery_keys": [
+"src_562_moa"
+]
+},
+"rt_562_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 142432800,
+"sec": 73.9,
+"head_sh_server": 0.962,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.859,
+"gallery_keys": [
+"src_562_teacher"
+]
+},
+"rt_563_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 15213299,
+"sec": 84.6,
+"head_sh_server": 0.852,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.928,
+"gallery_keys": [
+"src_563_haru"
+]
+},
+"rt_563_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 361531016,
+"sec": 81.7,
+"head_sh_server": 0.755,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 2,
+"seed": 234167678,
+"sec": 77.0,
+"head_sh_server": 0.823,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.893,
+"gallery_keys": [
+"src_563_sia"
+]
+},
+"rt_563_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 634786231,
+"sec": 87.6,
+"head_sh_server": 0.807,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.938,
+"gallery_keys": [
+"src_563_moa"
+]
+},
+"rt_563_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1713194163,
+"sec": 86.2,
+"head_sh_server": 1.734,
+"verdict": "머리 큼",
+"chosen": false
+},
+{
+"try": 2,
+"seed": 1073617559,
+"sec": 73.7,
+"head_sh_server": 0.894,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.892,
+"gallery_keys": [
+"src_563_teacher"
+]
+},
+"rt_564_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 448991812,
+"sec": 85.9,
+"head_sh_server": 0.874,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.063,
+"gallery_keys": [
+"src_564_haru"
+]
+},
+"rt_564_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 817410955,
+"sec": 87.6,
+"head_sh_server": 0.915,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.993,
+"gallery_keys": [
+"src_564_sia"
+]
+},
+"rt_564_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1160487117,
+"sec": 84.5,
+"head_sh_server": 0.914,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.04,
+"gallery_keys": [
+"src_564_moa"
+]
+},
+"rt_564_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 2002133237,
+"sec": 87.8,
+"head_sh_server": 0.941,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.073,
+"gallery_keys": [
+"src_564_teacher"
+]
+},
+"rt_565_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 1446009772,
+"sec": 86.1,
+"head_sh_server": 0.827,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.864,
+"gallery_keys": [
+"src_565_haru"
+]
+},
+"rt_565_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1138985699,
+"sec": 86.1,
+"head_sh_server": 0.77,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 2,
+"seed": 1408028313,
+"sec": 88.9,
+"head_sh_server": 0.746,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 3,
+"seed": 137403451,
+"sec": 85.8,
+"head_sh_server": 0.819,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.838,
+"gallery_keys": [
+"src_565_sia"
+]
+},
+"rt_565_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1870306501,
+"sec": 89.0,
+"head_sh_server": 0.738,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 2,
+"seed": 868554665,
+"sec": 88.9,
+"head_sh_server": 0.868,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.856,
+"gallery_keys": [
+"src_565_moa"
+]
+},
+"rt_565_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1410655026,
+"sec": 90.6,
+"head_sh_server": 0.924,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.88,
+"gallery_keys": [
+"src_565_teacher"
+]
+},
+"rt_566_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 172753320,
+"sec": 83.1,
+"head_sh_server": 0.898,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.882,
+"gallery_keys": [
+"src_566_haru"
+]
+},
+"rt_566_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1301691678,
+"sec": 91.9,
+"head_sh_server": 0.866,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.848,
+"gallery_keys": [
+"src_566_sia"
+]
+},
+"rt_566_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 487352964,
+"sec": 87.5,
+"head_sh_server": 0.852,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.86,
+"gallery_keys": [
+"src_566_moa"
+]
+},
+"rt_566_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 130480867,
+"sec": 84.5,
+"head_sh_server": 0.94,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.898,
+"gallery_keys": [
+"src_566_teacher"
+]
+},
+"rt_567_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 887411218,
+"sec": 89.1,
+"head_sh_server": 0.958,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.045,
+"gallery_keys": [
+"src_567_haru"
+]
+},
+"rt_567_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 996061285,
+"sec": 87.6,
+"head_sh_server": 0.919,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.941,
+"gallery_keys": [
+"src_567_sia"
+]
+},
+"rt_567_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1459102546,
+"sec": 81.8,
+"head_sh_server": 0.883,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.981,
+"gallery_keys": [
+"src_567_moa"
+]
+},
+"rt_567_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1378078538,
+"sec": 78.7,
+"head_sh_server": 0.957,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.036,
+"gallery_keys": [
+"src_567_teacher"
+]
+},
+"rt_568_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 1502291864,
+"sec": 87.8,
+"head_sh_server": 0.85,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.127,
+"gallery_keys": [
+"src_568_haru"
+]
+},
+"rt_568_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1289491364,
+"sec": 89.0,
+"head_sh_server": 0.756,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 2,
+"seed": 1491922279,
+"sec": 87.5,
+"head_sh_server": 0.894,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.023,
+"gallery_keys": [
+"src_568_sia"
+]
+},
+"rt_568_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1718902019,
+"sec": 89.3,
+"head_sh_server": 0.854,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.207,
+"gallery_keys": [
+"src_568_moa"
+]
+},
+"rt_568_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1273450981,
+"sec": 87.6,
+"head_sh_server": 0.94,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.111,
+"gallery_keys": [
+"src_568_teacher"
+]
+},
+"rt_569_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 2004301637,
+"sec": 87.6,
+"head_sh_server": 1.114,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.139,
+"gallery_keys": [
+"src_569_haru"
+]
+},
+"rt_569_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1966956854,
+"sec": 90.8,
+"head_sh_server": 0.884,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.925,
+"gallery_keys": [
+"src_569_sia"
+]
+},
+"rt_569_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1485789171,
+"sec": 87.6,
+"head_sh_server": 0.876,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.942,
+"gallery_keys": [
+"src_569_moa"
+]
+},
+"rt_569_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1856785243,
+"sec": 85.0,
+"head_sh_server": 0.877,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.954,
+"gallery_keys": [
+"src_569_teacher"
+]
+},
+"rt_570_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 775345243,
+"sec": 89.1,
+"head_sh_server": 0.823,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.935,
+"gallery_keys": [
+"src_570_haru"
+]
+},
+"rt_570_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 365567165,
+"sec": 85.9,
+"head_sh_server": 0.812,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.867,
+"gallery_keys": [
+"src_570_sia"
+]
+},
+"rt_570_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1557335141,
+"sec": 89.0,
+"head_sh_server": 0.936,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.094,
+"gallery_keys": [
+"src_570_moa"
+]
+},
+"rt_570_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 202115839,
+"sec": 87.5,
+"head_sh_server": 0.854,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.02,
+"gallery_keys": [
+"src_570_teacher"
+]
+},
+"rt_571_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 1200261725,
+"sec": 86.1,
+"head_sh_server": 0.754,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 2,
+"seed": 1683055444,
+"sec": 88.9,
+"head_sh_server": 0.815,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.829,
+"gallery_keys": [
+"src_571_haru"
+]
+},
+"rt_571_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1854429584,
+"sec": 86.1,
+"head_sh_server": 0.778,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 2,
+"seed": 848192112,
+"sec": 87.6,
+"head_sh_server": 0.857,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.852,
+"gallery_keys": [
+"src_571_sia"
+]
+},
+"rt_571_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1061707080,
+"sec": 87.7,
+"head_sh_server": 0.848,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.802,
+"gallery_keys": [
+"src_571_moa"
+]
+},
+"rt_571_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1464455248,
+"sec": 83.9,
+"head_sh_server": 0.888,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.888,
+"gallery_keys": [
+"src_571_teacher"
+]
+},
+"rt_572_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 131667623,
+"sec": 81.8,
+"head_sh_server": 0.933,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.112,
+"gallery_keys": [
+"src_572_haru"
+]
+},
+"rt_572_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1240231408,
+"sec": 84.5,
+"head_sh_server": 0.887,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.103,
+"gallery_keys": [
+"src_572_sia"
+]
+},
+"rt_572_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 369718029,
+"sec": 88.1,
+"head_sh_server": 0.866,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.121,
+"gallery_keys": [
+"src_572_moa"
+]
+},
+"rt_572_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 486576754,
+"sec": 86.1,
+"head_sh_server": 0.924,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.262,
+"gallery_keys": [
+"src_572_teacher"
+]
+},
+"rt_573_haru_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1841446668,
+"sec": 144.8,
+"head_sh_server": 1.02,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.01,
+"gallery_keys": [
+"src_573_haru",
+"src_573_sia"
+]
+},
+"rt_573_moa_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1426320438,
+"sec": 128.6,
+"head_sh_server": 0.914,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.967,
+"gallery_keys": [
+"src_573_moa",
+"src_573_teacher"
+]
+},
+"rt_574_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 1361601642,
+"sec": 96.8,
+"head_sh_server": 0.922,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.969,
+"gallery_keys": [
+"src_574_haru"
+]
+},
+"rt_574_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1129139661,
+"sec": 81.6,
+"head_sh_server": 0.831,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.024,
+"gallery_keys": [
+"src_574_sia"
+]
+},
+"rt_574_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1899690978,
+"sec": 84.8,
+"head_sh_server": 0.862,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.004,
+"gallery_keys": [
+"src_574_moa"
+]
+},
+"rt_574_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 950062343,
+"sec": 81.7,
+"head_sh_server": 0.949,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.055,
+"gallery_keys": [
+"src_574_teacher"
+]
+},
+"rt_576_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 935631796,
+"sec": 87.8,
+"head_sh_server": 0.938,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.031,
+"gallery_keys": [
+"src_576_haru"
+]
+},
+"rt_576_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 177511274,
+"sec": 83.2,
+"head_sh_server": 0.93,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.994,
+"gallery_keys": [
+"src_576_sia"
+]
+},
+"rt_576_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1269945870,
+"sec": 87.7,
+"head_sh_server": 0.994,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.059,
+"gallery_keys": [
+"src_576_moa"
+]
+},
+"rt_576_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1998228506,
+"sec": 87.6,
+"head_sh_server": 0.878,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.962,
+"gallery_keys": [
+"src_576_teacher"
+]
+},
+"rt_577_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 69002234,
+"sec": 87.7,
+"head_sh_server": 0.956,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": "배경이 사라짐",
+"redo_of_defect": null,
+"yolo_head_sh": 1.043,
+"gallery_keys": [
+"src_577_haru"
+]
+},
+"rt_577_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 339280330,
+"sec": 87.6,
+"head_sh_server": 1.026,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.095,
+"gallery_keys": [
+"src_577_sia"
+]
+},
+"rt_577_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1957009591,
+"sec": 90.7,
+"head_sh_server": 1.07,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.085,
+"gallery_keys": [
+"src_577_moa"
+]
+},
+"rt_577_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 570363324,
+"sec": 89.2,
+"head_sh_server": 1.26,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.367,
+"gallery_keys": [
+"src_577_teacher"
+]
+},
+"rt_578_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 2029117952,
+"sec": 85.4,
+"head_sh_server": 0.882,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.856,
+"gallery_keys": [
+"src_578_haru"
+]
+},
+"rt_578_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 587896777,
+"sec": 89.3,
+"head_sh_server": 0.903,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.886,
+"gallery_keys": [
+"src_578_sia"
+]
+},
+"rt_578_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 394932363,
+"sec": 86.1,
+"head_sh_server": 0.927,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.888,
+"gallery_keys": [
+"src_578_moa"
+]
+},
+"rt_578_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 99064143,
+"sec": 86.1,
+"head_sh_server": 1.133,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.22,
+"gallery_keys": [
+"src_578_teacher"
+]
+},
+"rt_579_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 279399321,
+"sec": 86.5,
+"head_sh_server": 1.002,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.014,
+"gallery_keys": [
+"src_579_haru"
+]
+},
+"rt_579_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 944183469,
+"sec": 84.9,
+"head_sh_server": 0.873,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.008,
+"gallery_keys": [
+"src_579_sia"
+]
+},
+"rt_579_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 643434827,
+"sec": 86.3,
+"head_sh_server": 0.806,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.892,
+"gallery_keys": [
+"src_579_moa"
+]
+},
+"rt_579_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1599563758,
+"sec": 86.1,
+"head_sh_server": 0.978,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.053,
+"gallery_keys": [
+"src_579_teacher"
+]
+},
+"rt_580_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 398270280,
+"sec": 84.8,
+"head_sh_server": 0.845,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": "배경이 사라짐",
+"redo_of_defect": null,
+"yolo_head_sh": 1.117,
+"gallery_keys": [
+"src_580_haru"
+]
+},
+"rt_580_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1065094796,
+"sec": 83.5,
+"head_sh_server": 0.764,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 2,
+"seed": 2091989642,
+"sec": 84.7,
+"head_sh_server": 0.932,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.031,
+"gallery_keys": [
+"src_580_sia"
+]
+},
+"rt_580_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 907312731,
+"sec": 74.1,
+"head_sh_server": 0.871,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.073,
+"gallery_keys": [
+"src_580_moa"
+]
+},
+"rt_580_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1949661089,
+"sec": 84.7,
+"head_sh_server": 1.01,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.29,
+"gallery_keys": [
+"src_580_teacher"
+]
+},
+"rt_581_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 25635594,
+"sec": 86.2,
+"head_sh_server": 0.815,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.841,
+"gallery_keys": [
+"src_581_haru"
+]
+},
+"rt_581_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 677409927,
+"sec": 74.1,
+"head_sh_server": 0.869,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.89,
+"gallery_keys": [
+"src_581_sia"
+]
+},
+"rt_581_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 572446453,
+"sec": 87.9,
+"head_sh_server": 0.818,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.903,
+"gallery_keys": [
+"src_581_moa"
+]
+},
+"rt_581_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 645320635,
+"sec": 74.1,
+"head_sh_server": 0.941,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.989,
+"gallery_keys": [
+"src_581_teacher"
+]
+},
+"rt_582_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 895331414,
+"sec": 81.8,
+"head_sh_server": 0.902,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.003,
+"gallery_keys": [
+"src_582_haru"
+]
+},
+"rt_582_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1677361712,
+"sec": 86.1,
+"head_sh_server": 0.924,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.049,
+"gallery_keys": [
+"src_582_sia"
+]
+},
+"rt_582_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1936280953,
+"sec": 73.9,
+"head_sh_server": 1.006,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.133,
+"gallery_keys": [
+"src_582_moa"
+]
+},
+"rt_582_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1515253432,
+"sec": 80.7,
+"head_sh_server": 1.002,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.051,
+"gallery_keys": [
+"src_582_teacher"
+]
+},
+"rt_584_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 698479615,
+"sec": 86.2,
+"head_sh_server": 0.844,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.9,
+"gallery_keys": [
+"src_584_haru"
+]
+},
+"rt_584_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1842590474,
+"sec": 81.7,
+"head_sh_server": 0.905,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.011,
+"gallery_keys": [
+"src_584_sia"
+]
+},
+"rt_584_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1643193825,
+"sec": 86.1,
+"head_sh_server": 1.359,
+"verdict": "머리 큼",
+"chosen": false
+},
+{
+"try": 2,
+"seed": 1420997556,
+"sec": 81.5,
+"head_sh_server": 0.921,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": "배경이 사라짐",
+"redo_of_defect": null,
+"yolo_head_sh": 0.963,
+"gallery_keys": [
+"src_584_moa"
+]
+},
+"rt_584_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 936951137,
+"sec": 84.6,
+"head_sh_server": 0.866,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.977,
+"gallery_keys": [
+"src_584_teacher"
+]
+},
+"rt_585_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 757091933,
+"sec": 86.1,
+"head_sh_server": 0.915,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.988,
+"gallery_keys": [
+"src_585_haru"
+]
+},
+"rt_585_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 104282406,
+"sec": 87.9,
+"head_sh_server": 0.825,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.934,
+"gallery_keys": [
+"src_585_sia"
+]
+},
+"rt_585_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 639393591,
+"sec": 86.3,
+"head_sh_server": 0.882,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.145,
+"gallery_keys": [
+"src_585_moa"
+]
+},
+"rt_585_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 574957029,
+"sec": 87.9,
+"head_sh_server": 1.01,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.108,
+"gallery_keys": [
+"src_585_teacher"
+]
+},
+"rt_586_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 2057638729,
+"sec": 83.2,
+"head_sh_server": 0.939,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.033,
+"gallery_keys": [
+"src_586_haru"
+]
+},
+"rt_586_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1516380418,
+"sec": 84.7,
+"head_sh_server": 0.902,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.041,
+"gallery_keys": [
+"src_586_sia"
+]
+},
+"rt_586_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1845306458,
+"sec": 83.3,
+"head_sh_server": 0.986,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.891,
+"gallery_keys": [
+"src_586_moa"
+]
+},
+"rt_586_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1111804010,
+"sec": 89.2,
+"head_sh_server": 1.23,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.966,
+"gallery_keys": [
+"src_586_teacher"
+]
+},
+"rt_587_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 1827346543,
+"sec": 83.2,
+"head_sh_server": 0.921,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.076,
+"gallery_keys": [
+"src_587_haru"
+]
+},
+"rt_587_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 289794554,
+"sec": 85.0,
+"head_sh_server": 0.892,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.944,
+"gallery_keys": [
+"src_587_sia"
+]
+},
+"rt_587_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1515427644,
+"sec": 81.9,
+"head_sh_server": 0.992,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.185,
+"gallery_keys": [
+"src_587_moa"
+]
+},
+"rt_587_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1032627632,
+"sec": 86.2,
+"head_sh_server": 0.896,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": "배경이 사라짐(엷어짐)",
+"redo_of_defect": null,
+"yolo_head_sh": 1.073,
+"gallery_keys": [
+"src_587_teacher"
+]
+},
+"rt_588_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 1688046176,
+"sec": 86.9,
+"head_sh_server": 0.743,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 2,
+"seed": 1465884768,
+"sec": 85.9,
+"head_sh_server": 0.848,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": "배경이 사라짐",
+"redo_of_defect": null,
+"yolo_head_sh": 0.873,
+"gallery_keys": [
+"src_588_haru"
+]
+},
+"rt_588_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1274864510,
+"sec": 87.9,
+"head_sh_server": 0.781,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 2,
+"seed": 745704597,
+"sec": 83.0,
+"head_sh_server": 0.788,
+"verdict": "머리 작음",
+"chosen": true
+},
+{
+"try": 3,
+"seed": 1421122343,
+"sec": 83.1,
+"head_sh_server": 0.788,
+"verdict": "머리 작음",
+"chosen": false
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.83,
+"gallery_keys": [
+"src_588_sia"
+]
+},
+"rt_588_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1179911702,
+"sec": 86.6,
+"head_sh_server": 0.835,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.897,
+"gallery_keys": [
+"src_588_moa"
+]
+},
+"rt_588_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 785735934,
+"sec": 87.8,
+"head_sh_server": 0.859,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.869,
+"gallery_keys": [
+"src_588_teacher"
+]
+},
+"rt_589_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 468677646,
+"sec": 83.9,
+"head_sh_server": 0.99,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.146,
+"gallery_keys": [
+"src_589_haru"
+]
+},
+"rt_589_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 1496697199,
+"sec": 89.3,
+"head_sh_server": 0.822,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.857,
+"gallery_keys": [
+"src_589_sia"
+]
+},
+"rt_589_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 638912137,
+"sec": 83.3,
+"head_sh_server": 0.872,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.977,
+"gallery_keys": [
+"src_589_moa"
+]
+},
+"rt_589_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 1778252709,
+"sec": 89.1,
+"head_sh_server": 1.036,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 1.195,
+"gallery_keys": [
+"src_589_teacher"
+]
+},
+"rt_590_haru": {
+"tries": [
+{
+"try": 1,
+"seed": 1418590027,
+"sec": 90.9,
+"head_sh_server": 0.868,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.818,
+"gallery_keys": [
+"src_590_haru"
+]
+},
+"rt_590_sia": {
+"tries": [
+{
+"try": 1,
+"seed": 912295071,
+"sec": 81.6,
+"head_sh_server": 0.796,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 2,
+"seed": 883325374,
+"sec": 85.9,
+"head_sh_server": 0.787,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 3,
+"seed": 1339289733,
+"sec": 81.4,
+"head_sh_server": 0.919,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.866,
+"gallery_keys": [
+"src_590_sia"
+]
+},
+"rt_590_moa": {
+"tries": [
+{
+"try": 1,
+"seed": 1867714598,
+"sec": 89.3,
+"head_sh_server": 0.876,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.766,
+"gallery_keys": [
+"src_590_moa"
+]
+},
+"rt_590_teacher": {
+"tries": [
+{
+"try": 1,
+"seed": 754550416,
+"sec": 89.2,
+"head_sh_server": 0.955,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": null,
+"yolo_head_sh": 0.896,
+"gallery_keys": [
+"src_590_teacher"
+]
+}
+}

@@ -17,6 +17,10 @@ LOC_PATH = os.path.join(ROOT, "data/local.json")
 LOC = json.load(open(LOC_PATH, encoding="utf-8")) if os.path.exists(LOC_PATH) else {}
 PS_PATH = os.path.join(ROOT, "data/pose_style_local.json")
 PS = json.load(open(PS_PATH, encoding="utf-8")) if os.path.exists(PS_PATH) else {}
+PR_PATH = os.path.join(ROOT, "data/pose_ratio.json")
+PR = json.load(open(PR_PATH, encoding="utf-8")) if os.path.exists(PR_PATH) else {}
+RAT = json.load(open(os.path.join(ROOT, "data/ratio.json"), encoding="utf-8")) if os.path.exists(os.path.join(ROOT, "data/ratio.json")) else {}
+RAT_BY = {g: (k, d) for k, d in RAT.items() for g in d["gallery_keys"]}
 SL_PATH = os.path.join(ROOT, "data/style_local.json")
 SL = json.load(open(SL_PATH, encoding="utf-8")) if os.path.exists(SL_PATH) else {}
 # 변화 카드(GPT가 GPT · 로컬 · 로컬 + 화풍 세 그림을 보고 적은 사실)와 점수 — 구조 분해 페이지에 캐릭터별로 붙인다
@@ -84,9 +88,24 @@ def bone_svg(key, src=None):
 
 
 def fig(src, bones, who, lab, cls, meta):
+    if src.startswith("../") and not os.path.exists(os.path.join(ROOT, src[3:])):
+        return (f'<figure class="rfig none"><div class="rimg"><span class="who">{E(who)}</span><span class="wait">그림 없음</span></div>'
+                f'<figcaption><span class="lb {cls}">{E(lab)}</span> {meta}</figcaption></figure>')
     return (f'<figure class="rfig"><div class="rimg"><img loading="lazy" src="{src}" alt="{E(who)} · {E(lab)}" onerror="this.closest(\'.rfig\').classList.add(\'none\')">{bones}'
             f'<span class="who">{E(who)}</span><span class="wait">그림 없음</span></div>'
             f'<figcaption><span class="lb {cls}">{E(lab)}</span> {meta}</figcaption></figure>')
+
+
+def rt_meta(sid, c):
+    k, d = RAT_BY.get(f"src_{sid}_{c}", (None, None))
+    if not d:
+        return "비율 보정 기록 없음"
+    if d.get("defect"):
+        return f'<b style="color:#c92a2a">결함({E(d["defect"])}) — 다시 그리는 중</b>'
+    t = d["tries"]; fin = next(x for x in t if x["chosen"])
+    hs = d.get("yolo_head_sh")
+    return (f'{E(k)} · 시도 {len(t)}번' + (f' · 머리/어깨 {hs:.2f}' if hs else '') + f' · 시드 {fin["seed"]}'
+            + (' (보정 전과 같음)' if fin["try"] == 1 else ' (다시 그림 · 시드 다름)'))
 
 
 def loc_meta(sid, c):
@@ -386,7 +405,7 @@ def build_src(sid, prev, nxt):
         refs = " · ".join(E(r.replace("out:", "")) for r in j["refs"])
         tabs.append(f'<button class="tab{" on" if i==0 else ""}" data-p="{c}"><img src="../img/faces/{c}.webp" alt="">{k}</button>')
         panes.append(f'''<div class="pane" id="p-{c}"{"" if i==0 else " hidden"}>
-<div class="res"><div class="cmp">{fig("../img/full/src_"+sid+"_"+c+".webp", bone_svg(f"src_{sid}_{c}"), k, "GPT-6.2 Sol (ChatGPT ImageGen)", "gpt", f"full_{sid}_{c} · {j['size']}")}{fig("../img/local/src_"+sid+"_"+c+".webp", bone_svg(f"src_{sid}_{c}", PL), k, "로컬 생성 · Qwen-Image-2.1", "loc", loc_meta(sid, c))}{fig("../img/style_local/src_"+sid+"_"+c+".webp", bone_svg(f"src_{sid}_{c}", PS), k, "로컬 + 화풍 · Qwen-Image-2.1", "st", st_meta(sid, c))}</div>
+<div class="res"><div class="cmp">{fig("../img/full/src_"+sid+"_"+c+".webp", bone_svg(f"src_{sid}_{c}"), k, "GPT-6.2 Sol (ChatGPT ImageGen)", "gpt", f"full_{sid}_{c} · {j['size']}")}{fig("../img/local/src_"+sid+"_"+c+".webp", bone_svg(f"src_{sid}_{c}", PL), k, "로컬 생성 · Qwen-Image-2.1", "loc", loc_meta(sid, c))}{fig("../img/style_local/src_"+sid+"_"+c+".webp", bone_svg(f"src_{sid}_{c}", PS), k, "로컬 + 화풍 · Qwen-Image-2.1", "st", st_meta(sid, c))}{fig("../img/ratio/src_"+sid+"_"+c+".webp", bone_svg(f"src_{sid}_{c}", PR), k, "비율 보정 · Qwen-Image-2.1", "rt", rt_meta(sid, c))}</div>
 <p class="small"><small>포즈:</small> {E(str((scard(sid) or {}).get("pose", "")))} <button class="bt" type="button">뼈대 끄기</button></p>
 {chg_block(sid, c)}
 <div class="sty">{img(f"../img/style/{g}_{c}.webp", f"{gv['name']} 화풍 이미지 · {k}")}<span class="small mute">참고 2번 — 화풍 이미지 {g} · {k}</span></div></div>

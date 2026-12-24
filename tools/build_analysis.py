@@ -16,10 +16,11 @@ CH = [("haru", "하루"), ("sia", "시아"), ("moa", "모아"), ("teacher", "작
 KO = dict(CH)
 AUTHOR = '글 · 안상선 ((주)M-Robo 대표) · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">저자 소개</a>'
 IT = [("color", "화풍(색감)"), ("comp", "구도"), ("cam", "카메라"), ("pose", "포즈"), ("bg", "배경")]
-DIR = {"gpt": "full", "loc": "local", "st": "style_local"}
-POSES = {"gpt": PF, "loc": PL, "st": PS}
-COL = {"gpt": "#e8590c", "loc": "#2b6cb0", "st": "#6741d9"}
-LAB = {"gpt": "GPT", "loc": "로컬", "st": "로컬 + 화풍"}
+DIR = {"gpt": "full", "loc": "local", "st": "style_local", "rt": "ratio"}
+PR = J("pose_ratio.json") if os.path.exists(os.path.join(ROOT, "data/pose_ratio.json")) else {}
+POSES = {"gpt": PF, "loc": PL, "st": PS, "rt": PR}
+COL = {"gpt": "#e8590c", "loc": "#2b6cb0", "st": "#6741d9", "rt": "#2b8a3e"}
+LAB = {"gpt": "GPT", "loc": "로컬", "st": "로컬 + 화풍", "rt": "비율 보정"}
 
 def med(s, i, kind="n", keys=None):
     xs = [r[s][kind][i] for k, r in S.items() if s in r and i in r[s][kind] and (keys is None or k in keys)]
@@ -284,7 +285,7 @@ HEAD556 = f'<div class="three">{pic("gpt", k556, lambda w, h: bones("gpt", k556,
 
 # ---------------------------------------------------------------- 실험 전체(1 · 8 · 9 · 10장)
 GAL = J("gallery.json")
-RT = J("ratio_test.json") if os.path.exists(os.path.join(ROOT, "data/ratio_test.json")) else {}
+RT = J("ratio.json") if os.path.exists(os.path.join(ROOT, "data/ratio.json")) else {}
 LOC = J("local.json")
 GROUPS = GAL["groups"]
 def grp_of(sid): return GAL["src"][sid]["group"]
@@ -331,40 +332,82 @@ def group_html():
 def ratio_html():
     if not RT:
         return '<div class="todo">비율 보정 결과가 오면 채웁니다.</div>'
-    n = len(RT); first = sum(len(v["tries"]) == 1 for v in RT.values()); tries = sum(len(v["tries"]) for v in RT.values())
-    why = collections.Counter(t["verdict"] for v in RT.values() for t in v["tries"] if not t["chosen"])
-    hours = sum(t["sec"] for v in RT.values() for t in v["tries"]) / 3600
-    bef = [(k, S[v["gallery_key"]]["st"]["head_sh"]) for k, v in RT.items()]
-    aft = [(k, v["yolo"]["head_sh"] if v["yolo"] else None) for k, v in RT.items()]
-    pas = lambda xs: (sum(.8 <= x <= 1.3 for _, x in xs if x is not None), sum(x is not None for _, x in xs))
-    bp, ap = pas(bef), pas(aft)
-    both = [(b, a) for (_, b), (_, a) in zip(bef, aft) if a is not None and b is not None]
-    out_b = sum(not (.8 <= b <= 1.3) for b, a in both); out_a = sum(not (.8 <= a <= 1.3) for b, a in both)
-    redo = [k for k, v in RT.items() if len(v["tries"]) > 1]
-    pics = "".join(f'<div class="exg"><h4>{E(k)} · {" → ".join(f"{t["head_sh_server"]:.2f} {E(t["verdict"])}" for t in RT[k]["tries"])}</h4><div class="two">{pic("st", RT[k]["gallery_key"], cap="<b style=\"color:#6741d9\">로컬 + 화풍(보정 전)</b>")}{rpic(k)}</div></div>' for k in redo)
-    return f'''<h3>비율 보정 시험 — 화풍 묶음 대표 44장</h3>
-<p>머리 점이 빠진 가이드에 머리를 어림해 넣고(연회색 타원), "가이드의 머리 = 성인 머리 크기(키의 약 1/7)" 문장을 더한 뒤, 그린 그림의 머리/어깨를 재서 0.80~1.30을 벗어나면 "머리를 더 작게/크게" 문장과 새 시드로 다시 그렸습니다(최대 3번). 프롬프트 나머지·화풍 이미지·첫 시드는 로컬 + 화풍과 같습니다.</p>
-<table class="tb"><thead><tr><th></th><th class="c-st">보정 전(로컬 + 화풍)</th><th style="color:#2b8a3e">보정 후</th></tr></thead>
-<tr><td>머리/어깨를 잴 수 있었던 그림</td><td>{bp[1]}/{n}</td><td>{ap[1]}/{n}</td></tr>
-<tr><td>기준 통과</td><td>{bp[0]}/{bp[1]} = {bp[0]/bp[1]*100:.0f}%</td><td>{ap[0]}/{ap[1]} = {ap[0]/ap[1]*100:.0f}%</td></tr>
-<tr><td>둘 다 잰 {len(both)}장 중 기준 밖</td><td>{out_b}</td><td>{out_a}</td></tr>
-<tr><td>머리/어깨 중앙값</td><td>{np.median([b for b, a in both]):.3f}</td><td>{np.median([a for b, a in both]):.3f}</td></tr>
-<tr><td>한 번에 통과 · 다시 그린 그림</td><td>—</td><td>{first} · {n-first} (시도 모두 {tries}번, 머리 작음 {why.get("머리 작음",0)} · 머리 큼 {why.get("머리 큼",0)})</td></tr>
-<tr><td>걸린 시간</td><td>—</td><td>{hours:.1f}시간 (시도 한 번 중앙값 {np.median([t["sec"] for v in RT.values() for t in v["tries"]]):.0f}초)</td></tr></table>
-<p class="small mute">보정 전후 모두 갤러리와 같은 관절점 도구(YOLO11-pose)로 다시 재서 견줬습니다. 서버의 판정(rtmlib 관절점)으로는 44장 모두 통과입니다.</p>
-<ul><li><b>효과는 작습니다.</b> 원래 로컬 + 화풍도 머리 크기는 대부분 기준 안이었습니다. 다시 그리는 고리가 움직인 그림은 {n-first}장뿐이고, 머리가 조금 작아지는 쪽으로 옮겨 갔습니다.</li>
-<li>잴 수 있었던 그림이 {bp[1]}장에서 {ap[1]}장으로 늘었습니다. 얼굴·어깨가 더 또렷해졌을 수 있지만, 44장으로는 우연과 가르기 어렵습니다.</li>
-<li>src_556처럼 어색해 보이는 그림은 머리 <b>크기</b>보다 머리 위치·목 길이 쪽 문제로 보여, 이 고리로는 고쳐지지 않습니다. 정보가 사라지는 곳은 앞 단계(①·③)라는 10장의 정리와 같은 결론입니다.</li></ul>
-<h4>다시 그린 {len(redo)}장 — 왼쪽 보정 전, 오른쪽 보정 후(시도별 서버 판정)</h4>{pics}
-<div class="todo"><b>전체판(진행 중):</b> 나머지 278작업(원본 82장 모두의 머리 넣은 가이드, 처음에 가이드가 없던 529 · 549 포함)을 로컬 서버에서 그리고 있습니다. 결과가 오면 이 표를 328자리로 바꿉니다.</div>'''
+    from scipy.stats import wilcoxon
+    rng = np.random.default_rng(0)
+    ok = {k: d for k, d in RT.items() if not d["defect"]}
+    n_job, n_def = len(RT), len(RT) - len(ok)
+    n_slot = sum(len(d["gallery_keys"]) for d in ok.values())
+    tries = collections.Counter(len(d["tries"]) for d in RT.values())
+    hours = sum(t["sec"] for d in RT.values() for t in d["tries"]) / 3600
+    pairs = [(S[g]["st"]["head_sh"], d["yolo_head_sh"]) for d in ok.values() for g in d["gallery_keys"]]
+    both = [(a, b) for a, b in pairs if a is not None and b is not None]
+    st_meas = sum(a is not None for a, b in pairs); rt_meas = sum(b is not None for a, b in pairs)
+    pb = sum(.8 <= a <= 1.3 for a, b in both); pa = sum(.8 <= b <= 1.3 for a, b in both)
+    miss = set(FACT["head_missing_ids"])
 
-def rpic(k):
-    v = RT[k]; p = os.path.join(ROOT, "img/thumb/ratio", k + ".webp"); w, h = Image.open(p).size
-    y = v["yolo"]; ov = ""
-    if y:
-        kk = [[a / y["w"] * w, b / y["h"] * h, c] for a, b, c in y["kp"]]
-        ov = "".join(f'<line x1="{kk[i][0]:.1f}" y1="{kk[i][1]:.1f}" x2="{kk[j][0]:.1f}" y2="{kk[j][1]:.1f}" stroke="#2b8a3e" stroke-width="3"/>' for i, j in LIMBS if kk[i][2] > .3 and kk[j][2] > .3)
-    return f'<figure class="pic"><svg viewBox="0 0 {w} {h}"><image href="img/thumb/ratio/{k}.webp" width="{w}" height="{h}"/>{ov}</svg><figcaption><b style="color:#2b8a3e">비율 보정 후</b> · {E(k)}</figcaption></figure>'
+    def diff(i, keep=lambda k: True):
+        d = collections.defaultdict(list)
+        for k, r in S.items():
+            if "rt" in r and i in r["rt"]["n"] and i in r["st"]["n"] and keep(k):
+                d[k.split("_")[1]].append(r["rt"]["n"][i] - r["st"]["n"][i])
+        sids = list(d)
+        if len(sids) < 3:
+            return None
+        means = np.array([np.mean(d[x]) for x in sids])
+        bs = [np.mean([np.mean(d[x]) for x in rng.choice(sids, len(sids))]) for _ in range(4000)]
+        pv = wilcoxon(means).pvalue if np.any(means != 0) else 1.0
+        return dict(m=float(np.mean([x for v in d.values() for x in v])), lo=float(np.percentile(bs, 2.5)),
+                    hi=float(np.percentile(bs, 97.5)), p=float(pv), ns=len(sids), nk=sum(map(len, d.values())))
+
+    rows = [(i, lab, diff(i)) for i, lab in IT]
+    ps = [r[2]["p"] for r in rows]
+    order = np.argsort(ps); holm = [0.0] * len(ps); prev = 0
+    for rank, j in enumerate(order):
+        prev = max(prev, min(1.0, (len(ps) - rank) * ps[j])); holm[j] = prev
+    tr = "".join(f'<tr><td>{lab}</td><td>{r["nk"]} ({r["ns"]})</td><td><b>{r["m"]:+.1f}</b> [{r["lo"]:+.1f}, {r["hi"]:+.1f}]</td>'
+                 f'<td>{r["p"]:.4f}</td><td>{h:.4f}{" <b class=sig>*</b>" if h < .05 else ""}</td></tr>' for (i, lab, r), h in zip(rows, holm))
+    first = {g for d in ok.values() if len(d["tries"]) == 1 for g in d["gallery_keys"]}
+    sp = []
+    for nm, kf in (("머리를 어림해 넣은 원본", lambda k: k.split("_")[1] in miss),
+                   ("머리 점이 원래 있던 원본", lambda k: k.split("_")[1] not in miss),
+                   ("첫 시도에 통과(보정 전과 같은 시드)", lambda k: k in first)):
+        a1, a2 = diff("pose", kf), diff("comp", kf)
+        sp.append(f'<tr><td>{nm}</td><td>{a1["ns"]}원본 · {a1["nk"]}자리</td><td>{a1["m"]:+.1f} [{a1["lo"]:+.1f}, {a1["hi"]:+.1f}]</td>'
+                  f'<td>{a2["m"]:+.1f} [{a2["lo"]:+.1f}, {a2["hi"]:+.1f}]</td></tr>')
+    defs = collections.defaultdict(list)
+    for k, d in RT.items():
+        if d["defect"]:
+            defs[d["defect"].split("(")[0]].append(k[3:])
+    dtr = "".join(f"<tr><td>{E(t)}</td><td>{' · '.join(v)}</td></tr>" for t, v in defs.items())
+    rk = {g: k for k, d in RT.items() for g in d["gallery_keys"]}
+    drop = sorted([(S[k]["rt"]["n"]["pose"] - S[k]["st"]["n"]["pose"], k) for k in S
+                   if "rt" in S[k] and "pose" in S[k]["rt"]["n"] and "pose" in S[k]["st"]["n"] and k.split("_")[1] in miss])[:2]
+    fixed = [g for d in ok.values() for g in d["gallery_keys"] if S[g]["st"]["head_sh"] and d["yolo_head_sh"]
+             and not (.8 <= S[g]["st"]["head_sh"] <= 1.3) and .8 <= d["yolo_head_sh"] <= 1.3][:2]
+
+    def trio(k, cap):
+        return (f'<div class="exg"><h4>{cap}</h4><div class="three">{pic("gpt", k, lambda w, h: bones("gpt", k, w, h, COL["gpt"]))}'
+                f'{pic("st", k, lambda w, h: bones("st", k, w, h, COL["st"]))}{pic("rt", k, lambda w, h: bones("rt", k, w, h, COL["rt"]))}</div></div>')
+    ex = "".join(trio(k, f'포즈가 많이 떨어진 예 · src_{k.split("_")[1]} {KO[k.split("_")[2]]} · 포즈 눈금 {S[k]["st"]["n"]["pose"]:.1f} → {S[k]["rt"]["n"]["pose"]:.1f}') for _, k in drop)
+    ex += "".join(trio(k, f'머리 크기가 고쳐진 예 · src_{k.split("_")[1]} {KO[k.split("_")[2]]} · 머리/어깨 {S[k]["st"]["head_sh"]:.2f} → {RT[rk[k]]["yolo_head_sh"]:.2f}') for k in fixed)
+    return f'''<h3>비율 보정 — 전체 {n_job}작업(328자리)</h3>
+<p>머리 점이 빠진 원본 59장의 가이드에 어깨 위치로 머리를 어림해 넣고(연회색 타원), 모든 작업에 "가이드의 머리 = 성인 머리 크기(키의 약 1/7)" 문장을 더했습니다. 그린 뒤 머리/어깨를 재서 0.80~1.30을 벗어나면 "머리를 더 작게/크게" 문장과 새 시드로 다시 그렸습니다(최대 3번). 처음에 가이드 없이 그렸던 529 · 549도 이번에는 가이드를 넣었습니다. 프롬프트 나머지 · 화풍 이미지 · 첫 시드는 로컬 + 화풍과 같습니다.</p>
+<table class="tb"><tr><td>한 번에 통과 · 두 번 · 세 번</td><td>{tries[1]} · {tries[2]} · {tries[3]}작업 (시도 모두 {sum(k*v for k, v in tries.items())}번, {hours:.1f}시간)</td></tr>
+<tr><td>머리/어깨를 잴 수 있었던 자리(결함 제외 {n_slot}자리)</td><td>로컬 + 화풍 {st_meas} → 비율 보정 <b>{rt_meas}</b></td></tr>
+<tr><td>기준 0.80~1.30 통과(둘 다 잰 {len(both)}자리, 같은 YOLO11로 잼)</td><td>로컬 + 화풍 {pb} ({pb/len(both)*100:.0f}%) → 비율 보정 <b>{pa} ({pa/len(both)*100:.0f}%)</b></td></tr>
+<tr><td>결함으로 다시 그리는 중</td><td>{n_def}작업 — 아래 표</td></tr></table>
+<p><b>머리 크기는 확실히 고쳐졌습니다.</b> 그런데 GPT 완성본과 견준 다른 항목은 같은 자리에서 이렇게 바뀌었습니다(비율 보정 − 로컬 + 화풍, 눈금 점수).</p>
+<table class="tb"><thead><tr><th>항목</th><th>자리 (원본)</th><th>평균 차이 [원본 단위 95% 구간]</th><th>원본 단위 p</th><th>Holm 보정 p</th></tr></thead>{tr}</table>
+<p class="small mute">같은 원본의 네 캐릭터는 서로 닮으므로 원본 82장을 단위로 셈했습니다(원본 단위 붓스트랩 4,000번, 원본 평균의 윌콕슨 부호순위 검정, 다섯 항목 Holm 보정). 결함 12자리는 뺐습니다.</p>
+<h4>어디서 떨어졌나 — 포즈 · 구도 차이를 나눠 보기</h4>
+<table class="tb"><thead><tr><th>묶음</th><th>크기</th><th>포즈 [95% 구간]</th><th>구도 [95% 구간]</th></tr></thead>{"".join(sp)}</table>
+<ul><li><b>비율과 포즈를 맞바꾼 결과입니다.</b> 머리 크기 통과율은 {pb/len(both)*100:.0f}% → {pa/len(both)*100:.0f}%로 올랐지만, 포즈와 구도는 GPT 완성본에서 더 멀어졌습니다.</li>
+<li><b>떨어진 곳은 머리를 어림해 넣은 원본 59장입니다.</b> 머리 점이 원래 있던 23장에서는 포즈가 오히려 조금 나아졌습니다. 보정 전과 같은 시드로 첫 시도에 통과한 그림에서도 똑같이 떨어지므로, 시드가 아니라 <b>어림으로 채운 머리가 들어간 가이드</b>가 원인으로 보입니다.</li>
+<li>① 원본 분석에서 사라진 정보(머리 점)를 뒤에서 어림으로 채우면, 비율은 맞출 수 있어도 원래 자세에서는 멀어진다는 뜻입니다. 10장의 "앞 단계에서 사라진 정보는 뒤에서 되살리기 어렵다"를 받치는 결과입니다.</li></ul>
+<h4>결함으로 빼고 다시 그리는 {n_def}작업</h4>
+<table class="tb small"><thead><tr><th>결함</th><th>작업</th></tr></thead>{dtr}</table>
+<p class="small mute">배경이 사라진 결함이 로컬 + 화풍(4자리)보다 많습니다. 새 가이드가 흰 바탕 그림이라는 점, 화풍 카드의 "흰/단순한 배경" 구절이 장면 배경과 한 줄에서 부딪히는 점(553 하루 · 587 작화선생)을 살폈지만, 결함 9장 중 그 구절이 든 것은 2장뿐이라 원인을 확정하지 못했습니다. 다시 그린 그림이 오면 이 자리를 채웁니다.</p>
+<h4>그림으로 보기 — 왼쪽부터 GPT · 로컬 + 화풍 · 비율 보정(뼈대 겹침)</h4>{ex}'''
 
 def fail_html():
     cat = [("배경이 사라짐(흰 바탕)", "배경", "화풍 이미지의 빈 배경이 따라옴", "② 구조 라이브러리"),
@@ -395,7 +438,7 @@ def cost_html():
     rts = [t["sec"] for v in RT.values() for t in v["tries"]]
     rows = [("② 로컬 그리기", f"{np.median(ls):.0f}초", f"{sum(ls)/3600:.1f}시간 · {len(ls)}자리", "RTX 5060 Ti, Qwen-Image-2.1 25단계, 장당 요금 없음"),
             ("④ 로컬 + 화풍 그리기", f"{np.median(ss):.0f}초", f"{sum(ss)/3600:.1f}시간 · {len(ss)}자리", "참고 그림 한 장이 더해져 약 1.8배"),
-            ("⑤ 비율 보정(시험 44장)", f"{np.median(rts):.0f}초/시도" if rts else "—", f"{sum(rts)/3600:.1f}시간 · 시도 {len(rts)}번" if rts else "—", "재기(관절점 + 얼굴) 포함"),
+            ("⑤ 비율 보정(322작업)", f"{np.median(rts):.0f}초/시도" if rts else "—", f"{sum(rts)/3600:.1f}시간 · 시도 {len(rts)}번" if rts else "—", "재기(관절점 + 얼굴) 포함, 가끔 600~980초 걸린 시도 있음"),
             ("⑤ 변화 카드(GPT, 328쌍)", "약 15~26초", f"입력 {tin:,} · 출력 {tout:,} 토큰", "gpt-5.5, 그림 작게 보기(detail low)"),
             ("③ GPT 완성본(372장)", "—", "그림 생성 API(장당 요금)", "gpt-image 계열, 금액은 사용량 화면 기준")]
     tr = "".join(f"<tr><td>{a}</td><td>{b}</td><td>{c}</td><td class='small'>{d}</td></tr>" for a, b, c, d in rows)
@@ -409,11 +452,11 @@ def loss_html():
             ("② 구조 라이브러리", f'포즈 가이드 없음 2원본(8자리), 화풍 이미지 부작용(배경 손실 4 · 콜라주·중복 4자리)', "배경이 있는 화풍 이미지, 가이드 보충"),
             ("③ 프롬프트", f'"정면 눈높이" {eye}/{n_sl}, 앵글이 눈높이로 바뀜 {sum(CHG[k]["st"]["height"]=="eye" for k in hc)}/{len(hc)}, 포즈 문장 단순화', "장면 카드의 카메라·포즈를 그대로 넣기(다음 실험)"),
             ("④ 생성", f'포즈 눈금 {M["loc"]["pose"][0]:.1f} / {M["st"]["pose"][0]:.1f}, 체형 강조 줄어듦 {cs(lambda c: c["body_emphasis"]=="reduced","st")}/328, 옷 길어짐 {cs(lambda c: c["outfit_length"]=="longer","st")}/328', "모델 성향 — 문장으로 고치기 어려움"),
-            ("⑤ 평가 · 피드백", "비율 보정: 통과율 거의 그대로, 다시 그린 그림 6/44", "머리 위치·목 길이까지 재는 고리"),
+            ("⑤ 평가 · 피드백", "비율 보정: 머리 크기 통과율은 오르지만, 머리를 어림해 넣은 원본에서 포즈·구도가 GPT에서 멀어짐", "어림 대신 원본에서 머리 점을 바로 얻기, 머리 위치·목 길이까지 재는 고리"),
             ("⑥ 검증", "관절점 신뢰도 반올림 오류 발견(14쌍 포즈 최대 6.1점)", "독립 재계산을 기본 단계로")]
     tr = "".join(f"<tr><td><b>{a}</b></td><td>{b}</td><td>{c}</td></tr>" for a, b, c in rows)
     return f'''<table class="tb"><thead><tr><th>단계</th><th>사라지거나 흔들린 정보(근거)</th><th>고칠 방향</th></tr></thead>{tr}</table>
-<div class="three3"><b>정리:</b> 원본의 포즈·앵글 정보는 주로 <b>① 원본 분석(관절점 누락)</b>과 <b>③ 프롬프트(정면 눈높이 고정)</b>에서 사라지고, <b>④ 생성</b>에서는 체형 강조가 줄고 옷이 길어지는 모델 성향이 더해집니다. 화풍(색감)은 <b>② 구조 라이브러리</b>에 화풍 참고 그림을 더하면 지켜집니다. 뒤 단계(⑤)의 머리 크기 보정만으로는 앞에서 사라진 정보를 되살리기 어렵습니다. 그래서 다음 실험은 ③의 카메라·포즈 문장을 원본대로 되살려 다시 그리는 것입니다.</div>'''
+<div class="three3"><b>정리:</b> 원본의 포즈·앵글 정보는 주로 <b>① 원본 분석(관절점 누락)</b>과 <b>③ 프롬프트(정면 눈높이 고정)</b>에서 사라지고, <b>④ 생성</b>에서는 체형 강조가 줄고 옷이 길어지는 모델 성향이 더해집니다. 화풍(색감)은 <b>② 구조 라이브러리</b>에 화풍 참고 그림을 더하면 지켜집니다. 뒤 단계(⑤)에서 머리를 어림으로 채워 비율을 맞추면 원래 자세에서 멀어집니다. 앞에서 사라진 정보는 뒤에서 되살리기 어렵습니다. 그래서 다음 실험은 ③의 카메라·포즈 문장을 원본대로 되살려 다시 그리는 것입니다.</div>'''
 
 FLOW_HTML, GROUP_HTML, FAIL_HTML, COST_HTML = flow_html(), group_html(), fail_html(), cost_html()
 

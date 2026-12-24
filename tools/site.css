@@ -117,3 +117,5 @@ body.view-loc .v-st{display:none}body.view-gpt .v-st{display:none}
 
 .ph,.res figure{overflow:hidden}.ph svg{overflow:hidden}
 @media(max-width:760px){.pane{grid-template-columns:1fr!important;display:block}.pane>*{min-width:0;max-width:100%}.pr{margin-top:10px}}
+
+.lb.rt,.vb.rt{background:#2b8a3e;color:#fff}.res .cmp{grid-template-columns:repeat(4,1fr)}@media(max-width:900px){.res .cmp{grid-template-columns:1fr 1fr}}
