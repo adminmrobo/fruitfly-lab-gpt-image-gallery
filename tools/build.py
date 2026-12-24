@@ -289,7 +289,7 @@ def overview_svg():
     def ar(d, col="#8a8580"):
         return f'<path d="{d}" fill="none" stroke="{col}" stroke-width="2" marker-end="url(#ah)"/>'
     o = ['<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="context-stroke" stroke-width="1.8"/></marker></defs>']
-    o.append(box(250, 10, 320, f"{SAMPLE} 82장", "비공개 · AI 크리에이터 공개 그림을 직접 수집", "#8a8580"))
+    o.append(box(250, 10, 320, f"{SAMPLE} 82장", "AI 크리에이터 공개 그림을 직접 수집", "#8a8580"))
     o.append(box(470, 118, 300, "11개 카테고리", "분류 기준 검증 중", "#e8590c"))
     o.append(ar("M360 68 L190 214")); o.append(ar("M470 68 L590 114"))
     o.append(ar("M620 176 L620 214", "#e8590c"))
@@ -370,7 +370,7 @@ def build_index():
 <div class="dg">{overview_svg()}</div>
 <div class="dgw">{DG_B}{DG_A}{DG_C}</div>
 <ul class="small mute">
-<li><b>낱말:</b> <b>원본</b> = GPT로 그린 328장(이 연구의 기준). <b>{SAMPLE}</b> = 원본을 만들 때 참고로 넣은 수집 그림 82장(비공개).</li>
+<li><b>낱말:</b> <b>원본</b> = GPT로 그린 328장(이 연구의 기준). <b>{SAMPLE}</b> = 원본을 만들 때 참고로 넣은 수집 그림 82장.</li>
 <li><b>11개 카테고리:</b> 샘플의 색 특징을 계산하고 그림을 보고 나눴습니다. 분류 기준(인물 수 · 포즈 · 배경 · 소품 · 구도)으로 같은 카테고리 안의 유사도를 재는 검증을 진행하고 있습니다. 로컬(A-2)은 카테고리를 쓰지 않았고, 원본(B-2)과 로컬 + 화풍(A-5)이 같은 카테고리 화풍 이미지를 씁니다.</li>
 <li><b>1:1 비교:</b> 원본 · A-2 · A-5를 같은 자리(번호 · 캐릭터)끼리 견줍니다. 두 명 샘플 3장(537 · 557 · 573)은 원본이 자리마다 그 캐릭터를 앞에 두고 그렸지만 로컬은 짝마다 한 장이라, 이 12자리는 1:1이 아닙니다. 주요 통계는 1:1인 316자리로 냅니다.</li>
 <li><b>1월에 할 일(노트):</b> ① 두 명 샘플 12자리를 로컬 · 로컬 + 화풍으로 자리마다 다시 그려 1:1을 맞춤 ② 비율 보정을 서버 원래 막대 인형으로 다시 함(지난번 실험은 막대 인형을 바꿔 철회).</li>
