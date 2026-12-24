@@ -32,8 +32,8 @@ def proc(sid):
     for c, _ in CH:
         k = f"src_{sid}_{c}"; gj = G["jobs"].get(f"full_{sid}_{c}", {}); lj = L.get(k); sj = ST.get(k); sco = SC.get(k, {})
         d = {"gpt": {"prompt": gj.get("prompt", ""), "refs": [os.path.basename(r) for r in gj.get("refs", [])]}}
-        if lj: d["loc"] = {"prompt": lj["prompt"], "sec": float(lj["sec"]), "pair": lj["pair"], "refs": [os.path.basename(r) for r in lj.get("refs", [])]}
-        if sj: d["st"] = {"prompt": sj["prompt"], "sec": float(sj["sec"]), "pair": sj["pair"], "refs": [os.path.basename(r) for r in sj.get("refs", [])]}
+        if lj: d["loc"] = {"prompt": lj["prompt"], "sec": float(lj["sec"]), "size": lj.get("size"), "pair": lj["pair"], "refs": [os.path.basename(r) for r in lj.get("refs", [])]}
+        if sj: d["st"] = {"prompt": sj["prompt"], "sec": float(sj["sec"]), "size": sj.get("size") or (lj or {}).get("size"), "pair": sj["pair"], "refs": [os.path.basename(r) for r in sj.get("refs", [])]}
         d["score"] = {m: sco[m]["n"] for m in ("loc", "st") if isinstance(sco.get(m), dict) and "n" in sco[m]}
         # 정보가 사라진 곳(사실만): 장면 카드의 각도 · 옷 길이가 로컬 프롬프트에 남았나
         if lj:

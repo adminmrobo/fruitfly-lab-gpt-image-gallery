@@ -44,6 +44,31 @@ button.run{background:var(--ok);color:#fff;border-color:var(--ok);font-weight:60
 #exp h3{margin:0 0 6px;font-size:15px}#exp p{margin:6px 0}
 .legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mute);margin-top:6px}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+
+.part{font-size:19px;margin:26px 0 4px}.part small{font-size:13px;color:var(--mute);font-weight:400;margin-left:8px}
+.mach{display:grid;grid-template-columns:1.35fr 1fr;gap:14px;margin-top:10px}
+.fac{border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;background:#fff;transition:opacity .3s}
+.fac.off{opacity:.35}.fac h3{margin:0;font-size:16px}.fac .who{font-size:12px;color:var(--mute);margin-bottom:8px}
+.fac.loc{border-color:color-mix(in oklab,var(--loc) 45%,#fff)}.fac.gpt{border-color:color-mix(in oklab,var(--gpt) 45%,#fff)}
+.ph{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 10px}.ph span{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:2px 9px;color:var(--mute)}
+.ph span.on{background:var(--cur);color:#fff;border-color:var(--cur)}.ph span.ok{color:var(--fg);border-color:#bbb}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.disk,.vram{border:1px solid #ddd;border-radius:8px;padding:6px 8px}.disk b,.vram b{font-size:12px}
+.files{display:flex;flex-direction:column;gap:4px;margin-top:4px}.file{font-family:var(--mono);font-size:11px;border-radius:5px;padding:3px 6px;background:#f1f0ee;transition:all .3s}
+.file.up{opacity:.35}
+.vbar{position:relative;height:26px;background:#f1f0ee;border-radius:6px;overflow:hidden;margin-top:6px;border:1px solid #ddd}
+.vbar i{position:absolute;top:0;bottom:0;transition:all .4s;display:flex;align-items:center;justify-content:center;font-size:10px;color:#fff;font-family:var(--mono);white-space:nowrap;overflow:hidden}
+.vmeta{font-family:var(--mono);font-size:11px;color:var(--mute);margin-top:3px;display:flex;justify-content:space-between}
+.smw{margin-top:8px;font-size:12px;color:var(--mute)}.sm{display:grid;grid-template-columns:repeat(18,1fr);gap:3px;margin-top:4px}.sm i{height:14px;border-radius:2px;background:#e9e7e3;transition:background .12s}
+.sm i.h{background:var(--cur)}
+.gauge{display:flex;flex-wrap:wrap;gap:4px 16px;font-family:var(--mono);font-size:12px;color:var(--mute);margin-top:8px}.gauge b{color:var(--fg)}
+.cloud{position:relative;height:150px;border-radius:12px;background:#1d1b20;color:#bbb;display:flex;align-items:center;justify-content:center;flex-direction:column;overflow:hidden;margin:8px 0;font-size:13px}
+.cloud .q{position:absolute;font-size:22px;color:#555;animation:fl 3s infinite ease-in-out}
+.cloud.on .q{color:#ff922b}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.pkt{display:flex;flex-wrap:wrap;gap:4px}.pkt span{font-family:var(--mono);font-size:11px;background:#fff4e6;border:1px solid #ffd8a8;border-radius:5px;padding:2px 6px;transition:all .3s}
+.pkt span.go{transform:translateX(8px);opacity:.3}
+@media(max-width:900px){.mach{grid-template-columns:1fr}.row2{grid-template-columns:1fr}}
 ul.notes{font-size:13px;color:var(--mute);padding-left:18px}
 footer{max-width:1360px;margin:20px auto 40px;padding:0 28px;font-size:13px;color:var(--mute)}
 @media(max-width:1100px){.line{grid-template-columns:repeat(4,1fr)}}
@@ -66,17 +91,33 @@ footer{max-width:1360px;margin:20px auto 40px;padding:0 28px;font-size:13px;colo
 <div class="wrap">
 <div class="bar"><i id="prog"></i></div>
 <div class="status"><span>지금 단계 <b id="cur">대기</b></span><span>흐름 <b id="fl">–</b></span><span>자리 <b id="slot">–</b></span><span>실제 생성 시간 <b id="sec">–</b></span><span>경과(설명용) <b id="clk">0.0초</b></span></div>
+<h2 class="part">1부 · 기계 안에서 일어나는 일<small>고른 흐름의 기계가 켜집니다 · 아래 2부와 같은 시계로 움직임</small></h2>
+<div class="mach">
+<div class="fac loc" id="facL"><h3>내 책상 위 공장 — 로컬 GPU</h3><div class="who">NVIDIA GeForce RTX 5060 Ti 16GB · ComfyUI · Qwen-Image-2.1 (A-2 · A-5)</div>
+<div class="ph" id="phL"><span data-p="load">① 파일 올리기</span><span data-p="enc">② 글 · 참고 그림을 숫자로</span><span data-p="swap">③ 창고 바꾸기</span><span data-p="den">④ 잡음 걷기</span><span data-p="vae">⑤ 그림으로 풀기</span><span data-p="save">⑥ 저장</span></div>
+<div class="row2"><div class="disk"><b>디스크(모델 파일)</b><div class="files"><div class="file" id="fTE">글 이해 모델 Qwen3-VL 8B · 9.35GB</div><div class="file" id="fDM">그림 모델 Qwen-Image-2.1 · 7.26GB</div><div class="file" id="fVA">VAE(그림 풀기) · 0.68GB</div></div></div>
+<div class="vram"><b>그래픽 메모리(VRAM) 16GB</b><div class="vbar" id="vbar"></div><div class="vmeta" title="계산 중에 쓰는 메모리는 재지 않아 넣지 않았습니다"><span id="vuse">0.0 / 16 GB</span><span id="vnote">비어 있음</span></div></div></div>
+<div class="smw">작업대 — SM(연산 묶음) 36개 <span class="small">· 불빛은 바쁜 정도를 보여 주는 설명용</span><div class="sm" id="sm"></div></div>
+<div class="gauge"><span>단계 <b id="gStep">–</b></span><span>그림 크기 <b id="gSize">–</b></span><span>실제 생성 시간 <b id="gSec">–</b></span></div></div>
+<div class="fac gpt" id="facG"><h3>주문하는 큰 공장 — ChatGPT</h3><div class="who">GPT-6.2 Sol · ChatGPT ImageGen (원본 B-2)</div>
+<div class="ph" id="phG"><span data-p="up">① 보내기</span><span data-p="cloud">② 클라우드 안</span><span data-p="recv">③ 받기</span></div>
+<div class="small"><b>보낸 것</b> <span class="mute">(실제 첨부 그림 이름)</span></div><div class="pkt" id="pkt"></div>
+<div class="cloud" id="cloud"><span class="q" style="left:12%;top:18%">?</span><span class="q" style="left:80%;top:22%;animation-delay:.6s">?</span><span class="q" style="left:22%;top:66%;animation-delay:1.2s">?</span><span class="q" style="left:72%;top:64%;animation-delay:1.8s">?</span><b style="color:#fff">클라우드 안 · 공개되지 않음</b><span>서버 · GPU · 단계 수 · 걸린 시간 모두 알 수 없음</span></div>
+<div class="gauge"><span>생성 시간 <b>기록 없음</b></span><span>받은 그림 <b id="gRecv">–</b></span></div></div>
+</div>
+<h2 class="part">2부 · 어떤 자료가 어떤 순서로 들어갔나<small>샘플에서 결과까지 일곱 단계</small></h2>
 <div class="line" id="line"></div>
 <div class="lower">
 <div class="box"><h2>사건 로그</h2><div id="log"><div class="mute" style="cursor:default">▶ 실행을 누르면 사건이 시간순으로 쌓입니다. 줄을 누르면 해설이 열립니다.</div></div></div>
 <div class="box" id="exp"><h2>해설</h2><p class="mute">왼쪽 로그의 줄을 누르세요. 사실만 적습니다 — 실제 데이터(장면 카드 · 프롬프트 · 생성 로그 · 점수 파일)에서 읽은 값입니다.</p></div>
 </div>
 <div class="box" style="margin-top:16px"><h2>이 페이지를 읽는 법</h2><ul class="notes">
-<li><b>실사풍 작화 샘플</b>: 원본을 만들 때 참고로 넣은 그림 82장. 갤러리에는 싣지 않고, 1번 단계에는 실루엣 카드(서버 막대 인형을 X1 · X2 · X3가 대신 따라 한 그림)를 보여 줍니다.</li>
+<li><b>실사풍 작화 샘플</b>: 원본을 만들 때 참고로 넣은 그림 82장. 갤러리에는 싣지 않고, 2부 1번 단계에는 실루엣 카드(서버 막대 인형을 X1 · X2 · X3가 대신 따라 한 그림)를 보여 줍니다.</li>
 <li><b>원본(B-2)</b>은 GPT가 샘플과 카테고리 화풍 이미지를 참고 그림으로 직접 받아 그렸습니다. <b>로컬(A-2)</b>은 샘플을 장면 카드(글)와 막대 인형(그림)으로 바꿔 받았고, <b>로컬 + 화풍(A-5)</b>은 여기에 카테고리 화풍 이미지를 더 받았습니다. 각 단계의 첨부 그림 이름은 실제 작업 파일 그대로입니다.</li>
 <li><b>정보가 사라진 곳</b>: 장면 카드에는 있었는데 로컬 프롬프트에 옮겨지지 않은 값(카메라 각도 · 옷 길이)을 자동으로 찾아 표시합니다. 지금 페이지는 바로잡기 전 상태(실제로 돌린 프롬프트)를 그대로 보여 줍니다.</li>
-<li><b>6번 그리기</b> 화면은 완성 그림에 잡음을 섞었다가 걷어 내는 <b>설명용 애니메이션</b>입니다. 실제 중간 단계 그림이 아닙니다. 실제 생성 시간(초)은 로컬 생성 로그의 값이고, GPT는 시간 기록이 없습니다.</li>
-<li><b>7번 점수</b>는 원본(GPT)을 기준으로 잰 0~100 점수입니다(색 · 구도 · 포즈 · 배경). 계산 방법은 <a href="analysis.html">분석 페이지</a>에 있습니다. 두 명 샘플(537 · 557 · 573)은 로컬이 짝마다 한 장이라 1:1이 아닙니다.</li>
+<li><b>1부 기계</b>: 로컬 쪽의 파일 크기(막대는 올라간 모델 파일만 표시, 계산 중에 쓰는 메모리는 재지 않아 넣지 않음) · 그래픽 메모리 16GB · SM 36개 · 기본 25단계 · 그림 크기 · 실제 생성 시간은 실제 값입니다. 단계 사이의 시간 몫과 막대의 움직임은 설명용입니다. ChatGPT 쪽은 안이 공개되지 않아 보낸 것과 받은 것만 보여 줍니다.</li>
+<li><b>2부 6번 그리기</b> 화면은 완성 그림에 잡음을 섞었다가 걷어 내는 <b>설명용 애니메이션</b>입니다. 실제 중간 단계 그림이 아닙니다. 실제 생성 시간(초)은 로컬 생성 로그의 값이고, GPT는 시간 기록이 없습니다.</li>
+<li><b>2부 7번 점수</b>는 원본(GPT)을 기준으로 잰 0~100 점수입니다(색 · 구도 · 포즈 · 배경). 계산 방법은 <a href="analysis.html">분석 페이지</a>에 있습니다. 두 명 샘플(537 · 557 · 573)은 로컬이 짝마다 한 장이라 1:1이 아닙니다.</li>
 </ul></div>
 </div>
 <footer>글 · 안상선 ((주)M-Robo 대표) · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">저자 소개</a><br>형식 참고: 「"캐릭터 춤춰" GPU 시뮬레이터」(인퍼런스러닝 3주차). 데이터: data/proc/src_*.json(장면 카드 · 프롬프트 · 생성 시간 · 점수), 막대 인형 img/guide, 실루엣 카드 img/silh.</footer>
@@ -109,6 +150,15 @@ const EXP={
  draw:["그리기","확산 모델은 잡음에서 시작해 조금씩 잡음을 걷어 내며 그림을 만듭니다. 화면의 애니메이션은 완성 그림에 잡음을 섞었다가 걷어 내는 설명용이며 실제 중간 단계가 아닙니다. 로컬은 RTX 5060 Ti 16GB에서 Qwen-Image-2.1로 그렸고, 시간은 생성 로그의 값입니다."],
  draw_gpt:["그리기(GPT)","원본은 ChatGPT ImageGen(GPT-6.2 Sol)으로 그렸습니다. 생성 시간 기록은 없습니다."],
  result:["결과 · 1:1 점수","원본(GPT)과 같은 자리(번호 · 캐릭터)끼리 색 · 구도 · 포즈 · 배경을 0~100 점수로 쟀습니다. 계산 방법과 전체 통계는 분석 페이지에 있습니다."],
+ m_load:["파일 올리기","모델 파일 세 개(글 이해 모델 9.35GB · 그림 모델 7.26GB · VAE 0.68GB)를 합치면 약 17.3GB입니다. 그래픽 메모리는 16GB라 한 번에 다 올라가지 않습니다. 그래서 먼저 글 이해 모델부터 올립니다. 파일 크기는 회원님 서버에 설치한 파일 기준입니다."],
+ m_enc:["글 · 참고 그림을 숫자로","글 이해 모델(Qwen3-VL 8B)이 프롬프트와 참고 그림(얼굴 그림 · 막대 인형 · A-5는 화풍 이미지까지)을 읽고 그림 모델이 쓸 숫자 묶음으로 바꿉니다. 그림 모델은 글자를 직접 읽지 못하고 이 숫자만 봅니다."],
+ m_swap:["창고 바꾸기","16GB에 다 들어가지 않으므로, 할 일을 마친 글 이해 모델을 내리고 그림 모델을 올립니다. ComfyUI가 이 일을 자동으로 맡습니다. 화면의 순서와 시간 몫은 이해를 돕기 위한 설명용입니다."],
+ m_den:["잡음 걷기","그림 모델이 작은 잡음 덩어리(잠재 공간)에서 시작해 단계마다 잡음을 조금씩 걷어 냅니다. qwen_local.py 2.1의 기본 설정은 25단계 · cfg 1 · euler입니다. 이 작업대(SM, 연산 묶음)가 가장 바쁜 구간이고, 걸린 시간 대부분이 여기서 나옵니다. RTX 5060 Ti는 SM이 36개입니다."],
+ m_vae:["그림으로 풀기","잡음을 다 걷은 숫자 묶음은 아직 그림이 아닙니다. VAE(0.68GB)가 이 묶음을 실제 픽셀 그림(대부분 1024×1536)으로 풀어 냅니다."],
+ m_save:["저장","완성 그림을 파일로 저장하고 생성 로그에 걸린 시간(초)과 시드를 적습니다. 2부의 '실제 생성 시간'이 이 로그의 값입니다."],
+ g_up:["보내기","ChatGPT에 프롬프트와 참고 그림을 보냈습니다. 원본은 샘플 그림 자체와 카테고리 화풍 이미지, 얼굴 그림을 직접 받았습니다. 로컬처럼 장면 카드나 막대 인형으로 바꾸지 않았습니다."],
+ g_cloud:["클라우드 안 · 공개되지 않음","GPT-6.2 Sol이 어떤 서버와 GPU에서, 몇 단계로, 얼마나 걸려 그렸는지는 공개되지 않았고 우리 기록에도 없습니다. 그래서 이 상자는 일부러 비워 둡니다. 원본은 과정을 들여다볼 수 없고, 로컬은 과정을 모두 보고 고칠 수 있다는 점이 이 연구에서 두 흐름을 나란히 두는 까닭입니다."],
+ g_recv:["받기","완성 그림 한 장을 받았습니다. 이 그림이 이 연구의 원본(기준)입니다."],
  result_gpt:["원본 완성","이 그림이 이 연구의 원본(기준)입니다. 로컬 A-2 · A-5는 이 그림과 같은 자리끼리 비교합니다."]};
 let P=null,flow="loc",ch="haru",spd=1,t=0,run=false,last=0,timeline=[],logged=new Set(),noise=null,img=new Image();
 const $=s=>document.querySelector(s);
@@ -143,7 +193,7 @@ function setup(){
  const x=d()[flow];$("#sec").textContent=flow==="gpt"?"기록 없음":(x?x.sec.toFixed(1)+"초":"–");
  reset();
 }
-function reset(){t=0;logged=new Set();$("#log").innerHTML="";document.querySelectorAll(".stn").forEach(e=>{e.classList.remove("act","done","warn");if(!e.classList.contains("skip")){const v=e.querySelector(".vis");v.innerHTML="";delete v.dataset.done}});$("#exp").innerHTML='<h2>해설</h2><p class="mute">▶ 실행을 누르면 단계마다 사건이 쌓입니다. 줄을 누르면 해설이 열립니다.</p>';render()}
+function reset(){t=0;if(P)mInit();logged=new Set();$("#log").innerHTML="";document.querySelectorAll(".stn").forEach(e=>{e.classList.remove("act","done","warn");if(!e.classList.contains("skip")){const v=e.querySelector(".vis");v.innerHTML="";delete v.dataset.done}});$("#exp").innerHTML='<h2>해설</h2><p class="mute">▶ 실행을 누르면 단계마다 사건이 쌓입니다. 줄을 누르면 해설이 열립니다.</p>';render()}
 function tick(now){if(!run)return;t+=(now-last)/1000*spd;last=now;if(t>=total()){t=total();run=false}render();if(run)requestAnimationFrame(tick)}
 function log(key,txt,kind,exp){if(logged.has(key))return;logged.add(key);const el=document.createElement("div");el.innerHTML=`<span class="t">${t.toFixed(1)}s</span><span class="${kind||""}">${txt}</span>`;el.onclick=()=>{document.querySelectorAll("#log div").forEach(x=>x.classList.remove("sel"));el.classList.add("sel");show(exp)};$("#log").appendChild(el);$("#log").scrollTop=1e6;if(kind==="w"||!$("#log .sel"))el.click()}
 function show(k){const e=EXP[k];if(!e)return;$("#exp").innerHTML=`<h2>해설</h2><h3>${e[0]}</h3><p>${e[1]}</p>`}
@@ -188,13 +238,40 @@ function denoise(c,p){const g=c.getContext("2d"),W=c.width,H=c.height;if(!img.co
  const n=document.createElement("canvas");n.width=W;n.height=H;n.getContext("2d").putImageData(noise,0,0);
  g.globalAlpha=(1-s)**1.3;g.drawImage(n,0,0);g.globalAlpha=1;
  g.fillStyle="rgba(0,0,0,.55)";g.fillRect(0,H-20,W,20);g.fillStyle="#fff";g.font="12px monospace";g.fillText(`단계 ${Math.round(s*steps)}/${steps} (설명용)`,6,H-6)}
+// 1부: 기계 — 2부 시계에 맞춰 단계를 나눔(시간 몫은 설명용)
+const SMS=36;function mInit(){const g=$("#sm");if(!g.children.length)g.innerHTML="<i></i>".repeat(SMS);
+ const x=d()[flow],loc=flow!=="gpt";$("#facL").classList.toggle("off",!loc);$("#facG").classList.toggle("off",loc);
+ $("#gSize").textContent=loc&&x&&x.size?x.size.replace("x","×"):"–";$("#gSec").textContent=loc&&x?x.sec.toFixed(1)+"초 (로그)":"–";
+ $("#pkt").innerHTML=(d().gpt.refs||[]).map(r=>`<span>${esc(r)}</span>`).join("")+'<span>프롬프트</span>';$("#gRecv").textContent="–"}
+function seg(id){return timeline.find(s=>s.id===id)}
+function mPhase(){const pr=seg("prompt"),dr=seg("draw"),rs=seg("result");if(!pr)return["",0];
+ if(flow==="gpt"){if(t<pr.start)return["",0];if(t<pr.end)return["up",(t-pr.start)/(pr.end-pr.start)];if(t<dr.end)return["cloud",(t-dr.start)/(dr.end-dr.start)];return["recv",1]}
+ if(t<pr.start)return["load",t/pr.start];if(t<pr.end)return["enc",(t-pr.start)/(pr.end-pr.start)];
+ const k=(t-dr.start)/(dr.end-dr.start);if(t<dr.end){if(k<.15)return["swap",k/.15];if(k<.9)return["den",(k-.15)/.75];return["vae",(k-.9)/.1]}return["save",1]}
+const ORDER={load:0,enc:1,swap:2,den:3,vae:4,save:5,up:0,cloud:1,recv:2};
+function mRender(){const [ph,k]=mPhase(),cur=getComputedStyle(document.documentElement).getPropertyValue("--cur");
+ const box=flow==="gpt"?"#phG":"#phL";document.querySelectorAll(box+" span").forEach(e=>{const o=ORDER[e.dataset.p];e.classList.toggle("on",e.dataset.p===ph);e.classList.toggle("ok",ph&&o<ORDER[ph])});
+ if(flow==="gpt"){$("#cloud").classList.toggle("on",ph==="cloud");document.querySelectorAll("#pkt span").forEach((e,i)=>e.classList.toggle("go",ph==="up"&&k>i/8||ph==="cloud"||ph==="recv"));
+  if(ph==="recv")$("#gRecv").textContent="원본 1장";
+  if(ph)log("m_"+ph,{up:"보내기 · 참고 그림 "+d().gpt.refs.length+"장과 프롬프트",cloud:"클라우드 안 · 서버 · GPU · 단계 수 공개되지 않음",recv:"원본 그림 1장 받음"}[ph],"","g_"+ph);return}
+ // 로컬: VRAM 막대
+ const B=[];let te=0,dm=0,va=0;
+ if(ph==="load"){te=9.35*Math.min(1,k*1.2)}else if(ph==="enc"){te=9.35}else if(ph==="swap"){te=9.35*(1-k);dm=7.26*k}else if(ph==="den"){dm=7.26}else if(ph==="vae"){dm=7.26;va=.68}else if(ph==="save"){dm=7.26;va=.68}
+ let x0=0;const add=(v,c,l)=>{if(v>.01){B.push(`<i style="left:${x0/16*100}%;width:${v/16*100}%;background:${c}">${v>2?l:""}</i>`);x0+=v}};
+ add(te,"#868e96","글 이해 "+te.toFixed(1)+"GB");add(dm,cur,"그림 모델 "+dm.toFixed(1)+"GB");add(va,"#2f9e44","VAE");
+ $("#vbar").innerHTML=B.join("");$("#vuse").textContent="모델 파일 "+(te+dm+va).toFixed(1)+" / 16 GB";
+ $("#vnote").textContent={load:"글 이해 모델 올리는 중",enc:"글 · 그림 읽는 중",swap:"글 이해 모델 내리고 그림 모델 올림",den:"잡음 걷는 중",vae:"그림으로 푸는 중",save:"저장 끝"}[ph]||"비어 있음";
+ $("#fTE").classList.toggle("up",te>.01);$("#fDM").classList.toggle("up",dm>.01);$("#fVA").classList.toggle("up",va>.01);
+ const busy=ph==="den"?.85:ph==="enc"?.45:ph==="vae"?.3:0;document.querySelectorAll("#sm i").forEach(e=>e.classList.toggle("h",Math.random()<busy));
+ $("#gStep").textContent=ph==="den"?`${Math.min(25,Math.floor(k*25)+1)} / 25 (기본값)`:ph==="vae"||ph==="save"?"25 / 25":"–";
+ if(ph)log("m_"+ph,{load:"VRAM · 글 이해 모델 9.35GB 올림 (세 파일 17.3GB > 16GB)",enc:"글 이해 모델이 프롬프트와 참고 그림을 숫자로 바꿈",swap:"VRAM · 글 이해 모델 내리고 그림 모델 7.26GB 올림",den:"잡음 걷기 시작 · 25단계(기본값) · SM 36개 작업",vae:"VAE 0.68GB로 그림 풀기 · "+(d()[flow]&&d()[flow].size||""),save:"저장 · 생성 로그 "+(d()[flow]?d()[flow].sec.toFixed(1)+"초":"")}[ph],"","m_"+ph)}
 function render(){
  $("#prog").style.width=(total()?t/total()*100:0)+"%";$("#clk").textContent=t.toFixed(1)+"초";
  let cur="대기";
  for(const seg of timeline){const el=$("#s_"+seg.id);
   if(t>=seg.start&&(t<seg.end||(t>=total()&&seg.end===total()&&false))){el.classList.add("act");el.classList.remove("done");cur=STN.find(x=>x.id===seg.id).t;paint(seg.id,(t-seg.start)/(seg.end-seg.start))}
   else if(t>=seg.end){el.classList.remove("act");el.classList.add("done");paint(seg.id,1)}}
- if(t>=total()&&total())cur="완료";$("#cur").textContent=cur;
+ if(t>=total()&&total())cur="완료";$("#cur").textContent=cur;if(P)mRender();
  if(flow==="loc"&&t>=total()&&total())log("style_no","참고: A-2는 카테고리 화풍 이미지를 받지 않았음","","style_no");
 }
 // 시작: 주소(#번호-캐릭터-흐름) 또는 첫 샘플
