@@ -336,6 +336,16 @@ def avg_palette(gid):
 
 
 # ---------- 목록 ----------
+def silh_strip():
+    """맨 위 실루엣 카드: 샘플 82장의 포즈 · 인물 수 · 대표색만 보여 주는 시각용 카드(샘플 그림 자체는 싣지 않음)"""
+    rows = []
+    for g, v in D["groups"].items():
+        cards = "".join(f'<a href="src/src_{s}.html" title="src_{s} 구조 분해 보기"><img src="img/silh/src_{s}.webp" alt="src_{s} 실루엣 카드" loading="lazy"><span>{s}</span></a>' for s in sorted(v["members"]))
+        rows.append(f'<div class="sr"><a class="sg" href="#{g}"><span class="pid">{g}</span>{E(v["name"])}<small>{len(v["members"])}장</small></a><div class="sc">{cards}</div></div>')
+    return f'''<section class="silh"><h2 class="sh">{SAMPLE} 82장 — 실루엣 카드로 한눈에</h2>
+<p class="small mute">샘플 그림은 싣지 않고, 서버의 원래 막대 인형(로컬이 받은 포즈 가이드)을 굵게 칠한 실루엣에 X1 · X2 · X3가 대신 서서 포즈와 인물 수를 보여 줍니다. 바탕 띠는 샘플의 대표색 다섯 가지를 차지한 비율만큼 칠했습니다. 카테고리 이름을 누르면 그 카테고리로, 카드를 누르면 그 번호의 구조 분해로 갑니다. 보여 주기 위한 카드이며 점수 계산에는 쓰지 않습니다.</p>
+{"".join(rows)}</section>'''
+
 def build_index():
     G = D["groups"]
     tabs = '<button class="tab on" data-g="all">전체</button>' + "".join(
@@ -366,6 +376,7 @@ def build_index():
 <p class="lede">{SAMPLE} 82장의 구도 · 포즈 · 배경 · 화풍은 살리고, 인물만 연구실이 저작권을 가진 캐릭터 네 명(하루 · 시아 · 모아 · 작화선생)으로 바꿔 그린 기록입니다. <b>GPT</b>로 그린 328장을 이 연구의 <b>원본(기준)</b>으로 삼고, 같은 샘플을 <b>로컬(A-2)</b>과 <b>로컬 + 화풍(A-5)</b>으로 다시 그려 자리마다 1:1로 견줍니다. {SAMPLE}은 싣지 않습니다.</p>
 <div class="stats"><div><b>82</b>{SAMPLE}</div><div><b>11</b>카테고리</div><div><b>44</b>화풍 이미지(GPT)</div><div><b>328</b>원본(GPT)</div><div><b>322</b>로컬 A-2</div><div><b>322</b>로컬 + 화풍 A-5</div><div><b>1,016</b>그림 모두</div></div>
 <p class="by">{AUTHOR}</p></header>
+{silh_strip()}
 <section class="dgs"><h2 class="sh">연구 구조 — 원본 만들기와 1:1 비교</h2>
 <div class="dg">{overview_svg()}</div>
 <div class="dgw">{DG_B}{DG_A}{DG_C}</div>
