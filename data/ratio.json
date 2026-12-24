@@ -1255,6 +1255,34 @@
 "tries": [
 {
 "try": 1,
+"seed": 245906056,
+"sec": 114.6,
+"head_sh_server": 0.755,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 2,
+"seed": 1833531489,
+"sec": 141.9,
+"head_sh_server": 0.791,
+"verdict": "머리 작음",
+"chosen": false
+},
+{
+"try": 3,
+"seed": 415932023,
+"sec": 132.7,
+"head_sh_server": 0.903,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": "배경이 사라짐",
+"tries_before_redo": [
+{
+"try": 1,
 "seed": 175014651,
 "sec": 100.8,
 "head_sh_server": 0.752,
@@ -1270,9 +1298,7 @@
 "chosen": true
 }
 ],
-"defect": "배경이 사라짐",
-"redo_of_defect": null,
-"yolo_head_sh": 1.031,
+"yolo_head_sh": 1.059,
 "gallery_keys": [
 "src_516_moa"
 ]
@@ -1407,6 +1433,18 @@
 "tries": [
 {
 "try": 1,
+"seed": 2062059460,
+"sec": 127.0,
+"head_sh_server": 0.974,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": "배경이 사라짐",
+"tries_before_redo": [
+{
+"try": 1,
 "seed": 223513487,
 "sec": 77.3,
 "head_sh_server": 0.991,
@@ -1414,9 +1452,7 @@
 "chosen": true
 }
 ],
-"defect": "배경이 사라짐",
-"redo_of_defect": null,
-"yolo_head_sh": 1.057,
+"yolo_head_sh": 1.013,
 "gallery_keys": [
 "src_520_moa"
 ]
@@ -2855,6 +2891,18 @@
 "tries": [
 {
 "try": 1,
+"seed": 592059122,
+"sec": 102.0,
+"head_sh_server": 0.882,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": "포즈 가이드가 그림에 그려짐",
+"tries_before_redo": [
+{
+"try": 1,
 "seed": 1324456672,
 "sec": 73.7,
 "head_sh_server": 1.138,
@@ -2862,9 +2910,7 @@
 "chosen": true
 }
 ],
-"defect": "포즈 가이드가 그림에 그려짐",
-"redo_of_defect": null,
-"yolo_head_sh": 1.133,
+"yolo_head_sh": 1.016,
 "gallery_keys": [
 "src_542_teacher"
 ]
@@ -3307,6 +3353,18 @@
 "tries": [
 {
 "try": 1,
+"seed": 843273365,
+"sec": 115.0,
+"head_sh_server": 0.845,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": "배경이 사라짐",
+"tries_before_redo": [
+{
+"try": 1,
 "seed": 714354154,
 "sec": 75.6,
 "head_sh_server": 0.828,
@@ -3314,9 +3372,7 @@
 "chosen": true
 }
 ],
-"defect": "배경이 사라짐",
-"redo_of_defect": null,
-"yolo_head_sh": 1.088,
+"yolo_head_sh": 1.064,
 "gallery_keys": [
 "src_548_sia"
 ]
@@ -3585,6 +3641,18 @@
 "tries": [
 {
 "try": 1,
+"seed": 1839067057,
+"sec": 128.8,
+"head_sh_server": 0.948,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": "배경이 사라짐",
+"tries_before_redo": [
+{
+"try": 1,
 "seed": 1185898530,
 "sec": 78.4,
 "head_sh_server": 0.988,
@@ -3592,9 +3660,7 @@
 "chosen": true
 }
 ],
-"defect": "배경이 사라짐",
-"redo_of_defect": null,
-"yolo_head_sh": 1.014,
+"yolo_head_sh": 1.054,
 "gallery_keys": [
 "src_553_haru"
 ]
@@ -3820,6 +3886,18 @@
 "tries": [
 {
 "try": 1,
+"seed": 66002633,
+"sec": 146.1,
+"head_sh_server": 0.977,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": "인물 중복",
+"tries_before_redo": [
+{
+"try": 1,
 "seed": 2121156206,
 "sec": 130.2,
 "head_sh_server": 1.068,
@@ -3827,9 +3905,7 @@
 "chosen": true
 }
 ],
-"defect": "인물 중복",
-"redo_of_defect": null,
-"yolo_head_sh": 1.16,
+"yolo_head_sh": 1.136,
 "gallery_keys": [
 "src_557_moa",
 "src_557_teacher"
@@ -5213,6 +5289,18 @@
 "tries": [
 {
 "try": 1,
+"seed": 2115662743,
+"sec": 136.5,
+"head_sh_server": 1.065,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": "배경이 사라짐",
+"tries_before_redo": [
+{
+"try": 1,
 "seed": 69002234,
 "sec": 87.7,
 "head_sh_server": 0.956,
@@ -5220,9 +5308,7 @@
 "chosen": true
 }
 ],
-"defect": "배경이 사라짐",
-"redo_of_defect": null,
-"yolo_head_sh": 1.043,
+"yolo_head_sh": 1.035,
 "gallery_keys": [
 "src_577_haru"
 ]
@@ -5429,6 +5515,18 @@
 "tries": [
 {
 "try": 1,
+"seed": 1628795690,
+"sec": 138.1,
+"head_sh_server": 0.953,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": "배경이 사라짐",
+"tries_before_redo": [
+{
+"try": 1,
 "seed": 398270280,
 "sec": 84.8,
 "head_sh_server": 0.845,
@@ -5436,9 +5534,7 @@
 "chosen": true
 }
 ],
-"defect": "배경이 사라짐",
-"redo_of_defect": null,
-"yolo_head_sh": 1.117,
+"yolo_head_sh": 1.305,
 "gallery_keys": [
 "src_580_haru"
 ]
@@ -5689,6 +5785,18 @@
 "tries": [
 {
 "try": 1,
+"seed": 1060220413,
+"sec": 125.9,
+"head_sh_server": 0.827,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": "배경이 사라짐",
+"tries_before_redo": [
+{
+"try": 1,
 "seed": 1643193825,
 "sec": 86.1,
 "head_sh_server": 1.359,
@@ -5704,9 +5812,7 @@
 "chosen": true
 }
 ],
-"defect": "배경이 사라짐",
-"redo_of_defect": null,
-"yolo_head_sh": 0.963,
+"yolo_head_sh": 0.941,
 "gallery_keys": [
 "src_584_moa"
 ]
@@ -5931,6 +6037,18 @@
 "tries": [
 {
 "try": 1,
+"seed": 1292590017,
+"sec": 137.7,
+"head_sh_server": 1.164,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": "배경이 사라짐(엷어짐)",
+"tries_before_redo": [
+{
+"try": 1,
 "seed": 1032627632,
 "sec": 86.2,
 "head_sh_server": 0.896,
@@ -5938,15 +6056,25 @@
 "chosen": true
 }
 ],
-"defect": "배경이 사라짐(엷어짐)",
-"redo_of_defect": null,
-"yolo_head_sh": 1.073,
+"yolo_head_sh": 1.098,
 "gallery_keys": [
 "src_587_teacher"
 ]
 },
 "rt_588_haru": {
 "tries": [
+{
+"try": 1,
+"seed": 1108697361,
+"sec": 136.2,
+"head_sh_server": 0.867,
+"verdict": "통과",
+"chosen": true
+}
+],
+"defect": null,
+"redo_of_defect": "배경이 사라짐",
+"tries_before_redo": [
 {
 "try": 1,
 "seed": 1688046176,
@@ -5964,9 +6092,7 @@
 "chosen": true
 }
 ],
-"defect": "배경이 사라짐",
-"redo_of_defect": null,
-"yolo_head_sh": 0.873,
+"yolo_head_sh": 0.883,
 "gallery_keys": [
 "src_588_haru"
 ]

@@ -36,6 +36,8 @@ def main(out, logp, yolop, redo=None):
             use = "rx" + k[2:]
         d["defect"] = DEFECT.get(k) if use == k else None
         d["redo_of_defect"] = DEFECT.get(k) if use != k else None
+        if use != k and use in R:  # 다시 그린 작업: 시도 기록을 rx_ 기록으로 바꾸고, 앞 기록은 따로 둔다
+            d["tries_before_redo"] = d["tries"]; d["tries"] = R[use]["tries"]
         y = Y.get(use) or {}
         d["yolo_head_sh"] = (y.get("m") or {}).get("head_sh") if (y.get("m") or {}).get("ok") else None
         d["gallery_keys"] = gkeys(k)

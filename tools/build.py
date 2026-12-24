@@ -104,6 +104,9 @@ def rt_meta(sid, c):
         return f'<b style="color:#c92a2a">결함({E(d["defect"])}) — 다시 그리는 중</b>'
     t = d["tries"]; fin = next(x for x in t if x["chosen"])
     hs = d.get("yolo_head_sh")
+    if d.get("redo_of_defect"):  # 결함으로 다시 그린 자리
+        return (f'rx{E(k[2:])} · 처음 결함({E(d["redo_of_defect"])})을 고쳐 다시 그림 · 시도 {len(t)}번'
+                + (f' · 머리/어깨 {hs:.2f}' if hs else '') + f' · 시드 {fin["seed"]}')
     return (f'{E(k)} · 시도 {len(t)}번' + (f' · 머리/어깨 {hs:.2f}' if hs else '') + f' · 시드 {fin["seed"]}'
             + (' (보정 전과 같음)' if fin["try"] == 1 else ' (다시 그림 · 시드 다름)'))
 

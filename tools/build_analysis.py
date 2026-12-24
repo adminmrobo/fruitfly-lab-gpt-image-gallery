@@ -379,6 +379,11 @@ def ratio_html():
         if d["defect"]:
             defs[d["defect"].split("(")[0]].append(k[3:])
     dtr = "".join(f"<tr><td>{E(t)}</td><td>{' · '.join(v)}</td></tr>" for t, v in defs.items())
+    # 다시 그린 작업: 첫 결함 유형, 다시 그릴 때 시도 횟수, 다시 잰 머리/어깨
+    redo = {k: d for k, d in RT.items() if d.get("redo_of_defect")}
+    rtr = "".join(f'<tr><td>{E(d["redo_of_defect"].split("(")[0])}</td><td>{k[3:]}</td><td>{len(d["tries"])}번</td>'
+                  f'<td>{"—" if d["yolo_head_sh"] is None else f"{d['yolo_head_sh']:.3f}"}{"" if d["yolo_head_sh"] is None or .8 <= d["yolo_head_sh"] <= 1.3 else " (기준 밖)"}</td></tr>'
+                  for k, d in sorted(redo.items(), key=lambda x: x[1]["redo_of_defect"]))
     rk = {g: k for k, d in RT.items() for g in d["gallery_keys"]}
     drop = sorted([(S[k]["rt"]["n"]["pose"] - S[k]["st"]["n"]["pose"], k) for k in S
                    if "rt" in S[k] and "pose" in S[k]["rt"]["n"] and "pose" in S[k]["st"]["n"] and k.split("_")[1] in miss])[:2]
@@ -393,20 +398,20 @@ def ratio_html():
     return f'''<h3>비율 보정 — 전체 {n_job}작업(328자리)</h3>
 <p>머리 점이 빠진 원본 59장의 가이드에 어깨 위치로 머리를 어림해 넣고(연회색 타원), 모든 작업에 "가이드의 머리 = 성인 머리 크기(키의 약 1/7)" 문장을 더했습니다. 그린 뒤 머리/어깨를 재서 0.80~1.30을 벗어나면 "머리를 더 작게/크게" 문장과 새 시드로 다시 그렸습니다(최대 3번). 처음에 가이드 없이 그렸던 529 · 549도 이번에는 가이드를 넣었습니다. 프롬프트 나머지 · 화풍 이미지 · 첫 시드는 로컬 + 화풍과 같습니다.</p>
 <table class="tb"><tr><td>한 번에 통과 · 두 번 · 세 번</td><td>{tries[1]} · {tries[2]} · {tries[3]}작업 (시도 모두 {sum(k*v for k, v in tries.items())}번, {hours:.1f}시간)</td></tr>
-<tr><td>머리/어깨를 잴 수 있었던 자리(결함 제외 {n_slot}자리)</td><td>로컬 + 화풍 {st_meas} → 비율 보정 <b>{rt_meas}</b></td></tr>
+<tr><td>머리/어깨를 잴 수 있었던 자리({"결함 제외 " if n_def else ""}{n_slot}자리)</td><td>로컬 + 화풍 {st_meas} → 비율 보정 <b>{rt_meas}</b></td></tr>
 <tr><td>기준 0.80~1.30 통과(둘 다 잰 {len(both)}자리, 같은 YOLO11로 잼)</td><td>로컬 + 화풍 {pb} ({pb/len(both)*100:.0f}%) → 비율 보정 <b>{pa} ({pa/len(both)*100:.0f}%)</b></td></tr>
-<tr><td>결함으로 다시 그리는 중</td><td>{n_def}작업 — 아래 표</td></tr></table>
+<tr><td>결함이 나와 다시 그린 작업</td><td>{len(redo)}작업 — 아래 표{f" · 아직 결함 {n_def}작업" if n_def else ""}</td></tr></table>
 <p><b>머리 크기는 확실히 고쳐졌습니다.</b> 그런데 GPT 완성본과 견준 다른 항목은 같은 자리에서 이렇게 바뀌었습니다(비율 보정 − 로컬 + 화풍, 눈금 점수).</p>
 <table class="tb"><thead><tr><th>항목</th><th>자리 (원본)</th><th>평균 차이 [원본 단위 95% 구간]</th><th>원본 단위 p</th><th>Holm 보정 p</th></tr></thead>{tr}</table>
-<p class="small mute">같은 원본의 네 캐릭터는 서로 닮으므로 원본 82장을 단위로 셈했습니다(원본 단위 붓스트랩 4,000번, 원본 평균의 윌콕슨 부호순위 검정, 다섯 항목 Holm 보정). 결함 12자리는 뺐습니다.</p>
+<p class="small mute">같은 원본의 네 캐릭터는 서로 닮으므로 원본 82장을 단위로 셈했습니다(원본 단위 붓스트랩 4,000번, 원본 평균의 윌콕슨 부호순위 검정, 다섯 항목 Holm 보정). 결함으로 다시 그린 자리는 다시 그린 그림으로 셈했습니다.</p>
 <h4>어디서 떨어졌나 — 포즈 · 구도 차이를 나눠 보기</h4>
 <table class="tb"><thead><tr><th>묶음</th><th>크기</th><th>포즈 [95% 구간]</th><th>구도 [95% 구간]</th></tr></thead>{"".join(sp)}</table>
 <ul><li><b>비율과 포즈를 맞바꾼 결과입니다.</b> 머리 크기 통과율은 {pb/len(both)*100:.0f}% → {pa/len(both)*100:.0f}%로 올랐지만, 포즈와 구도는 GPT 완성본에서 더 멀어졌습니다.</li>
 <li><b>떨어진 곳은 머리를 어림해 넣은 원본 59장입니다.</b> 머리 점이 원래 있던 23장에서는 포즈가 오히려 조금 나아졌습니다. 보정 전과 같은 시드로 첫 시도에 통과한 그림에서도 똑같이 떨어지므로, 시드가 아니라 <b>어림으로 채운 머리가 들어간 가이드</b>가 원인으로 보입니다.</li>
 <li>① 원본 분석에서 사라진 정보(머리 점)를 뒤에서 어림으로 채우면, 비율은 맞출 수 있어도 원래 자세에서는 멀어진다는 뜻입니다. 10장의 "앞 단계에서 사라진 정보는 뒤에서 되살리기 어렵다"를 받치는 결과입니다.</li></ul>
-<h4>결함으로 빼고 다시 그리는 {n_def}작업</h4>
-<table class="tb small"><thead><tr><th>결함</th><th>작업</th></tr></thead>{dtr}</table>
-<p class="small mute">배경이 사라진 결함이 로컬 + 화풍(4자리)보다 많습니다. 새 가이드가 흰 바탕 그림이라는 점, 화풍 카드의 "흰/단순한 배경" 구절이 장면 배경과 한 줄에서 부딪히는 점(553 하루 · 587 작화선생)을 살폈지만, 결함 9장 중 그 구절이 든 것은 2장뿐이라 원인을 확정하지 못했습니다. 다시 그린 그림이 오면 이 자리를 채웁니다.</p>
+<h4>결함이 나와 다시 그린 {len(redo)}작업</h4>
+<table class="tb small"><thead><tr><th>처음 결함</th><th>작업</th><th>다시 그릴 때 시도</th><th>머리/어깨(YOLO11)</th></tr></thead>{rtr}</table>
+<p class="small mute">처음 전체판에서는 배경이 사라진 결함이 로컬 + 화풍(4자리)보다 많았습니다(9작업). 다시 그릴 때는 프롬프트의 배경 줄을 "Background (important)"로 앞세우고, "참고 그림과 가이드의 흰 바탕은 배경이 아니다"라는 문장을 더했습니다. 553 하루 · 587 작화선생은 화풍 카드의 흰 바탕 구절도 뺐습니다. 다시 그린 9장 모두 장면 배경이 살아났습니다. 그래서 <b>흰 바탕의 가이드 · 참고 그림을 배경으로 읽은 것</b>이 원인이었을 가능성이 큽니다(문장 하나만 바꾼 비교는 아니어서 확정은 아닙니다). 542 작화선생은 가이드를 빼서 막대 인형이 사라졌고, 557 모아 · 작화선생은 "정확히 두 사람" 문장으로 중복이 사라졌습니다. 557은 그림 왼쪽 가장자리에 약한 번짐이 남았습니다.{"" if not n_def else "<br>아직 남은 결함: " + dtr}</p>
 <h4>그림으로 보기 — 왼쪽부터 GPT · 로컬 + 화풍 · 비율 보정(뼈대 겹침)</h4>{ex}'''
 
 def fail_html():
