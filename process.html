@@ -1,0 +1,205 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>그림 한 장이 만들어지는 길 — 원본(GPT) · 로컬 · 로컬 + 화풍 과정 시뮬레이터</title>
+<style>
+:root{--bg:#ffffff;--panel:#fff;--fg:#1d1b20;--mute:#77727b;--line:#e2ded8;--gpt:#e8590c;--loc:#2b6cb0;--st:#6741d9;--warn:#c92a2a;--ok:#2f9e44;--mono:ui-monospace,"JetBrains Mono",monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,"IBM Plex Sans KR",sans-serif;font-size:15px;line-height:1.55}
+a{color:#1971c2}.mute{color:var(--mute)}.small{font-size:13px}
+.wrap{max-width:1360px;margin:0 auto;padding:24px 28px}
+h1{font-size:28px;line-height:1.25;margin:6px 0 8px}.eyebrow{font-family:var(--mono);font-size:12px;color:var(--mute);letter-spacing:.06em}
+.lede{color:var(--mute);max-width:900px;margin:0 0 6px}
+.ctl{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.ctl .in{max-width:1360px;margin:0 auto;padding:10px 28px;display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}
+button,select{font:inherit;font-size:14px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 13px;cursor:pointer;color:var(--fg)}
+select{border-radius:8px;max-width:46vw}
+button.on{background:var(--fg);color:#fff;border-color:var(--fg)}
+button.run{background:var(--ok);color:#fff;border-color:var(--ok);font-weight:600}
+.grp{display:flex;flex-wrap:wrap;gap:4px;align-items:center;max-width:100%}.lab{font-size:12px;color:var(--mute);margin-right:2px}
+.flow button[data-f=gpt].on{background:var(--gpt);border-color:var(--gpt)}.flow button[data-f=loc].on{background:var(--loc);border-color:var(--loc)}.flow button[data-f=st].on{background:var(--st);border-color:var(--st)}
+.chip img{width:22px;height:22px;border-radius:50%;vertical-align:middle;margin:-3px 5px -3px -6px;object-fit:cover}
+.bar{height:6px;background:#eee;border-radius:3px;overflow:hidden;margin:14px 0 4px}.bar i{display:block;height:100%;width:0;background:var(--fg);transition:width .1s linear}
+.status{display:flex;flex-wrap:wrap;gap:6px 22px;font-family:var(--mono);font-size:13px;color:var(--mute)}.status b{color:var(--fg)}
+.line{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin-top:14px}
+.stn{position:relative;border:1.5px solid var(--line);border-radius:12px;padding:10px 10px 12px;background:#fff;min-height:300px;transition:all .25s;display:flex;flex-direction:column}
+.stn .n{font-family:var(--mono);font-size:12px;color:var(--mute)}.stn h3{font-size:15px;margin:2px 0 2px}.stn .sub{font-size:12px;color:var(--mute);min-height:34px}
+.stn .vis{flex:1;display:flex;align-items:center;justify-content:center;margin-top:6px;min-height:170px}
+.stn .vis img,.stn canvas{max-width:100%;max-height:220px;border-radius:8px;display:block}
+.stn.skip{opacity:.38;border-style:dashed}.stn.skip .vis{font-size:13px;color:var(--mute);text-align:center}
+.stn.act{border-color:var(--cur);box-shadow:0 0 0 4px color-mix(in oklab,var(--cur) 22%,transparent);transform:translateY(-3px)}
+.stn.done{border-color:color-mix(in oklab,var(--cur) 55%,#fff)}
+.stn.done::after{content:"✓";position:absolute;top:8px;right:10px;color:var(--cur);font-weight:700}
+.stn.warn::before{content:"정보가 사라진 곳";position:absolute;top:-10px;left:10px;background:var(--warn);color:#fff;font-size:11px;padding:1px 8px;border-radius:999px}
+.arrow{display:none}
+.kv{font-size:12px;line-height:1.45;width:100%}.kv div{display:flex;gap:6px;border-bottom:1px dotted #eee;padding:2px 0}.kv b{flex:0 0 46px;color:var(--mute);font-weight:500}
+.pr{font-family:var(--mono);font-size:10.5px;line-height:1.35;max-height:220px;overflow:auto;white-space:pre-wrap;background:#faf9f7;border:1px solid #eee;border-radius:6px;padding:6px;width:100%}
+.pr mark{background:#ffe3e3;color:var(--warn);font-weight:600}
+.pal{display:flex;height:16px;border-radius:4px;overflow:hidden;width:100%;margin-top:6px}
+.scores{width:100%;font-size:12px}.scores .r{display:grid;grid-template-columns:38px 1fr 30px;gap:6px;align-items:center;margin:5px 0}
+.scores .t{height:9px;background:#eee;border-radius:5px;overflow:hidden}.scores .t i{display:block;height:100%;width:0;transition:width .8s}
+.lower{display:grid;grid-template-columns:1.1fr 1fr;gap:16px;margin-top:20px}
+.box{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:#fff}
+.box h2{font-size:16px;margin:0 0 8px}
+#log{font-family:var(--mono);font-size:12.5px;max-height:330px;overflow:auto}
+#log div{padding:4px 6px;border-radius:6px;cursor:pointer;display:flex;gap:8px}#log div:hover{background:#f3f1ee}#log div.sel{background:#fff4e6}
+#log .t{color:var(--mute);flex:0 0 46px}#log .w{color:var(--warn);font-weight:600}#log .g{color:var(--ok)}
+#exp h3{margin:0 0 6px;font-size:15px}#exp p{margin:6px 0}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mute);margin-top:6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+ul.notes{font-size:13px;color:var(--mute);padding-left:18px}
+footer{max-width:1360px;margin:20px auto 40px;padding:0 28px;font-size:13px;color:var(--mute)}
+@media(max-width:1100px){.line{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:720px){.wrap,.ctl .in,footer{padding-left:14px;padding-right:14px}.line{grid-template-columns:1fr 1fr}.lower{grid-template-columns:1fr}h1{font-size:22px}.stn{min-height:250px}}
+</style></head><body>
+<div class="wrap">
+<div class="eyebrow">Fruit Fly Lab · Image Generation Process Simulator</div>
+<h1>그림 한 장이 만들어지는 길 — 원본(GPT) · 로컬 A-2 · 로컬 + 화풍 A-5</h1>
+<p class="lede">실사풍 작화 샘플 한 장과 캐릭터 한 명을 고르고 <b>▶ 실행</b>을 누르면, 그 자리의 그림이 만들어진 순서대로 단계가 켜집니다. 단계마다 실제로 쓴 자료(장면 카드 · 막대 인형 · 프롬프트 · 결과 그림 · 점수)를 그대로 보여 주고, 아래 <b>사건 로그</b>에 무슨 일이 있었는지 쌓입니다. 줄을 누르면 오른쪽에 쉬운 해설이 나옵니다.</p>
+<div class="legend"><span><i style="background:var(--gpt)"></i>원본(B-2) · GPT-6.2 Sol</span><span><i style="background:var(--loc)"></i>로컬(A-2) · Qwen-Image-2.1</span><span><i style="background:var(--st)"></i>로컬 + 화풍(A-5) · Qwen-Image-2.1</span><span><i style="background:var(--warn)"></i>정보가 사라진 곳</span></div>
+<p class="small"><a href="index.html">← 갤러리로</a> · <a href="analysis.html">실험 전체 분석</a></p>
+</div>
+<div class="ctl"><div class="in">
+<button class="run" id="run">▶ 실행</button><button id="pause">⏸ 멈춤</button><button id="reset">⟲ 처음부터</button><button id="end">⏭ 끝까지</button>
+<span class="grp"><span class="lab">배속</span><span id="spd"><button data-s=".5">×0.5</button><button data-s="1" class="on">×1</button><button data-s="2">×2</button><button data-s="4">×4</button></span></span>
+<span class="grp flow" id="flow"><span class="lab">흐름</span><button data-f="gpt">원본 B-2</button><button data-f="loc" class="on">로컬 A-2</button><button data-f="st">로컬 + 화풍 A-5</button></span>
+<span class="grp"><span class="lab">샘플</span><select id="gsel"></select><select id="ssel"></select><button id="rnd">무작위</button></span>
+<span class="grp" id="chips"></span>
+</div></div>
+<div class="wrap">
+<div class="bar"><i id="prog"></i></div>
+<div class="status"><span>지금 단계 <b id="cur">대기</b></span><span>흐름 <b id="fl">–</b></span><span>자리 <b id="slot">–</b></span><span>실제 생성 시간 <b id="sec">–</b></span><span>경과(설명용) <b id="clk">0.0초</b></span></div>
+<div class="line" id="line"></div>
+<div class="lower">
+<div class="box"><h2>사건 로그</h2><div id="log"><div class="mute" style="cursor:default">▶ 실행을 누르면 사건이 시간순으로 쌓입니다. 줄을 누르면 해설이 열립니다.</div></div></div>
+<div class="box" id="exp"><h2>해설</h2><p class="mute">왼쪽 로그의 줄을 누르세요. 사실만 적습니다 — 실제 데이터(장면 카드 · 프롬프트 · 생성 로그 · 점수 파일)에서 읽은 값입니다.</p></div>
+</div>
+<div class="box" style="margin-top:16px"><h2>이 페이지를 읽는 법</h2><ul class="notes">
+<li><b>실사풍 작화 샘플</b>: 원본을 만들 때 참고로 넣은 그림 82장. 갤러리에는 싣지 않고, 1번 단계에는 실루엣 카드(서버 막대 인형을 X1 · X2 · X3가 대신 따라 한 그림)를 보여 줍니다.</li>
+<li><b>원본(B-2)</b>은 GPT가 샘플과 카테고리 화풍 이미지를 참고 그림으로 직접 받아 그렸습니다. <b>로컬(A-2)</b>은 샘플을 장면 카드(글)와 막대 인형(그림)으로 바꿔 받았고, <b>로컬 + 화풍(A-5)</b>은 여기에 카테고리 화풍 이미지를 더 받았습니다. 각 단계의 첨부 그림 이름은 실제 작업 파일 그대로입니다.</li>
+<li><b>정보가 사라진 곳</b>: 장면 카드에는 있었는데 로컬 프롬프트에 옮겨지지 않은 값(카메라 각도 · 옷 길이)을 자동으로 찾아 표시합니다. 지금 페이지는 바로잡기 전 상태(실제로 돌린 프롬프트)를 그대로 보여 줍니다.</li>
+<li><b>6번 그리기</b> 화면은 완성 그림에 잡음을 섞었다가 걷어 내는 <b>설명용 애니메이션</b>입니다. 실제 중간 단계 그림이 아닙니다. 실제 생성 시간(초)은 로컬 생성 로그의 값이고, GPT는 시간 기록이 없습니다.</li>
+<li><b>7번 점수</b>는 원본(GPT)을 기준으로 잰 0~100 점수입니다(색 · 구도 · 포즈 · 배경). 계산 방법은 <a href="analysis.html">분석 페이지</a>에 있습니다. 두 명 샘플(537 · 557 · 573)은 로컬이 짝마다 한 장이라 1:1이 아닙니다.</li>
+</ul></div>
+</div>
+<footer>글 · 안상선 ((주)M-Robo 대표) · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">저자 소개</a><br>형식 참고: 「"캐릭터 춤춰" GPU 시뮬레이터」(인퍼런스러닝 3주차). 데이터: data/proc/src_*.json(장면 카드 · 프롬프트 · 생성 시간 · 점수), 막대 인형 img/guide, 실루엣 카드 img/silh.</footer>
+<script>
+const GROUPS={"G01": {"name": "파스텔 빛", "members": ["511", "519", "523", "530", "539", "549", "560", "566", "568", "569", "579", "587"]}, "G02": {"name": "흰 바탕 깔끔한 셀", "members": ["515", "540", "544", "553", "559", "567", "576", "585"]}, "G03": {"name": "반실사 광택 실내", "members": ["514", "517", "534", "538", "546", "555", "556", "558", "565", "571", "574"]}, "G04": {"name": "크리스마스 반짝이 빛망울", "members": ["516", "518", "522", "524", "526", "533", "541", "545", "551", "564", "577"]}, "G05": {"name": "맑은 하늘 고채도", "members": ["510", "513", "537", "562"]}, "G06": {"name": "겨울 거리 차가운 톤", "members": ["527", "528", "535", "552", "554", "563"]}, "G07": {"name": "세밀한 거리 풍경 회화풍", "members": ["525", "531", "547", "561", "578", "584", "590"]}, "G08": {"name": "고딕·판타지 장식", "members": ["520", "536", "580", "583"]}, "G09": {"name": "정원 꽃 햇살", "members": ["575", "582", "586", "589"]}, "G10": {"name": "선명한 TV 애니 셀", "members": ["509", "550", "557", "570", "572", "573"]}, "G11": {"name": "차분한 캐주얼 톤", "members": ["512", "521", "529", "532", "542", "543", "548", "581", "588"]}};
+const CH=[["haru","하루"],["sia","시아"],["moa","모아"],["teacher","작화선생"]];
+const FN={gpt:"원본 B-2 · GPT",loc:"로컬 A-2 · Qwen",st:"로컬 + 화풍 A-5 · Qwen"};
+const COL={gpt:"#e8590c",loc:"#2b6cb0",st:"#6741d9"};
+const STN=[
+ {id:"sample",t:"샘플",s:"실사풍 작화 샘플 한 장"},
+ {id:"style",t:"카테고리 화풍 이미지",s:"같은 카테고리를 GPT가 그린 화풍 그림"},
+ {id:"scene",t:"장면 카드",s:"샘플을 글로 옮긴 표(구도 · 각도 · 포즈 · 옷)"},
+ {id:"guide",t:"막대 인형",s:"샘플에서 뽑은 포즈 가이드"},
+ {id:"prompt",t:"프롬프트",s:"실제로 넣은 문장"},
+ {id:"draw",t:"그리기",s:"잡음에서 그림으로(설명용)"},
+ {id:"result",t:"결과 · 1:1 점수",s:"원본과 같은 자리끼리 비교"}];
+const USE={gpt:{sample:1,style:1,scene:0,guide:0,prompt:1,draw:1,result:1},loc:{sample:1,style:0,scene:1,guide:1,prompt:1,draw:1,result:1},st:{sample:1,style:1,scene:1,guide:1,prompt:1,draw:1,result:1}};
+const SKIPTXT={gpt:{scene:"GPT는 샘플 그림을 직접 받아<br>장면 카드를 쓰지 않음",guide:"GPT는 막대 인형을<br>쓰지 않음"},loc:{style:"로컬 A-2는<br>카테고리 화풍 이미지를<br>쓰지 않음"}};
+const DUR={sample:1.4,style:1.4,scene:1.8,guide:1.6,prompt:2.4,draw:5,result:2};
+const EXP={
+ sample:["샘플","실사풍 작화 샘플 82장은 페이스북 AI 크리에이터 3곳이 공개용으로 올린 그림을 직접 모은 것입니다. 연구는 이 그림의 구도 · 포즈 · 배경 · 화풍을 살리고 인물만 연구실 캐릭터로 바꿉니다. 이 페이지는 샘플 대신 실루엣 카드를 보여 줍니다."],
+ style:["카테고리 화풍 이미지","82장을 11개 카테고리로 나누고, 카테고리마다 캐릭터 네 명을 GPT로 그린 화풍 이미지 44장을 만들었습니다. 원본(B-2)과 로컬 + 화풍(A-5)은 같은 카테고리의 화풍 이미지를 참고 그림으로 받았습니다. 11개 카테고리를 나눈 기준은 지금 검증하고 있습니다."],
+ style_no:["화풍 이미지를 쓰지 않음","로컬 A-2는 카테고리 화풍 이미지를 받지 않았습니다. 화풍은 프롬프트의 Style 줄(글)로만 전해졌습니다. 이것이 A-5를 따로 만든 까닭입니다."],
+ scene:["장면 카드","로컬은 샘플 그림을 직접 받지 않습니다. 대신 ChatGPT가 샘플을 보고 적은 장면 카드(인물 수 · 구도 · 각도 · 포즈 · 옷 · 배경)를 받아 프롬프트를 만듭니다. 장면 카드에 없거나 프롬프트로 옮겨지지 않은 정보는 로컬 그림에 들어갈 수 없습니다."],
+ guide:["막대 인형","서버(rtmlib)가 샘플에서 뽑은 원래 막대 인형입니다. 로컬 생성에 실제로 들어간 포즈 가이드입니다. 529 · 549는 서버 가이드가 없어 손으로 보충했습니다."],
+ prompt:["프롬프트","실제로 돌린 문장 그대로입니다. 로컬 프롬프트는 장면 카드를 여덟 줄(인물 · 규칙 · Camera · Pose · Outfit · Hair · Expression · Style)로 옮겨 만들었습니다."],
+ pitch:["각도가 사라짐","장면 카드는 카메라 각도를 숫자(pitch)로 적었지만, 로컬 프롬프트의 Camera 줄에는 숫자가 없고 'eye-level camera'(눈높이)로 적혔습니다. 328자리 중 324자리의 프롬프트가 eye-level이었습니다. 위나 아래에서 본 샘플도 눈높이 그림으로 바뀔 수 있는 자리입니다."],
+ len:["옷 길이가 사라짐","장면 카드의 옷 설명에는 길이 낱말이 있었지만 로컬 프롬프트의 Outfit 줄에는 길이 낱말이 없습니다. 길이를 정하지 않으면 모델이 마음대로 정합니다."],
+ pair:["두 명 샘플","이 샘플은 두 사람이 나옵니다. 원본(GPT)은 자리마다 그 캐릭터를 앞에 두고 그렸지만, 로컬은 짝마다 한 장을 그려 두 자리가 같은 그림을 나눠 씁니다. 그래서 이 자리는 1:1이 아니고 주요 통계(316자리)에서 뺍니다. 1월에 자리마다 다시 그릴 예정입니다."],
+ draw:["그리기","확산 모델은 잡음에서 시작해 조금씩 잡음을 걷어 내며 그림을 만듭니다. 화면의 애니메이션은 완성 그림에 잡음을 섞었다가 걷어 내는 설명용이며 실제 중간 단계가 아닙니다. 로컬은 RTX 5060 Ti 16GB에서 Qwen-Image-2.1로 그렸고, 시간은 생성 로그의 값입니다."],
+ draw_gpt:["그리기(GPT)","원본은 ChatGPT ImageGen(GPT-6.2 Sol)으로 그렸습니다. 생성 시간 기록은 없습니다."],
+ result:["결과 · 1:1 점수","원본(GPT)과 같은 자리(번호 · 캐릭터)끼리 색 · 구도 · 포즈 · 배경을 0~100 점수로 쟀습니다. 계산 방법과 전체 통계는 분석 페이지에 있습니다."],
+ result_gpt:["원본 완성","이 그림이 이 연구의 원본(기준)입니다. 로컬 A-2 · A-5는 이 그림과 같은 자리끼리 비교합니다."]};
+let P=null,flow="loc",ch="haru",spd=1,t=0,run=false,last=0,timeline=[],logged=new Set(),noise=null,img=new Image();
+const $=s=>document.querySelector(s);
+function esc(s){return String(s??"").replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]))}
+// 고르기
+const gsel=$("#gsel"),ssel=$("#ssel");
+for(const g in GROUPS){const o=document.createElement("option");o.value=g;o.textContent=g+" "+GROUPS[g].name;gsel.appendChild(o)}
+function fillS(){ssel.innerHTML="";for(const s of GROUPS[gsel.value].members){const o=document.createElement("option");o.value=s;o.textContent="src_"+s;ssel.appendChild(o)}}
+$("#chips").innerHTML=CH.map(([c,k])=>`<button class="chip${c===ch?" on":""}" data-c="${c}"><img src="img/faces/${c}.webp" alt="">${k}</button>`).join("");
+$("#chips").onclick=e=>{const b=e.target.closest("button");if(!b)return;ch=b.dataset.c;document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("on",x===b));load()};
+$("#flow").onclick=e=>{const b=e.target.closest("button");if(!b)return;flow=b.dataset.f;document.querySelectorAll("#flow button").forEach(x=>x.classList.toggle("on",x===b));setup()};
+$("#spd").onclick=e=>{const b=e.target.closest("button");if(!b)return;spd=+b.dataset.s;document.querySelectorAll("#spd button").forEach(x=>x.classList.toggle("on",x===b))};
+gsel.onchange=()=>{fillS();load()};ssel.onchange=load;
+$("#rnd").onclick=()=>{const gs=Object.keys(GROUPS),g=gs[Math.floor(Math.random()*gs.length)];gsel.value=g;fillS();const m=GROUPS[g].members;ssel.value=m[Math.floor(Math.random()*m.length)];ch=CH[Math.floor(Math.random()*4)][0];document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("on",x.dataset.c===ch));load()};
+$("#run").onclick=()=>{if(t>=total())reset();run=true;last=performance.now();requestAnimationFrame(tick)};
+$("#pause").onclick=()=>run=false;$("#reset").onclick=()=>{run=false;reset()};
+$("#end").onclick=()=>{t=total();run=false;render()};
+function total(){return timeline.length?timeline[timeline.length-1].end:0}
+async function load(){
+ const sid=ssel.value;run=false;
+ P=await (await fetch(`data/proc/src_${sid}.json`)).json();
+ history.replaceState(null,"",`#${sid}-${ch}-${flow}`);setup();
+}
+function d(){return P.chars[ch]}
+function resultSrc(){return flow==="gpt"?`img/thumb/full/src_${P.sid}_${ch}.webp`:flow==="loc"?`img/thumb/local/src_${P.sid}_${ch}.webp`:`img/thumb/style_local/src_${P.sid}_${ch}.webp`}
+function setup(){
+ if(!P)return; document.documentElement.style.setProperty("--cur",COL[flow]);
+ timeline=[];let s=0;for(const st of STN){if(!USE[flow][st.id])continue;timeline.push({id:st.id,start:s,end:s+DUR[st.id]});s+=DUR[st.id]}
+ const L=$("#line");L.innerHTML=STN.map((st,i)=>`<div class="stn${USE[flow][st.id]?"":" skip"}" id="s_${st.id}"><div class="n">${i+1}</div><h3>${st.t}</h3><div class="sub">${st.s}</div><div class="vis">${USE[flow][st.id]?"":(SKIPTXT[flow]?.[st.id]||"")}</div></div>`).join("");
+ img=new Image();img.src=resultSrc();noise=null;
+ $("#fl").textContent=FN[flow];$("#slot").textContent=`src_${P.sid} · ${CH.find(x=>x[0]===ch)[1]}`;
+ const x=d()[flow];$("#sec").textContent=flow==="gpt"?"기록 없음":(x?x.sec.toFixed(1)+"초":"–");
+ reset();
+}
+function reset(){t=0;logged=new Set();$("#log").innerHTML="";document.querySelectorAll(".stn").forEach(e=>{e.classList.remove("act","done","warn");if(!e.classList.contains("skip")){const v=e.querySelector(".vis");v.innerHTML="";delete v.dataset.done}});$("#exp").innerHTML='<h2>해설</h2><p class="mute">▶ 실행을 누르면 단계마다 사건이 쌓입니다. 줄을 누르면 해설이 열립니다.</p>';render()}
+function tick(now){if(!run)return;t+=(now-last)/1000*spd;last=now;if(t>=total()){t=total();run=false}render();if(run)requestAnimationFrame(tick)}
+function log(key,txt,kind,exp){if(logged.has(key))return;logged.add(key);const el=document.createElement("div");el.innerHTML=`<span class="t">${t.toFixed(1)}s</span><span class="${kind||""}">${txt}</span>`;el.onclick=()=>{document.querySelectorAll("#log div").forEach(x=>x.classList.remove("sel"));el.classList.add("sel");show(exp)};$("#log").appendChild(el);$("#log").scrollTop=1e6;if(kind==="w"||!$("#log .sel"))el.click()}
+function show(k){const e=EXP[k];if(!e)return;$("#exp").innerHTML=`<h2>해설</h2><h3>${e[0]}</h3><p>${e[1]}</p>`}
+function hl(prompt){let h=esc(prompt);const L=d().loss;
+ if(flow!=="gpt"&&L){if(L.eye&&Math.abs(L.pitch||0)>=10)h=h.replace(/eye-level camera/i,m=>`<mark>${m}</mark>`);
+  if(L.len_scene.length&&!L.len_prompt.length)h=h.replace(/^(Outfit:[^\n]*)/m,m=>`<mark>${m}</mark>`)}return h}
+function paint(id,p){const el=$("#s_"+id);if(!el)return;const v=el.querySelector(".vis"),x=d(),S=P.scene;
+ if(v.dataset.done&&id!=="draw"&&id!=="result")return;
+ if(id==="sample"){v.innerHTML=`<img src="img/silh/src_${P.sid}.webp" alt="src_${P.sid} 실루엣 카드">`;v.dataset.done=1;
+  log("sample",`샘플 src_${P.sid} · ${P.group} ${esc(P.gname)} · 인물 ${S.people}명`,"","sample")}
+ if(id==="style"){v.innerHTML=`<div style="width:100%"><img src="img/thumb/style/${P.group}_${ch}.webp" alt="${P.group} 화풍 이미지" style="margin:auto"><div class="pal">${P.palette.map((c,i)=>`<i style="background:${c};flex:${P.share[i]}"></i>`).join("")}</div></div>`;v.dataset.done=1;
+  log("style",`화풍 이미지 style_${P.group}_${ch} 첨부`,"","style")}
+ if(id==="scene"){v.innerHTML=`<div class="kv"><div><b>인물</b>${S.people}명</div><div><b>구도</b>${esc(S.shot)}</div><div><b>각도</b>pitch ${S.pitch}° · yaw ${S.yaw}°</div><div><b>포즈</b>${esc(S.pose)}</div><div><b>옷</b>${esc(S.outfit)}</div><div><b>배경</b>${esc(S.bg)}</div></div>`;v.dataset.done=1;
+  log("scene",`장면 카드 · 구도 ${esc(S.shot)} · 각도 pitch ${S.pitch}°`,"","scene")}
+ if(id==="guide"){v.innerHTML=`<img src="img/guide/src_${P.sid}.webp" alt="src_${P.sid} 막대 인형">`;v.dataset.done=1;
+  log("guide",`막대 인형 · ${P.guide==="manual"?"손으로 보충한 가이드":"서버 원래 가이드"}`,"","guide")}
+ if(id==="prompt"){const y=x[flow];v.innerHTML=`<div class="pr">${hl(y?y.prompt:"(이 자리 작업 없음)")}</div>`;v.dataset.done=1;
+  log("prompt",`프롬프트 입력 · 참고 그림 ${y?y.refs.length:0}장 (${esc(y?y.refs.join(", "):"")})`,"","prompt");
+  if(flow!=="gpt"&&x.loss){const L=x.loss;
+   if(L.eye&&Math.abs(L.pitch||0)>=10){el.classList.add("warn");log("pitch",`⚠ 각도: 장면 카드 pitch ${L.pitch}° → 프롬프트 'eye-level camera'`,"w","pitch")}
+   if(L.len_scene.length&&!L.len_prompt.length){el.classList.add("warn");log("len",`⚠ 옷 길이: 장면 카드 '${L.len_scene.join(", ")}' → 프롬프트에 길이 낱말 없음`,"w","len")}
+   if(y&&y.pair)log("pair","⚠ 두 명 샘플: 로컬은 짝마다 한 장 → 이 자리는 1:1 아님","w","pair")}}
+ if(id==="draw"){if(!v.querySelector("canvas")){v.innerHTML='<canvas width="200" height="300"></canvas>';log("draw",flow==="gpt"?"GPT 그리기 시작 · 생성 시간 기록 없음":`Qwen-Image-2.1 그리기 시작 · 실제 ${x[flow]?x[flow].sec.toFixed(1):"–"}초`,"",flow==="gpt"?"draw_gpt":"draw")}
+  denoise(v.querySelector("canvas"),p)}
+ if(id==="result"){if(!v.dataset.done){
+  if(flow==="gpt"){v.innerHTML=`<img src="${resultSrc()}" alt="원본">`;log("res","원본 완성 · 이 그림이 기준","g","result_gpt")}
+  else{const n=x.score[flow]||{},ks=[["color","색"],["comp","구도"],["pose","포즈"],["bg","배경"]];
+   v.innerHTML=`<div style="width:100%"><div style="display:flex;gap:6px;justify-content:center"><figure style="margin:0;text-align:center"><img src="img/thumb/full/src_${P.sid}_${ch}.webp" style="max-height:120px" alt="원본"><figcaption class="small mute">원본</figcaption></figure><figure style="margin:0;text-align:center"><img src="${resultSrc()}" style="max-height:120px" alt="결과"><figcaption class="small mute">${flow==="loc"?"A-2":"A-5"}</figcaption></figure></div><div class="scores">${ks.map(([k,l])=>`<div class="r"><span>${l}</span><span class="t"><i data-w="${n[k]??0}" style="background:var(--cur)"></i></span><b>${n[k]!=null?Math.round(n[k]):"–"}</b></div>`).join("")}</div></div>`;
+   requestAnimationFrame(()=>v.querySelectorAll(".t i").forEach(i=>i.style.width=i.dataset.w+"%"));
+   const lo=ks.filter(([k])=>n[k]!=null).sort((a,b)=>n[a[0]]-n[b[0]])[0];
+   log("res",`1:1 점수 · ${ks.map(([k,l])=>l+" "+(n[k]!=null?Math.round(n[k]):"–")).join(" · ")}${lo?` · 가장 낮은 항목: ${lo[1]}`:""}`,"g","result")}
+  v.dataset.done=1}}
+}
+function denoise(c,p){const g=c.getContext("2d"),W=c.width,H=c.height;if(!img.complete||!img.naturalWidth)return;
+ if(!noise){noise=g.createImageData(W,H);for(let i=0;i<noise.data.length;i+=4){const v=Math.random()*255;noise.data[i]=v;noise.data[i+1]=v*.95;noise.data[i+2]=v*1.05;noise.data[i+3]=255}}
+ const k=Math.min(1,Math.max(0,p)),steps=20,s=Math.floor(k*steps)/steps;
+ const r=Math.max(1,Math.round(32*(1-s)**2));g.imageSmoothingEnabled=false;
+ const tw=Math.max(2,Math.round(W/r)),th=Math.max(2,Math.round(H/r));
+ g.clearRect(0,0,W,H);const sc=Math.min(W/img.naturalWidth,H/img.naturalHeight),dw=img.naturalWidth*sc,dh=img.naturalHeight*sc;
+ const o=document.createElement("canvas");o.width=tw;o.height=th;o.getContext("2d").drawImage(img,0,0,tw,th);
+ g.drawImage(o,(W-dw)/2,(H-dh)/2,dw,dh);
+ const n=document.createElement("canvas");n.width=W;n.height=H;n.getContext("2d").putImageData(noise,0,0);
+ g.globalAlpha=(1-s)**1.3;g.drawImage(n,0,0);g.globalAlpha=1;
+ g.fillStyle="rgba(0,0,0,.55)";g.fillRect(0,H-20,W,20);g.fillStyle="#fff";g.font="12px monospace";g.fillText(`단계 ${Math.round(s*steps)}/${steps} (설명용)`,6,H-6)}
+function render(){
+ $("#prog").style.width=(total()?t/total()*100:0)+"%";$("#clk").textContent=t.toFixed(1)+"초";
+ let cur="대기";
+ for(const seg of timeline){const el=$("#s_"+seg.id);
+  if(t>=seg.start&&(t<seg.end||(t>=total()&&seg.end===total()&&false))){el.classList.add("act");el.classList.remove("done");cur=STN.find(x=>x.id===seg.id).t;paint(seg.id,(t-seg.start)/(seg.end-seg.start))}
+  else if(t>=seg.end){el.classList.remove("act");el.classList.add("done");paint(seg.id,1)}}
+ if(t>=total()&&total())cur="완료";$("#cur").textContent=cur;
+ if(flow==="loc"&&t>=total()&&total())log("style_no","참고: A-2는 카테고리 화풍 이미지를 받지 않았음","","style_no");
+}
+// 시작: 주소(#번호-캐릭터-흐름) 또는 첫 샘플
+(function(){const m=location.hash.match(/#(\d{3})-(\w+)-(\w+)/);let g=Object.keys(GROUPS)[0],s=null;
+ if(m){for(const k in GROUPS)if(GROUPS[k].members.includes(m[1])){g=k;s=m[1]}if(CH.some(x=>x[0]===m[2]))ch=m[2];if(FN[m[3]])flow=m[3]}
+ gsel.value=g;fillS();if(s)ssel.value=s;else{ssel.value=GROUPS.G01?"566":ssel.value}
+ document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("on",x.dataset.c===ch));document.querySelectorAll("#flow button").forEach(x=>x.classList.toggle("on",x.dataset.f===flow));load()})();
+</script></body></html>

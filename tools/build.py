@@ -289,7 +289,7 @@ def overview_svg():
     def ar(d, col="#8a8580"):
         return f'<path d="{d}" fill="none" stroke="{col}" stroke-width="2" marker-end="url(#ah)"/>'
     o = ['<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="context-stroke" stroke-width="1.8"/></marker></defs>']
-    o.append(box(250, 10, 320, f"{SAMPLE} 82장", "AI 크리에이터 공개 그림을 직접 수집", "#8a8580"))
+    o.append(box(250, 10, 320, f"{SAMPLE} 82장", "AI 크리에이터가 공개용으로 올린 그림을 직접 수집", "#8a8580"))
     o.append(box(470, 118, 300, "11개 카테고리", "분류 기준 검증 중", "#e8590c"))
     o.append(ar("M360 68 L190 214")); o.append(ar("M470 68 L590 114"))
     o.append(ar("M620 176 L620 214", "#e8590c"))
@@ -303,7 +303,7 @@ def overview_svg():
     return f'<svg viewBox="0 0 810 492" role="img" aria-label="연구 구조도" {F}>{"".join(o)}</svg>'
 
 DG_B = flow("B-2 · 원본 만들기 (GPT)", "샘플의 구도·포즈·배경은 살리고 인물만 연구실 캐릭터로", [
-    (f"{SAMPLE} 82장", "페이스북 AI 크리에이터 3곳의 공개 그림을 직접 수집 · 싣지 않음", [], False),
+    (f"{SAMPLE} 82장", "페이스북 AI 크리에이터 3곳이 공개용으로 올린 그림을 직접 수집 · 갤러리에는 싣지 않음", [], False),
     ("11개 카테고리", "색 특징을 계산하고 그림을 보고 나눔 — 분류 기준(인물 수·포즈·배경·소품·구도) 검증 중", ["G01~G11"], False),
     ("GPT 화풍 이미지", "카테고리마다 대표 샘플 2장을 화풍 참고로, 캐릭터 4명", ["44장"], True),
     ("원본 · GPT-6.2 Sol (ChatGPT ImageGen)", "참고 1 샘플 + 2 같은 카테고리 화풍 이미지 + 3 얼굴 그림(두 명 샘플은 + 4 짝 얼굴)", ["82 × 4명 = 328장", "본 연구의 기준"], True, "#e8590c")], "#e8590c")
@@ -381,11 +381,12 @@ def build_index():
 <div class="dg">{overview_svg()}</div>
 <div class="dgw">{DG_B}{DG_A}{DG_C}</div>
 <ul class="small mute">
-<li><b>낱말:</b> <b>원본</b> = GPT로 그린 328장(이 연구의 기준). <b>{SAMPLE}</b> = 원본을 만들 때 참고로 넣은 수집 그림 82장.</li>
+<li><b>낱말:</b> <b>원본</b> = GPT로 그린 328장(이 연구의 기준). <b>{SAMPLE}</b> = 원본을 만들 때 참고로 넣은 그림 82장(페이스북 AI 크리에이터 3곳이 공개용으로 올린 그림을 직접 수집).</li>
 <li><b>11개 카테고리:</b> 샘플의 색 특징을 계산하고 그림을 보고 나눴습니다. 분류 기준(인물 수 · 포즈 · 배경 · 소품 · 구도)으로 같은 카테고리 안의 유사도를 재는 검증을 진행하고 있습니다. 로컬(A-2)은 카테고리를 쓰지 않았고, 원본(B-2)과 로컬 + 화풍(A-5)이 같은 카테고리 화풍 이미지를 씁니다.</li>
 <li><b>1:1 비교:</b> 원본 · A-2 · A-5를 같은 자리(번호 · 캐릭터)끼리 견줍니다. 두 명 샘플 3장(537 · 557 · 573)은 원본이 자리마다 그 캐릭터를 앞에 두고 그렸지만 로컬은 짝마다 한 장이라, 이 12자리는 1:1이 아닙니다. 주요 통계는 1:1인 316자리로 냅니다.</li>
 <li><b>1월에 할 일(노트):</b> ① 두 명 샘플 12자리를 로컬 · 로컬 + 화풍으로 자리마다 다시 그려 1:1을 맞춤 ② 비율 보정을 서버 원래 막대 인형으로 다시 함(지난번 실험은 막대 인형을 바꿔 철회).</li>
 </ul>
+<a class="ana" href="process.html"><b>그림 한 장이 만들어지는 길 →</b><span>샘플과 캐릭터를 고르고 ▶ 실행을 누르면 원본(GPT) · 로컬 A-2 · 로컬 + 화풍 A-5가 그려진 순서대로 단계가 켜집니다. 장면 카드 · 막대 인형 · 실제 프롬프트 · 점수를 그대로 보여 주고, 정보가 사라진 곳을 표시합니다.</span></a>
 <a class="ana" href="analysis.html"><b>실험 전체 분석 →</b><span>원본(GPT) 대비 로컬 A-2 · 로컬 + 화풍 A-5의 여섯 항목 점수(움직이는 설명 실험), 차이가 생긴 원인(전달 손실 · 반영 손실), 실패 유형, 시간 · 비용, 정정 기록을 정리합니다.</span></a></section>
 <nav class="bar"><div class="in"><div class="tabs">{tabs}</div><span class="sep"></span><div class="tabs">{chips}</div><span class="spacer"></span>
 <div class="filters vw"><button class="on" data-v="all3">셋 다</button><button data-v="gpt">GPT</button><button data-v="loc">로컬</button><button data-v="st">로컬+화풍</button></div><div class="filters"><button class="on" data-f="all">모두</button><button data-f="got">도착한 그림</button><button data-f="wait">준비 중</button></div></div></nav>
