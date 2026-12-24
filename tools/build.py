@@ -376,6 +376,10 @@ def build_index():
 <p class="lede">{SAMPLE} 82장의 구도 · 포즈 · 배경 · 화풍은 살리고, 인물만 연구실이 저작권을 가진 캐릭터 네 명(하루 · 시아 · 모아 · 작화선생)으로 바꿔 그린 기록입니다. <b>GPT</b>로 그린 328장을 이 연구의 <b>GPT 제작본(기준, 논문의 '원본')</b>으로 삼고, 같은 샘플을 <b>로컬(A-2)</b>과 <b>로컬 + 화풍(A-5)</b>으로 다시 그려 자리마다 1:1로 견줍니다. {SAMPLE}은 싣지 않습니다.</p>
 <div class="stats"><div><b>82</b>{SAMPLE}</div><div><b>11</b>카테고리</div><div><b>44</b>화풍 이미지(GPT)</div><div><b>328</b>GPT 제작본</div><div><b>322</b>로컬 A-2</div><div><b>322</b>로컬 + 화풍 A-5</div><div><b>1,016</b>그림 모두</div></div>
 <p class="by">{AUTHOR}</p></header>
+<section class="gpu"><h2 class="sh">그림 한 장이 만들어지는 과정 — 내 책상 위 GPU와 클라우드 GPU(ChatGPT)</h2>
+<p class="small mute">▶ 실행을 누르면 고른 샘플 · 캐릭터 · 흐름의 그림이 GPU 안에서 만들어지는 순서대로 단계가 켜집니다. 로컬은 실제 파일 크기 · 생성 시간으로, ChatGPT는 OpenAI 공개 자료에 적힌 단계로 보여 줍니다.</p>
+<iframe id="gpuSim" src="process.html?embed=gpu#566-haru-loc" title="GPU 과정 시뮬레이터" loading="lazy" style="width:100%;height:760px;border:1px solid var(--line);border-radius:12px;background:#fff"></iframe>
+<script>addEventListener("message",e=>{{if(e.data&&e.data.gpuSimHeight){{document.getElementById("gpuSim").style.height=(e.data.gpuSimHeight+4)+"px"}}}})</script></section>
 {silh_strip()}
 <section class="dgs"><h2 class="sh">연구 구조 — GPT 제작본 만들기와 1:1 비교</h2>
 <div class="dg">{overview_svg()}</div>

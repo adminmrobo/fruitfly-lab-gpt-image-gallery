@@ -74,8 +74,13 @@ ul.notes{font-size:13px;color:var(--mute);padding-left:18px}
 footer{max-width:1360px;margin:20px auto 40px;padding:0 28px;font-size:13px;color:var(--mute)}
 @media(max-width:1100px){.line{grid-template-columns:repeat(4,1fr)}}
 @media(max-width:720px){.wrap,.ctl .in,footer{padding-left:14px;padding-right:14px}.line{grid-template-columns:1fr 1fr}.lower{grid-template-columns:1fr}h1{font-size:22px}.stn{min-height:250px}}
+
+body.embed .intro,body.embed #p2h,body.embed #line,body.embed .lower,body.embed .notesbox,body.embed footer,body.embed .status{display:none}
+body.embed .wrap{padding-top:4px;padding-bottom:8px}body.embed .ctl{position:static;border:0}body.embed .ctl .in{padding:6px 28px}
+body.embed .part{margin-top:4px}body.embed .elog{display:block}
+.elog{display:none;font-family:var(--mono);font-size:12px;color:var(--mute);margin-top:8px;min-height:18px}
 </style></head><body>
-<div class="wrap">
+<div class="wrap intro">
 <div class="eyebrow">Fruit Fly Lab · Image Generation Process Simulator</div>
 <h1>그림 한 장이 만들어지는 길 — GPT 제작본 · 로컬 A-2 · 로컬 + 화풍 A-5</h1>
 <p class="lede">실사풍 작화 샘플 한 장과 캐릭터 한 명을 고르고 <b>▶ 실행</b>을 누르면, 그 자리의 그림이 만들어진 순서대로 단계가 켜집니다. 단계마다 실제로 쓴 자료(장면 카드 · 막대 인형 · 프롬프트 · 결과 그림 · 점수)를 그대로 보여 주고, 아래 <b>사건 로그</b>에 무슨 일이 있었는지 쌓입니다. 줄을 누르면 오른쪽에 쉬운 해설이 나옵니다.</p>
@@ -92,7 +97,7 @@ footer{max-width:1360px;margin:20px auto 40px;padding:0 28px;font-size:13px;colo
 <div class="wrap">
 <div class="bar"><i id="prog"></i></div>
 <div class="status"><span>지금 단계 <b id="cur">대기</b></span><span>흐름 <b id="fl">–</b></span><span>자리 <b id="slot">–</b></span><span>실제 생성 시간 <b id="sec">–</b></span><span>경과(설명용) <b id="clk">0.0초</b></span></div>
-<h2 class="part">1부 · GPU 안에서 일어나는 일<small>고른 흐름의 GPU가 켜집니다 · 아래 2부와 같은 시계로 움직임</small></h2>
+<div class="elog" id="elog"></div><h2 class="part">1부 · GPU 안에서 일어나는 일<small>고른 흐름의 GPU가 켜집니다 · 아래 2부와 같은 시계로 움직임</small></h2>
 <div class="mach">
 <div class="fac loc" id="facL"><h3>내 책상 위 GPU — 로컬</h3><div class="who">NVIDIA GeForce RTX 5060 Ti 16GB · ComfyUI · Qwen-Image-2.1 (A-2 · A-5)</div>
 <div class="ph" id="phL"><span data-p="load">① 파일 올리기</span><span data-p="enc">② 글 · 참고 그림을 숫자로</span><span data-p="swap">③ 창고 바꾸기</span><span data-p="den">④ 잡음 걷기</span><span data-p="vae">⑤ 그림으로 풀기</span><span data-p="save">⑥ 저장</span></div>
@@ -108,13 +113,13 @@ footer{max-width:1360px;margin:20px auto 40px;padding:0 28px;font-size:13px;colo
 <details class="small" style="margin-top:6px"><summary>API로 같은 일을 하면</summary><p class="mute" style="margin:6px 0 0">이미지 편집 API(images/edits)에 프롬프트와 참고 그림(최대 16장)을 함께 보냅니다. <b>input_fidelity</b>(참고 그림을 얼마나 따를지: high · low)와 <b>moderation</b>(검사 세기: auto · low)을 고를 수 있습니다. 이 연구의 GPT 제작본은 ChatGPT 앱에서 만들었으므로 이 값을 직접 고르지 않았습니다.</p></details></div>
 </div>
 </div>
-<h2 class="part">2부 · 어떤 자료가 어떤 순서로 들어갔나<small>샘플에서 결과까지 일곱 단계</small></h2>
+<h2 class="part" id="p2h">2부 · 어떤 자료가 어떤 순서로 들어갔나<small>샘플에서 결과까지 일곱 단계</small></h2>
 <div class="line" id="line"></div>
 <div class="lower">
 <div class="box"><h2>사건 로그</h2><div id="log"><div class="mute" style="cursor:default">▶ 실행을 누르면 사건이 시간순으로 쌓입니다. 줄을 누르면 해설이 열립니다.</div></div></div>
 <div class="box" id="exp"><h2>해설</h2><p class="mute">왼쪽 로그의 줄을 누르세요. 사실만 적습니다 — 실제 데이터(장면 카드 · 프롬프트 · 생성 로그 · 점수 파일)에서 읽은 값입니다.</p></div>
 </div>
-<div class="box" style="margin-top:16px"><h2>이 페이지를 읽는 법</h2><ul class="notes">
+<div class="box notesbox" style="margin-top:16px"><h2>이 페이지를 읽는 법</h2><ul class="notes">
 <li><b>실사풍 작화 샘플</b>: GPT 제작본을 만들 때 참고로 넣은 그림 82장. 갤러리에는 싣지 않고, 2부 1번 단계에는 실루엣 카드(서버 막대 인형을 X1 · X2 · X3가 대신 따라 한 그림)를 보여 줍니다.</li>
 <li><b>GPT 제작본(B-2)</b>은 GPT가 샘플과 카테고리 화풍 이미지를 참고 그림으로 직접 받아 그렸습니다. <b>로컬(A-2)</b>은 샘플을 장면 카드(글)와 막대 인형(그림)으로 바꿔 받았고, <b>로컬 + 화풍(A-5)</b>은 여기에 카테고리 화풍 이미지를 더 받았습니다. 각 단계의 첨부 그림 이름은 실제 작업 파일 그대로입니다.</li>
 <li><b>정보가 사라진 곳</b>: 장면 카드에는 있었는데 로컬 프롬프트에 옮겨지지 않은 값(카메라 각도 · 옷 길이)을 자동으로 찾아 표시합니다. 지금 페이지는 바로잡기 전 상태(실제로 돌린 프롬프트)를 그대로 보여 줍니다.</li>
@@ -126,6 +131,10 @@ footer{max-width:1360px;margin:20px auto 40px;padding:0 28px;font-size:13px;colo
 <footer>글 · 안상선 ((주)M-Robo 대표) · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">저자 소개</a><br>ChatGPT 단계 출처: <a href="https://deploymentsafety.openai.com/chatgpt-images-2-0">ChatGPT Images 2.0 System Card</a> · <a href="https://deploymentsafety.openai.com/chatgpt-images-2-5">ChatGPT Images 2.5 System Card</a> · <a href="https://openai.com/index/introducing-4o-image-generation/">Introducing 4o Image Generation</a> · <a href="https://openai.com/index/image-generation-api/">Image generation API</a> · <a href="https://developers.openai.com/api/reference/resources/images/methods/edit">Images edit API reference</a>.<br>형식 참고: 「"캐릭터 춤춰" GPU 시뮬레이터」(인퍼런스러닝 3주차). 데이터: data/proc/src_*.json(장면 카드 · 프롬프트 · 생성 시간 · 점수), 막대 인형 img/guide, 실루엣 카드 img/silh.</footer>
 <script>
 const GROUPS={"G01": {"name": "파스텔 빛", "members": ["511", "519", "523", "530", "539", "549", "560", "566", "568", "569", "579", "587"]}, "G02": {"name": "흰 바탕 깔끔한 셀", "members": ["515", "540", "544", "553", "559", "567", "576", "585"]}, "G03": {"name": "반실사 광택 실내", "members": ["514", "517", "534", "538", "546", "555", "556", "558", "565", "571", "574"]}, "G04": {"name": "크리스마스 반짝이 빛망울", "members": ["516", "518", "522", "524", "526", "533", "541", "545", "551", "564", "577"]}, "G05": {"name": "맑은 하늘 고채도", "members": ["510", "513", "537", "562"]}, "G06": {"name": "겨울 거리 차가운 톤", "members": ["527", "528", "535", "552", "554", "563"]}, "G07": {"name": "세밀한 거리 풍경 회화풍", "members": ["525", "531", "547", "561", "578", "584", "590"]}, "G08": {"name": "고딕·판타지 장식", "members": ["520", "536", "580", "583"]}, "G09": {"name": "정원 꽃 햇살", "members": ["575", "582", "586", "589"]}, "G10": {"name": "선명한 TV 애니 셀", "members": ["509", "550", "557", "570", "572", "573"]}, "G11": {"name": "차분한 캐주얼 톤", "members": ["512", "521", "529", "532", "542", "543", "548", "581", "588"]}};
+const EMBED=new URLSearchParams(location.search).get("embed")==="gpu";
+if(EMBED){document.body.classList.add("embed");const m=document.querySelector(".mach");m.after(document.getElementById("elog"));
+ const send=()=>{const e=document.getElementById("elog");parent.postMessage({gpuSimHeight:Math.ceil(e.getBoundingClientRect().bottom+scrollY+14)},"*")};new ResizeObserver(send).observe(document.body);addEventListener("load",send);
+ document.querySelectorAll("a").forEach(a=>a.target="_top");const h=document.querySelector(".part");h.innerHTML='GPU 안에서 일어나는 일<small>고른 흐름의 GPU가 켜집니다 · <a href="process.html" target="_top">자료가 들어간 순서까지 함께 보기 →</a></small>'}
 const CH=[["haru","하루"],["sia","시아"],["moa","모아"],["teacher","작화선생"]];
 const FN={gpt:"GPT 제작본 B-2",loc:"로컬 A-2 · Qwen",st:"로컬 + 화풍 A-5 · Qwen"};
 const COL={gpt:"#e8590c",loc:"#2b6cb0",st:"#6741d9"};
@@ -202,7 +211,7 @@ function setup(){
 }
 function reset(){t=0;if(P)mInit();logged=new Set();$("#log").innerHTML="";document.querySelectorAll(".stn").forEach(e=>{e.classList.remove("act","done","warn");if(!e.classList.contains("skip")){const v=e.querySelector(".vis");v.innerHTML="";delete v.dataset.done}});$("#exp").innerHTML='<h2>해설</h2><p class="mute">▶ 실행을 누르면 단계마다 사건이 쌓입니다. 줄을 누르면 해설이 열립니다.</p>';render()}
 function tick(now){if(!run)return;t+=(now-last)/1000*spd;last=now;if(t>=total()){t=total();run=false}render();if(run)requestAnimationFrame(tick)}
-function log(key,txt,kind,exp){if(logged.has(key))return;logged.add(key);const el=document.createElement("div");el.innerHTML=`<span class="t">${t.toFixed(1)}s</span><span class="${kind||""}">${txt}</span>`;el.onclick=()=>{document.querySelectorAll("#log div").forEach(x=>x.classList.remove("sel"));el.classList.add("sel");show(exp)};$("#log").appendChild(el);$("#log").scrollTop=1e6;if(kind==="w"||!$("#log .sel"))el.click()}
+function log(key,txt,kind,exp){if(logged.has(key))return;logged.add(key);const el=document.createElement("div");el.innerHTML=`<span class="t">${t.toFixed(1)}s</span><span class="${kind||""}">${txt}</span>`;el.onclick=()=>{document.querySelectorAll("#log div").forEach(x=>x.classList.remove("sel"));el.classList.add("sel");show(exp)};$("#log").appendChild(el);if(EMBED)$("#elog").textContent="▸ "+[...el.children].map(c=>c.textContent).join("  ");$("#log").scrollTop=1e6;if(kind==="w"||!$("#log .sel"))el.click()}
 function show(k){const e=EXP[k];if(!e)return;$("#exp").innerHTML=`<h2>해설</h2><h3>${e[0]}</h3><p>${e[1]}</p>`}
 function hl(prompt){let h=esc(prompt);const L=d().loss;
  if(flow!=="gpt"&&L){if(L.eye&&Math.abs(L.pitch||0)>=10)h=h.replace(/eye-level camera/i,m=>`<mark>${m}</mark>`);
