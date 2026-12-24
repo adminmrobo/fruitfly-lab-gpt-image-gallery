@@ -4,7 +4,7 @@
 
 - `index.html` — 갤러리(화풍 묶음 탭 · 캐릭터 필터 · 도착/준비 중 필터) + 생성 흐름 다이어그램 2개(A 자체 이미지 구조 라이브러리 / B GPT로 만든 이미지 구조 라이브러리)
 - 로컬 + 화풍(GPT 화풍 이미지·화풍 카드를 더한 로컬 Qwen-Image-2.1, 322장, `img/style_local/`)도 같은 시드로 나란히 비교
-- 로컬 Qwen-Image 2.1 결과(324장, `img/local/`)를 목록의 GPT·로컬 버튼과 원본별 페이지에서 나란히 비교
+- 로컬 Qwen-Image 2.1 결과(322작업 · 328자리, `img/local/`)를 목록의 GPT·로컬 버튼과 원본별 페이지에서 나란히 비교
 - `src/src_NNN.html` — 원본별 열 가지 구조 분해(형식은 [fruitfly-lab-expressions-for-image-prompt](https://adminmrobo.github.io/fruitfly-lab-expressions-for-image-prompt/)와 같음) + 실제로 돌린 GPT 프롬프트와 결과 네 장
 - 아직 없는 그림은 '그림 준비 중' 자리로 보이고, 파일이 들어오면 자동으로 보입니다.
 

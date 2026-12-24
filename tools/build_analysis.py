@@ -329,6 +329,14 @@ def group_html():
 <table class="tb small"><thead><tr><th>묶음</th><th>이름</th><th>자리</th><th class="c-loc">색감 로컬</th><th class="c-st">색감 로컬 + 화풍</th><th>로컬 + 화풍이 더 높은 비율</th><th class="c-loc">전체 로컬</th><th class="c-st">전체 로컬 + 화풍</th></tr></thead>{tr}</table>
 <p class="small mute">눈금 점수 중앙값. 색감이 가장 많이 오른 묶음은 {best[0]} {E(best[1])}(+{best[3]["st"]-best[3]["loc"]:.1f}), 가장 적게 오른(또는 내린) 묶음은 {worst[0]} {E(worst[1])}({worst[3]["st"]-worst[3]["loc"]:+.1f})입니다. 묶음마다 자리가 16~48개라 묶음별 값은 흔들림이 큽니다.</p>'''
 
+FIX_NOTE = ('<div style="margin:12px auto;max-width:960px;padding:14px 18px;border:2px solid #c92a2a;border-radius:10px;background:#fff5f5;color:#7a1414;line-height:1.7">'
+ '<b>정정 중 (2026-12-24)</b> — 이 페이지의 일부 설명이 사실과 달라 고치고 있습니다. 그림과 점수 계산 자체는 그대로이고, 아래 해석을 바로잡습니다.<ul style="margin:6px 0 0 18px">'
+ '<li><b>화풍 11묶음:</b> 비지도 학습으로 나눈 것이 아니라 작업자가 색 특징과 그림을 보고 나눈 수작업 분류입니다. 색 특징만으로 다시 묶으면 지금 묶음과의 일치도가 낮습니다(조정 랜드 지수 0.12~0.17).</li>'
+ '<li><b>"머리 점 59장 손실"(1 · 5 · 10장):</b> 갤러리 분석용 관절점 파일의 사정이고, 로컬이 실제로 받은 서버 막대 인형에는 머리가 있었습니다. 단계별 손실로 보지 않습니다.</li>'
+ '<li><b>비율 보정(7장):</b> 막대 인형을 서버 것보다 정보가 적은 것으로 바꿔 그린 실험이라, 머리 크기 보정의 효과로 해석하지 않습니다. 서버 막대 인형으로 다시 하고 있습니다.</li>'
+ '<li><b>두 명 원본 537 · 557 · 573(12자리):</b> GPT는 자리마다 그 캐릭터를 앞에 두고 그렸고, 로컬은 짝마다 한 장만 그려 1:1 비교가 아닙니다. 자리마다 다시 그리고 있습니다.</li>'
+ '<li><b>옷 길이 변화(6장):</b> 대부분 프롬프트에 길이 정보가 없어서 생긴 전달 손실입니다(328개 중 280개). "모델 성향"이라는 설명은 고칩니다.</li></ul></div>')
+
 def ratio_html():
     if not RT:
         return '<div class="todo">비율 보정 결과가 오면 채웁니다.</div>'
@@ -507,9 +515,9 @@ h3{font-size:18px;margin:22px 0 8px}h4{font-size:14px;margin:12px 0 6px}
 @media(max-width:760px){.wrap{padding:0 14px}.lab{grid-template-columns:1fr}.three{grid-template-columns:1fr 1fr}.tb{font-size:12px}.tb th,.tb td{padding:5px 4px}header.ah h1{font-size:24px}}
 """
 HEAD = ('<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
-        '<title>점수로 보는 비교 — GPT · 로컬 · 로컬 + 화풍</title><meta name="description" content="GPT 완성본을 기준으로 로컬과 로컬 + 화풍 그림을 여섯 항목으로 채점하고, 점수 매기는 법을 그림과 움직이는 실험으로 설명합니다.">'
+        '<title>실험 전체 분석 — GPT 완성본 대비 로컬 · 로컬 + 화풍 (정정 중)</title><meta name="description" content="GPT 완성본을 기준으로 로컬과 로컬 + 화풍 그림을 여섯 항목으로 채점하고, 점수 매기는 법을 그림과 움직이는 실험으로 설명합니다.">'
         '<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">'
-        '<style>' + CSS + PAGE_CSS + '</style></head><body>')
+        '<style>' + CSS + PAGE_CSS + '</style></head><body>' + FIX_NOTE)
 
 BODY = f'''<div class="wrap"><header class="ah"><p class="nav"><a href="index.html">← 갤러리로</a></p>
 <div class="eyebrow">Fruit Fly Lab · Score Analysis</div>
