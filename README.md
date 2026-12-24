@@ -17,3 +17,8 @@ python3 tools/build.py                                      # 페이지만 다�
 GPT 결과는 GPT-6.2 Sol (ChatGPT ImageGen), 로컬 결과는 로컬 생성 · Qwen-Image-2.1 라벨을 붙였습니다. 색 코드·채도·밝기·대비는 샘플 픽셀에서 계산한 값입니다.
 
 글 · 안상선 ((주)M-Robo 대표)
+
+## 로컬로 그림을 만드는 과정을 더 자세히
+
+- [그림 한 장은 GPU 안에서 어떻게 만들어질까? (생성형 AI 시리즈 03)](https://adminmrobo.github.io/ai_series_03/) — GPU 안에서 그림이 만들어지는 원리
+- [내 컴퓨터로 캐릭터 그리기 (드로잉 연구실 · 로컬 그림편)](https://adminmrobo.github.io/drawing_lab_local_qwen21/) — 설치 · 두 엔진 비교 · 로컬의 한계

@@ -491,6 +491,7 @@ def build_index():
 </ul></section>
 <section class="gpu"><h2 class="sh"><span class="no">3</span>그림 한 장이 만들어지는 과정</h2>
 <p class="small mute">위 구조도의 흐름을 실제로 돌려 봅니다. 샘플 · 캐릭터 · 흐름을 고르고 ▶ 실행을 누르면, 위쪽에는 GPU 안에서 일어나는 일(로컬 GPU · ChatGPT 클라우드 GPU)이, 아래쪽에는 자료가 들어간 순서(샘플 → 장면 카드 → 막대 인형 → 프롬프트 → 그리기 → 점수)가 같은 시계로 켜집니다.</p>
+<div class="refmore"><b>로컬로 그림을 만드는 과정을 더 자세히 보려면</b><a href="https://adminmrobo.github.io/ai_series_03/">그림 한 장은 GPU 안에서 어떻게 만들어질까? (생성형 AI 시리즈 03)</a> — 잡음 걷기 · VAE · 그래픽 메모리 등 GPU 안의 원리를 처음부터 설명<a href="https://adminmrobo.github.io/drawing_lab_local_qwen21/">내 컴퓨터로 캐릭터 그리기 (드로잉 연구실 · 로컬 그림편)</a> — 설치, 명령 창에서 그리기, Qwen-Image-Edit-2511과 2.1 비교, 로컬의 한계</div>
 <iframe id="gpuSim" src="process.html?embed=full#510-haru-loc" title="그림이 만들어지는 과정 시뮬레이터" loading="lazy" style="width:100%;height:1500px;border:1px solid var(--line);border-radius:12px;background:#fff"></iframe>
 <script>addEventListener("message",e=>{{if(e.data&&e.data.gpuSimHeight){{document.getElementById("gpuSim").style.height=(e.data.gpuSimHeight+4)+"px"}}}})</script></section>
 {examples_html()}
