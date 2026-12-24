@@ -282,29 +282,70 @@ SAMPLE = "실사풍 작화 샘플"
 # 구조도 2판(2026-12-24 확인): 샘플 82장 → A-2 로컬 / 11개 카테고리 → B-2 GPT 제작본 → A-5 로컬 + 화풍 → 자리마다 1:1 비교
 def overview_svg():
     F = 'font-family="IBM Plex Sans KR, system-ui, sans-serif"'
-    def box(x, y, w, t, d, col, fill="#fff", tc="#1d1b20"):
-        return (f'<rect x="{x}" y="{y}" width="{w}" height="58" rx="12" fill="{fill}" stroke="{col}" stroke-width="1.5"/>'
+    def box(n, x, y, w, t, d, col, fill="#fff", tc="#1d1b20"):
+        return (f'<g class="nd" data-n="{n}" data-x="{x}" data-y="{y}" data-w="{w}"><rect x="{x}" y="{y}" width="{w}" height="58" rx="12" fill="{fill}" stroke="{col}" stroke-width="1.5"/>'
                 f'<text x="{x+w/2}" y="{y+24}" font-size="15" font-weight="700" text-anchor="middle" fill="{tc}">{E(t)}</text>'
-                f'<text x="{x+w/2}" y="{y+44}" font-size="12.5" text-anchor="middle" fill="{tc}" opacity=".85">{E(d)}</text>')
-    def ar(d, col="#8a8580"):
-        return f'<path d="{d}" fill="none" stroke="{col}" stroke-width="2" marker-end="url(#ah)"/>'
-    o = ['<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="context-stroke" stroke-width="1.8"/></marker></defs>']
-    o.append(box(250, 10, 320, f"{SAMPLE} 82장", "AI 크리에이터가 공개용으로 올린 그림을 직접 수집", "#8a8580"))
-    o.append(box(470, 118, 300, "11개 카테고리", "분류 기준 검증 중", "#e8590c"))
-    o.append(ar("M360 68 L190 214")); o.append(ar("M470 68 L590 114"))
-    o.append(ar("M620 176 L620 214", "#e8590c"))
-    o.append(box(40, 218, 300, "A-2 · 로컬", "자체 이미지 구조 라이브러리 → Qwen", "#2b6cb0", "#2b6cb0", "#fff"))
-    o.append(box(470, 218, 300, "B-2 · GPT 제작본 328장", "본 연구의 기준", "#e8590c", "#e8590c", "#fff"))
-    o.append(ar("M190 276 L190 352 L268 352", "#2b6cb0")); o.append(ar("M620 276 L620 352 L552 352", "#e8590c"))
-    o.append(box(270, 324, 280, "A-5 · 로컬 + 화풍", "A-2 + 화풍 이미지 + 화풍 카드", "#6741d9", "#6741d9", "#fff"))
-    o.append(ar("M410 382 L410 420"))
-    o.append(ar("M40 247 L18 247 L18 452 L188 452", "#2b6cb0")); o.append(ar("M770 247 L792 247 L792 452 L632 452", "#e8590c"))
-    o.append(box(190, 424, 440, "비교 — 자리마다 1:1", "GPT 제작본 ↔ A-2 로컬 ↔ A-5 로컬 + 화풍", "#1d1b20"))
-    return f'<svg viewBox="0 0 810 492" role="img" aria-label="연구 구조도" {F}>{"".join(o)}</svg>'
+                f'<text x="{x+w/2}" y="{y+44}" font-size="12.5" text-anchor="middle" fill="{tc}" opacity=".85">{E(d)}</text></g>')
+    def ar(d, fr, to, col="#8a8580"):
+        return f'<path class="ed" data-e="{fr}-{to}" d="{d}" fill="none" stroke="{col}" stroke-width="2" marker-end="url(#ah)"/>'
+    o = ['<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="context-stroke" stroke-width="1.8"/></marker>'
+         '<clipPath id="avc"><circle cx="22" cy="22" r="21"/></clipPath></defs>']
+    o.append(box("sample", 250, 10, 320, f"{SAMPLE} 82장", "AI 크리에이터가 공개용으로 올린 그림을 직접 수집", "#8a8580"))
+    o.append(box("cat", 470, 118, 300, "11개 카테고리", "색 · 화풍 판단 → 배경 · 소품 기준 검증됨", "#e8590c"))
+    o.append(ar("M360 68 L190 214", "sample", "loc")); o.append(ar("M470 68 L590 114", "sample", "cat"))
+    o.append(ar("M620 176 L620 214", "cat", "gpt", "#e8590c"))
+    o.append(box("loc", 40, 218, 300, "A-2 · 로컬", "자체 이미지 구조 라이브러리 → Qwen", "#2b6cb0", "#2b6cb0", "#fff"))
+    o.append(box("gpt", 470, 218, 300, "B-2 · GPT 제작본 328장", "본 연구의 기준", "#e8590c", "#e8590c", "#fff"))
+    o.append(ar("M190 276 L190 352 L268 352", "loc", "st", "#2b6cb0")); o.append(ar("M620 276 L620 352 L552 352", "gpt", "st", "#e8590c"))
+    o.append(box("st", 270, 324, 280, "A-5 · 로컬 + 화풍", "A-2 + 화풍 이미지 + 화풍 카드", "#6741d9", "#6741d9", "#fff"))
+    o.append(ar("M410 382 L410 420", "st", "cmp"))
+    o.append(ar("M40 247 L18 247 L18 452 L188 452", "loc", "cmp", "#2b6cb0")); o.append(ar("M770 247 L792 247 L792 452 L632 452", "gpt", "cmp", "#e8590c"))
+    o.append(box("cmp", 190, 424, 440, "비교 — 자리마다 1:1", "GPT 제작본 ↔ A-2 로컬 ↔ A-5 로컬 + 화풍", "#1d1b20"))
+    o.append('<g id="av" style="opacity:0"><circle cx="22" cy="22" r="23" fill="#fff" stroke="#1d1b20" stroke-width="1.5"/><image id="avimg" href="img/lab/doctor.webp" x="0" y="0" width="44" height="44" clip-path="url(#avc)"/></g>')
+    return f'<svg id="ovsvg" viewBox="0 -24 810 516" role="img" aria-label="연구 구조도" {F}>{"".join(o)}</svg>'
+
+TOUR = [
+    ("sample", [], "doctor", "박사", f"출발점은 AI 크리에이터들이 공개용으로 올린 그림 82장이야. 우리는 이걸 <b>{SAMPLE}</b>이라고 불러. 구도 · 포즈 · 배경은 이 샘플에서 가져오고, 사람만 우리 연구실 캐릭터로 바꿔."),
+    ("cat", ["sample-cat"], "fruitfly", "초파리", "82장을 색과 화풍을 보고 <b>11개 카테고리</b>로 나눴어. 처음엔 작업자 판단이었어. 나중에 기준을 미리 정해 검증해 보니 <b>배경 · 소품</b>은 같은 카테고리끼리 무작위보다 비슷했고, <b>포즈 · 구도</b>는 차이가 없었어."),
+    ("gpt", ["cat-gpt"], "haru", "조수 하루", "카테고리마다 GPT로 화풍 그림을 만들고(44장), <b>샘플 + 화풍 그림 + 캐릭터 얼굴</b>을 ChatGPT에 넣어 82장 × 4명 = 328장을 그렸어요. 이게 이 연구의 기준인 <b>GPT 제작본</b>이에요."),
+    ("loc", ["sample-loc"], "jupanbot", "주판봇", "로컬은 샘플 그림을 직접 안 받아! 샘플을 글로 옮긴 <b>장면 카드</b>와 포즈만 남긴 <b>막대 인형</b>으로 8줄 프롬프트를 만들고, 책상 위 RTX 5060 Ti에서 Qwen-Image-2.1이 그려. 이게 <b>A-2</b>야."),
+    ("st", ["loc-st", "gpt-st"], "fruitfly", "초파리", "A-2에는 화풍이 글로만 들어가. 그래서 <b>A-5</b>는 GPT 제작본을 만들 때 쓴 것과 <b>같은 카테고리 화풍 그림</b> 한 장과 화풍 카드를 더 받아서 그렸어."),
+    ("cmp", ["st-cmp", "loc-cmp", "gpt-cmp"], "doctor", "박사", "마지막으로 <b>같은 샘플 · 같은 캐릭터끼리</b> 한 장씩 맞대. GPT 제작본 ↔ A-2 ↔ A-5. 색 · 구도 · 포즈 · 배경을 0~100점으로 재고, 1:1이 아닌 두 명 샘플 12자리는 빼서 316자리로 봐."),
+    ("all", ["sample-cat", "cat-gpt", "sample-loc", "loc-st", "gpt-st", "st-cmp", "loc-cmp", "gpt-cmp"], "haru", "조수 하루", "정리하면, 샘플에서 출발해 <b>GPT 제작본(기준)</b>과 <b>로컬 두 가지(A-2 · A-5)</b>를 만들고 같은 자리끼리 비교해요. 바로 아래 3번에서 한 자리를 골라 직접 돌려 볼 수 있어요!"),
+]
+TOUR_JS = r"""
+const S=document.getElementById("ovsvg");if(!S)return;let i=-1,timer=null;
+const dots=document.getElementById("tdots");dots.innerHTML=T.map((_,k)=>`<i data-k="${k}"></i>`).join("");
+const btn=document.getElementById("tplay");
+function stop(lbl){if(timer){clearInterval(timer);timer=null}btn.textContent=lbl}
+function show(k){i=(k+T.length)%T.length;const st=T[i];
+ S.classList.add("touring");
+ S.querySelectorAll(".nd").forEach(g=>g.classList.toggle("on",st.n==="all"||g.dataset.n===st.n));
+ S.querySelectorAll(".ed").forEach(p=>p.classList.toggle("flow",st.e.includes(p.dataset.e)));
+ const av=document.getElementById("av"),img=document.getElementById("avimg");img.setAttribute("href","img/lab/"+st.c+".webp");
+ const g=S.querySelector(`.nd[data-n="${st.n==="all"?"cmp":st.n}"]`);const x=+g.dataset.x + +g.dataset.w-26,y=+g.dataset.y-24;
+ av.style.opacity=1;av.setAttribute("transform",`translate(${x},${y})`);av.classList.remove("pop");void av.getBBox();av.classList.add("pop");
+ document.getElementById("tface").src="img/lab/"+st.c+".webp";document.getElementById("twho").textContent=st.who;
+ const tx=document.getElementById("ttxt");tx.innerHTML=st.t;tx.classList.remove("fadein");void tx.offsetWidth;tx.classList.add("fadein");
+ dots.querySelectorAll("i").forEach((d,k)=>d.classList.toggle("on",k===i))}
+function play(){if(timer){stop("▶ 이어 듣기");return}if(i<0||i===T.length-1)i=-1;show(i+1);btn.textContent="⏸ 멈춤";
+ timer=setInterval(()=>{if(i>=T.length-1){stop("▶ 다시 듣기");return}show(i+1)},7000)}
+btn.onclick=play;
+document.getElementById("tnext").onclick=()=>{stop("▶ 이어 듣기");show(i+1)};
+document.getElementById("tprev").onclick=()=>{stop("▶ 이어 듣기");show(i<=0?0:i-1)};
+dots.onclick=e=>{const d=e.target.closest("i");if(d){stop("▶ 이어 듣기");show(+d.dataset.k)}};
+S.querySelectorAll(".nd").forEach(g=>{g.style.cursor="pointer";g.onclick=()=>{const k=T.findIndex(t=>t.n===g.dataset.n);if(k>=0){stop("▶ 이어 듣기");show(k)}}});
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting&&i<0){play();io.disconnect()}})},{threshold:.5});io.observe(S);
+"""
+def tour_html():
+    js = json.dumps([dict(n=n, e=e, c=c, who=w, t=t) for n, e, c, w, t in TOUR], ensure_ascii=False)
+    return ('<div class="tour"><div class="tbub"><img id="tface" src="img/lab/doctor.webp" alt=""><div><b id="twho">박사</b><p id="ttxt">▶ 설명 듣기를 누르면 연구실 식구들이 구조도를 한 단계씩 설명합니다. 상자를 눌러도 됩니다.</p></div></div>'
+            '<div class="tctl"><button id="tprev">◀ 이전</button><button id="tplay" class="on">▶ 설명 듣기</button><button id="tnext">다음 ▶</button><span id="tdots"></span></div></div>'
+            '<script>(function(){const T=' + js + ';' + TOUR_JS + '})();</script>')
 
 DG_B = flow("B-2 · GPT 제작본 만들기", "샘플의 구도·포즈·배경은 살리고 인물만 연구실 캐릭터로", [
     (f"{SAMPLE} 82장", "페이스북 AI 크리에이터 3곳이 공개용으로 올린 그림을 직접 수집 · 갤러리에는 싣지 않음", [], False),
-    ("11개 카테고리", "색 특징을 계산하고 그림을 보고 나눔 — 분류 기준(인물 수·포즈·배경·소품·구도) 검증 중", ["G01~G11"], False),
+    ("11개 카테고리", "색 · 화풍을 보고 작업자가 나눔 — 미리 정한 기준 검증에서 배경 · 소품만 지지됨", ["G01~G11"], False),
     ("GPT 화풍 이미지", "카테고리마다 대표 샘플 2장을 화풍 참고로, 캐릭터 4명", ["44장"], True),
     ("GPT 제작본 · GPT-6.2 Sol (ChatGPT ImageGen)", "참고 1 샘플 + 2 같은 카테고리 화풍 이미지 + 3 얼굴 그림(두 명 샘플은 + 4 짝 얼굴)", ["82 × 4명 = 328장", "본 연구의 기준"], True, "#e8590c")], "#e8590c")
 DG_A = flow("A-2 · 로컬로 다시 그리기", "같은 샘플에서 출발 · 카테고리는 쓰지 않음", [
@@ -440,7 +481,7 @@ def build_index():
 <p class="by">{AUTHOR}</p></header>
 {lab_intro()}
 <section class="dgs"><h2 class="sh"><span class="no">2</span>연구 구조 — GPT 제작본 만들기와 1:1 비교</h2>
-<div class="dg">{overview_svg()}</div>
+<div class="dg">{overview_svg()}{tour_html()}</div>
 <div class="dgw">{DG_B}{DG_A}{DG_C}</div>
 <ul class="small mute">
 <li><b>낱말:</b> <b>GPT 제작본</b> = GPT로 그린 328장(이 연구의 기준). <b>{SAMPLE}</b> = GPT 제작본을 만들 때 참고로 넣은 그림 82장(페이스북 AI 크리에이터 3곳이 공개용으로 올린 그림을 직접 수집).</li>

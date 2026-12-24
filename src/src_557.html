@@ -138,7 +138,7 @@ body.view-loc .v-st{display:none}body.view-gpt .v-st{display:none}
 .sh .no{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--fg);color:#fff;font-size:15px;margin-right:9px;vertical-align:2px}
 .talk{display:flex;flex-direction:column;gap:8px;max-width:960px}
 .say{display:flex;gap:10px;align-items:flex-start}.say img{width:46px;height:46px;border-radius:50%;object-fit:cover;flex:none;border:1px solid var(--line);background:#fff}
-.say div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:7px 12px}.say b{font-size:12px;color:var(--mute)}.say p{margin:2px 0 0}
+.say div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:7px 12px}.say div>b{font-size:12px;color:var(--mute)}.say p{margin:2px 0 0}
 .s-doctor div{border-color:#c5d8f0}.s-fruitfly div{border-color:#d8e8c8}.s-jupanbot div{border-color:#f0dcc0}
 .ex{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:10px 0}
 .exh{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;font-size:14px}.exh span{color:var(--mute)}.exh a{font-size:13px;color:var(--link)}
@@ -148,6 +148,20 @@ body.view-loc .v-st{display:none}body.view-gpt .v-st{display:none}
 .rt{border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:10px;font-size:14px;margin:6px 0 10px}
 .rt th,.rt td{padding:7px 14px;border-bottom:1px solid var(--line);text-align:left}.rt .c-loc{color:var(--loc)}.rt .c-st{color:var(--st)}
 @media(max-width:720px){.exr{grid-template-columns:1fr 1fr}.rt{font-size:12px}.rt th,.rt td{padding:5px 7px}}
+
+/* 구조도 설명 투어 */
+.tour{margin-top:10px;border-top:1px solid var(--line);padding-top:10px}
+.tbub{display:flex;gap:10px;align-items:flex-start;min-height:74px}.tbub img{width:52px;height:52px;border-radius:50%;object-fit:cover;border:1px solid var(--line);flex:none}
+.tbub #twho{font-size:12px;color:var(--mute)}.tbub p{margin:2px 0 0;font-size:15px}
+.tctl{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-top:6px}.tctl button{font:inherit;font-size:13px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 12px;cursor:pointer}
+.tctl button.on{background:var(--fg);color:#fff;border-color:var(--fg)}
+#tdots{display:flex;gap:5px;margin-left:8px}#tdots i{width:9px;height:9px;border-radius:50%;background:#d9d5cf;cursor:pointer}#tdots i.on{background:var(--fg)}
+.fadein{animation:tfade .45s ease}@keyframes tfade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+#ovsvg .nd{transition:opacity .35s}#ovsvg.touring .nd{opacity:.28}#ovsvg.touring .nd.on{opacity:1}
+#ovsvg .nd.on rect{stroke-width:3;filter:drop-shadow(0 3px 8px rgba(0,0,0,.18))}
+#ovsvg .ed{transition:opacity .35s}#ovsvg.touring .ed{opacity:.2}#ovsvg.touring .ed.flow{opacity:1;stroke-dasharray:7 6;animation:edflow 1s linear infinite;stroke-width:2.6}
+@keyframes edflow{to{stroke-dashoffset:-26}}
+#av{transition:transform .5s ease,opacity .3s}#av.pop circle{animation:avpop .5s ease}@keyframes avpop{0%{r:8}60%{r:27}100%{r:23}}
 </style></head><body><header class="sh2"><main><p class="nav"><a href="src_556.html">← src_556</a> · <a href="../index.html#G10">갤러리</a> · <a href="src_558.html">src_558 →</a></p><h1>실사풍 작화 샘플 한 장을 열 가지로 나눠 읽기 — src_557</h1>
 <p class="mute">실사풍 작화 샘플은 싣지 않고 분석값만 보입니다. 이 분석은 로컬(A-2) 프롬프트와 막대 인형을 만든 자료입니다. 아래에 GPT 제작본 네 장과 로컬 · 로컬 + 화풍 그림, 실제로 돌린 프롬프트를 함께 실었습니다.</p>
 <div class="pills"><span>샘플 768×1280</span><span>인물 2명</span><span>관절점: 2명</span><span>카테고리: G10 선명한 TV 애니 셀</span><span>결과: 4명 모두</span></div></main></header>
