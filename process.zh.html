@@ -1,0 +1,368 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><!-- i18n:switcher --><style data-i18n-sw>.i18n-pick{display:inline-flex;align-items:center;gap:4px;margin:0 8px;font:inherit;font-size:13px;white-space:nowrap}.i18n-pick select{font:inherit;font-size:13px;padding:3px 6px;border-radius:8px;border:1px solid var(--rule,rgba(128,128,128,.5));background:var(--panel,Canvas);color:var(--text,CanvasText)}.i18n-pick.float{position:fixed;top:calc(8px + env(safe-area-inset-top,0px));right:max(8px,env(safe-area-inset-right,0px));z-index:9998}#i18nBanner{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:max(14px,env(safe-area-inset-bottom,0px));z-index:9999;font:14px/1.3 var(--font,system-ui,sans-serif)}#i18nBanner>button{border-radius:999px;padding:9px 14px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);color:var(--text,#eceaf3);box-shadow:0 4px 14px rgba(0,0,0,.35);cursor:pointer;font:inherit}#i18nBanner ul{position:absolute;right:0;bottom:calc(100% + 8px);margin:0;padding:6px;list-style:none;min-width:150px;border-radius:12px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);box-shadow:0 8px 24px rgba(0,0,0,.4)}#i18nBanner ul[hidden]{display:none}#i18nBanner a{display:block;padding:7px 10px;border-radius:8px;color:var(--text,#eceaf3);text-decoration:none}#i18nBanner a:hover,#i18nBanner a:focus-visible{background:var(--panel2,#25283a)}#i18nBanner a[aria-current]{color:var(--amber,#f1b646);font-weight:700}@media print{#i18nBanner,.i18n-pick{display:none!important}}</style><script data-i18n-skip>(function(){var C={"langs": [["ko", "한국어"], ["en", "English"], ["zh", "中文"], ["ja", "日本語"], ["uz", "Oʻzbekcha"], ["ru", "Русский"], ["vi", "Tiếng Việt"]], "urls": {"ko": "process.html", "en": "process.en.html", "zh": "process.zh.html", "ja": "process.ja.html", "uz": "process.uz.html", "ru": "process.ru.html", "vi": "process.vi.html"}, "cur": "zh", "auto": true, "key": "fruitfly-lab-gpt-image-gallery_lang", "hosts": [["header.top .eyebrow", "append"], ["header .eyebrow", "append"], ["header.sh2 p.nav", "append"], ["#langSw", "append"], ["nav.top .brand", "after"], ["nav .in", "append"], ["nav", "append"]], "banner": true, "select": true},cur=C.cur,ok={},de=document.documentElement;C.langs.forEach(function(l){ok[l[0]]=1});
+function U(l){return C.urls[l]}
+function save(l){try{localStorage.setItem(C.key,l)}catch(e){}}
+function saved(){try{return localStorage.getItem(C.key)}catch(e){return null}}
+function go(l){location.replace(U(l)+'?lang='+l+location.hash)}
+var shown=function(){de.style.visibility=''};
+function tryGo(l){if(location.protocol==='file:'){go(l);return}
+ de.style.visibility='hidden';var t=setTimeout(shown,2500);
+ try{fetch(U(l),{method:'HEAD',cache:'no-store'}).then(function(r){if(r.ok)go(l);else{clearTimeout(t);shown()}},function(){clearTimeout(t);shown()})}catch(e){clearTimeout(t);shown()}}
+var q=null;try{q=new URLSearchParams(location.search).get('lang')}catch(e){}
+if(q&&ok[q]){save(q);if(q!==cur){tryGo(q);}}
+else if(cur==='ko'&&C.auto){var s=saved(),to=null;
+ if(s&&ok[s]){if(s!=='ko')to=s;}
+ else if(location.protocol!=='file:'){var same=false;try{same=!!document.referrer&&new URL(document.referrer).origin===location.origin}catch(e){}
+  if(!same){var nav=(navigator.languages||[navigator.language||'']).map(function(x){return String(x).slice(0,2).toLowerCase()});
+   for(var i=0;i<nav.length;i++){if(nav[i]==='ko')break;if(ok[nav[i]]){to=nav[i];break;}}}}
+ if(to)tryGo(to);}
+function pick(l){save(l);location.href=U(l)+'?lang='+l+location.hash;}
+function name(l){for(var i=0;i<C.langs.length;i++)if(C.langs[i][0]===l)return C.langs[i][1];return l}
+function mount(){if(document.getElementById('i18nSel'))return;
+ if(C.select){var w=document.createElement('span');w.className='i18n-pick';w.innerHTML='<span aria-hidden="true">🌐</span>';
+  var s=document.createElement('select');s.id='i18nSel';s.setAttribute('aria-label','Language');
+  C.langs.forEach(function(l){var o=document.createElement('option');o.value=l[0];o.textContent=l[1];if(l[0]===cur)o.selected=true;s.appendChild(o);});
+  s.addEventListener('change',function(){pick(s.value)});w.appendChild(s);var put=false;
+  for(var i=0;i<C.hosts.length&&!put;i++){var h=document.querySelector(C.hosts[i][0]);if(!h)continue;var m=C.hosts[i][1];
+   if(m==='after')h.insertAdjacentElement('afterend',w);else if(m==='before')h.insertAdjacentElement('beforebegin',w);else h.appendChild(w);put=true;}
+  if(!put){w.classList.add('float');document.body.appendChild(w);}}
+ if(C.banner&&!document.getElementById('i18nBanner')){var b=document.createElement('div');b.id='i18nBanner';
+  var bt=document.createElement('button');bt.type='button';bt.setAttribute('aria-haspopup','true');bt.setAttribute('aria-expanded','false');bt.textContent='🌐 '+name(cur);
+  var ul=document.createElement('ul');ul.hidden=true;ul.setAttribute('role','menu');
+  C.langs.forEach(function(l){var li=document.createElement('li'),a=document.createElement('a');a.href=U(l[0])+'?lang='+l[0];a.textContent=l[1];a.lang=l[0];a.setAttribute('role','menuitem');
+   if(l[0]===cur)a.setAttribute('aria-current','true');a.addEventListener('click',function(e){e.preventDefault();pick(l[0])});li.appendChild(a);ul.appendChild(li);});
+  function close(){ul.hidden=true;bt.setAttribute('aria-expanded','false')}
+  bt.addEventListener('click',function(e){e.stopPropagation();ul.hidden=!ul.hidden;bt.setAttribute('aria-expanded',String(!ul.hidden))});
+  document.addEventListener('click',function(e){if(!b.contains(e.target))close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){close();bt.focus&&!ul.hidden&&bt.focus()}});
+  b.appendChild(ul);b.appendChild(bt);document.body.appendChild(b);}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();})();</script><!-- /i18n:switcher --><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一张图像的形成路径 — GPT 制作本 · 本地 · 本地 + 画风 流程模拟器</title>
+<style>
+:root{--bg:#ffffff;--panel:#fff;--fg:#1d1b20;--mute:#77727b;--line:#e2ded8;--gpt:#e8590c;--loc:#2b6cb0;--st:#6741d9;--warn:#c92a2a;--ok:#2f9e44;--mono:ui-monospace,"JetBrains Mono",monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,"IBM Plex Sans KR",sans-serif;font-size:15px;line-height:1.55}
+a{color:#1971c2}.mute{color:var(--mute)}.small{font-size:13px}
+.wrap{max-width:1360px;margin:0 auto;padding:24px 28px}
+h1{font-size:28px;line-height:1.25;margin:6px 0 8px}.eyebrow{font-family:var(--mono);font-size:12px;color:var(--mute);letter-spacing:.06em}
+.lede{color:var(--mute);max-width:900px;margin:0 0 6px}
+.ctl{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.ctl .in{max-width:1360px;margin:0 auto;padding:10px 28px;display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}
+button,select{font:inherit;font-size:14px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 13px;cursor:pointer;color:var(--fg)}
+select{border-radius:8px;max-width:46vw}
+button.on{background:var(--fg);color:#fff;border-color:var(--fg)}
+button.run{background:var(--ok);color:#fff;border-color:var(--ok);font-weight:600}
+.grp{display:flex;flex-wrap:wrap;gap:4px;align-items:center;max-width:100%}.lab{font-size:12px;color:var(--mute);margin-right:2px}
+.flow button[data-f=gpt].on{background:var(--gpt);border-color:var(--gpt)}.flow button[data-f=loc].on{background:var(--loc);border-color:var(--loc)}.flow button[data-f=st].on{background:var(--st);border-color:var(--st)}
+.chip img{width:22px;height:22px;border-radius:50%;vertical-align:middle;margin:-3px 5px -3px -6px;object-fit:cover}
+.bar{height:6px;background:#eee;border-radius:3px;overflow:hidden;margin:14px 0 4px}.bar i{display:block;height:100%;width:0;background:var(--fg);transition:width .1s linear}
+.status{display:flex;flex-wrap:wrap;gap:6px 22px;font-family:var(--mono);font-size:13px;color:var(--mute)}.status b{color:var(--fg)}
+.line{display:grid;grid-template-columns:repeat(8,1fr);gap:8px;margin-top:14px}
+.stn{position:relative;border:1.5px solid var(--line);border-radius:12px;padding:10px 10px 12px;background:#fff;min-height:300px;transition:all .25s;display:flex;flex-direction:column}
+.stn .n{font-family:var(--mono);font-size:12px;color:var(--mute)}.stn h3{font-size:15px;margin:2px 0 2px}.stn .sub{font-size:12px;color:var(--mute);min-height:34px}
+.stn .vis{flex:1;display:flex;align-items:center;justify-content:center;margin-top:6px;min-height:170px}
+.stn .vis img,.stn canvas{max-width:100%;max-height:220px;border-radius:8px;display:block}
+.stn.skip{opacity:.38;border-style:dashed}.stn.skip .vis{font-size:13px;color:var(--mute);text-align:center}
+.stn.act{border-color:var(--cur);box-shadow:0 0 0 4px color-mix(in oklab,var(--cur) 22%,transparent);transform:translateY(-3px)}
+.stn.done{border-color:color-mix(in oklab,var(--cur) 55%,#fff)}
+.stn.done::after{content:"✓";position:absolute;top:8px;right:10px;color:var(--cur);font-weight:700}
+.stn.warn::before{content:"信息丢失之处";position:absolute;top:-10px;left:10px;background:var(--warn);color:#fff;font-size:11px;padding:1px 8px;border-radius:999px}
+.arrow{display:none}
+.rf{width:100%;display:flex;flex-direction:column;gap:6px}.rf.two{display:grid;grid-template-columns:1fr 1fr}.rf figure{margin:0;text-align:center}.stn .rf img{margin:auto;max-height:112px}.stn .rf.two img{max-height:74px}
+.rf figcaption{font-size:11px;line-height:1.35;color:var(--mute);margin-top:2px;overflow-wrap:anywhere}.rf figcaption b{color:var(--fg)}
+.off2{text-align:center;font-size:12px;color:var(--mute)}.off2 img{opacity:.3;margin:0 auto 4px}
+.pkt span img{width:30px;height:30px;object-fit:cover;object-position:top;border-radius:4px;vertical-align:middle;margin-right:5px}.pkt.l span{background:#e7f0fa;border-color:#b6d0ec}
+.kv{font-size:12px;line-height:1.45;width:100%}.kv div{display:flex;gap:6px;border-bottom:1px dotted #eee;padding:2px 0}.kv b{flex:0 0 46px;color:var(--mute);font-weight:500}
+.pr{font-family:var(--mono);font-size:10.5px;line-height:1.35;max-height:220px;overflow:auto;white-space:pre-wrap;background:#faf9f7;border:1px solid #eee;border-radius:6px;padding:6px;width:100%}
+.pr mark{background:#ffe3e3;color:var(--warn);font-weight:600}
+.pal{display:flex;height:16px;border-radius:4px;overflow:hidden;width:100%;margin-top:6px}
+.scores{width:100%;font-size:12px}.scores .r{display:grid;grid-template-columns:38px 1fr 30px;gap:6px;align-items:center;margin:5px 0}
+.scores .t{height:9px;background:#eee;border-radius:5px;overflow:hidden}.scores .t i{display:block;height:100%;width:0;transition:width .8s}
+.lower{display:grid;grid-template-columns:1.1fr 1fr;gap:16px;margin-top:20px}
+.box{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:#fff}
+.box h2{font-size:16px;margin:0 0 8px}
+#log{font-family:var(--mono);font-size:12.5px;max-height:330px;overflow:auto}
+#log div{padding:4px 6px;border-radius:6px;cursor:pointer;display:flex;gap:8px}#log div:hover{background:#f3f1ee}#log div.sel{background:#fff4e6}
+#log .t{color:var(--mute);flex:0 0 46px}#log .w{color:var(--warn);font-weight:600}#log .g{color:var(--ok)}
+#exp h3{margin:0 0 6px;font-size:15px}#exp p{margin:6px 0}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mute);margin-top:6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+
+.part{font-size:19px;margin:26px 0 4px}.part small{font-size:13px;color:var(--mute);font-weight:400;margin-left:8px}
+.mach{display:grid;grid-template-columns:1.35fr 1fr;gap:14px;margin-top:10px}
+.fac{border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;background:#fff;transition:opacity .3s}
+.fac.off{opacity:.35}.fac h3{margin:0;font-size:16px}.fac .who{font-size:12px;color:var(--mute);margin-bottom:8px}
+.fac.loc{border-color:color-mix(in oklab,var(--loc) 45%,#fff)}.fac.gpt{border-color:color-mix(in oklab,var(--gpt) 45%,#fff)}
+.ph{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 10px}.ph span{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:2px 9px;color:var(--mute)}
+.ph span.on{background:var(--cur);color:#fff;border-color:var(--cur)}.ph span.ok{color:var(--fg);border-color:#bbb}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.disk,.vram{border:1px solid #ddd;border-radius:8px;padding:6px 8px}.disk b,.vram b{font-size:12px}
+.files{display:flex;flex-direction:column;gap:4px;margin-top:4px}.file{font-family:var(--mono);font-size:11px;border-radius:5px;padding:3px 6px;background:#f1f0ee;transition:all .3s}
+.file.up{opacity:.35}
+.vbar{position:relative;height:26px;background:#f1f0ee;border-radius:6px;overflow:hidden;margin-top:6px;border:1px solid #ddd}
+.vbar i{position:absolute;top:0;bottom:0;transition:all .4s;display:flex;align-items:center;justify-content:center;font-size:10px;color:#fff;font-family:var(--mono);white-space:nowrap;overflow:hidden}
+.vmeta{font-family:var(--mono);font-size:11px;color:var(--mute);margin-top:3px;display:flex;justify-content:space-between}
+.smw{margin-top:8px;font-size:12px;color:var(--mute)}.sm{display:grid;grid-template-columns:repeat(18,1fr);gap:3px;margin-top:4px}.sm i{height:14px;border-radius:2px;background:#e9e7e3;transition:background .12s}
+.sm i.h{background:var(--cur)}
+.gauge{display:flex;flex-wrap:wrap;gap:4px 16px;font-family:var(--mono);font-size:12px;color:var(--mute);margin-top:8px}.gauge b{color:var(--fg)}
+.cloud{position:relative;height:150px;border-radius:12px;background:#1d1b20;color:#bbb;display:flex;align-items:center;justify-content:center;flex-direction:column;overflow:hidden;margin:8px 0;font-size:13px}
+.cloud .q{position:absolute;font-size:22px;color:#555;animation:fl 3s infinite ease-in-out}
+.cloud.on .q{color:#ff922b}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.gst{color:#fff;font-weight:600;font-size:14px;margin-bottom:6px}.tok{display:grid;grid-template-columns:repeat(16,9px);gap:2px;margin-bottom:6px}.tok i{width:9px;height:9px;border-radius:2px;background:#3a3640}.tok i.f{background:#ff922b}
+.pkt{display:flex;flex-wrap:wrap;gap:4px}.pkt span{font-family:var(--mono);font-size:11px;background:#fff4e6;border:1px solid #ffd8a8;border-radius:5px;padding:2px 6px;transition:all .3s}
+.pkt span.go{transform:translateX(8px);opacity:.3}
+@media(max-width:900px){.mach{grid-template-columns:1fr}.row2{grid-template-columns:1fr}}
+ul.notes{font-size:13px;color:var(--mute);padding-left:18px}
+footer{max-width:1360px;margin:20px auto 40px;padding:0 28px;font-size:13px;color:var(--mute)}
+@media(max-width:1100px){.line{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:720px){.wrap,.ctl .in,footer{padding-left:14px;padding-right:14px}.line{grid-template-columns:1fr 1fr}.lower{grid-template-columns:1fr}h1{font-size:22px}.stn{min-height:250px}}
+
+body.embed .intro,body.embed #p2h,body.embed #line,body.embed .lower,body.embed .notesbox,body.embed footer,body.embed .status{display:none}
+body.embed .wrap{padding-top:4px;padding-bottom:8px}body.embed .ctl{position:static;border:0}body.embed .ctl .in{padding:6px 28px}
+body.embed .part{margin-top:4px}body.embed .elog{display:block}
+body.efull .intro,body.efull .notesbox,body.efull footer{display:none}body.efull .ctl{position:static;border:0}body.efull .wrap{padding-top:4px;padding-bottom:8px}
+.elog{display:none;font-family:var(--mono);font-size:12px;color:var(--mute);margin-top:8px;min-height:18px}
+</style><link rel="alternate" hreflang="ko" href="process.html"><link rel="alternate" hreflang="en" href="process.en.html"><link rel="alternate" hreflang="zh-CN" href="process.zh.html"><link rel="alternate" hreflang="ja" href="process.ja.html"><link rel="alternate" hreflang="uz" href="process.uz.html"><link rel="alternate" hreflang="ru" href="process.ru.html"><link rel="alternate" hreflang="vi" href="process.vi.html"><link rel="alternate" hreflang="x-default" href="process.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"Noto Sans SC",system-ui,sans-serif}</style><style data-i18n-cjk>*{word-break:normal!important;line-break:strict}</style>
+<style id="i18n-wrap">p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,figcaption,label,button,summary,a,span,b,strong,em,i{overflow-wrap:anywhere}img,svg,canvas,video,iframe{max-width:100%}@media (max-width:760px){table{display:block;max-width:100%;overflow-x:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere}nav,[role=tablist],.tabs,.chips,.btns,.toolbar{flex-wrap:wrap}body *{min-width:0}span,b,strong,em,label,.chip,.logo,.brand{white-space:normal}b,i,strong,p,li{white-space:normal!important}nav{max-width:100vw;overflow-x:auto}}</style><style id="i18n-btn">#i18nBanner>button,#i18nBanner a,.i18n-pick select{color:var(--fg)}#i18nBanner a:hover,#i18nBanner a:focus-visible{background:var(--bg)}</style></head><body>
+<div class="wrap intro">
+<div class="eyebrow">Fruit Fly Lab · Image Generation Process Simulator</div>
+<h1>一张图像的形成路径 — GPT 制作本 · 本地 A-2 · 本地 + 画风 A-5</h1>
+<p class="lede">选择一张写实风格的作画样本和一个角色，然后点击 <b>▶ 运行</b>，该场景图像生成的各个步骤会按顺序亮起。每一步都会原样展示实际使用的材料（场景卡、火柴人、提示词、结果图、评分），下方的<b>事件日志</b>会记录发生了什么。点击任一条目，右侧会显示通俗的解说。</p>
+<div class="legend"><span><i style="background:var(--gpt)"></i>GPT 制作版（B-2）· GPT-6.2 Sol</span><span><i style="background:var(--loc)"></i>本地（A-2）· Qwen-Image-2.1</span><span><i style="background:var(--st)"></i>本地 + 画风（A-5）· Qwen-Image-2.1</span><span><i style="background:var(--warn)"></i>信息丢失之处</span></div>
+<p class="small"><a href="index.html">← 返回画廊</a> · <a href="analysis.html">实验整体分析</a></p>
+</div>
+<div class="ctl"><div class="in">
+<button class="run" id="run">▶ 运行</button><button id="pause">⏸ 暂停</button><button id="reset">⟲ 从头开始</button><button id="end">⏭ 直到结束</button>
+<span class="grp"><span class="lab">倍速</span><span id="spd"><button data-s=".5">×0.5</button><button data-s="1" class="on">×1</button><button data-s="2">×2</button><button data-s="4">×4</button></span></span>
+<span class="grp flow" id="flow"><span class="lab">流程</span><button data-f="gpt">GPT 制作版 B-2</button><button data-f="loc" class="on">本地 A-2</button><button data-f="st">本地+画风 A-5</button></span>
+<span class="grp"><span class="lab">样本</span><select id="gsel"></select><select id="ssel"></select><button id="rnd">随机</button></span>
+<span class="grp" id="chips"></span>
+</div></div>
+<div class="wrap">
+<div class="bar"><i id="prog"></i></div>
+<div class="status"><span>当前步骤 <b id="cur">等待</b></span><span>流程 <b id="fl">–</b></span><span>位置 <b id="slot">–</b></span><span>实际生成时间 <b id="sec">–</b></span><span>经过时间（示意）<b id="clk">0.0秒</b></span></div>
+<div class="elog" id="elog"></div><h2 class="part">第一部分 · GPU 内部发生的事<small>所选流程的 GPU 会亮起 · 与下方第二部分使用相同的时间轴运行</small></h2>
+<div class="mach">
+<div class="fac loc" id="facL"><h3>桌上的 GPU — 本地</h3><div class="who">NVIDIA GeForce RTX 5060 Ti 16GB · ComfyUI · Qwen-Image-2.1 (A-2 · A-5)</div>
+<div class="ph" id="phL"><span data-p="load">① 加载文件</span><span data-p="enc">② 文字与参考图转为数字</span><span data-p="swap">③ 更换存储</span><span data-p="den">④ 去噪</span><span data-p="vae">⑤ 解码为图像</span><span data-p="save">⑥ 保存</span></div>
+<div class="row2"><div class="disk"><b>硬盘（模型文件）</b><div class="files"><div class="file" id="fTE">文字理解模型 Qwen3-VL 8B · 9.35GB</div><div class="file" id="fDM">图像模型 Qwen-Image-2.1 · 7.26GB</div><div class="file" id="fVA">VAE（图像解码）· 0.68GB</div></div></div>
+<div class="vram"><b>显存（VRAM）16GB</b><div class="vbar" id="vbar"></div><div class="vmeta" title="计算过程中占用的内存未计入，因此未列出"><span id="vuse">0.0 / 16 GB</span><span id="vnote">空闲</span></div></div></div>
+<div class="small"><b>已加载的内容</b> <span class="mute">（实际附加的图像文件名，按加载顺序）</span></div><div class="pkt l" id="pktL"></div>
+<div class="smw">工作台 — SM（计算单元）36 个 <span class="small">· 指示灯仅为示意，表示繁忙程度</span><div class="sm" id="sm"></div></div>
+<div class="gauge"><span>步骤 <b id="gStep">–</b></span><span>图像尺寸 <b id="gSize">–</b></span><span>实际生成时间 <b id="gSec">–</b></span></div></div>
+<div class="fac gpt" id="facG"><h3>云端 GPU — ChatGPT</h3><div class="who">GPT-6.2 Sol · ChatGPT ImageGen（GPT 制作版 B-2）· 下方步骤依据 OpenAI 公开资料</div>
+<div class="ph" id="phG"><span data-p="up">① 发送</span><span data-p="inchk">② 输入检查</span><span data-p="think">③ 思考</span><span data-p="gen">④ 绘制</span><span data-p="outchk">⑤ 结果检查</span><span data-p="c2pa">⑥ 添加来源标记</span><span data-p="recv">⑦ 接收</span></div>
+<div class="small"><b>发送的内容</b> <span class="mute">（实际附加的图像文件名）</span></div><div class="pkt" id="pkt"></div>
+<div class="cloud" id="cloud"><div class="gst" id="gst">等待云端</div><div class="tok" id="tok"></div><span class="small" id="gnote" style="color:#aaa">GPU 型号 · 数量 · 步数 · 耗时均未公开</span></div>
+<div class="gauge"><span>生成时间 <b>无记录</b></span><span>接收的图像 <b id="gRecv">–</b></span></div>
+<details class="small" style="margin-top:6px"><summary>若通过 API 完成同样的任务</summary><p class="mute" style="margin:6px 0 0">通过图像编辑 API（images/edits）同时发送提示词和参考图（最多 16 张）。可以选择 <b>input_fidelity</b>（对参考图的遵循程度：high · low）和 <b>moderation</b>（检查强度：auto · low）。本研究的 GPT 制作版是在 ChatGPT 应用中生成的，因此并未直接设置这些值。</p></details></div>
+</div>
+<h2 class="part" id="p2h">第二部分 · 哪些材料以什么顺序进入<small>从样本到结果共八个步骤</small></h2>
+<div class="line" id="line"></div>
+<div class="lower">
+<div class="box"><h2>事件日志</h2><div id="log"><div class="mute" style="cursor:default">点击 ▶ 运行后，事件将按时间顺序累积。点击某一行即可展开解说。</div></div></div>
+<div class="box" id="exp"><h2>解说</h2><p class="mute">请点击左侧日志中的某一行。这里只陈述事实 — 所有数值均读取自实际数据（场景卡 · 提示词 · 生成日志 · 评分文件）。</p></div>
+</div>
+<div class="box notesbox" style="margin-top:16px"><h2>如何阅读本页</h2><ul class="notes">
+<li><b>写实风格作画样本</b>：制作 GPT 版本时作为参考输入的 82 张图。画廊中不展示原图；第二部分第 1 步显示的是剪影卡（由 X1 · X2 · X3 代替服务器火柴人进行的复现）。</li>
+<li><b>GPT 制作版（B-2）</b>：GPT 直接接收样本和类别画风图作为参考图进行绘制。<b>本地（A-2）</b>接收的是样本转换后的场景卡（文字）和火柴人（图像）。<b>本地 + 画风（A-5）</b>则在此基础上额外接收类别画风图。各步骤中附加图像的文件名均为实际工作文件。</li>
+<li><b>第2部分第3项角色参考图（REF）</b>：这一步把 Haru、西娅、茉雅、作画老师的脸和身体放入画面。GPT制作版每格使用<b>脸部图</b>1张（两人样本还包括配对人物的脸，共2张），本地A-2与A-5则为每个角色提供<b>脸部图+身体图</b>共2张。附件名称与顺序为实际工作记录，图片为同名研究室参考图的缩小版。</li>
+<li><b>信息丢失之处</b>：自动标出场景卡中存在、但未被转入本地提示词的数值（镜头角度 · 服装长度）。当前页面展示的是修正前的状态（即实际运行过的提示词）。</li>
+<li><b>第一部分 GPU</b>：本地侧的文件大小（进度条仅显示已加载的模型文件，未计入计算时占用的内存）· 显存 16GB · SM 36 个 · 默认 25 步 · 图像尺寸 · 实际生成时间均为真实数值。各步骤之间的时间分配和进度条的动态仅为示意。ChatGPT 侧则依照 OpenAI 公开的系统卡、发布说明和 API 文档中的步骤（输入检查 · 思考 · 绘制 · 结果检查 · 添加来源标记）依次展示。绘制方式、服务器和耗时均未公开，因此留空；至于我们的工作中各步骤实际如何运行，记录中并无相关信息。</li>
+<li><b>第二部分第 7 步 绘制</b>画面是将完成的图像加噪后再去噪的<b>示意动画</b>，并非实际的中间步骤图像。实际生成时间（秒）取自本地生成日志；GPT 没有时间记录。</li>
+<li><b>第二部分第 8 步 评分</b>是以 GPT 制作版为基准、0~100 分的评分（颜色 · 构图 · 姿势 · 背景）。计算方法见<a href="analysis.html">分析页面</a>。双人样本（537 · 557 · 573）因本地每组只有一张，并非 1:1 对比。</li>
+</ul></div>
+</div>
+<footer>撰文：Ahn Sangsun（(株)M-Robo 代表）· <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">作者介绍</a><br>ChatGPT 步骤来源：<a href="https://deploymentsafety.openai.com/chatgpt-images-2-0">ChatGPT Images 2.0 System Card</a> · <a href="https://deploymentsafety.openai.com/chatgpt-images-2-5">ChatGPT Images 2.5 System Card</a> · <a href="https://openai.com/index/introducing-4o-image-generation/">Introducing 4o Image Generation</a> · <a href="https://openai.com/index/image-generation-api/">Image generation API</a> · <a href="https://developers.openai.com/api/reference/resources/images/methods/edit">Images edit API reference</a>。<br>格式参考：「"角色跳舞" GPU 模拟器」（推理学习第 3 周）。数据：data/proc/src_*.json（场景卡 · 提示词 · 生成时间 · 评分），火柴人 img/guide，剪影卡 img/silh，角色参考图 img/refs（原始文件：仓库 drawing_lab_prompt_design_00 中的 refs）。</footer>
+<script>
+const GROUPS={"G01": {"name": "柔和的光感", "members": ["511", "519", "523", "530", "539", "549", "560", "566", "568", "569", "579", "587"]}, "G02": {"name": "白底干净的赛璐璐", "members": ["515", "540", "544", "553", "559", "567", "576", "585"]}, "G03": {"name": "半写实光泽室内", "members": ["514", "517", "534", "538", "546", "555", "556", "558", "565", "571", "574"]}, "G04": {"name": "圣诞闪烁光斑", "members": ["516", "518", "522", "524", "526", "533", "541", "545", "551", "564", "577"]}, "G05": {"name": "晴朗天空·高饱和", "members": ["510", "513", "537", "562"]}, "G06": {"name": "冬季街道·冷色调", "members": ["527", "528", "535", "552", "554", "563"]}, "G07": {"name": "精细街景绘画风", "members": ["525", "531", "547", "561", "578", "584", "590"]}, "G08": {"name": "哥特·奇幻装饰", "members": ["520", "536", "580", "583"]}, "G09": {"name": "花园花朵·阳光", "members": ["575", "582", "586", "589"]}, "G10": {"name": "鲜明的 TV 动画赛璐璐", "members": ["509", "550", "557", "570", "572", "573"]}, "G11": {"name": "沉稳休闲色调", "members": ["512", "521", "529", "532", "542", "543", "548", "581", "588"]}};
+const EMODE=new URLSearchParams(location.search).get("embed"),EMBED=EMODE==="gpu",EFULL=EMODE==="full";
+if(EFULL){document.body.classList.add("efull");const send=()=>{const e=document.querySelector(".lower");parent.postMessage({gpuSimHeight:Math.ceil(e.getBoundingClientRect().bottom+scrollY+16)},"*")};new ResizeObserver(send).observe(document.body);addEventListener("load",send);document.querySelectorAll("a").forEach(a=>a.target="_top")}
+if(EMBED){document.body.classList.add("embed");const m=document.querySelector(".mach");m.after(document.getElementById("elog"));
+ const send=()=>{const e=document.getElementById("elog");parent.postMessage({gpuSimHeight:Math.ceil(e.getBoundingClientRect().bottom+scrollY+14)},"*")};new ResizeObserver(send).observe(document.body);addEventListener("load",send);
+ document.querySelectorAll("a").forEach(a=>a.target="_top");const h=document.querySelector(".part");h.innerHTML='GPU 内部发生的事<small>所选流程的 GPU 会亮起 · <a href="process.html" target="_top">查看材料的进入顺序 →</a></small>'}
+const CH=[["haru","Haru"],["sia","西娅"],["moa","茉雅"],["teacher","作画老师"]];
+const FN={gpt:"GPT 制作版 B-2",loc:"本地 A-2 · Qwen",st:"本地 + 画风 A-5 · Qwen"};
+const COL={gpt:"#e8590c",loc:"#2b6cb0",st:"#6741d9"};
+const STN=[
+ {id:"sample",t:"样本",s:"写实风格作画样本一张"},
+ {id:"style",t:"类别画风图",s:"GPT 按同一类别绘制的画风图"},
+ {id:"char",t:"角色参考图（REF）",s:"说明角色脸部与身体的图"},
+ {id:"scene",t:"场景卡",s:"将样本转写为文字的表格（构图 · 角度 · 姿势 · 服装）"},
+ {id:"guide",t:"火柴人",s:"从样本中提取的姿势引导"},
+ {id:"prompt",t:"提示词",s:"实际输入的文字"},
+ {id:"draw",t:"绘制",s:"从噪声到图像（示意）"},
+ {id:"result",t:"结果 · 1:1 评分",s:"与 GPT 制作版相同位置的对比"}];
+const USE={gpt:{sample:1,style:1,char:1,scene:0,guide:0,prompt:1,draw:1,result:1},loc:{sample:1,style:0,char:1,scene:1,guide:1,prompt:1,draw:1,result:1},st:{sample:1,style:1,char:1,scene:1,guide:1,prompt:1,draw:1,result:1}};
+const SKIPTXT={gpt:{scene:"GPT 直接接收样本图<br>不使用场景卡",guide:"GPT不使用<br>火柴人"},loc:{style:"本地 A-2<br>不使用<br>类别画风图像"}};
+const DUR={sample:1.4,style:1.4,char:2,scene:1.8,guide:1.6,prompt:2.4,draw:5,result:2};
+const EXP={
+ sample:["样本","写实风格作画样本 82 张，是直接收集 Facebook 上三个 AI 创作者团体公开分享的图片。研究保留这些图的构图 · 姿势 · 背景 · 画风，仅将人物替换为研究室角色。本页以剪影卡代替样本展示。"],
+ style:["类别画风图","将 82 张样本分为 11 个类别，每个类别用 GPT 绘制四个角色的画风图，共 44 张。GPT 制作版（B-2）和本地 + 画风（A-5）接收同一类别的画风图作为参考图。11 个类别的划分标准目前仍在验证中。"],
+ style_no:["不使用画风图","本地 A-2 未接收类别画风图。画风仅通过提示词中的 Style 行（文字）传达。这正是另外制作 A-5 的原因。"],
+ char:["角色参考图（REF）— 本地 A-2","此步骤将研究室角色加入图像。本地 A-2 为每个角色接收两张图。<b>脸部图</b>要求遵循脸、眼睛、发型、发色；<b>身体图</b>要求遵循成年人的头身比例、线条和明暗方式。提示词中还注明不沿用参考图的服装 · 姿势 · 背景。身体图会根据画面范围（胸部以上 bust · 大腿以上 half · 全身 full）和画风（cel · real）选用不同的文件。"],
+ char_st:["角色参考图（REF）— 本地 + 画风 A-5","接收与 A-2 相同的脸部图和身体图。区别在于身体图的用法：A-5 的提示词仅从身体图中获取<b>头身比例</b>，线条 · 明暗 · 颜色则从类别画风图中获取。"],
+ char_pair:["角色参考图（REF）— 双人样本","本地将两人画在同一张图中，因此两个角色的脸部图和身体图共四张全部接收。"],
+ char_gpt:["角色参考图（REF）— GPT 制作版","GPT 接收<b>脸部图</b>。提示词注明脸 · 头发 · 眼睛从参考图 2 号（同一角色的类别画风图）和 3 号（脸部图）获取。因此在 GPT 中，画风图同时传达角色的外貌。与本地不同，GPT 未附加身体图，并注明头身比例以样本为准。双人样本则额外附加搭档角色的脸部图作为第 4 张。"],
+ guide_no:["未加入火柴人的位置","此位置的工作记录中没有将火柴人作为附件图像记录。姿势仅通过提示词中的 Pose 行（文字）传达。"],
+ style_miss:["未加入画风图的位置","此位置的 A-5 工作记录中没有画风图。画风仅通过提示词中的文字传达。"],
+ scene:["场景卡","本地不直接接收样本图。而是由 ChatGPT 观察样本后写成场景卡（人数 · 构图 · 角度 · 姿势 · 服装 · 背景），再据此生成提示词。场景卡中没有或未被转入提示词的信息，无法进入本地生成的图像。"],
+ guide:["火柴人","服务器（rtmlib）从样本中提取的原始火柴人。这是本地生成时实际输入的姿势引导。"],
+ prompt:["提示词","实际运行时使用的原文。本地提示词将场景卡转写为八行（人物 · 规则 · Camera · Pose · Outfit · Hair · Expression · Style）。"],
+ pitch:["角度丢失","场景卡以数值（pitch）记录镜头角度，但本地提示词的 Camera 行中没有数值，而是写成 'eye-level camera'（平视）。328 个位置中有 324 个提示词为 eye-level。俯视或仰视拍摄的样本，在此可能变成平视的图像。"],
+ len:["服装长度丢失","场景卡的服装描述中有长度词，但本地提示词的 Outfit 行中没有长度词。未指定长度时，模型会自行决定。"],
+ pair:["双人样本","此样本有两人。GPT 制作版按位置分别绘制各自的角色，而本地则为每组绘制一张，两个位置共用同一张图。因此该位置不是 1:1，不计入主要统计（316 个位置）。计划于一月按位置重新绘制。"],
+ draw:["绘制","扩散模型从噪声开始，逐步去除噪声来生成图像。画面中的动画是将完成的图像加噪后再去噪的示意，并非实际的中间步骤。本地使用 RTX 5060 Ti 16GB 与 Qwen-Image-2.1 绘制，时间取自生成日志。"],
+ draw_gpt:["绘制（GPT）","GPT 制作版由 ChatGPT ImageGen（GPT-6.2 Sol）绘制。没有生成时间记录。"],
+ result:["结果 · 1:1 评分","与 GPT 制作版相同位置（编号 · 角色）的图像，按颜色 · 构图 · 姿势 · 背景进行 0~100 评分。计算方法和总体统计见分析页面。"],
+ m_load:["加载文件","三个模型文件（文字理解模型 9.35GB · 图像模型 7.26GB · VAE 0.68GB）合计约 17.3GB。显存为 16GB，无法一次全部加载。因此先加载文字理解模型。文件大小以您服务器上安装的文件为准。"],
+ m_enc:["文字 · 参考图转为数字","文字理解模型（Qwen3-VL 8B）读取提示词和参考图（角色脸部图 · 身体图 · 火柴人，A-5 还包括画风图），并将其转换为图像模型可用的数字。图像模型无法直接读取文字，只能看到这些数字。"],
+ m_swap:["更换存储","由于无法全部装入 16GB 显存，任务完成后会卸载文字理解模型，再加载图像模型。ComfyUI 会自动完成此操作。画面中的步骤顺序和时间分配仅为便于理解的示意。"],
+ m_den:["去噪","图像模型从一小团噪声（潜空间）开始，每一步逐渐去除一部分噪声。qwen_local.py 2.1 的默认设置为 25 步 · cfg 1 · euler。这是工作台（SM，计算单元）最繁忙的阶段，大部分耗时都在此产生。RTX 5060 Ti 的 SM 数量为 36 个。"],
+ m_vae:["解码为图像","完成去噪的数字块还不是图像。VAE（0.68GB）将其解码为实际的像素图像（通常为 1024×1536）。"],
+ m_save:["保存","将完成的图像保存为文件，并在生成日志中记录耗时（秒）和种子值。第二部分中的“实际生成时间”即取自此日志。"],
+ g_up:["发送","将提示词和参考图发送给 ChatGPT。GPT 制作版直接接收样本图本身、类别画风图和脸部图。与本地不同，并未转换为场景卡或火柴人。"],
+ g_inchk:["输入检查","据 OpenAI 系统卡（ChatGPT Images 2.0 · 2.5），在绘制前文字和图像输入会先由安全分类器检查，若违反政策则拒绝绘制。本页材料中没有记录我们的工作中是否有请求被拒绝。"],
+ g_think:["思考","OpenAI 表示，自 ChatGPT Images 2.0 起，在绘制前增加了思考（推理）以及使用工具的过程（如参考网络搜索、一次生成多张等）。我们的工作记录中没有此过程实际被使用的信息，因此无法确定。"],
+ g_gen:["绘制 — 方式未公开","据了解，2025 年的 GPT-4o 图像生成采用自回归方式（逐块生成图像片段）。Images 2.0 之后的模型未说明是扩散方式、自回归方式还是两者结合。画面中的逐块填充动画仅为便于理解的示意，并不代表实际方式。"],
+ g_outchk:["结果检查","据系统卡，生成的图像同样会由图像安全分类器检查，违反政策的图像不会展示给用户。"],
+ g_c2pa:["添加来源标记","OpenAI 表示，会在生成的图像中嵌入 C2PA 元数据（表明图像为 AI 生成的来源信息）。我们收到的文件中是否保留了该信息，未另行确认。"],
+ g_recv:["接收","接收到一张完成的图像。这张图即本研究的基准图 GPT 制作版。"],
+ result_gpt:["GPT 制作版完成","这张图是本研究的基准（论文中称为“原版”）。本地 A-2 · A-5 与其同位置进行对比。"]};
+let P=null,flow="loc",ch="haru",spd=1,t=0,run=false,last=0,timeline=[],logged=new Set(),noise=null,img=new Image();
+const $=s=>document.querySelector(s);
+function esc(s){return String(s??"").replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]))}
+// 고르기
+const gsel=$("#gsel"),ssel=$("#ssel");
+for(const g in GROUPS){const o=document.createElement("option");o.value=g;o.textContent=g+" "+GROUPS[g].name;gsel.appendChild(o)}
+function fillS(){ssel.innerHTML="";for(const s of GROUPS[gsel.value].members){const o=document.createElement("option");o.value=s;o.textContent="src_"+s;ssel.appendChild(o)}}
+$("#chips").innerHTML=CH.map(([c,k])=>`<button class="chip${c===ch?" on":""}" data-c="${c}"><img src="img/faces/${c}.webp" alt="">${k}</button>`).join("");
+$("#chips").onclick=e=>{const b=e.target.closest("button");if(!b)return;ch=b.dataset.c;document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("on",x===b));load()};
+$("#flow").onclick=e=>{const b=e.target.closest("button");if(!b)return;flow=b.dataset.f;document.querySelectorAll("#flow button").forEach(x=>x.classList.toggle("on",x===b));setup()};
+$("#spd").onclick=e=>{const b=e.target.closest("button");if(!b)return;spd=+b.dataset.s;document.querySelectorAll("#spd button").forEach(x=>x.classList.toggle("on",x===b))};
+gsel.onchange=()=>{fillS();load()};ssel.onchange=load;
+$("#rnd").onclick=()=>{const gs=Object.keys(GROUPS),g=gs[Math.floor(Math.random()*gs.length)];gsel.value=g;fillS();const m=GROUPS[g].members;ssel.value=m[Math.floor(Math.random()*m.length)];ch=CH[Math.floor(Math.random()*4)][0];document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("on",x.dataset.c===ch));load()};
+$("#run").onclick=()=>{if(t>=total())reset();run=true;last=performance.now();requestAnimationFrame(tick)};
+$("#pause").onclick=()=>run=false;$("#reset").onclick=()=>{run=false;reset()};
+$("#end").onclick=()=>{t=total();run=false;render()};
+function total(){return timeline.length?timeline[timeline.length-1].end:0}
+async function load(){
+ const sid=ssel.value;run=false;
+ P=await (await fetch(`data/proc/src_${sid}.json`)).json();
+ history.replaceState(null,"",`#${sid}-${ch}-${flow}`);setup();
+}
+function d(){return P.chars[ch]}
+function resultSrc(){return flow==="gpt"?`img/thumb/full/src_${P.sid}_${ch}.webp`:flow==="loc"?`img/thumb/local/src_${P.sid}_${ch}.webp`:`img/thumb/style_local/src_${P.sid}_${ch}.webp`}
+function setup(){
+ if(!P)return; document.documentElement.style.setProperty("--cur",COL[flow]);
+ timeline=[];let s=0;for(const st of STN){if(!USE[flow][st.id])continue;timeline.push({id:st.id,start:s,end:s+DUR[st.id]});s+=DUR[st.id]}
+ const L=$("#line");L.innerHTML=STN.map((st,i)=>`<div class="stn${USE[flow][st.id]?"":" skip"}" id="s_${st.id}"><div class="n">${i+1}</div><h3>${st.t}</h3><div class="sub">${st.s}</div><div class="vis">${USE[flow][st.id]?"":(SKIPTXT[flow]?.[st.id]||"")}</div></div>`).join("");
+ img=new Image();img.src=resultSrc();noise=null;
+ $("#fl").textContent=FN[flow];$("#slot").textContent=`src_${P.sid} · ${CH.find(x=>x[0]===ch)[1]}`;
+ const x=d()[flow];$("#sec").textContent=flow==="gpt"?"无记录":(x?x.sec.toFixed(1)+"秒":"–");
+ reset();
+}
+function reset(){t=0;if(P)mInit();logged=new Set();$("#log").innerHTML="";document.querySelectorAll(".stn").forEach(e=>{e.classList.remove("act","done","warn");if(!e.classList.contains("skip")){const v=e.querySelector(".vis");v.innerHTML="";delete v.dataset.done}});$("#exp").innerHTML='<h2>解说</h2><p class="mute">点击 ▶ 运行后，每个步骤都会累积事件。点击某一行即可展开解说。</p>';render()}
+function tick(now){if(!run)return;t+=(now-last)/1000*spd;last=now;if(t>=total()){t=total();run=false}render();if(run)requestAnimationFrame(tick)}
+function log(key,txt,kind,exp){if(logged.has(key))return;logged.add(key);const el=document.createElement("div");el.innerHTML=`<span class="t">${t.toFixed(1)}s</span><span class="${kind||""}">${txt}</span>`;el.onclick=()=>{document.querySelectorAll("#log div").forEach(x=>x.classList.remove("sel"));el.classList.add("sel");show(exp)};$("#log").appendChild(el);if(EMBED)$("#elog").textContent="▸ "+[...el.children].map(c=>c.textContent).join("  ");$("#log").scrollTop=1e6;if(kind==="w"||!$("#log .sel"))el.click()}
+function show(k){const e=EXP[k];if(!e)return;$("#exp").innerHTML=`<h2>解说</h2><h3>${e[0]}</h3><p>${e[1]}</p>`}
+function hl(prompt){let h=esc(prompt);const L=d().loss;
+ if(flow!=="gpt"&&L){if(L.eye&&Math.abs(L.pitch||0)>=10)h=h.replace(/eye-level camera/i,m=>`<mark>${m}</mark>`);
+  if(L.len_scene.length&&!L.len_prompt.length)h=h.replace(/^(Outfit:[^\n]*)/m,m=>`<mark>${m}</mark>`)}return h}
+const SHOT={bust:"胸部以上",half:"大腿以上",full:"全身"},base=r=>r.replace(/^out:/,"").replace(/\.\w+$/,"");
+function refs(f=flow){const y=d()[f];return (y&&y.refs||[]).map((r,i)=>{const b=base(r),m=b.match(/^(haru|sia|moa|teacher)_(face|(?:cel|real)_(bust|half|full))$/),st=/^style_/.test(b);
+ const who=m&&CH.find(x=>x[0]===m[1])[1];
+ return{n:i+1,raw:r,b,kind:m?(m[2]==="face"?"face":"body"):st?"style":f==="gpt"?"sample":"guide",who,shot:m&&SHOT[m[3]],
+  src:m?`img/refs/${b}.webp`:st?`img/thumb/style/${b.slice(6)}.webp`:f==="gpt"?`img/silh/src_${P.sid}.webp`:`img/guide/src_${P.sid}.webp`}})}
+const KN={face:"脸部图",body:"身体图",style:"画风图",sample:"样本（以剪影代替）",guide:"火柴人"};
+function pktHTML(f){return refs(f).map(r=>`<span><img src="${r.src}" alt="">${r.n} ${r.who?r.who+" ":""}${KN[r.kind]} · ${esc(r.raw.replace(/^out:/,""))}</span>`).join("")+"<span>提示词</span>"}
+function paint(id,p){const el=$("#s_"+id);if(!el)return;const v=el.querySelector(".vis"),x=d(),S=P.scene;
+ if(v.dataset.done&&id!=="draw"&&id!=="result")return;
+ if(id==="sample"){v.innerHTML=`<img src="img/silh/src_${P.sid}.webp" alt="src_${P.sid} 剪影卡">`;v.dataset.done=1;
+  log("sample",`样本 src_${P.sid} · ${P.group} ${esc((GROUPS[P.group]||{}).name||P.gname)} · 人物 ${S.people} 人`,"","sample")}
+ if(id==="style"){const sr=refs().filter(r=>r.kind==="style");
+  if(!sr.length){v.innerHTML='<div class="off2">此位置的任务<br>没有放入<br>画风图像</div>';v.dataset.done=1;log("style","无画风图 · 此位置仅通过文字传达","","style_miss");return}
+  v.innerHTML=`<div style="width:100%">${sr.map(r=>`<img src="${r.src}" alt="${r.b} 画风图像" style="margin:auto auto 4px${sr.length>1?";max-height:104px":""}">`).join("")}<div class="pal">${P.palette.map((c,i)=>`<i style="background:${c};flex:${P.share[i]}"></i>`).join("")}</div></div>`;v.dataset.done=1;
+  log("style",`附加画风图 ${sr.map(r=>r.b).join(", ")} 张（参考图第 ${sr.map(r=>r.n).join(" · ")} 号）`,"","style")}
+ if(id==="char"){const cr=refs().filter(r=>r.kind==="face"||r.kind==="body"),pair=new Set(cr.map(r=>r.who)).size>1;
+  v.innerHTML=`<div class="rf${cr.length>2?" two":""}">${cr.map(r=>`<figure><img src="${r.src}" alt="${r.who} ${KN[r.kind]}"><figcaption><b>第${r.n}个 ${r.who} ${KN[r.kind]}</b>${cr.length>2?"":`<br>${r.kind==="face"?"脸部 · 眼睛 · 头发":flow==="st"?"仅身体比例 ("+r.shot+")":"身体比例 · 线条 · 明暗 ("+r.shot+")"}`}</figcaption></figure>`).join("")}</div>`;v.dataset.done=1;
+  log("char",`角色参考图 ${cr.length} 张 · ${cr.map(r=>`第${r.n}个 ${r.b}`).join(", ")}`,"",flow==="gpt"?"char_gpt":pair?"char_pair":flow==="st"?"char_st":"char")}
+ if(id==="scene"){v.innerHTML=`<div class="kv"><div><b>人物</b>${S.people} 人</div><div><b>构图</b>${esc(S.shot)}</div><div><b>角度</b>pitch ${S.pitch}° · yaw ${S.yaw}°</div><div><b>姿势</b>${esc(S.pose)}</div><div><b>服装</b>${esc(S.outfit)}</div><div><b>背景</b>${esc(S.bg)}</div></div>`;v.dataset.done=1;
+  log("scene",`场景卡 · 构图 ${esc(S.shot)} · 角度 pitch ${S.pitch}°`,"","scene")}
+ if(id==="guide"){if(!refs().some(r=>r.kind==="guide")){v.innerHTML=`<div class="off2"><img src="img/guide/src_${P.sid}.webp" alt="">此位置未加入<br>火柴人</div>`;v.dataset.done=1;log("guide","无火柴人 · 姿势仅通过文字传达","","guide_no");return}
+  v.innerHTML=`<img src="img/guide/src_${P.sid}.webp" alt="src_${P.sid} 火柴人">`;v.dataset.done=1;
+  log("guide",`火柴人 · ${P.guide==="manual"?"手动补充的指南":"服务器原版指南"}`,"","guide")}
+ if(id==="prompt"){const y=x[flow];v.innerHTML=`<div class="pr">${hl(y?y.prompt:"(此处无作业)")}</div>`;v.dataset.done=1;
+  log("prompt",`提示词输入 · 参考图 ${y?y.refs.length:0} 张（${esc(y?y.refs.join(", "):"")}）`,"","prompt");
+  if(flow!=="gpt"&&x.loss){const L=x.loss;
+   if(L.eye&&Math.abs(L.pitch||0)>=10){el.classList.add("warn");log("pitch",`⚠ 角度：场景卡 pitch ${L.pitch}° → 提示词 'eye-level camera'`,"w","pitch")}
+   if(L.len_scene.length&&!L.len_prompt.length){el.classList.add("warn");log("len",`⚠ 服装长度：场景卡 '${L.len_scene.join(", ")}' → 提示词中无长度词`,"w","len")}
+   if(y&&y.pair)log("pair","⚠ 双人样本：本地每组一张 → 此位置非 1:1","w","pair")}}
+ if(id==="draw"){if(!v.querySelector("canvas")){v.innerHTML='<canvas width="200" height="300"></canvas>';log("draw",flow==="gpt"?"GPT 开始绘制 · 无生成时间记录":`Qwen-Image-2.1 开始绘制 · 实际 ${x[flow]?x[flow].sec.toFixed(1):"–"} 秒`,"",flow==="gpt"?"draw_gpt":"draw")}
+  denoise(v.querySelector("canvas"),p)}
+ if(id==="result"){if(!v.dataset.done){
+  if(flow==="gpt"){v.innerHTML=`<img src="${resultSrc()}" alt="GPT 制作版">`;log("res","GPT 制作版完成 · 此图为基准","g","result_gpt")}
+  else{const n=x.score[flow]||{},ks=[["color","色彩"],["comp","构图"],["pose","姿势"],["bg","背景"]];
+   v.innerHTML=`<div style="width:100%"><div style="display:flex;gap:6px;justify-content:center"><figure style="margin:0;text-align:center"><img src="img/thumb/full/src_${P.sid}_${ch}.webp" style="max-height:120px" alt="GPT 制作版"><figcaption class="small mute">GPT 制作版</figcaption></figure><figure style="margin:0;text-align:center"><img src="${resultSrc()}" style="max-height:120px" alt="结果"><figcaption class="small mute">${flow==="loc"?"A-2":"A-5"}</figcaption></figure></div><div class="scores">${ks.map(([k,l])=>`<div class="r"><span>${l}</span><span class="t"><i data-w="${n[k]??0}" style="background:var(--cur)"></i></span><b>${n[k]!=null?Math.round(n[k]):"–"}</b></div>`).join("")}</div></div>`;
+   requestAnimationFrame(()=>v.querySelectorAll(".t i").forEach(i=>i.style.width=i.dataset.w+"%"));
+   const lo=ks.filter(([k])=>n[k]!=null).sort((a,b)=>n[a[0]]-n[b[0]])[0];
+   log("res",`1:1 评分 · ${ks.map(([k,l])=>l+" "+(n[k]!=null?Math.round(n[k]):"–")).join(" · ")}${lo?` · 最低项：${lo[1]}`:""}`,"g","result")}
+  v.dataset.done=1}}
+}
+function denoise(c,p){const g=c.getContext("2d"),W=c.width,H=c.height;if(!img.complete||!img.naturalWidth)return;
+ if(!noise){noise=g.createImageData(W,H);for(let i=0;i<noise.data.length;i+=4){const v=Math.random()*255;noise.data[i]=v;noise.data[i+1]=v*.95;noise.data[i+2]=v*1.05;noise.data[i+3]=255}}
+ const k=Math.min(1,Math.max(0,p)),steps=20,s=Math.floor(k*steps)/steps;
+ const r=Math.max(1,Math.round(32*(1-s)**2));g.imageSmoothingEnabled=false;
+ const tw=Math.max(2,Math.round(W/r)),th=Math.max(2,Math.round(H/r));
+ g.clearRect(0,0,W,H);const sc=Math.min(W/img.naturalWidth,H/img.naturalHeight),dw=img.naturalWidth*sc,dh=img.naturalHeight*sc;
+ const o=document.createElement("canvas");o.width=tw;o.height=th;o.getContext("2d").drawImage(img,0,0,tw,th);
+ g.drawImage(o,(W-dw)/2,(H-dh)/2,dw,dh);
+ const n=document.createElement("canvas");n.width=W;n.height=H;n.getContext("2d").putImageData(noise,0,0);
+ g.globalAlpha=(1-s)**1.3;g.drawImage(n,0,0);g.globalAlpha=1;
+ g.fillStyle="rgba(0,0,0,.55)";g.fillRect(0,H-20,W,20);g.fillStyle="#fff";g.font="12px monospace";g.fillText(`步骤 ${Math.round(s*steps)}/${steps}（示意）`,6,H-6)}
+// 1부: 기계 — 2부 시계에 맞춰 단계를 나눔(시간 몫은 설명용)
+const SMS=36;function mInit(){const g=$("#sm");if(!g.children.length)g.innerHTML="<i></i>".repeat(SMS);
+ const x=d()[flow],loc=flow!=="gpt";$("#facL").classList.toggle("off",!loc);$("#facG").classList.toggle("off",loc);
+ $("#gSize").textContent=loc&&x&&x.size?x.size.replace("x","×"):"–";$("#gSec").textContent=loc&&x?x.sec.toFixed(1)+"秒（日志）":"–";
+ $("#pkt").innerHTML=pktHTML("gpt");$("#pktL").innerHTML=pktHTML(flow==="st"?"st":"loc");$("#gRecv").textContent="–"}
+function seg(id){return timeline.find(s=>s.id===id)}
+function mPhase(){const pr=seg("prompt"),dr=seg("draw"),rs=seg("result");if(!pr)return["",0];
+ if(flow==="gpt"){if(t<pr.start)return["",0];if(t<pr.end)return["up",(t-pr.start)/(pr.end-pr.start)];
+  if(t<dr.end){const k=(t-dr.start)/(dr.end-dr.start),P=[["inchk",0,.1],["think",.1,.25],["gen",.25,.85],["outchk",.85,.93],["c2pa",.93,1]];for(const [n,a,b] of P)if(k<b)return[n,(k-a)/(b-a)]}return["recv",1]}
+ if(t<pr.start)return["load",t/pr.start];if(t<pr.end)return["enc",(t-pr.start)/(pr.end-pr.start)];
+ const k=(t-dr.start)/(dr.end-dr.start);if(t<dr.end){if(k<.15)return["swap",k/.15];if(k<.9)return["den",(k-.15)/.75];return["vae",(k-.9)/.1]}return["save",1]}
+const ORDER={load:0,enc:1,swap:2,den:3,vae:4,save:5,up:0,inchk:1,think:2,gen:3,outchk:4,c2pa:5,recv:6};
+function mRender(){const [ph,k]=mPhase(),cur=getComputedStyle(document.documentElement).getPropertyValue("--cur");
+ const box=flow==="gpt"?"#phG":"#phL";document.querySelectorAll(box+" span").forEach(e=>{const o=ORDER[e.dataset.p];e.classList.toggle("on",e.dataset.p===ph);e.classList.toggle("ok",ph&&o<ORDER[ph])});
+ if(flow==="gpt"){const tk=$("#tok");if(!tk.children.length)tk.innerHTML="<i></i>".repeat(96);
+  $("#cloud").classList.toggle("on",ph&&ph!=="up"&&ph!=="recv");
+  document.querySelectorAll("#pkt span").forEach((e,i)=>e.classList.toggle("go",ph==="up"&&k>i/8||(ph&&ph!=="up")));
+  $("#gst").textContent={"":"等待云端",up:"上传中",inchk:"输入检查中",think:"思考中",gen:"绘制中（方式未公开）",outchk:"结果检查中",c2pa:"添加来源标记（C2PA）中",recv:"完成 · 已接收"}[ph||""];
+  const fill=ph==="gen"?k:["outchk","c2pa","recv"].includes(ph)?1:0;tk.querySelectorAll("i").forEach((e,i)=>e.classList.toggle("f",i<Math.floor(fill*96)));
+  if(ph==="recv")$("#gRecv").textContent="GPT 制作版 1 张";
+  if(ph)log("m_"+ph,{up:"发送 · 参考图 "+d().gpt.refs.length+" 张与提示词",inchk:"输入检查 · 文字与图像先由安全分类器检查（公开资料）",think:"思考 · 绘制前的推理与工具使用阶段（公开资料，无实际使用记录）",gen:"绘制 · 方式未公开（逐块填充仅为示意）",outchk:"结果检查 · 生成的图像由安全分类器检查（公开资料）",c2pa:"添加来源标记 · C2PA 元数据（公开资料）",recv:"已接收 GPT 制作版 1 张"}[ph],"","g_"+ph);return}
+ // 로컬: VRAM 막대
+ const B=[];let te=0,dm=0,va=0;
+ if(ph==="load"){te=9.35*Math.min(1,k*1.2)}else if(ph==="enc"){te=9.35}else if(ph==="swap"){te=9.35*(1-k);dm=7.26*k}else if(ph==="den"){dm=7.26}else if(ph==="vae"){dm=7.26;va=.68}else if(ph==="save"){dm=7.26;va=.68}
+ let x0=0;const add=(v,c,l)=>{if(v>.01){B.push(`<i style="left:${x0/16*100}%;width:${v/16*100}%;background:${c}">${v>2?l:""}</i>`);x0+=v}};
+ add(te,"#868e96","文字理解 "+te.toFixed(1)+"GB");add(dm,cur,"图像模型 "+dm.toFixed(1)+"GB");add(va,"#2f9e44","VAE");
+ $("#vbar").innerHTML=B.join("");$("#vuse").textContent="模型文件 "+(te+dm+va).toFixed(1)+" / 16 GB";
+ $("#vnote").textContent={load:"正在加载文字理解模型",enc:"正在读取文字 · 图像",swap:"卸载文字理解模型，加载图像模型",den:"正在去噪",vae:"正在解码为图像",save:"保存完成"}[ph]||"空闲";
+ $("#fTE").classList.toggle("up",te>.01);$("#fDM").classList.toggle("up",dm>.01);$("#fVA").classList.toggle("up",va>.01);
+ const busy=ph==="den"?.85:ph==="enc"?.45:ph==="vae"?.3:0;document.querySelectorAll("#sm i").forEach(e=>e.classList.toggle("h",Math.random()<busy));
+ $("#gStep").textContent=ph==="den"?`${Math.min(25,Math.floor(k*25)+1)} / 25（默认）`:ph==="vae"||ph==="save"?"25 / 25":"–";
+ if(ph)log("m_"+ph,{load:"显存 · 加载文字理解模型 9.35GB（三个文件共 17.3GB > 16GB）",enc:"文字理解模型将提示词和参考图转为数字",swap:"显存 · 卸载文字理解模型，加载图像模型 7.26GB",den:"开始去噪 · 25 步（默认）· SM 36 个工作单元",vae:"用 VAE 0.68GB 解码图像 · "+(d()[flow]&&d()[flow].size||""),save:"保存 · 生成日志 "+(d()[flow]?d()[flow].sec.toFixed(1)+"秒":"")}[ph],"","m_"+ph)}
+function render(){
+ $("#prog").style.width=(total()?t/total()*100:0)+"%";$("#clk").textContent=t.toFixed(1)+"秒";
+ let cur="等待";
+ for(const seg of timeline){const el=$("#s_"+seg.id);
+  if(t>=seg.start&&(t<seg.end||(t>=total()&&seg.end===total()&&false))){el.classList.add("act");el.classList.remove("done");cur=STN.find(x=>x.id===seg.id).t;paint(seg.id,(t-seg.start)/(seg.end-seg.start))}
+  else if(t>=seg.end){el.classList.remove("act");el.classList.add("done");paint(seg.id,1)}}
+ if(t>=total()&&total())cur="完成";$("#cur").textContent=cur;if(P)mRender();
+ if(flow==="loc"&&t>=total()&&total())log("style_no","注：A-2 未接收类别画风图","","style_no");
+}
+// 시작: 주소(#번호-캐릭터-흐름) 또는 첫 샘플
+(function(){const m=location.hash.match(/#(\d{3})-(\w+)-(\w+)/);let g=Object.keys(GROUPS)[0],s=null;
+ if(m){for(const k in GROUPS)if(GROUPS[k].members.includes(m[1])){g=k;s=m[1]}if(CH.some(x=>x[0]===m[2]))ch=m[2];if(FN[m[3]])flow=m[3]}
+ gsel.value=g;fillS();if(s)ssel.value=s;else{ssel.value=GROUPS.G01?"566":ssel.value}
+ document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("on",x.dataset.c===ch));document.querySelectorAll("#flow button").forEach(x=>x.classList.toggle("on",x.dataset.f===flow));load()})();
+</script></body></html>
