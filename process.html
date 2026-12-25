@@ -18,7 +18,7 @@ button.run{background:var(--ok);color:#fff;border-color:var(--ok);font-weight:60
 .chip img{width:22px;height:22px;border-radius:50%;vertical-align:middle;margin:-3px 5px -3px -6px;object-fit:cover}
 .bar{height:6px;background:#eee;border-radius:3px;overflow:hidden;margin:14px 0 4px}.bar i{display:block;height:100%;width:0;background:var(--fg);transition:width .1s linear}
 .status{display:flex;flex-wrap:wrap;gap:6px 22px;font-family:var(--mono);font-size:13px;color:var(--mute)}.status b{color:var(--fg)}
-.line{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin-top:14px}
+.line{display:grid;grid-template-columns:repeat(8,1fr);gap:8px;margin-top:14px}
 .stn{position:relative;border:1.5px solid var(--line);border-radius:12px;padding:10px 10px 12px;background:#fff;min-height:300px;transition:all .25s;display:flex;flex-direction:column}
 .stn .n{font-family:var(--mono);font-size:12px;color:var(--mute)}.stn h3{font-size:15px;margin:2px 0 2px}.stn .sub{font-size:12px;color:var(--mute);min-height:34px}
 .stn .vis{flex:1;display:flex;align-items:center;justify-content:center;margin-top:6px;min-height:170px}
@@ -29,6 +29,10 @@ button.run{background:var(--ok);color:#fff;border-color:var(--ok);font-weight:60
 .stn.done::after{content:"✓";position:absolute;top:8px;right:10px;color:var(--cur);font-weight:700}
 .stn.warn::before{content:"정보가 사라진 곳";position:absolute;top:-10px;left:10px;background:var(--warn);color:#fff;font-size:11px;padding:1px 8px;border-radius:999px}
 .arrow{display:none}
+.rf{width:100%;display:flex;flex-direction:column;gap:6px}.rf.two{display:grid;grid-template-columns:1fr 1fr}.rf figure{margin:0;text-align:center}.stn .rf img{margin:auto;max-height:112px}.stn .rf.two img{max-height:74px}
+.rf figcaption{font-size:11px;line-height:1.35;color:var(--mute);margin-top:2px;overflow-wrap:anywhere}.rf figcaption b{color:var(--fg)}
+.off2{text-align:center;font-size:12px;color:var(--mute)}.off2 img{opacity:.3;margin:0 auto 4px}
+.pkt span img{width:30px;height:30px;object-fit:cover;object-position:top;border-radius:4px;vertical-align:middle;margin-right:5px}.pkt.l span{background:#e7f0fa;border-color:#b6d0ec}
 .kv{font-size:12px;line-height:1.45;width:100%}.kv div{display:flex;gap:6px;border-bottom:1px dotted #eee;padding:2px 0}.kv b{flex:0 0 46px;color:var(--mute);font-weight:500}
 .pr{font-family:var(--mono);font-size:10.5px;line-height:1.35;max-height:220px;overflow:auto;white-space:pre-wrap;background:#faf9f7;border:1px solid #eee;border-radius:6px;padding:6px;width:100%}
 .pr mark{background:#ffe3e3;color:var(--warn);font-weight:600}
@@ -104,6 +108,7 @@ body.efull .intro,body.efull .notesbox,body.efull footer{display:none}body.efull
 <div class="ph" id="phL"><span data-p="load">① 파일 올리기</span><span data-p="enc">② 글 · 참고 그림을 숫자로</span><span data-p="swap">③ 창고 바꾸기</span><span data-p="den">④ 잡음 걷기</span><span data-p="vae">⑤ 그림으로 풀기</span><span data-p="save">⑥ 저장</span></div>
 <div class="row2"><div class="disk"><b>디스크(모델 파일)</b><div class="files"><div class="file" id="fTE">글 이해 모델 Qwen3-VL 8B · 9.35GB</div><div class="file" id="fDM">그림 모델 Qwen-Image-2.1 · 7.26GB</div><div class="file" id="fVA">VAE(그림 풀기) · 0.68GB</div></div></div>
 <div class="vram"><b>그래픽 메모리(VRAM) 16GB</b><div class="vbar" id="vbar"></div><div class="vmeta" title="계산 중에 쓰는 메모리는 재지 않아 넣지 않았습니다"><span id="vuse">0.0 / 16 GB</span><span id="vnote">비어 있음</span></div></div></div>
+<div class="small"><b>넣은 것</b> <span class="mute">(실제 첨부 그림 이름, 넣은 순서)</span></div><div class="pkt l" id="pktL"></div>
 <div class="smw">작업대 — SM(연산 묶음) 36개 <span class="small">· 불빛은 바쁜 정도를 보여 주는 설명용</span><div class="sm" id="sm"></div></div>
 <div class="gauge"><span>단계 <b id="gStep">–</b></span><span>그림 크기 <b id="gSize">–</b></span><span>실제 생성 시간 <b id="gSec">–</b></span></div></div>
 <div class="fac gpt" id="facG"><h3>클라우드 GPU — ChatGPT</h3><div class="who">GPT-6.2 Sol · ChatGPT ImageGen (GPT 제작본 B-2) · 아래 단계는 OpenAI 공개 자료 기준</div>
@@ -113,8 +118,7 @@ body.efull .intro,body.efull .notesbox,body.efull footer{display:none}body.efull
 <div class="gauge"><span>생성 시간 <b>기록 없음</b></span><span>받은 그림 <b id="gRecv">–</b></span></div>
 <details class="small" style="margin-top:6px"><summary>API로 같은 일을 하면</summary><p class="mute" style="margin:6px 0 0">이미지 편집 API(images/edits)에 프롬프트와 참고 그림(최대 16장)을 함께 보냅니다. <b>input_fidelity</b>(참고 그림을 얼마나 따를지: high · low)와 <b>moderation</b>(검사 세기: auto · low)을 고를 수 있습니다. 이 연구의 GPT 제작본은 ChatGPT 앱에서 만들었으므로 이 값을 직접 고르지 않았습니다.</p></details></div>
 </div>
-</div>
-<h2 class="part" id="p2h">2부 · 어떤 자료가 어떤 순서로 들어갔나<small>샘플에서 결과까지 일곱 단계</small></h2>
+<h2 class="part" id="p2h">2부 · 어떤 자료가 어떤 순서로 들어갔나<small>샘플에서 결과까지 여덟 단계</small></h2>
 <div class="line" id="line"></div>
 <div class="lower">
 <div class="box"><h2>사건 로그</h2><div id="log"><div class="mute" style="cursor:default">▶ 실행을 누르면 사건이 시간순으로 쌓입니다. 줄을 누르면 해설이 열립니다.</div></div></div>
@@ -123,13 +127,14 @@ body.efull .intro,body.efull .notesbox,body.efull footer{display:none}body.efull
 <div class="box notesbox" style="margin-top:16px"><h2>이 페이지를 읽는 법</h2><ul class="notes">
 <li><b>실사풍 작화 샘플</b>: GPT 제작본을 만들 때 참고로 넣은 그림 82장. 갤러리에는 싣지 않고, 2부 1번 단계에는 실루엣 카드(서버 막대 인형을 X1 · X2 · X3가 대신 따라 한 그림)를 보여 줍니다.</li>
 <li><b>GPT 제작본(B-2)</b>은 GPT가 샘플과 카테고리 화풍 이미지를 참고 그림으로 직접 받아 그렸습니다. <b>로컬(A-2)</b>은 샘플을 장면 카드(글)와 막대 인형(그림)으로 바꿔 받았고, <b>로컬 + 화풍(A-5)</b>은 여기에 카테고리 화풍 이미지를 더 받았습니다. 각 단계의 첨부 그림 이름은 실제 작업 파일 그대로입니다.</li>
+<li><b>2부 3번 캐릭터 참고 그림(REF)</b>: 하루 · 시아 · 모아 · 작화선생의 얼굴과 몸이 그림에 들어가는 단계입니다. GPT 제작본은 <b>얼굴 그림</b> 1장(두 명 샘플은 짝의 얼굴까지 2장), 로컬 A-2 · A-5는 캐릭터마다 <b>얼굴 그림 + 몸 그림</b> 2장을 받았습니다. 첨부 이름과 순서는 실제 작업 기록 그대로이고, 그림은 같은 이름의 연구실 참고 그림을 줄여 실었습니다.</li>
 <li><b>정보가 사라진 곳</b>: 장면 카드에는 있었는데 로컬 프롬프트에 옮겨지지 않은 값(카메라 각도 · 옷 길이)을 자동으로 찾아 표시합니다. 지금 페이지는 바로잡기 전 상태(실제로 돌린 프롬프트)를 그대로 보여 줍니다.</li>
 <li><b>1부 GPU</b>: 로컬 쪽의 파일 크기(막대는 올라간 모델 파일만 표시, 계산 중에 쓰는 메모리는 재지 않아 넣지 않음) · 그래픽 메모리 16GB · SM 36개 · 기본 25단계 · 그림 크기 · 실제 생성 시간은 실제 값입니다. 단계 사이의 시간 몫과 막대의 움직임은 설명용입니다. ChatGPT 쪽은 OpenAI가 공개한 시스템 카드 · 발표 · API 문서에 적힌 단계(입력 검사 · 생각하기 · 그리기 · 결과 검사 · 출처 표시)를 순서대로 보여 줍니다. 그리기 방식, 서버, 걸린 시간은 공개되지 않아 비워 두었고, 우리 작업에서 각 단계가 실제로 어떻게 돌았는지는 기록이 없습니다.</li>
-<li><b>2부 6번 그리기</b> 화면은 완성 그림에 잡음을 섞었다가 걷어 내는 <b>설명용 애니메이션</b>입니다. 실제 중간 단계 그림이 아닙니다. 실제 생성 시간(초)은 로컬 생성 로그의 값이고, GPT는 시간 기록이 없습니다.</li>
-<li><b>2부 7번 점수</b>는 GPT 제작본을 기준으로 잰 0~100 점수입니다(색 · 구도 · 포즈 · 배경). 계산 방법은 <a href="analysis.html">분석 페이지</a>에 있습니다. 두 명 샘플(537 · 557 · 573)은 로컬이 짝마다 한 장이라 1:1이 아닙니다.</li>
+<li><b>2부 7번 그리기</b> 화면은 완성 그림에 잡음을 섞었다가 걷어 내는 <b>설명용 애니메이션</b>입니다. 실제 중간 단계 그림이 아닙니다. 실제 생성 시간(초)은 로컬 생성 로그의 값이고, GPT는 시간 기록이 없습니다.</li>
+<li><b>2부 8번 점수</b>는 GPT 제작본을 기준으로 잰 0~100 점수입니다(색 · 구도 · 포즈 · 배경). 계산 방법은 <a href="analysis.html">분석 페이지</a>에 있습니다. 두 명 샘플(537 · 557 · 573)은 로컬이 짝마다 한 장이라 1:1이 아닙니다.</li>
 </ul></div>
 </div>
-<footer>글 · 안상선 ((주)M-Robo 대표) · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">저자 소개</a><br>ChatGPT 단계 출처: <a href="https://deploymentsafety.openai.com/chatgpt-images-2-0">ChatGPT Images 2.0 System Card</a> · <a href="https://deploymentsafety.openai.com/chatgpt-images-2-5">ChatGPT Images 2.5 System Card</a> · <a href="https://openai.com/index/introducing-4o-image-generation/">Introducing 4o Image Generation</a> · <a href="https://openai.com/index/image-generation-api/">Image generation API</a> · <a href="https://developers.openai.com/api/reference/resources/images/methods/edit">Images edit API reference</a>.<br>형식 참고: 「"캐릭터 춤춰" GPU 시뮬레이터」(인퍼런스러닝 3주차). 데이터: data/proc/src_*.json(장면 카드 · 프롬프트 · 생성 시간 · 점수), 막대 인형 img/guide, 실루엣 카드 img/silh.</footer>
+<footer>글 · 안상선 ((주)M-Robo 대표) · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">저자 소개</a><br>ChatGPT 단계 출처: <a href="https://deploymentsafety.openai.com/chatgpt-images-2-0">ChatGPT Images 2.0 System Card</a> · <a href="https://deploymentsafety.openai.com/chatgpt-images-2-5">ChatGPT Images 2.5 System Card</a> · <a href="https://openai.com/index/introducing-4o-image-generation/">Introducing 4o Image Generation</a> · <a href="https://openai.com/index/image-generation-api/">Image generation API</a> · <a href="https://developers.openai.com/api/reference/resources/images/methods/edit">Images edit API reference</a>.<br>형식 참고: 「"캐릭터 춤춰" GPU 시뮬레이터」(인퍼런스러닝 3주차). 데이터: data/proc/src_*.json(장면 카드 · 프롬프트 · 생성 시간 · 점수), 막대 인형 img/guide, 실루엣 카드 img/silh, 캐릭터 참고 그림 img/refs(원래 파일: 저장소 drawing_lab_prompt_design_00의 refs).</footer>
 <script>
 const GROUPS={"G01": {"name": "파스텔 빛", "members": ["511", "519", "523", "530", "539", "549", "560", "566", "568", "569", "579", "587"]}, "G02": {"name": "흰 바탕 깔끔한 셀", "members": ["515", "540", "544", "553", "559", "567", "576", "585"]}, "G03": {"name": "반실사 광택 실내", "members": ["514", "517", "534", "538", "546", "555", "556", "558", "565", "571", "574"]}, "G04": {"name": "크리스마스 반짝이 빛망울", "members": ["516", "518", "522", "524", "526", "533", "541", "545", "551", "564", "577"]}, "G05": {"name": "맑은 하늘 고채도", "members": ["510", "513", "537", "562"]}, "G06": {"name": "겨울 거리 차가운 톤", "members": ["527", "528", "535", "552", "554", "563"]}, "G07": {"name": "세밀한 거리 풍경 회화풍", "members": ["525", "531", "547", "561", "578", "584", "590"]}, "G08": {"name": "고딕·판타지 장식", "members": ["520", "536", "580", "583"]}, "G09": {"name": "정원 꽃 햇살", "members": ["575", "582", "586", "589"]}, "G10": {"name": "선명한 TV 애니 셀", "members": ["509", "550", "557", "570", "572", "573"]}, "G11": {"name": "차분한 캐주얼 톤", "members": ["512", "521", "529", "532", "542", "543", "548", "581", "588"]}};
 const EMODE=new URLSearchParams(location.search).get("embed"),EMBED=EMODE==="gpu",EFULL=EMODE==="full";
@@ -143,20 +148,27 @@ const COL={gpt:"#e8590c",loc:"#2b6cb0",st:"#6741d9"};
 const STN=[
  {id:"sample",t:"샘플",s:"실사풍 작화 샘플 한 장"},
  {id:"style",t:"카테고리 화풍 이미지",s:"같은 카테고리를 GPT가 그린 화풍 그림"},
+ {id:"char",t:"캐릭터 참고 그림 (REF)",s:"캐릭터의 얼굴 · 몸을 알려 주는 그림"},
  {id:"scene",t:"장면 카드",s:"샘플을 글로 옮긴 표(구도 · 각도 · 포즈 · 옷)"},
  {id:"guide",t:"막대 인형",s:"샘플에서 뽑은 포즈 가이드"},
  {id:"prompt",t:"프롬프트",s:"실제로 넣은 문장"},
  {id:"draw",t:"그리기",s:"잡음에서 그림으로(설명용)"},
  {id:"result",t:"결과 · 1:1 점수",s:"GPT 제작본과 같은 자리끼리 비교"}];
-const USE={gpt:{sample:1,style:1,scene:0,guide:0,prompt:1,draw:1,result:1},loc:{sample:1,style:0,scene:1,guide:1,prompt:1,draw:1,result:1},st:{sample:1,style:1,scene:1,guide:1,prompt:1,draw:1,result:1}};
+const USE={gpt:{sample:1,style:1,char:1,scene:0,guide:0,prompt:1,draw:1,result:1},loc:{sample:1,style:0,char:1,scene:1,guide:1,prompt:1,draw:1,result:1},st:{sample:1,style:1,char:1,scene:1,guide:1,prompt:1,draw:1,result:1}};
 const SKIPTXT={gpt:{scene:"GPT는 샘플 그림을 직접 받아<br>장면 카드를 쓰지 않음",guide:"GPT는 막대 인형을<br>쓰지 않음"},loc:{style:"로컬 A-2는<br>카테고리 화풍 이미지를<br>쓰지 않음"}};
-const DUR={sample:1.4,style:1.4,scene:1.8,guide:1.6,prompt:2.4,draw:5,result:2};
+const DUR={sample:1.4,style:1.4,char:2,scene:1.8,guide:1.6,prompt:2.4,draw:5,result:2};
 const EXP={
  sample:["샘플","실사풍 작화 샘플 82장은 페이스북 AI 크리에이터 3곳이 공개용으로 올린 그림을 직접 모은 것입니다. 연구는 이 그림의 구도 · 포즈 · 배경 · 화풍을 살리고 인물만 연구실 캐릭터로 바꿉니다. 이 페이지는 샘플 대신 실루엣 카드를 보여 줍니다."],
  style:["카테고리 화풍 이미지","82장을 11개 카테고리로 나누고, 카테고리마다 캐릭터 네 명을 GPT로 그린 화풍 이미지 44장을 만들었습니다. GPT 제작본(B-2)과 로컬 + 화풍(A-5)은 같은 카테고리의 화풍 이미지를 참고 그림으로 받았습니다. 11개 카테고리를 나눈 기준은 지금 검증하고 있습니다."],
  style_no:["화풍 이미지를 쓰지 않음","로컬 A-2는 카테고리 화풍 이미지를 받지 않았습니다. 화풍은 프롬프트의 Style 줄(글)로만 전해졌습니다. 이것이 A-5를 따로 만든 까닭입니다."],
+ char:["캐릭터 참고 그림(REF) — 로컬 A-2","연구실 캐릭터가 그림에 들어오는 단계입니다. 로컬 A-2는 캐릭터마다 두 장을 받았습니다. <b>얼굴 그림</b>에서는 얼굴 · 눈 · 머리 모양 · 머리색을, <b>몸 그림</b>에서는 성인의 머리와 몸 비율, 선과 명암 방식을 따르라고 프롬프트에 적었습니다. 참고 그림의 옷 · 포즈 · 배경은 따라 하지 말라고 적었습니다. 몸 그림은 화면에 잡히는 범위(가슴 위 bust · 허벅지 위 half · 전신 full)와 화풍(cel · real)에 맞춰 자리마다 다른 파일을 넣었습니다."],
+ char_st:["캐릭터 참고 그림(REF) — 로컬 + 화풍 A-5","A-2와 같은 얼굴 그림과 몸 그림을 받았습니다. 다른 점은 몸 그림의 쓰임입니다. A-5의 프롬프트는 몸 그림에서 <b>머리와 몸 비율만</b> 가져오고, 선 · 명암 · 색은 카테고리 화풍 이미지에서 가져오라고 적었습니다."],
+ char_pair:["캐릭터 참고 그림(REF) — 두 명 샘플","로컬은 두 사람을 한 장에 그렸으므로 두 캐릭터의 얼굴 그림과 몸 그림, 모두 네 장을 받았습니다."],
+ char_gpt:["캐릭터 참고 그림(REF) — GPT 제작본","GPT에는 <b>얼굴 그림</b>을 붙였습니다. 프롬프트에는 얼굴 · 머리 · 눈을 참고 그림 2번(같은 캐릭터를 그린 카테고리 화풍 이미지)과 3번(얼굴 그림)에서 가져오라고 적었습니다. 그래서 GPT에서는 화풍 이미지도 캐릭터 모습을 함께 전합니다. 로컬과 달리 몸 그림은 붙이지 않았고, 몸 비율은 샘플을 따르라고 적었습니다. 두 명 샘플은 짝 캐릭터의 얼굴 그림을 4번으로 더 붙였습니다."],
+ guide_no:["막대 인형을 넣지 않은 자리","이 자리의 작업 기록에는 막대 인형이 첨부 그림으로 적혀 있지 않습니다. 포즈는 프롬프트의 Pose 줄(글)로만 전해졌습니다."],
+ style_miss:["화풍 이미지를 넣지 않은 자리","이 자리의 A-5 작업 기록에는 화풍 이미지가 없습니다. 화풍은 프롬프트의 글로만 전해졌습니다."],
  scene:["장면 카드","로컬은 샘플 그림을 직접 받지 않습니다. 대신 ChatGPT가 샘플을 보고 적은 장면 카드(인물 수 · 구도 · 각도 · 포즈 · 옷 · 배경)를 받아 프롬프트를 만듭니다. 장면 카드에 없거나 프롬프트로 옮겨지지 않은 정보는 로컬 그림에 들어갈 수 없습니다."],
- guide:["막대 인형","서버(rtmlib)가 샘플에서 뽑은 원래 막대 인형입니다. 로컬 생성에 실제로 들어간 포즈 가이드입니다. 529 · 549는 서버 가이드가 없어 손으로 보충했습니다."],
+ guide:["막대 인형","서버(rtmlib)가 샘플에서 뽑은 원래 막대 인형입니다. 로컬 생성에 실제로 들어간 포즈 가이드입니다."],
  prompt:["프롬프트","실제로 돌린 문장 그대로입니다. 로컬 프롬프트는 장면 카드를 여덟 줄(인물 · 규칙 · Camera · Pose · Outfit · Hair · Expression · Style)로 옮겨 만들었습니다."],
  pitch:["각도가 사라짐","장면 카드는 카메라 각도를 숫자(pitch)로 적었지만, 로컬 프롬프트의 Camera 줄에는 숫자가 없고 'eye-level camera'(눈높이)로 적혔습니다. 328자리 중 324자리의 프롬프트가 eye-level이었습니다. 위나 아래에서 본 샘플도 눈높이 그림으로 바뀔 수 있는 자리입니다."],
  len:["옷 길이가 사라짐","장면 카드의 옷 설명에는 길이 낱말이 있었지만 로컬 프롬프트의 Outfit 줄에는 길이 낱말이 없습니다. 길이를 정하지 않으면 모델이 마음대로 정합니다."],
@@ -165,7 +177,7 @@ const EXP={
  draw_gpt:["그리기(GPT)","GPT 제작본은 ChatGPT ImageGen(GPT-6.2 Sol)으로 그렸습니다. 생성 시간 기록은 없습니다."],
  result:["결과 · 1:1 점수","GPT 제작본과 같은 자리(번호 · 캐릭터)끼리 색 · 구도 · 포즈 · 배경을 0~100 점수로 쟀습니다. 계산 방법과 전체 통계는 분석 페이지에 있습니다."],
  m_load:["파일 올리기","모델 파일 세 개(글 이해 모델 9.35GB · 그림 모델 7.26GB · VAE 0.68GB)를 합치면 약 17.3GB입니다. 그래픽 메모리는 16GB라 한 번에 다 올라가지 않습니다. 그래서 먼저 글 이해 모델부터 올립니다. 파일 크기는 회원님 서버에 설치한 파일 기준입니다."],
- m_enc:["글 · 참고 그림을 숫자로","글 이해 모델(Qwen3-VL 8B)이 프롬프트와 참고 그림(얼굴 그림 · 막대 인형 · A-5는 화풍 이미지까지)을 읽고 그림 모델이 쓸 숫자 묶음으로 바꿉니다. 그림 모델은 글자를 직접 읽지 못하고 이 숫자만 봅니다."],
+ m_enc:["글 · 참고 그림을 숫자로","글 이해 모델(Qwen3-VL 8B)이 프롬프트와 참고 그림(캐릭터 얼굴 그림 · 몸 그림 · 막대 인형, A-5는 화풍 이미지까지)을 읽고 그림 모델이 쓸 숫자 묶음으로 바꿉니다. 그림 모델은 글자를 직접 읽지 못하고 이 숫자만 봅니다."],
  m_swap:["창고 바꾸기","16GB에 다 들어가지 않으므로, 할 일을 마친 글 이해 모델을 내리고 그림 모델을 올립니다. ComfyUI가 이 일을 자동으로 맡습니다. 화면의 순서와 시간 몫은 이해를 돕기 위한 설명용입니다."],
  m_den:["잡음 걷기","그림 모델이 작은 잡음 덩어리(잠재 공간)에서 시작해 단계마다 잡음을 조금씩 걷어 냅니다. qwen_local.py 2.1의 기본 설정은 25단계 · cfg 1 · euler입니다. 이 작업대(SM, 연산 묶음)가 가장 바쁜 구간이고, 걸린 시간 대부분이 여기서 나옵니다. RTX 5060 Ti는 SM이 36개입니다."],
  m_vae:["그림으로 풀기","잡음을 다 걷은 숫자 묶음은 아직 그림이 아닙니다. VAE(0.68GB)가 이 묶음을 실제 픽셀 그림(대부분 1024×1536)으로 풀어 냅니다."],
@@ -218,15 +230,28 @@ function show(k){const e=EXP[k];if(!e)return;$("#exp").innerHTML=`<h2>해설</h2
 function hl(prompt){let h=esc(prompt);const L=d().loss;
  if(flow!=="gpt"&&L){if(L.eye&&Math.abs(L.pitch||0)>=10)h=h.replace(/eye-level camera/i,m=>`<mark>${m}</mark>`);
   if(L.len_scene.length&&!L.len_prompt.length)h=h.replace(/^(Outfit:[^\n]*)/m,m=>`<mark>${m}</mark>`)}return h}
+const SHOT={bust:"가슴 위",half:"허벅지 위",full:"전신"},base=r=>r.replace(/^out:/,"").replace(/\.\w+$/,"");
+function refs(f=flow){const y=d()[f];return (y&&y.refs||[]).map((r,i)=>{const b=base(r),m=b.match(/^(haru|sia|moa|teacher)_(face|(?:cel|real)_(bust|half|full))$/),st=/^style_/.test(b);
+ const who=m&&CH.find(x=>x[0]===m[1])[1];
+ return{n:i+1,raw:r,b,kind:m?(m[2]==="face"?"face":"body"):st?"style":f==="gpt"?"sample":"guide",who,shot:m&&SHOT[m[3]],
+  src:m?`img/refs/${b}.webp`:st?`img/thumb/style/${b.slice(6)}.webp`:f==="gpt"?`img/silh/src_${P.sid}.webp`:`img/guide/src_${P.sid}.webp`}})}
+const KN={face:"얼굴 그림",body:"몸 그림",style:"화풍 이미지",sample:"샘플(실루엣으로 대신)",guide:"막대 인형"};
+function pktHTML(f){return refs(f).map(r=>`<span><img src="${r.src}" alt="">${r.n} ${r.who?r.who+" ":""}${KN[r.kind]} · ${esc(r.raw.replace(/^out:/,""))}</span>`).join("")+"<span>프롬프트</span>"}
 function paint(id,p){const el=$("#s_"+id);if(!el)return;const v=el.querySelector(".vis"),x=d(),S=P.scene;
  if(v.dataset.done&&id!=="draw"&&id!=="result")return;
  if(id==="sample"){v.innerHTML=`<img src="img/silh/src_${P.sid}.webp" alt="src_${P.sid} 실루엣 카드">`;v.dataset.done=1;
   log("sample",`샘플 src_${P.sid} · ${P.group} ${esc(P.gname)} · 인물 ${S.people}명`,"","sample")}
- if(id==="style"){v.innerHTML=`<div style="width:100%"><img src="img/thumb/style/${P.group}_${ch}.webp" alt="${P.group} 화풍 이미지" style="margin:auto"><div class="pal">${P.palette.map((c,i)=>`<i style="background:${c};flex:${P.share[i]}"></i>`).join("")}</div></div>`;v.dataset.done=1;
-  log("style",`화풍 이미지 style_${P.group}_${ch} 첨부`,"","style")}
+ if(id==="style"){const sr=refs().filter(r=>r.kind==="style");
+  if(!sr.length){v.innerHTML='<div class="off2">이 자리 작업에는<br>화풍 이미지를<br>넣지 않음</div>';v.dataset.done=1;log("style","화풍 이미지 없음 · 이 자리는 글로만 전함","","style_miss");return}
+  v.innerHTML=`<div style="width:100%">${sr.map(r=>`<img src="${r.src}" alt="${r.b} 화풍 이미지" style="margin:auto auto 4px${sr.length>1?";max-height:104px":""}">`).join("")}<div class="pal">${P.palette.map((c,i)=>`<i style="background:${c};flex:${P.share[i]}"></i>`).join("")}</div></div>`;v.dataset.done=1;
+  log("style",`화풍 이미지 ${sr.map(r=>r.b).join(", ")} 첨부 (참고 그림 ${sr.map(r=>r.n).join(" · ")}번)`,"","style")}
+ if(id==="char"){const cr=refs().filter(r=>r.kind==="face"||r.kind==="body"),pair=new Set(cr.map(r=>r.who)).size>1;
+  v.innerHTML=`<div class="rf${cr.length>2?" two":""}">${cr.map(r=>`<figure><img src="${r.src}" alt="${r.who} ${KN[r.kind]}"><figcaption><b>${r.n}번 ${r.who} ${KN[r.kind]}</b>${cr.length>2?"":`<br>${r.kind==="face"?"얼굴 · 눈 · 머리":flow==="st"?"몸 비율만 ("+r.shot+")":"몸 비율 · 선 · 명암 ("+r.shot+")"}`}</figcaption></figure>`).join("")}</div>`;v.dataset.done=1;
+  log("char",`캐릭터 참고 그림 ${cr.length}장 · ${cr.map(r=>`${r.n}번 ${r.b}`).join(", ")}`,"",flow==="gpt"?"char_gpt":pair?"char_pair":flow==="st"?"char_st":"char")}
  if(id==="scene"){v.innerHTML=`<div class="kv"><div><b>인물</b>${S.people}명</div><div><b>구도</b>${esc(S.shot)}</div><div><b>각도</b>pitch ${S.pitch}° · yaw ${S.yaw}°</div><div><b>포즈</b>${esc(S.pose)}</div><div><b>옷</b>${esc(S.outfit)}</div><div><b>배경</b>${esc(S.bg)}</div></div>`;v.dataset.done=1;
   log("scene",`장면 카드 · 구도 ${esc(S.shot)} · 각도 pitch ${S.pitch}°`,"","scene")}
- if(id==="guide"){v.innerHTML=`<img src="img/guide/src_${P.sid}.webp" alt="src_${P.sid} 막대 인형">`;v.dataset.done=1;
+ if(id==="guide"){if(!refs().some(r=>r.kind==="guide")){v.innerHTML=`<div class="off2"><img src="img/guide/src_${P.sid}.webp" alt="">이 자리 작업에는<br>넣지 않음</div>`;v.dataset.done=1;log("guide","막대 인형 없음 · 포즈는 글로만 전함","","guide_no");return}
+  v.innerHTML=`<img src="img/guide/src_${P.sid}.webp" alt="src_${P.sid} 막대 인형">`;v.dataset.done=1;
   log("guide",`막대 인형 · ${P.guide==="manual"?"손으로 보충한 가이드":"서버 원래 가이드"}`,"","guide")}
  if(id==="prompt"){const y=x[flow];v.innerHTML=`<div class="pr">${hl(y?y.prompt:"(이 자리 작업 없음)")}</div>`;v.dataset.done=1;
   log("prompt",`프롬프트 입력 · 참고 그림 ${y?y.refs.length:0}장 (${esc(y?y.refs.join(", "):"")})`,"","prompt");
@@ -260,7 +285,7 @@ function denoise(c,p){const g=c.getContext("2d"),W=c.width,H=c.height;if(!img.co
 const SMS=36;function mInit(){const g=$("#sm");if(!g.children.length)g.innerHTML="<i></i>".repeat(SMS);
  const x=d()[flow],loc=flow!=="gpt";$("#facL").classList.toggle("off",!loc);$("#facG").classList.toggle("off",loc);
  $("#gSize").textContent=loc&&x&&x.size?x.size.replace("x","×"):"–";$("#gSec").textContent=loc&&x?x.sec.toFixed(1)+"초 (로그)":"–";
- $("#pkt").innerHTML=(d().gpt.refs||[]).map(r=>`<span>${esc(r)}</span>`).join("")+'<span>프롬프트</span>';$("#gRecv").textContent="–"}
+ $("#pkt").innerHTML=pktHTML("gpt");$("#pktL").innerHTML=pktHTML(flow==="st"?"st":"loc");$("#gRecv").textContent="–"}
 function seg(id){return timeline.find(s=>s.id===id)}
 function mPhase(){const pr=seg("prompt"),dr=seg("draw"),rs=seg("result");if(!pr)return["",0];
  if(flow==="gpt"){if(t<pr.start)return["",0];if(t<pr.end)return["up",(t-pr.start)/(pr.end-pr.start)];
