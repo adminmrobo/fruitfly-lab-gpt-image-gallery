@@ -169,7 +169,7 @@ body.efull .intro,body.efull .notesbox,body.efull footer{display:none}body.efull
 </div>
 <h2 class="part" id="p2h">第二部分 · 哪些材料以什么顺序进入<small>从样本到结果共八个步骤</small></h2>
 <div class="line" id="line"></div>
-<h2 class="part" id="p3h">第3部分 · 模型内部的计算<small>按同一时钟运行 · 点击方框可在下方查看解说</small></h2>
+<h2 class="part" id="p3h">第三部分 · 模型内部的计算<small>按同一时钟运行 · 点击方框可在下方查看解说</small></h2>
 <div class="mach ops">
 <div class="fac loc" id="opL"><h3>Qwen-Image-2.1 — 按公开的结构展示</h3><div class="who">负责画图的主体是扩散 Transformer（DiT，70 亿个数值 · 32 层）。VAE 在它的前后工作，负责图像与数字之间的转换。</div>
 <div class="op" id="oA" data-e="o_a"><h4>1 · 把图像和文字转为数字</h4><p>VAE 的前半部分（编码器）把参考图缩成宽、高各为 1/16 的数字网格，文字理解模型则把提示词转为数字。</p><div class="conv" id="conv"></div></div>
@@ -197,7 +197,7 @@ body.efull .intro,body.efull .notesbox,body.efull footer{display:none}body.efull
 <li><b>第2部分第3项角色参考图（REF）</b>：这一步把 Haru、西娅、茉雅、作画老师的脸和身体放入画面。GPT制作版每格使用<b>脸部图</b>1张（两人样本还包括配对人物的脸，共2张），本地A-2与A-5则为每个角色提供<b>脸部图+身体图</b>共2张。附件名称与顺序为实际工作记录，图片为同名研究室参考图的缩小版。</li>
 <li><b>信息丢失之处</b>：自动标出场景卡中存在、但未被转入本地提示词的数值（镜头角度 · 服装长度）。当前页面展示的是修正前的状态（即实际运行过的提示词）。</li>
 <li><b>第一部分 GPU</b>：本地侧的文件大小（进度条仅显示已加载的模型文件，未计入计算时占用的内存）· 显存 16GB · SM 36 个 · 默认 25 步 · 图像尺寸 · 实际生成时间均为真实数值。各步骤之间的时间分配和进度条的动态仅为示意。ChatGPT 侧则依照 OpenAI 公开的系统卡、发布说明和 API 文档中的步骤（输入检查 · 思考 · 绘制 · 结果检查 · 添加来源标记）依次展示。绘制方式、服务器和耗时均未公开，因此留空；至于我们的工作中各步骤实际如何运行，记录中并无相关信息。</li>
-<li><b>第3部分 模型内部的计算</b>：Qwen-Image-2.1 的结构和顺序取自官方仓库和 ComfyUI 的运行代码。数字网格的大小由图像大小算出，剩余噪声的比例按 ComfyUI 的 2.1 默认设置（simple · 25 步）算出。数字网格的画面是在完成图中按同样比例混入噪声的说明图；真正的数字网格每个位置有 64 个数值，肉眼无法看到。ChatGPT 一侧的结构未公开，因此只以两种方式为例展示。</li>
+<li><b>第三部分 模型内部的计算</b>：Qwen-Image-2.1 的结构和顺序取自官方仓库和 ComfyUI 的运行代码。数字网格的大小由图像大小算出，剩余噪声的比例按 ComfyUI 的 2.1 默认设置（simple · 25 步）算出。数字网格的画面是在完成图中按同样比例混入噪声的说明图；真正的数字网格每个位置有 64 个数值，肉眼无法看到。ChatGPT 一侧的结构未公开，因此只以两种方式为例展示。</li>
 <li><b>图像大小</b>：本地请求的是 1024×1536，但 qwen_local.py 改成了 832×1216 来绘制（1536×1024 改为 1344×768，1024×1024 不变）。本页标注的是实际绘制的大小。</li>
 <li><b>第二部分第 7 步 绘制</b>画面是将完成的图像加噪后再去噪的<b>示意动画</b>，并非实际的中间步骤图像。实际生成时间（秒）取自本地生成日志；GPT 没有时间记录。</li>
 <li><b>第二部分第 8 步 评分</b>是以 GPT 制作版为基准、0~100 分的评分（颜色 · 构图 · 姿势 · 背景）。计算方法见<a href="analysis.html">分析页面</a>。双人样本（537 · 557 · 573）因本地每组只有一张，并非 1:1 对比。</li>
@@ -254,7 +254,7 @@ const EXP={
  draw_gpt:["绘制（GPT）","GPT 制作版由 ChatGPT ImageGen（GPT-6.2 Sol）绘制。没有生成时间记录。"],
  result:["结果 · 1:1 评分","与 GPT 制作版相同位置（编号 · 角色）的图像，按颜色 · 构图 · 姿势 · 背景进行 0~100 评分。计算方法和总体统计见分析页面。"],
  m_load:["加载文件","三个模型文件（文字理解模型 9.35GB · 图像模型 7.26GB · VAE 0.68GB）合计约 17.3GB。显存为 16GB，无法一次全部加载。因此先加载文字理解模型。文件大小以您服务器上安装的文件为准。"],
- m_enc:["文字 · 参考图转为数字","文字理解模型（Qwen3-VL 8B）把提示词和参考图（角色脸部图 · 身体图 · 火柴人，A-5 还包括画风图）一起读取，并把提示词转为数字。同样的参考图还会经过 VAE 变成数字网格，图像模型接收这两种数字。详细计算见第3部分。"],
+ m_enc:["文字 · 参考图转为数字","文字理解模型（Qwen3-VL 8B）把提示词和参考图（角色脸部图 · 身体图 · 火柴人，A-5 还包括画风图）一起读取，并把提示词转为数字。同样的参考图还会经过 VAE 变成数字网格，图像模型接收这两种数字。详细计算见第三部分。"],
  m_swap:["更换存储","由于无法全部装入 16GB 显存，任务完成后会卸载文字理解模型，再加载图像模型。ComfyUI 会自动完成此操作。画面中的步骤顺序和时间分配仅为便于理解的示意。"],
  m_den:["去噪","图像模型从一小团噪声（潜空间）开始，每一步逐渐去除一部分噪声。qwen_local.py 2.1 的默认设置为 25 步 · cfg 1 · euler。这是工作台（SM，计算单元）最繁忙的阶段，大部分耗时都在此产生。RTX 5060 Ti 的 SM 数量为 36 个。"],
  m_vae:["解码为图像","完成去噪的数字块还不是图像。VAE（0.68GB）将其解码为实际的像素图像（大多为 832×1216）。"],
@@ -401,7 +401,7 @@ function oSig(i){const c=$("#sig"),g=c.getContext("2d"),X=n=>22+n/STEPS*160,Y=v=
 function oRender(){const S=oState(),loc=flow!=="gpt";
  if(!loc){const [ph,k]=mPhase(),o={up:"gA",inchk:"gA",think:"gA",gen:"gB"}[ph]||(ph?"gC":""),fill=ph==="gen"?k:["outchk","c2pa","recv"].includes(ph)?1:0;
   ["gA","gB","gC"].forEach(x=>{$("#"+x).classList.toggle("on",x===o);$("#"+x).classList.toggle("ok",o&&x<o)});gDraw(fill);
-  if(o==="gB")log("og_b","第3部分 · 画图方式未公开 → 以自回归和扩散为例展示","","og_b");return}
+  if(o==="gB")log("og_b","第三部分 · 画图方式未公开 → 以自回归和扩散为例展示","","og_b");return}
  const O="ABCDE",at=S.o==="Z"?5:O.indexOf(S.o);[...O].forEach((x,i)=>{$("#o"+x).classList.toggle("on",i===at);$("#o"+x).classList.toggle("ok",i<at||(at===2&&S.i>0&&i===3))});
  // 1 · 숫자판으로 줄이기
  const cs=[...document.querySelectorAll("#conv canvas")],vis=S.o===""?0:S.o==="A"?S.k*(cs.length+.5):99;cs.forEach((c,i)=>c.style.opacity=Math.max(.06,Math.min(1,vis-i)));
@@ -415,11 +415,11 @@ function oRender(){const S=oState(),loc=flow!=="gpt";
  const dn=S.o==="D"||at>3?st+1:Math.max(0,st),key=[P.sid,ch,flow,dn,!!oImg()].join();
  if(key!==oKey){oKey=key;oLat(SIG[dn]);oSig(dn);const v=s=>(s*1+(1-s)*.2),a=Math.max(0,dn-1);
   $("#stpn").innerHTML=dn?`剩余噪声 ${SIG[a].toFixed(3)} → <b>${SIG[dn].toFixed(3)}</b><br>一个位置的数值（示例）：<br>${v(SIG[a]).toFixed(3)} − ${(SIG[a]-SIG[dn]).toFixed(3)}×0.8<br>= <b>${v(SIG[dn]).toFixed(3)}</b>（完成值 0.2）`:"剩余噪声 1.000<br>一个位置的数值（示例）：1.000<br>完成值 0.2，相差 0.8"}
- if(at===0)log("o_a","第3部分 · VAE 编码器：参考图 "+OR.length+" 张 → 数字网格","","o_a");
- if(at===1)log("o_b","第3部分 · 参考图 · 文字 · 噪声连成一行","","o_b");
- if(at>=2){log("o_c","第3部分 · 主体 32 层开始计算（重复 25 次）","","o_c")}
- if(S.i>0||at>3)log("o_d","第3部分 · 去掉一点噪声并重复","","o_d");
- if(at>=4)log("o_e",`第3部分 · VAE 解码器：${outWH().map(x=>x/16).join("×")} 数字网格 → ${outWH().join("×")} 图像`,"","o_e")}
+ if(at===0)log("o_a","第三部分 · VAE 编码器：参考图 "+OR.length+" 张 → 数字网格","","o_a");
+ if(at===1)log("o_b","第三部分 · 参考图 · 文字 · 噪声连成一行","","o_b");
+ if(at>=2){log("o_c","第三部分 · 主体 32 层开始计算（重复 25 次）","","o_c")}
+ if(S.i>0||at>3)log("o_d","第三部分 · 去掉一点噪声并重复","","o_d");
+ if(at>=4)log("o_e",`第三部分 · VAE 解码器：${outWH().map(x=>x/16).join("×")} 数字网格 → ${outWH().join("×")} 图像`,"","o_e")}
 function gDraw(f){const A=$("#ar"),D=$("#df"),a=A.getContext("2d"),g=D.getContext("2d"),im=oImg(),W=150,H=225,cx=12,cy=18,n=Math.floor(f*cx*cy);
  a.fillStyle="#eee";a.fillRect(0,0,W,H);g.fillStyle="#eee";g.fillRect(0,0,W,H);
  if(im){const sw=im.naturalWidth/cx,sh=im.naturalHeight/cy,w=W/cx,hh=H/cy;for(let i=0;i<n;i++){const x=i%cx,y=Math.floor(i/cx);a.drawImage(im,x*sw,y*sh,sw,sh,x*w,y*hh,w+.5,hh+.5)}
