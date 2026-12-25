@@ -57,6 +57,16 @@ button.run{background:var(--ok);color:#fff;border-color:var(--ok);font-weight:60
 .status{display:flex;flex-wrap:wrap;gap:6px 22px;font-family:var(--mono);font-size:13px;color:var(--mute)}.status b{color:var(--fg)}
 .line{display:grid;grid-template-columns:repeat(8,1fr);gap:8px;margin-top:14px}
 .stn{position:relative;border:1.5px solid var(--line);border-radius:12px;padding:10px 10px 12px;background:#fff;min-height:300px;transition:all .25s;display:flex;flex-direction:column}
+.ops{align-items:start}.ops .fac,.op{min-width:0}.conv div{min-width:0}.op{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin-top:8px;cursor:pointer;transition:border-color .2s,box-shadow .2s;background:#fff;font:inherit}
+.op.on{border-color:var(--cur);box-shadow:0 0 0 3px color-mix(in oklab,var(--cur) 18%,transparent)}.op.ok{border-color:color-mix(in oklab,var(--cur) 45%,#fff)}
+.op h4{margin:0;font-size:14px}.op p{margin:2px 0 6px;font-size:12.5px;color:var(--mute);line-height:1.5}.op .num{font-family:var(--mono);font-size:12px;line-height:1.55;color:var(--fg);overflow-wrap:anywhere}
+.conv{display:flex;flex-wrap:wrap;gap:8px 14px}.conv div{display:flex;align-items:center;gap:6px;font-family:var(--mono);font-size:11px;color:var(--mute)}.conv canvas,.conv img{height:46px;width:auto;border-radius:4px;display:block}
+.seq{display:flex;height:34px;border-radius:6px;overflow:hidden;border:1px solid #ddd;background:#f3f1ee}.seq i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:11px;color:#fff;overflow:hidden;white-space:nowrap;border-right:1px solid #fff;width:0;transition:width .35s,opacity .3s}.seq i.keep{opacity:.45}
+.blk{display:grid;grid-template-columns:repeat(32,1fr);gap:2px;margin:4px 0 6px}.blk i{height:16px;border-radius:2px;background:#e6e2dc}.blk i.f{background:color-mix(in oklab,var(--cur) 45%,#fff)}.blk i.h{background:var(--cur)}
+.stp{display:grid;grid-template-columns:auto auto 1fr;gap:12px;align-items:center}.stp canvas{border-radius:6px;display:block}.stp figure{margin:0;text-align:center;font-size:11px;color:var(--mute)}
+.two2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.two2 figure{margin:0;text-align:center;font-size:12px;color:var(--mute);line-height:1.45}.two2 canvas{width:100%;max-width:150px;border-radius:6px;display:block;margin:0 auto 4px}
+.kt{width:100%;border-collapse:collapse;font-size:12px;line-height:1.45}.kt th,.kt td{border-bottom:1px solid var(--line);padding:4px 5px;text-align:left;vertical-align:top}.kt th{color:var(--mute);font-weight:500}.kt .u{color:var(--mute)}
+@media(max-width:720px){.stp{grid-template-columns:auto auto}.stp .num{grid-column:1/-1}}
 .stn .n{font-family:var(--mono);font-size:12px;color:var(--mute)}.stn h3{font-size:15px;margin:2px 0 2px}.stn .sub{font-size:12px;color:var(--mute);min-height:34px}
 .stn .vis{flex:1;display:flex;align-items:center;justify-content:center;margin-top:6px;min-height:170px}
 .stn .vis img,.stn canvas{max-width:100%;max-height:220px;border-radius:8px;display:block}
@@ -116,9 +126,10 @@ footer{max-width:1360px;margin:20px auto 40px;padding:0 28px;font-size:13px;colo
 @media(max-width:1100px){.line{grid-template-columns:repeat(4,1fr)}}
 @media(max-width:720px){.wrap,.ctl .in,footer{padding-left:14px;padding-right:14px}.line{grid-template-columns:1fr 1fr}.lower{grid-template-columns:1fr}h1{font-size:22px}.stn{min-height:250px}}
 
-body.embed .intro,body.embed #p2h,body.embed #line,body.embed .lower,body.embed .notesbox,body.embed footer,body.embed .status{display:none}
+body.embed .intro,body.embed #p2h,body.embed #line,body.embed #p3h,body.embed .ops,body.embed .lower,body.embed .notesbox,body.embed footer,body.embed .status{display:none}
 body.embed .wrap{padding-top:4px;padding-bottom:8px}body.embed .ctl{position:static;border:0}body.embed .ctl .in{padding:6px 28px}
 body.embed .part{margin-top:4px}body.embed .elog{display:block}
+body.embed .i18n-pick,body.embed #i18nBanner,body.efull .i18n-pick,body.efull #i18nBanner{display:none!important}
 body.efull .intro,body.efull .notesbox,body.efull footer{display:none}body.efull .ctl{position:static;border:0}body.efull .wrap{padding-top:4px;padding-bottom:8px}
 .elog{display:none;font-family:var(--mono);font-size:12px;color:var(--mute);margin-top:8px;min-height:18px}
 </style><link rel="alternate" hreflang="ko" href="process.html"><link rel="alternate" hreflang="en" href="process.en.html"><link rel="alternate" hreflang="zh-CN" href="process.zh.html"><link rel="alternate" hreflang="ja" href="process.ja.html"><link rel="alternate" hreflang="uz" href="process.uz.html"><link rel="alternate" hreflang="ru" href="process.ru.html"><link rel="alternate" hreflang="vi" href="process.vi.html"><link rel="alternate" hreflang="x-default" href="process.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"IBM Plex Sans","IBM Plex Sans KR",system-ui,sans-serif}</style>
@@ -158,6 +169,24 @@ body.efull .intro,body.efull .notesbox,body.efull footer{display:none}body.efull
 </div>
 <h2 class="part" id="p2h">Part 2 · Which materials went in, and in what order<small>Eight steps from sample to result</small></h2>
 <div class="line" id="line"></div>
+<h2 class="part" id="p3h">Part 3 · What is computed inside the model<small>Runs on the same clock · click a box to open its explanation below</small></h2>
+<div class="mach ops">
+<div class="fac loc" id="opL"><h3>Qwen-Image-2.1 — following its published structure</h3><div class="who">The part that draws the image is a Diffusion Transformer (DiT, 7 billion values · 32 layers). The VAE works before and after it, converting images to numbers and numbers back to images.</div>
+<div class="op" id="oA" data-e="o_a"><h4>1 · Turn images and text into numbers</h4><p>The front half of the VAE (the encoder) shrinks each reference image to a number grid 1/16 as wide and 1/16 as tall, and the text-understanding model turns the prompt into numbers.</p><div class="conv" id="conv"></div></div>
+<div class="op" id="oB" data-e="o_b"><h4>2 · Join everything in one row</h4><p>Reference images · text · noise are joined in order into one row and fed to the main model. The lengths are to scale (only the text was not measured, so its length is illustrative).</p><div class="seq" id="seq"></div><div class="num" id="seqn"></div></div>
+<div class="op" id="oC" data-e="o_c"><h4>3 · Pass through the 32 layers in order</h4><p>Each layer does two calculations. First it gathers values from related positions (attention), then it recalculates the value at each position (feed-forward).</p><div class="blk" id="blk"></div><div class="num" id="blkn"></div></div>
+<div class="op" id="oD" data-e="o_d"><h4>4 · Remove a little noise and repeat (25 times)</h4><p>After 32 layers, the model outputs “which way to correct, and by how much.” Only that much is corrected, and then it goes back to step 3.</p>
+<div class="stp"><figure><canvas id="lat"></canvas>Number grid (illustrative)</figure><figure><canvas id="sig" width="190" height="120"></canvas>Share of noise left</figure><div class="num" id="stpn"></div></div></div>
+<div class="op" id="oE" data-e="o_e"><h4>5 · Turn the number grid back into an image</h4><p>The back half of the VAE (the decoder) expands the number grid 16 times in width and height to make a pixel image.</p><div class="num" id="vaen"></div></div>
+</div>
+<div class="fac gpt" id="opG"><h3>ChatGPT ImageGen — how it computes is not disclosed</h3><div class="who">What is confirmed and what is unknown are shown separately.</div>
+<div class="op" id="gA" data-e="og_a"><h4>1 · What went in</h4><p>Our work records show that it received a prompt and reference images. What numbers it turns them into has not been disclosed.</p><div class="num" id="gin"></div></div>
+<div class="op" id="gB" data-e="og_b"><h4>2 · How it draws — two known methods</h4><p>Two methods widely used in image generation models, imitated here with the same finished image. We cannot tell which one ImageGen uses, or whether it mixes both.</p>
+<div class="two2"><figure><canvas id="ar" width="150" height="225"></canvas><b>Autoregressive</b><br>Makes pieces one after another<br><span class="num" id="arn"></span></figure><figure><canvas id="df" width="150" height="225"></canvas><b>Diffusion</b><br>Corrects the whole image a little at a time<br><span class="num" id="dfn"></span></figure></div></div>
+<div class="op" id="gC" data-e="og_c"><h4>3 · What we know and do not know about the two models</h4><table class="kt"><tr><th></th><th>Qwen-Image-2.1</th><th>ChatGPT ImageGen</th></tr>
+<tr><td>Main model</td><td>Diffusion Transformer, 32 layers</td><td class="u">Not disclosed</td></tr><tr><td>Size</td><td>7 billion values</td><td class="u">Not disclosed</td></tr><tr><td>Model that reads the text</td><td>Qwen3-VL 8B</td><td class="u">Not disclosed</td></tr><tr><td>VAE</td><td>Yes (1/16 size · 64 values per position)</td><td class="u">Use not disclosed</td></tr><tr><td>Repeats</td><td>25</td><td class="u">Not disclosed</td></tr></table></div>
+</div>
+</div>
 <div class="lower">
 <div class="box"><h2>Event log</h2><div id="log"><div class="mute" style="cursor:default">Press ▶ Run and events stack up in time order. Click a line to open its explanation.</div></div></div>
 <div class="box" id="exp"><h2>Explanation</h2><p class="mute">Click a line in the left log. Only facts are recorded — values read from the actual data (scene cards · prompts · generation logs · score files).</p></div>
@@ -168,11 +197,13 @@ body.efull .intro,body.efull .notesbox,body.efull footer{display:none}body.efull
 <li><b>Part 2 step 3 character references (REF)</b>: the steps where the faces and bodies of Haru · Sia · Moa · the Art Teacher enter the image. The GPT production received <b>1 face image</b> (two-person samples get the partner's face too, making 2); Local A-2 and A-5 each received <b>1 face image + 1 body image</b> per character. Attachment names and order are exactly as in the actual work records; the pictures are reduced copies of the lab reference images with the same names.</li>
 <li><b>Where information is lost</b>: values that were present in the scene card but not carried into the local prompt (camera angle · garment length) are automatically detected and flagged. This page shows the state before correction (the prompts actually run).</li>
 <li><b>Part 1 GPU</b>: local file sizes (bars show only model files that were loaded; working memory during computation is not measured and not included) · graphics memory 16GB · 36 SMs · default 25 steps · image size · actual generation time are real values. The time share per step and the bar motion are illustrative. For ChatGPT, the page shows the steps listed in OpenAI's public system cards, announcements, and API docs (input check · reasoning · drawing · output check · provenance mark) in order. The drawing method, servers, and time taken are not public, so they are left blank; our records do not show how each step actually ran in our work.</li>
+<li><b>Part 3, inside the model</b>: The structure and order of Qwen-Image-2.1 come from the official repository and ComfyUI's running code. Number grid sizes are calculated from the image sizes, and the share of noise left is calculated with ComfyUI's default settings for 2.1 (simple · 25 steps). The number grid picture is illustrative: noise mixed into the finished image at the same ratio. The real grid holds 64 values per position, so it cannot be seen by eye. The structure on the ChatGPT side is not disclosed, so two methods are shown only as examples.</li>
+<li><b>Image size</b>: 1024×1536 was requested for local images, but qwen_local.py changed it to 832×1216 before drawing (1536×1024 became 1344×768, and 1024×1024 stayed the same). This page gives the size actually drawn.</li>
 <li><b>Part 2 step 7 Drawing</b> is an <b>illustrative animation</b> that adds noise to the finished image and then removes it. It is not the actual intermediate images. The actual generation time (seconds) comes from the local generation log; GPT has no time record.</li>
 <li><b>Part 2 step 8 scores</b> are 0–100 scores measured against the GPT production (color · composition · pose · background). The calculation method is on the <a href="analysis.html">analysis page</a>. The two-person samples (537 · 557 · 573) are not 1:1 because local made one image per pair.</li>
 </ul></div>
 </div>
-<footer>Written by Ahn Sangsun (CEO, M-Robo Inc.) · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">About the author</a><br>Sources for ChatGPT steps: <a href="https://deploymentsafety.openai.com/chatgpt-images-2-0">ChatGPT Images 2.0 System Card</a> · <a href="https://deploymentsafety.openai.com/chatgpt-images-2-5">ChatGPT Images 2.5 System Card</a> · <a href="https://openai.com/index/introducing-4o-image-generation/">Introducing 4o Image Generation</a> · <a href="https://openai.com/index/image-generation-api/">Image generation API</a> · <a href="https://developers.openai.com/api/reference/resources/images/methods/edit">Images edit API reference</a>.<br>Format reference: "Dance, Character!" GPU simulator (Inference Learning, Week 3). Data: data/proc/src_*.json (scene cards · prompts · generation times · scores), stick figures img/guide, silhouette cards img/silh, character reference images img/refs (original files: refs in the drawing_lab_prompt_design_00 repository).</footer>
+<footer>Written by Ahn Sangsun (CEO, M-Robo Inc.) · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">About the author</a><br>Sources for ChatGPT steps: <a href="https://deploymentsafety.openai.com/chatgpt-images-2-0">ChatGPT Images 2.0 System Card</a> · <a href="https://deploymentsafety.openai.com/chatgpt-images-2-5">ChatGPT Images 2.5 System Card</a> · <a href="https://openai.com/index/introducing-4o-image-generation/">Introducing 4o Image Generation</a> · <a href="https://openai.com/index/image-generation-api/">Image generation API</a> · <a href="https://developers.openai.com/api/reference/resources/images/methods/edit">Images edit API reference</a>.<br>Sources for the structure of Qwen-Image-2.1: <a href="https://github.com/QwenLM/Qwen-Image-2.1">QwenLM/Qwen-Image-2.1</a> · <a href="https://github.com/Comfy-Org/ComfyUI">ComfyUI</a> running code (comfy/ldm/qwen_image21 · nodes_qwen.py) · <a href="https://arxiv.org/abs/2612.18943">Qwen-Image-2.1 paper</a>.<br>Format reference: "Dance, Character!" GPU simulator (Inference Learning, Week 3). Data: data/proc/src_*.json (scene cards · prompts · generation times · scores), stick figures img/guide, silhouette cards img/silh, character reference images img/refs (original files: refs in the drawing_lab_prompt_design_00 repository).</footer>
 <script>
 const GROUPS={"G01": {"name": "Pastel light", "members": ["511", "519", "523", "530", "539", "549", "560", "566", "568", "569", "579", "587"]}, "G02": {"name": "Clean cel on white background", "members": ["515", "540", "544", "553", "559", "567", "576", "585"]}, "G03": {"name": "Semi-realistic glossy interior", "members": ["514", "517", "534", "538", "546", "555", "556", "558", "565", "571", "574"]}, "G04": {"name": "Christmas sparkle light orbs", "members": ["516", "518", "522", "524", "526", "533", "541", "545", "551", "564", "577"]}, "G05": {"name": "Clear sky, high saturation", "members": ["510", "513", "537", "562"]}, "G06": {"name": "Winter street, cool tones", "members": ["527", "528", "535", "552", "554", "563"]}, "G07": {"name": "Detailed street scene, painterly", "members": ["525", "531", "547", "561", "578", "584", "590"]}, "G08": {"name": "Gothic / fantasy ornament", "members": ["520", "536", "580", "583"]}, "G09": {"name": "Garden flowers, sunlight", "members": ["575", "582", "586", "589"]}, "G10": {"name": "Vivid TV anime cel", "members": ["509", "550", "557", "570", "572", "573"]}, "G11": {"name": "Calm casual tones", "members": ["512", "521", "529", "532", "542", "543", "548", "581", "588"]}};
 const EMODE=new URLSearchParams(location.search).get("embed"),EMBED=EMODE==="gpu",EFULL=EMODE==="full";
@@ -194,11 +225,19 @@ const STN=[
  {id:"result",t:"Result · 1:1 score",s:"Comparison of the same slots as the GPT production"}];
 const USE={gpt:{sample:1,style:1,char:1,scene:0,guide:0,prompt:1,draw:1,result:1},loc:{sample:1,style:0,char:1,scene:1,guide:1,prompt:1,draw:1,result:1},st:{sample:1,style:1,char:1,scene:1,guide:1,prompt:1,draw:1,result:1}};
 const SKIPTXT={gpt:{scene:"GPT receives the sample image directly<br>and does not use a scene card",guide:"GPT does not use<br>the stick figure"},loc:{style:"Local A-2 does<br>not use category<br>style images"}};
-const DUR={sample:1.4,style:1.4,char:2,scene:1.8,guide:1.6,prompt:2.4,draw:5,result:2};
+const DUR={sample:1.4,style:1.4,char:2,scene:1.8,guide:1.6,prompt:4,draw:12,result:2};
 const EXP={
  sample:["Sample","The 82 photorealistic reference samples were collected directly from images that three Facebook AI creators posted publicly. The study keeps each image's composition · pose · background · style and changes only the people to the lab's characters. This page shows silhouette cards instead of the samples."],
  style:["Category style image","The 82 images were divided into 11 categories, and for each category 44 style images were made with GPT, with the four characters drawn in its style. The GPT production (B-2) and local + style (A-5) received the style image of the same category as a reference image. The criteria for the 11 categories are being verified now."],
  style_no:["Style image not used","Local A-2 did not receive the category style image. The style was conveyed only through the Style line of the prompt (text). This is why A-5 was made separately."],
+ o_a:["1 · Turn images and text into numbers","The reference images go to two places. The text-understanding model (Qwen3-VL 8B) reads the prompt while looking at them. The VAE encoder shrinks the same reference images into number grids. For example, a 1024×1024 image becomes 64×64 = 4,096 positions, with 64 values at each position. The main model receives <b>the numbers for the text, made by the text-understanding model</b>, and <b>the number grids of the reference images, made by the VAE</b>. Haru's face shape and hair colors are passed on through these number grids."],
+ o_b:["2 · Join everything in one row","The positions of the reference images, the text and the noise are joined in that order into one row. At first, every position of the image to be made is noise. The text and reference images cannot see the noise that comes after them, while the noise positions can see all the text and reference images before them. So the results for the text and reference images stay the same from step to step. If there is enough memory, the values calculated in the first step are stored and used again."],
+ o_c:["3 · Pass through the 32 layers in order","One layer does two calculations. <b>Attention</b> works out, as a number, how related each position is to the others, and takes more from the positions that are more related. If two positions with relatedness 0.7 and 0.3 hold the values 10 and 20, it takes 0.7×10 + 0.3×20 = 13 (example values). <b>Feed-forward</b> then recalculates the gathered value separately at each position. Attention is where the noise positions take values from Haru's face image."],
+ o_d:["4 · Remove a little noise and repeat","Look at the value at a single position. If the noise is 1.0 and the finished value is 0.2, the difference is 0.8. The main model estimates this difference. When the share of noise left drops from 1.00 to 0.98, it subtracts 0.02×0.8 = 0.016, giving 0.984. After 25 corrections like this, it reaches 0.2. The estimate is not always accurate, so the correction is split up instead of being made all at once. This method is called flow matching, and in a broad sense it counts as a diffusion model. 1.0 and 0.2 are example values."],
+ o_e:["5 · Turn the number grid back into an image","The number grid of an 832×1216 image has 52×76 = 3,952 positions with 64 values each, 252,928 values in all. The pixel image has 3,035,136 values, counting only red · green · blue. The main model handles only the numbers reduced to 1/12, and the VAE decoder does the work of expanding them into pixels. Fine lines such as eyes and hair are also affected by this stage."],
+ og_a:["What went into ChatGPT","The names and number of the reference images and the prompt are in our work records. How ImageGen converts them internally has not been disclosed. We cannot tell whether it uses a VAE either."],
+ og_b:["Autoregressive and diffusion","An <b>autoregressive</b> model looks at the pieces made so far and makes the next piece. GPT-4o image generation in 2025 is reported to work this way. <b>Diffusion</b> starts with noise everywhere and corrects every position together, a little at a time. Qwen-Image-2.1 belongs to this kind. Which method the ImageGen we used follows has not been disclosed, so both pictures are illustrations imitated from the finished image."],
+ og_c:["What we know and do not know","The model and running code of Qwen-Image-2.1 are public, so its internal calculations can be followed. With ChatGPT ImageGen, only what goes in and what comes out can be seen. So when results differ, we can look for the stage responsible on the local side, but for ChatGPT we can only guess."],
  char:["Character reference (REF) — Local A-2","This is the step where the lab characters enter the image. Local A-2 received two images per character. The <b>face image</b> tells the model to follow the face, eyes, hair shape and hair color; the <b>body image</b> tells it to follow an adult's head-to-body proportions and line and shading style. The prompt says not to copy the clothing, pose or background of the reference images. Body images were chosen per slot to match the framing (bust · half · full) and style (cel · real)."],
  char_st:["Character reference (REF) — Local + style A-5","It received the same face and body images as A-2. The difference is how the body image is used: the A-5 prompt says to take <b>only head-to-body proportions</b> from the body image and take line · shading · color from the category style image."],
  char_pair:["Character reference (REF) — two-person sample","Because local drew both people in one image, it received four images: face and body for each of the two characters."],
@@ -215,10 +254,10 @@ const EXP={
  draw_gpt:["Drawing (GPT)","The GPT production was drawn with ChatGPT ImageGen (GPT-6.2 Sol). No generation time is recorded."],
  result:["Result · 1:1 score","Color · composition · pose · background were measured as 0–100 scores comparing slots with the same number and character as the GPT production. The calculation method and overall statistics are on the analysis page."],
  m_load:["Load files","The three model files (text-understanding 9.35GB · image 7.26GB · VAE 0.68GB) total about 17.3GB. Graphics memory is 16GB, so they cannot all load at once. So the text-understanding model is loaded first. File sizes are based on the files installed on your server."],
- m_enc:["Text · reference images → numbers","The text-understanding model (Qwen3-VL 8B) reads the prompt and reference images (character face · body · stick figure; A-5 also the style image) and converts them into a set of numbers for the image model. The image model cannot read text directly; it only sees these numbers."],
+ m_enc:["Text · reference images → numbers","The text-understanding model (Qwen3-VL 8B) reads the prompt together with the reference images (character face image · body image · stick figure; A-5 also the style image) and turns the prompt into numbers. The same reference images also pass through the VAE to become number grids, and the image model receives both kinds of numbers. The detailed calculation is in Part 3."],
  m_swap:["Swap models","Since everything does not fit in 16GB, the text-understanding model, which has finished its job, is unloaded and the image model is loaded. ComfyUI handles this automatically. The order on screen and the time shares are illustrative for clarity."],
  m_den:["Remove noise","The image model starts from a small lump of noise (latent space) and removes a little noise at each step. The default settings of qwen_local.py 2.1 are 25 steps · cfg 1 · euler. This is the busiest stretch for the workbench (SMs, compute blocks), and most of the time taken is spent here. The RTX 5060 Ti has 36 SMs."],
- m_vae:["Decode to image","The set of numbers after noise removal is not yet an image. The VAE (0.68GB) decodes it into the actual pixel image (mostly 1024×1536)."],
+ m_vae:["Decode to image","The set of numbers with all the noise removed is not yet an image. The VAE (0.68GB) decodes it into the actual pixel image (mostly 832×1216)."],
  m_save:["Save","The finished image is saved as a file and the time (seconds) and seed are recorded in the generation log. The 'actual generation time' in Part 2 is the value from this log."],
  g_up:["Send","The prompt and reference images were sent to ChatGPT. The GPT production received the sample image itself, the category style image and the face images directly. Unlike local, they were not converted into a scene card or stick figure."],
  g_inchk:["Input check","According to the OpenAI system cards (ChatGPT Images 2.0 · 2.5), text and image inputs are first checked by a safety classifier before drawing, and drawing is blocked if they violate policy. Whether any request was blocked in our work is not recorded in the materials on this page."],
@@ -256,12 +295,12 @@ function setup(){
  if(!P)return; document.documentElement.style.setProperty("--cur",COL[flow]);
  timeline=[];let s=0;for(const st of STN){if(!USE[flow][st.id])continue;timeline.push({id:st.id,start:s,end:s+DUR[st.id]});s+=DUR[st.id]}
  const L=$("#line");L.innerHTML=STN.map((st,i)=>`<div class="stn${USE[flow][st.id]?"":" skip"}" id="s_${st.id}"><div class="n">${i+1}</div><h3>${st.t}</h3><div class="sub">${st.s}</div><div class="vis">${USE[flow][st.id]?"":(SKIPTXT[flow]?.[st.id]||"")}</div></div>`).join("");
- img=new Image();img.src=resultSrc();noise=null;
+ img=new Image();img.onload=()=>{if(!run)render()};img.src=resultSrc();noise=null;
  $("#fl").textContent=FN[flow];$("#slot").textContent=`src_${P.sid} · ${CH.find(x=>x[0]===ch)[1]}`;
  const x=d()[flow];$("#sec").textContent=flow==="gpt"?"No record":(x?x.sec.toFixed(1)+"s":"–");
  reset();
 }
-function reset(){t=0;if(P)mInit();logged=new Set();$("#log").innerHTML="";document.querySelectorAll(".stn").forEach(e=>{e.classList.remove("act","done","warn");if(!e.classList.contains("skip")){const v=e.querySelector(".vis");v.innerHTML="";delete v.dataset.done}});$("#exp").innerHTML='<h2>Explanation</h2><p class="mute">Press ▶ Run and events stack up step by step. Click a line to open its explanation.</p>';render()}
+function reset(){t=0;if(P){mInit();oInit()}logged=new Set();$("#log").innerHTML="";document.querySelectorAll(".stn").forEach(e=>{e.classList.remove("act","done","warn");if(!e.classList.contains("skip")){const v=e.querySelector(".vis");v.innerHTML="";delete v.dataset.done}});$("#exp").innerHTML='<h2>Explanation</h2><p class="mute">Press ▶ Run and events stack up step by step. Click a line to open its explanation.</p>';render()}
 function tick(now){if(!run)return;t+=(now-last)/1000*spd;last=now;if(t>=total()){t=total();run=false}render();if(run)requestAnimationFrame(tick)}
 function log(key,txt,kind,exp){if(logged.has(key))return;logged.add(key);const el=document.createElement("div");el.innerHTML=`<span class="t">${t.toFixed(1)}s</span><span class="${kind||""}">${txt}</span>`;el.onclick=()=>{document.querySelectorAll("#log div").forEach(x=>x.classList.remove("sel"));el.classList.add("sel");show(exp)};$("#log").appendChild(el);if(EMBED)$("#elog").textContent="▸ "+[...el.children].map(c=>c.textContent).join("  ");$("#log").scrollTop=1e6;if(kind==="w"||!$("#log .sel"))el.click()}
 function show(k){const e=EXP[k];if(!e)return;$("#exp").innerHTML=`<h2>Explanation</h2><h3>${e[0]}</h3><p>${e[1]}</p>`}
@@ -302,7 +341,7 @@ function paint(id,p){const el=$("#s_"+id);if(!el)return;const v=el.querySelector
  if(id==="result"){if(!v.dataset.done){
   if(flow==="gpt"){v.innerHTML=`<img src="${resultSrc()}" alt="GPT production">`;log("res","GPT production completed · this image is the baseline","g","result_gpt")}
   else{const n=x.score[flow]||{},ks=[["color","Color"],["comp","Composition"],["pose","Pose"],["bg","Background"]];
-   v.innerHTML=`<div style="width:100%"><div style="display:flex;gap:6px;justify-content:center"><figure style="margin:0;text-align:center"><img src="img/thumb/full/src_${P.sid}_${ch}.webp" style="max-height:120px" alt="GPT production"><figcaption class="small mute">GPT production</figcaption></figure><figure style="margin:0;text-align:center"><img src="${resultSrc()}" style="max-height:120px" alt="Result"><figcaption class="small mute">${flow==="loc"?"A-2":"A-5"}</figcaption></figure></div><div class="scores">${ks.map(([k,l])=>`<div class="r"><span>${l}</span><span class="t"><i data-w="${n[k]??0}" style="background:var(--cur)"></i></span><b>${n[k]!=null?Math.round(n[k]):"–"}</b></div>`).join("")}</div></div>`;
+   v.innerHTML=`<div style="width:100%"><div style="display:flex;gap:6px;justify-content:center"><figure style="margin:0;text-align:center;flex:1 1 0;min-width:0"><img src="img/thumb/full/src_${P.sid}_${ch}.webp" style="max-height:120px" alt="GPT production"><figcaption class="small mute">GPT production</figcaption></figure><figure style="margin:0;text-align:center;flex:1 1 0;min-width:0"><img src="${resultSrc()}" style="max-height:120px" alt="Result"><figcaption class="small mute">${flow==="loc"?"A-2":"A-5"}<br>Made with local Qwen21</figcaption></figure></div><div class="scores">${ks.map(([k,l])=>`<div class="r"><span>${l}</span><span class="t"><i data-w="${n[k]??0}" style="background:var(--cur)"></i></span><b>${n[k]!=null?Math.round(n[k]):"–"}</b></div>`).join("")}</div></div>`;
    requestAnimationFrame(()=>v.querySelectorAll(".t i").forEach(i=>i.style.width=i.dataset.w+"%"));
    const lo=ks.filter(([k])=>n[k]!=null).sort((a,b)=>n[a[0]]-n[b[0]])[0];
    log("res",`1:1 score · ${ks.map(([k,l])=>l+" "+(n[k]!=null?Math.round(n[k]):"–")).join(" · ")}${lo?` · lowest item: ${lo[1]}`:""}`,"g","result")}
@@ -322,8 +361,72 @@ function denoise(c,p){const g=c.getContext("2d"),W=c.width,H=c.height;if(!img.co
 // 1부: 기계 — 2부 시계에 맞춰 단계를 나눔(시간 몫은 설명용)
 const SMS=36;function mInit(){const g=$("#sm");if(!g.children.length)g.innerHTML="<i></i>".repeat(SMS);
  const x=d()[flow],loc=flow!=="gpt";$("#facL").classList.toggle("off",!loc);$("#facG").classList.toggle("off",loc);
- $("#gSize").textContent=loc&&x&&x.size?x.size.replace("x","×"):"–";$("#gSec").textContent=loc&&x?x.sec.toFixed(1)+"s (log)":"–";
+ $("#gSize").textContent=loc&&x&&x.size?outWH().join("×"):"–";$("#gSec").textContent=loc&&x?x.sec.toFixed(1)+"s (log)":"–";
  $("#pkt").innerHTML=pktHTML("gpt");$("#pktL").innerHTML=pktHTML(flow==="st"?"st":"loc");$("#gRecv").textContent="–"}
+// 3부: 모델 안의 계산. 크기 = qwen_local.py SIZE_MAP, 참고 그림 = TextEncodeQwenImage21(resolution 1024, 32의 배수), VAE 16분의 1
+const OUT={"1024x1536":[832,1216],"1536x1024":[1344,768],"1024x1024":[1024,1024]};
+function outWH(f=flow){const x=d()[f];return x&&OUT[x.size]||[832,1216]}
+const STEPS=25,SIG=Array.from({length:STEPS+1},(_,i)=>{const u=1-i/STEPS;return u<=0?0:Math.exp(.69)/(Math.exp(.69)+(1/u-1))});
+const nf=n=>n.toLocaleString("en-US");
+function refGrid(w,h){const r=w/h;return[Math.round(1024*Math.sqrt(r)/32)*2,Math.round(1024/Math.sqrt(r)/32)*2]}
+let OR=[],oNoise=null,oSrc=null,oKey="";
+function oInit(){const loc=flow!=="gpt";$("#opL").classList.toggle("off",!loc);$("#opG").classList.toggle("off",loc);
+ if(!$("#blk").children.length)$("#blk").innerHTML="<i></i>".repeat(32);
+ document.querySelectorAll(".op").forEach(e=>{e.classList.remove("on","ok");e.onclick=()=>show(e.dataset.e)});
+ oSrc=null;oKey="";const f=loc?flow:"loc",R=refs(f),key=P.sid+ch+f;
+ OR=R.map(r=>({...r,g:[64,64]}));
+ $("#conv").innerHTML=OR.map((r,i)=>`<div><img src="${r.src}" alt="" data-i="${i}"><span>→</span><canvas data-i="${i}"></canvas><span>${r.n} ${r.who?r.who+" ":""}${KN[r.kind]}<br><b></b></span></div>`).join("")+'<div><span>Prompt → numbers for the text<br>(4,096 values per token)</span></div>';
+ $("#conv").querySelectorAll("img").forEach(im=>{const go=()=>{const i=+im.dataset.i;if(!OR[i]||OR[i].src!==im.getAttribute("src"))return;const g=refGrid(im.naturalWidth,im.naturalHeight);OR[i].g=g;
+   const c=$(`#conv canvas[data-i="${i}"]`);c.width=g[0];c.height=g[1];c.style.imageRendering="pixelated";c.getContext("2d").drawImage(im,0,0,g[0],g[1]);
+   c.parentElement.querySelector("b").textContent=`${g[0]}×${g[1]} = ${nf(g[0]*g[1])} positions`;oSeq()};im.complete&&im.naturalWidth?go():im.onload=go});
+ const [w,h]=outWH(f),L=$("#lat");L.width=w/16;L.height=h/16;L.style.width=Math.round(120*Math.min(1.6,w/h))+"px";L.style.imageRendering="pixelated";
+ $("#vaen").textContent=`${w/16}×${h/16} positions × 64 values = ${nf(w*h/4)}  →  ${w}×${h} pixels × 3 colors = ${nf(w*h*3)} (12 times)`;
+ $("#gin").textContent=refs("gpt").map(r=>`${r.n} ${r.who?r.who+" ":""}${KN[r.kind]}`).join(" + ")+" + prompt";oSeq()}
+const SC={face:"#2b8a3e",body:"#5c940d",style:"#9c36b5",guide:"#868e96"};
+function oSeq(){const f=flow==="gpt"?"loc":flow,[w,h]=outWH(f),N=w*h/256,rs=OR.map(r=>r.g[0]*r.g[1]),sum=rs.reduce((a,b)=>a+b,0),T=sum+N,k=94;
+ $("#seq").innerHTML=OR.map((r,i)=>`<i data-w="${rs[i]/T*k}" style="background:${SC[r.kind]}" title="${r.b}">${r.n} ${KN[r.kind]}</i>`).join("")+`<i data-w="6" style="background:#495057">Text</i><i data-w="${N/T*k}" class="nz" style="background:var(--cur)">Noise</i>`;
+ $("#seqn").textContent=`Reference images ${rs.map(nf).join(" + ")} = ${nf(sum)} positions · image to be made ${w/16}×${h/16} = ${nf(N)} positions`;oKey=""}
+function oState(){const pr=seg("prompt"),dr=seg("draw");if(!pr||t<pr.start)return{o:""};
+ if(t<pr.end){const k=(t-pr.start)/(pr.end-pr.start);return k<.6?{o:"A",k:k/.6}:{o:"B",k:(k-.6)/.4}}
+ const k=(t-dr.start)/(dr.end-dr.start);if(k<.15)return{o:"B",k:1};if(k<.9){const s=(k-.15)/.75*STEPS,i=Math.min(STEPS-1,Math.floor(s)),q=s-i;return{o:q<.75?"C":"D",i,q}}return k<1?{o:"E",k:(k-.9)/.1}:{o:"Z"}}
+function oImg(){if(oSrc)return oSrc;if(!img.complete||!img.naturalWidth)return null;return oSrc=img}
+function oLat(s){const c=$("#lat"),W=c.width,H=c.height,g=c.getContext("2d",{willReadFrequently:true}),key=W+"x"+H;
+ if(!oNoise||oNoise.key!==key){const a=new Float32Array(W*H*3);for(let i=0;i<a.length;i++)a[i]=128+55*Math.sqrt(-2*Math.log(1-Math.random()))*Math.cos(6.2832*Math.random());oNoise={key,a}}
+ const im=oImg();if(im&&flow!=="gpt")g.drawImage(im,0,0,W,H);else{g.fillStyle="#999";g.fillRect(0,0,W,H)}
+ const D=g.getImageData(0,0,W,H);for(let i=0,j=0;i<D.data.length;i+=4)for(let q=0;q<3;q++)D.data[i+q]=(1-s)*D.data[i+q]+s*oNoise.a[j++];g.putImageData(D,0,0)}
+function oSig(i){const c=$("#sig"),g=c.getContext("2d"),X=n=>22+n/STEPS*160,Y=v=>102-v*90;g.clearRect(0,0,190,120);g.strokeStyle="#ddd";g.beginPath();g.moveTo(22,8);g.lineTo(22,102);g.lineTo(184,102);g.stroke();
+ g.fillStyle="#77727b";g.font="10px monospace";g.fillText("1",10,15);g.fillText("0",10,105);g.fillText("0",20,115);g.fillText("25",160,115);
+ g.strokeStyle="#bbb";g.beginPath();SIG.forEach((v,n)=>n?g.lineTo(X(n),Y(v)):g.moveTo(X(n),Y(v)));g.stroke();
+ g.strokeStyle=COL[flow];g.lineWidth=2.5;g.beginPath();for(let n=0;n<=i;n++)n?g.lineTo(X(n),Y(SIG[n])):g.moveTo(X(n),Y(SIG[n]));g.stroke();g.lineWidth=1;g.fillStyle=COL[flow];g.beginPath();g.arc(X(i),Y(SIG[i]),4,0,7);g.fill()}
+function oRender(){const S=oState(),loc=flow!=="gpt";
+ if(!loc){const [ph,k]=mPhase(),o={up:"gA",inchk:"gA",think:"gA",gen:"gB"}[ph]||(ph?"gC":""),fill=ph==="gen"?k:["outchk","c2pa","recv"].includes(ph)?1:0;
+  ["gA","gB","gC"].forEach(x=>{$("#"+x).classList.toggle("on",x===o);$("#"+x).classList.toggle("ok",o&&x<o)});gDraw(fill);
+  if(o==="gB")log("og_b","Part 3 · Drawing method not disclosed → autoregressive and diffusion shown as examples","","og_b");return}
+ const O="ABCDE",at=S.o==="Z"?5:O.indexOf(S.o);[...O].forEach((x,i)=>{$("#o"+x).classList.toggle("on",i===at);$("#o"+x).classList.toggle("ok",i<at||(at===2&&S.i>0&&i===3))});
+ // 1 · 숫자판으로 줄이기
+ const cs=[...document.querySelectorAll("#conv canvas")],vis=S.o===""?0:S.o==="A"?S.k*(cs.length+.5):99;cs.forEach((c,i)=>c.style.opacity=Math.max(.06,Math.min(1,vis-i)));
+ // 2 · 잇기
+ const sq=[...document.querySelectorAll("#seq i")],n=S.o===""||S.o==="A"?0:S.o==="B"?Math.ceil(S.k*sq.length):sq.length;sq.forEach((e,i)=>{e.style.width=i<n?e.dataset.w+"%":"0";e.classList.toggle("keep",!e.classList.contains("nz")&&(S.i>0||at>3))});
+ // 3 · 32층
+ const st=S.i??(at>3?STEPS-1:-1),q=S.o==="C"?S.q/.75*32:st>=0?32:0,b=Math.floor(q);
+ [...$("#blk").children].forEach((e,i)=>{e.className=S.o==="C"&&i===b?"h":i<b?"f":""});
+ $("#blkn").textContent=st<0?"Waiting for its turn":S.o==="C"?`Step ${st+1} · layer ${Math.min(32,b+1)} · ${q-b<.5?"Attention: gathering values from the text, reference images and other positions":"Feed-forward: recalculating the value at each position"}${st?" · stored values reused for the text and reference images (when there is enough memory)":" · text and reference images calculated too"}`:`Step ${st+1} · passed all 32 layers`;
+ // 4 · 잡음 빼기
+ const dn=S.o==="D"||at>3?st+1:Math.max(0,st),key=[P.sid,ch,flow,dn,!!oImg()].join();
+ if(key!==oKey){oKey=key;oLat(SIG[dn]);oSig(dn);const v=s=>(s*1+(1-s)*.2),a=Math.max(0,dn-1);
+  $("#stpn").innerHTML=dn?`Noise left ${SIG[a].toFixed(3)} → <b>${SIG[dn].toFixed(3)}</b><br>Value at one position (example):<br>${v(SIG[a]).toFixed(3)} − ${(SIG[a]-SIG[dn]).toFixed(3)}×0.8<br>= <b>${v(SIG[dn]).toFixed(3)}</b> (finished value 0.2)`:"Noise left 1.000<br>Value at one position (example): 1.000<br>Finished value 0.2, difference 0.8"}
+ if(at===0)log("o_a","Part 3 · VAE encoder: reference images × "+OR.length+"→ number grids","","o_a");
+ if(at===1)log("o_b","Part 3 · Reference images · text · noise joined in one row","","o_b");
+ if(at>=2){log("o_c","Part 3 · Calculation through the 32 layers begins (25 repeats)","","o_c")}
+ if(S.i>0||at>3)log("o_d","Part 3 · Removing a little noise and repeating","","o_d");
+ if(at>=4)log("o_e",`Part 3 · VAE decoder: ${outWH().map(x=>x/16).join("×")} number grid → ${outWH().join("×")} image`,"","o_e")}
+function gDraw(f){const A=$("#ar"),D=$("#df"),a=A.getContext("2d"),g=D.getContext("2d"),im=oImg(),W=150,H=225,cx=12,cy=18,n=Math.floor(f*cx*cy);
+ a.fillStyle="#eee";a.fillRect(0,0,W,H);g.fillStyle="#eee";g.fillRect(0,0,W,H);
+ if(im){const sw=im.naturalWidth/cx,sh=im.naturalHeight/cy,w=W/cx,hh=H/cy;for(let i=0;i<n;i++){const x=i%cx,y=Math.floor(i/cx);a.drawImage(im,x*sw,y*sh,sw,sh,x*w,y*hh,w+.5,hh+.5)}
+  if(n<cx*cy&&f>0){a.strokeStyle="#e8590c";a.lineWidth=2;a.strokeRect(n%cx*w,Math.floor(n/cx)*hh,w,hh)}
+  g.drawImage(im,0,0,W,H)}
+ const s=1-Math.floor(f*25)/25;if(!gDraw.n){gDraw.n=document.createElement("canvas");gDraw.n.width=W;gDraw.n.height=H;const z=gDraw.n.getContext("2d"),q=z.createImageData(W,H);for(let i=0;i<q.data.length;i+=4){q.data[i]=Math.random()*255;q.data[i+1]=Math.random()*255;q.data[i+2]=Math.random()*255;q.data[i+3]=255}z.putImageData(q,0,0)}
+ g.globalAlpha=s;g.drawImage(gDraw.n,0,0);g.globalAlpha=1;$("#arn").textContent=`${n} / ${cx*cy} pieces (illustrative)`;$("#dfn").textContent=`${Math.floor(f*25)} / 25 (illustrative)`}
 function seg(id){return timeline.find(s=>s.id===id)}
 function mPhase(){const pr=seg("prompt"),dr=seg("draw"),rs=seg("result");if(!pr)return["",0];
  if(flow==="gpt"){if(t<pr.start)return["",0];if(t<pr.end)return["up",(t-pr.start)/(pr.end-pr.start)];
@@ -342,7 +445,7 @@ function mRender(){const [ph,k]=mPhase(),cur=getComputedStyle(document.documentE
   if(ph)log("m_"+ph,{up:"Send · reference images "+d().gpt.refs.length+" image(s) and prompt",inchk:"Input check · text and images are first reviewed by the safety classifier (public materials)",think:"Reasoning · pre-drawing inference and tool-use stage (public materials; no record of actual use)",gen:"Drawing · method not disclosed (piece-filling is illustrative)",outchk:"Output check · generated image reviewed by the safety classifier (public materials)",c2pa:"Provenance mark · C2PA metadata (public materials)",recv:"1 GPT production image received"}[ph],"","g_"+ph);return}
  // 로컬: VRAM 막대
  const B=[];let te=0,dm=0,va=0;
- if(ph==="load"){te=9.35*Math.min(1,k*1.2)}else if(ph==="enc"){te=9.35}else if(ph==="swap"){te=9.35*(1-k);dm=7.26*k}else if(ph==="den"){dm=7.26}else if(ph==="vae"){dm=7.26;va=.68}else if(ph==="save"){dm=7.26;va=.68}
+ if(ph==="load"){te=9.35*Math.min(1,k*1.2)}else if(ph==="enc"){te=9.35;va=.68}else if(ph==="swap"){te=9.35*(1-k);dm=7.26*k}else if(ph==="den"){dm=7.26}else if(ph==="vae"){dm=7.26;va=.68}else if(ph==="save"){dm=7.26;va=.68}
  let x0=0;const add=(v,c,l)=>{if(v>.01){B.push(`<i style="left:${x0/16*100}%;width:${v/16*100}%;background:${c}">${v>2?l:""}</i>`);x0+=v}};
  add(te,"#868e96","Text understanding "+te.toFixed(1)+"GB");add(dm,cur,"Image model "+dm.toFixed(1)+"GB");add(va,"#2f9e44","VAE");
  $("#vbar").innerHTML=B.join("");$("#vuse").textContent="Model files "+(te+dm+va).toFixed(1)+" / 16 GB";
@@ -350,14 +453,14 @@ function mRender(){const [ph,k]=mPhase(),cur=getComputedStyle(document.documentE
  $("#fTE").classList.toggle("up",te>.01);$("#fDM").classList.toggle("up",dm>.01);$("#fVA").classList.toggle("up",va>.01);
  const busy=ph==="den"?.85:ph==="enc"?.45:ph==="vae"?.3:0;document.querySelectorAll("#sm i").forEach(e=>e.classList.toggle("h",Math.random()<busy));
  $("#gStep").textContent=ph==="den"?`${Math.min(25,Math.floor(k*25)+1)} / 25 (default)`:ph==="vae"||ph==="save"?"25 / 25":"–";
- if(ph)log("m_"+ph,{load:"VRAM · loaded text-understanding model 9.35GB (three files 17.3GB > 16GB)",enc:"Text-understanding model converted the prompt and reference images into numbers",swap:"VRAM · unloaded text-understanding model, loaded image model 7.26GB",den:"Noise removal started · 25 steps (default) · SM 36 workload",vae:"Decoding image with VAE 0.68GB · "+(d()[flow]&&d()[flow].size||""),save:"Save · generation log "+(d()[flow]?d()[flow].sec.toFixed(1)+"s":"")}[ph],"","m_"+ph)}
+ if(ph)log("m_"+ph,{load:"VRAM · loaded text-understanding model 9.35GB (three files 17.3GB > 16GB)",enc:"The text-understanding model and the VAE turn the prompt and reference images into numbers",swap:"VRAM · unloaded text-understanding model, loaded image model 7.26GB",den:"Noise removal started · 25 steps (default) · SM 36 workload",vae:"Decoding image with VAE 0.68GB · "+outWH().join("×"),save:"Save · generation log "+(d()[flow]?d()[flow].sec.toFixed(1)+"s":"")}[ph],"","m_"+ph)}
 function render(){
  $("#prog").style.width=(total()?t/total()*100:0)+"%";$("#clk").textContent=t.toFixed(1)+"s";
  let cur="Waiting";
  for(const seg of timeline){const el=$("#s_"+seg.id);
   if(t>=seg.start&&(t<seg.end||(t>=total()&&seg.end===total()&&false))){el.classList.add("act");el.classList.remove("done");cur=STN.find(x=>x.id===seg.id).t;paint(seg.id,(t-seg.start)/(seg.end-seg.start))}
   else if(t>=seg.end){el.classList.remove("act");el.classList.add("done");paint(seg.id,1)}}
- if(t>=total()&&total())cur="Done";$("#cur").textContent=cur;if(P)mRender();
+ if(t>=total()&&total())cur="Done";$("#cur").textContent=cur;if(P){mRender();oRender()}
  if(flow==="loc"&&t>=total()&&total())log("style_no","Note: A-2 did not receive the category style image","","style_no");
 }
 // 시작: 주소(#번호-캐릭터-흐름) 또는 첫 샘플

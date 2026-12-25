@@ -57,6 +57,16 @@ button.run{background:var(--ok);color:#fff;border-color:var(--ok);font-weight:60
 .status{display:flex;flex-wrap:wrap;gap:6px 22px;font-family:var(--mono);font-size:13px;color:var(--mute)}.status b{color:var(--fg)}
 .line{display:grid;grid-template-columns:repeat(8,1fr);gap:8px;margin-top:14px}
 .stn{position:relative;border:1.5px solid var(--line);border-radius:12px;padding:10px 10px 12px;background:#fff;min-height:300px;transition:all .25s;display:flex;flex-direction:column}
+.ops{align-items:start}.ops .fac,.op{min-width:0}.conv div{min-width:0}.op{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin-top:8px;cursor:pointer;transition:border-color .2s,box-shadow .2s;background:#fff;font:inherit}
+.op.on{border-color:var(--cur);box-shadow:0 0 0 3px color-mix(in oklab,var(--cur) 18%,transparent)}.op.ok{border-color:color-mix(in oklab,var(--cur) 45%,#fff)}
+.op h4{margin:0;font-size:14px}.op p{margin:2px 0 6px;font-size:12.5px;color:var(--mute);line-height:1.5}.op .num{font-family:var(--mono);font-size:12px;line-height:1.55;color:var(--fg);overflow-wrap:anywhere}
+.conv{display:flex;flex-wrap:wrap;gap:8px 14px}.conv div{display:flex;align-items:center;gap:6px;font-family:var(--mono);font-size:11px;color:var(--mute)}.conv canvas,.conv img{height:46px;width:auto;border-radius:4px;display:block}
+.seq{display:flex;height:34px;border-radius:6px;overflow:hidden;border:1px solid #ddd;background:#f3f1ee}.seq i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:11px;color:#fff;overflow:hidden;white-space:nowrap;border-right:1px solid #fff;width:0;transition:width .35s,opacity .3s}.seq i.keep{opacity:.45}
+.blk{display:grid;grid-template-columns:repeat(32,1fr);gap:2px;margin:4px 0 6px}.blk i{height:16px;border-radius:2px;background:#e6e2dc}.blk i.f{background:color-mix(in oklab,var(--cur) 45%,#fff)}.blk i.h{background:var(--cur)}
+.stp{display:grid;grid-template-columns:auto auto 1fr;gap:12px;align-items:center}.stp canvas{border-radius:6px;display:block}.stp figure{margin:0;text-align:center;font-size:11px;color:var(--mute)}
+.two2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.two2 figure{margin:0;text-align:center;font-size:12px;color:var(--mute);line-height:1.45}.two2 canvas{width:100%;max-width:150px;border-radius:6px;display:block;margin:0 auto 4px}
+.kt{width:100%;border-collapse:collapse;font-size:12px;line-height:1.45}.kt th,.kt td{border-bottom:1px solid var(--line);padding:4px 5px;text-align:left;vertical-align:top}.kt th{color:var(--mute);font-weight:500}.kt .u{color:var(--mute)}
+@media(max-width:720px){.stp{grid-template-columns:auto auto}.stp .num{grid-column:1/-1}}
 .stn .n{font-family:var(--mono);font-size:12px;color:var(--mute)}.stn h3{font-size:15px;margin:2px 0 2px}.stn .sub{font-size:12px;color:var(--mute);min-height:34px}
 .stn .vis{flex:1;display:flex;align-items:center;justify-content:center;margin-top:6px;min-height:170px}
 .stn .vis img,.stn canvas{max-width:100%;max-height:220px;border-radius:8px;display:block}
@@ -116,9 +126,10 @@ footer{max-width:1360px;margin:20px auto 40px;padding:0 28px;font-size:13px;colo
 @media(max-width:1100px){.line{grid-template-columns:repeat(4,1fr)}}
 @media(max-width:720px){.wrap,.ctl .in,footer{padding-left:14px;padding-right:14px}.line{grid-template-columns:1fr 1fr}.lower{grid-template-columns:1fr}h1{font-size:22px}.stn{min-height:250px}}
 
-body.embed .intro,body.embed #p2h,body.embed #line,body.embed .lower,body.embed .notesbox,body.embed footer,body.embed .status{display:none}
+body.embed .intro,body.embed #p2h,body.embed #line,body.embed #p3h,body.embed .ops,body.embed .lower,body.embed .notesbox,body.embed footer,body.embed .status{display:none}
 body.embed .wrap{padding-top:4px;padding-bottom:8px}body.embed .ctl{position:static;border:0}body.embed .ctl .in{padding:6px 28px}
 body.embed .part{margin-top:4px}body.embed .elog{display:block}
+body.embed .i18n-pick,body.embed #i18nBanner,body.efull .i18n-pick,body.efull #i18nBanner{display:none!important}
 body.efull .intro,body.efull .notesbox,body.efull footer{display:none}body.efull .ctl{position:static;border:0}body.efull .wrap{padding-top:4px;padding-bottom:8px}
 .elog{display:none;font-family:var(--mono);font-size:12px;color:var(--mute);margin-top:8px;min-height:18px}
 </style><link rel="alternate" hreflang="ko" href="process.html"><link rel="alternate" hreflang="en" href="process.en.html"><link rel="alternate" hreflang="zh-CN" href="process.zh.html"><link rel="alternate" hreflang="ja" href="process.ja.html"><link rel="alternate" hreflang="uz" href="process.uz.html"><link rel="alternate" hreflang="ru" href="process.ru.html"><link rel="alternate" hreflang="vi" href="process.vi.html"><link rel="alternate" hreflang="x-default" href="process.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"IBM Plex Sans",system-ui,sans-serif}</style>
@@ -158,6 +169,24 @@ body.efull .intro,body.efull .notesbox,body.efull footer{display:none}body.efull
 </div>
 <h2 class="part" id="p2h">Phần 2 · Tài liệu nào đi vào theo thứ tự nào<small>Tám bước từ mẫu đến kết quả</small></h2>
 <div class="line" id="line"></div>
+<h2 class="part" id="p3h">Phần 3 · Phép tính diễn ra bên trong mô hình<small>Chạy theo cùng đồng hồ · bấm vào khung để mở phần giải thích bên dưới</small></h2>
+<div class="mach ops">
+<div class="fac loc" id="opL"><h3>Qwen-Image-2.1 — đúng theo cấu trúc đã công bố</h3><div class="who">Phần trực tiếp vẽ ảnh là Transformer khuếch tán (DiT, 7 tỷ giá trị · 32 tầng). VAE làm việc ở trước và sau phần này, chuyển đổi qua lại giữa ảnh và số.</div>
+<div class="op" id="oA" data-e="o_a"><h4>1 · Đổi ảnh và chữ thành số</h4><p>Nửa đầu của VAE (bộ mã hóa) thu ảnh tham chiếu thành lưới số có chiều rộng và chiều cao bằng 1/16, còn mô hình hiểu chữ đổi prompt thành số.</p><div class="conv" id="conv"></div></div>
+<div class="op" id="oB" data-e="o_b"><h4>2 · Nối thành một hàng</h4><p>Ảnh tham chiếu · chữ · nhiễu được nối lần lượt thành một hàng rồi đưa vào mô hình chính. Độ dài theo đúng tỷ lệ thật (riêng phần chữ chưa đo nên chỉ để minh họa).</p><div class="seq" id="seq"></div><div class="num" id="seqn"></div></div>
+<div class="op" id="oC" data-e="o_c"><h4>3 · Lần lượt đi qua 32 tầng</h4><p>Mỗi tầng làm hai phép tính. Trước hết gom giá trị từ các vị trí có liên quan với nhau (chú ý), sau đó tính lại giá trị ở từng vị trí (mạng truyền thẳng).</p><div class="blk" id="blk"></div><div class="num" id="blkn"></div></div>
+<div class="op" id="oD" data-e="o_d"><h4>4 · Bớt một chút nhiễu rồi lặp lại (25 lần)</h4><p>Qua 32 tầng sẽ có kết quả “cần sửa theo hướng nào và sửa bao nhiêu”. Chỉ sửa đúng chừng đó rồi quay lại bước 3.</p>
+<div class="stp"><figure><canvas id="lat"></canvas>Lưới số (minh họa)</figure><figure><canvas id="sig" width="190" height="120"></canvas>Tỷ lệ nhiễu còn lại</figure><div class="num" id="stpn"></div></div></div>
+<div class="op" id="oE" data-e="o_e"><h4>5 · Đưa lưới số trở lại thành ảnh</h4><p>Nửa sau của VAE (bộ giải mã) mở rộng lưới số lên 16 lần theo chiều rộng và chiều cao để tạo thành ảnh điểm ảnh.</p><div class="num" id="vaen"></div></div>
+</div>
+<div class="fac gpt" id="opG"><h3>ChatGPT ImageGen — cách tính không được công bố</h3><div class="who">Những điều đã xác nhận và chưa biết được trình bày riêng.</div>
+<div class="op" id="gA" data-e="og_a"><h4>1 · Tư liệu đưa vào</h4><p>Hồ sơ công việc chỉ cho biết mô hình đã nhận prompt và ảnh tham chiếu. Chúng được đổi thành những con số nào thì không được công bố.</p><div class="num" id="gin"></div></div>
+<div class="op" id="gB" data-e="og_b"><h4>2 · Cách vẽ — hai cách đã biết</h4><p>Đây là hai cách được dùng rộng rãi trong các mô hình tạo ảnh, được mô phỏng bằng cùng một ảnh hoàn chỉnh. Không thể biết ImageGen dùng cách nào hay có trộn cả hai không.</p>
+<div class="two2"><figure><canvas id="ar" width="150" height="225"></canvas><b>Tự hồi quy</b><br>Tạo lần lượt từng mảnh một<br><span class="num" id="arn"></span></figure><figure><canvas id="df" width="150" height="225"></canvas><b>Khuếch tán</b><br>Sửa cả ảnh cùng lúc, mỗi lần một chút<br><span class="num" id="dfn"></span></figure></div></div>
+<div class="op" id="gC" data-e="og_c"><h4>3 · Điều đã biết và chưa biết về hai mô hình</h4><table class="kt"><tr><th></th><th>Qwen-Image-2.1</th><th>ChatGPT ImageGen</th></tr>
+<tr><td>Mô hình chính</td><td>Transformer khuếch tán, 32 tầng</td><td class="u">Không công bố</td></tr><tr><td>Kích thước</td><td>7 tỷ giá trị</td><td class="u">Không công bố</td></tr><tr><td>Mô hình đọc chữ</td><td>Qwen3-VL 8B</td><td class="u">Không công bố</td></tr><tr><td>VAE</td><td>Có (cỡ 1/16 · mỗi vị trí 64 giá trị)</td><td class="u">Không công bố có dùng hay không</td></tr><tr><td>Lặp lại</td><td>25</td><td class="u">Không công bố</td></tr></table></div>
+</div>
+</div>
 <div class="lower">
 <div class="box"><h2>Nhật ký sự kiện</h2><div id="log"><div class="mute" style="cursor:default">Khi bấm ▶ Chạy, các sự kiện sẽ được xếp theo thời gian. Bấm vào một dòng để mở phần giải thích.</div></div></div>
 <div class="box" id="exp"><h2>Giải thích</h2><p class="mute">Bấm vào một dòng trong nhật ký bên trái. Chỉ ghi sự thật — giá trị được đọc từ dữ liệu thực tế (thẻ cảnh · prompt · nhật ký tạo ảnh · file điểm).</p></div>
@@ -168,11 +197,13 @@ body.efull .intro,body.efull .notesbox,body.efull footer{display:none}body.efull
 <li><b>Tranh tham khảo nhân vật (REF) ở Phần 2, bước 3</b>: đây là bước đưa khuôn mặt và thân của Haru · Sia · Moa · Cô giáo vẽ vào tranh. Bản GPT chuẩn nhận <b>1 tranh khuôn mặt</b> (mẫu hai người nhận 2 tranh gồm cả khuôn mặt của người kia), còn local A-2 · A-5 nhận <b>tranh khuôn mặt + tranh thân</b> cho mỗi nhân vật. Tên và thứ tự tệp đính kèm đúng như bản ghi công việc thực tế, còn hình ảnh là bản thu nhỏ của tranh tham khảo cùng tên trong phòng nghiên cứu.</li>
 <li><b>Chỗ thông tin bị mất</b>: tự động tìm các giá trị có trong thẻ cảnh nhưng không được chuyển sang prompt cục bộ (góc máy · độ dài trang phục) và đánh dấu. Trang này hiển thị đúng trạng thái trước khi sửa (prompt đã chạy thực tế).</li>
 <li><b>GPU Phần 1</b>: dung lượng file phía cục bộ (thanh chỉ thể hiện file mô hình đã nạp; không đo bộ nhớ dùng khi tính toán nên không đưa vào) · bộ nhớ đồ họa 16GB · 36 SM · mặc định 25 bước · kích thước ảnh · thời gian tạo thực tế đều là giá trị thật. Phần thời gian của mỗi bước và chuyển động của thanh chỉ để minh họa. Phía ChatGPT, trang hiển thị các bước (kiểm tra đầu vào · suy nghĩ · vẽ · kiểm tra kết quả · gắn nguồn gốc) theo đúng tài liệu OpenAI công bố (system card · thông báo · tài liệu API). Cách vẽ, máy chủ và thời gian chạy không được công bố nên để trống; về việc từng bước thực sự chạy thế nào trong công việc của chúng tôi, không có ghi nhận.</li>
+<li><b>Phần 3, phép tính bên trong mô hình</b>: Cấu trúc và thứ tự của Qwen-Image-2.1 được lấy từ kho chính thức và mã chạy của ComfyUI. Kích thước lưới số được tính từ kích thước ảnh, còn tỷ lệ nhiễu còn lại được tính theo thiết lập mặc định cho 2.1 của ComfyUI (simple · 25 bước). Hình lưới số chỉ để minh họa: trộn nhiễu vào ảnh hoàn chỉnh theo cùng tỷ lệ. Lưới số thật có 64 giá trị ở mỗi vị trí nên không thể nhìn bằng mắt. Cấu trúc phía ChatGPT không được công bố nên chỉ trình bày hai cách làm ví dụ.</li>
+<li><b>Kích thước ảnh</b>: Phía cục bộ được yêu cầu 1024×1536, nhưng qwen_local.py đã đổi thành 832×1216 để vẽ (1536×1024 thành 1344×768, 1024×1024 giữ nguyên). Trang này ghi kích thước thực sự được vẽ.</li>
 <li><b>Bước 7 của Phần 2 (vẽ)</b> là <b>hoạt ảnh minh họa</b> thêm nhiễu vào ảnh hoàn chỉnh rồi khử đi. Đây không phải ảnh trung gian thực tế. Thời gian tạo thực tế (giây) lấy từ nhật ký tạo ảnh cục bộ; GPT không có ghi nhận thời gian.</li>
 <li><b>Điểm ở bước 8 của Phần 2</b> là điểm 0–100 đo theo Bản GPT (màu · bố cục · dáng · nền). Cách tính có ở <a href="analysis.html">trang phân tích</a>. Mẫu hai người (537 · 557 · 573) không phải 1:1 vì cục bộ chỉ có một ảnh cho mỗi cặp.</li>
 </ul></div>
 </div>
-<footer>Biên soạn · Ahn Sangsun (Giám đốc điều hành M-Robo) · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">Giới thiệu tác giả</a><br>Nguồn các bước ChatGPT: <a href="https://deploymentsafety.openai.com/chatgpt-images-2-0">ChatGPT Images 2.0 System Card</a> · <a href="https://deploymentsafety.openai.com/chatgpt-images-2-5">ChatGPT Images 2.5 System Card</a> · <a href="https://openai.com/index/introducing-4o-image-generation/">Introducing 4o Image Generation</a> · <a href="https://openai.com/index/image-generation-api/">Image generation API</a> · <a href="https://developers.openai.com/api/reference/resources/images/methods/edit">Images edit API reference</a>.<br>Tham khảo hình thức: "Mô phỏng GPU 'Nhảy múa cho nhân vật'" (Tuần 3, Inference Learning). Dữ liệu: data/proc/src_*.json (thẻ cảnh · prompt · thời gian tạo · điểm), hình que img/guide, thẻ bóng img/silh, ảnh tham chiếu nhân vật img/refs (file gốc: refs trong kho drawing_lab_prompt_design_00).</footer>
+<footer>Biên soạn · Ahn Sangsun (Giám đốc điều hành M-Robo) · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">Giới thiệu tác giả</a><br>Nguồn các bước ChatGPT: <a href="https://deploymentsafety.openai.com/chatgpt-images-2-0">ChatGPT Images 2.0 System Card</a> · <a href="https://deploymentsafety.openai.com/chatgpt-images-2-5">ChatGPT Images 2.5 System Card</a> · <a href="https://openai.com/index/introducing-4o-image-generation/">Introducing 4o Image Generation</a> · <a href="https://openai.com/index/image-generation-api/">Image generation API</a> · <a href="https://developers.openai.com/api/reference/resources/images/methods/edit">Images edit API reference</a>.<br>Nguồn về cấu trúc Qwen-Image-2.1: <a href="https://github.com/QwenLM/Qwen-Image-2.1">QwenLM/Qwen-Image-2.1</a> · <a href="https://github.com/Comfy-Org/ComfyUI">ComfyUI</a> mã chạy (comfy/ldm/qwen_image21 · nodes_qwen.py) · <a href="https://arxiv.org/abs/2612.18943">bài báo Qwen-Image-2.1</a>.<br>Tham khảo hình thức: "Mô phỏng GPU 'Nhảy múa cho nhân vật'" (Tuần 3, Inference Learning). Dữ liệu: data/proc/src_*.json (thẻ cảnh · prompt · thời gian tạo · điểm), hình que img/guide, thẻ bóng img/silh, ảnh tham chiếu nhân vật img/refs (file gốc: refs trong kho drawing_lab_prompt_design_00).</footer>
 <script>
 const GROUPS={"G01": {"name": "Ánh pastel", "members": ["511", "519", "523", "530", "539", "549", "560", "566", "568", "569", "579", "587"]}, "G02": {"name": "Cel sạch nền trắng", "members": ["515", "540", "544", "553", "559", "567", "576", "585"]}, "G03": {"name": "Nội thất bán thực tế bóng bẩy", "members": ["514", "517", "534", "538", "546", "555", "556", "558", "565", "571", "574"]}, "G04": {"name": "Đốm sáng lấp lánh Giáng sinh", "members": ["516", "518", "522", "524", "526", "533", "541", "545", "551", "564", "577"]}, "G05": {"name": "Trời trong, màu đậm", "members": ["510", "513", "537", "562"]}, "G06": {"name": "Phố đông lạnh tông lạnh", "members": ["527", "528", "535", "552", "554", "563"]}, "G07": {"name": "Tranh phong cảnh phố chi tiết", "members": ["525", "531", "547", "561", "578", "584", "590"]}, "G08": {"name": "Trang trí gothic · fantasy", "members": ["520", "536", "580", "583"]}, "G09": {"name": "Nắng vườn hoa", "members": ["575", "582", "586", "589"]}, "G10": {"name": "Cel anime TV rực rỡ", "members": ["509", "550", "557", "570", "572", "573"]}, "G11": {"name": "Tông thường ngày điềm tĩnh", "members": ["512", "521", "529", "532", "542", "543", "548", "581", "588"]}};
 const EMODE=new URLSearchParams(location.search).get("embed"),EMBED=EMODE==="gpu",EFULL=EMODE==="full";
@@ -194,11 +225,19 @@ const STN=[
  {id:"result",t:"Kết quả · điểm 1:1",s:"So sánh các ô cùng vị trí với Bản GPT"}];
 const USE={gpt:{sample:1,style:1,char:1,scene:0,guide:0,prompt:1,draw:1,result:1},loc:{sample:1,style:0,char:1,scene:1,guide:1,prompt:1,draw:1,result:1},st:{sample:1,style:1,char:1,scene:1,guide:1,prompt:1,draw:1,result:1}};
 const SKIPTXT={gpt:{scene:"GPT nhận ảnh mẫu trực tiếp<br>nên không dùng thẻ cảnh",guide:"GPT không dùng<br>hình que"},loc:{style:"Local A-2 không<br>dùng ảnh phong cách<br>của danh mục"}};
-const DUR={sample:1.4,style:1.4,char:2,scene:1.8,guide:1.6,prompt:2.4,draw:5,result:2};
+const DUR={sample:1.4,style:1.4,char:2,scene:1.8,guide:1.6,prompt:4,draw:12,result:2};
 const EXP={
  sample:["Mẫu","82 ảnh mẫu phong cách chân thực là các ảnh được ba nhà sáng tạo AI trên Facebook đăng công khai và chúng tôi thu thập trực tiếp. Nghiên cứu giữ lại bố cục · dáng · nền · phong cách của ảnh, chỉ thay nhân vật bằng nhân vật của phòng thí nghiệm. Trang này hiển thị thẻ bóng thay cho ảnh mẫu."],
  style:["Ảnh phong cách theo danh mục","Chia 82 ảnh thành 11 danh mục, rồi với mỗi danh mục vẽ 44 ảnh phong cách bốn nhân vật bằng GPT. Bản GPT (B-2) và Cục bộ + phong cách (A-5) nhận ảnh phong cách cùng danh mục làm tham chiếu. Tiêu chí chia 11 danh mục đang được kiểm chứng."],
  style_no:["Không dùng ảnh phong cách","Cục bộ A-2 không nhận ảnh phong cách theo danh mục. Phong cách chỉ được truyền qua dòng Style trong prompt (chữ). Đây là lý do chúng tôi tạo riêng A-5."],
+ o_a:["1 · Đổi ảnh và chữ thành số","Ảnh tham chiếu đi vào hai nơi. Mô hình hiểu chữ (Qwen3-VL 8B) vừa nhìn ảnh tham chiếu vừa đọc prompt. Bộ mã hóa VAE thu chính những ảnh đó thành lưới số. Ví dụ, ảnh 1024×1024 trở thành 64×64 = 4,096 vị trí, mỗi vị trí có 64 giá trị. Mô hình chính nhận <b>các con số của phần chữ do mô hình hiểu chữ tạo ra</b> và <b>lưới số của ảnh tham chiếu do VAE tạo ra</b>. Hình dáng khuôn mặt và màu tóc của Haru được truyền qua các lưới số này."],
+ o_b:["2 · Nối thành một hàng","Các vị trí của ảnh tham chiếu, chữ và nhiễu được nối theo thứ tự đó thành một hàng. Lúc đầu, mọi vị trí của ảnh sẽ tạo đều là nhiễu. Chữ và ảnh tham chiếu không nhìn thấy phần nhiễu phía sau, còn các vị trí nhiễu nhìn thấy toàn bộ chữ và ảnh tham chiếu phía trước. Vì vậy kết quả tính cho chữ và ảnh tham chiếu không đổi qua các bước. Nếu bộ nhớ còn dư, các giá trị tính ở bước đầu được lưu lại để dùng tiếp."],
+ o_c:["3 · Lần lượt đi qua 32 tầng","Một tầng có hai phép tính. <b>Chú ý</b> tính bằng số xem mỗi vị trí liên quan đến các vị trí khác đến mức nào, rồi lấy nhiều giá trị hơn từ vị trí liên quan nhiều. Nếu hai vị trí có mức liên quan 0.7 và 0.3 mang giá trị 10 và 20 thì lấy 0.7×10 + 0.3×20 = 13 (giá trị ví dụ). <b>Mạng truyền thẳng</b> tính lại giá trị đã gom, riêng ở từng vị trí. Phép chú ý chính là nơi các vị trí nhiễu lấy giá trị từ ảnh khuôn mặt của Haru."],
+ o_d:["4 · Bớt một chút nhiễu rồi lặp lại","Hãy xem giá trị ở một vị trí. Nếu nhiễu là 1.0 và giá trị hoàn chỉnh là 0.2 thì chênh lệch là 0.8. Mô hình chính ước lượng chênh lệch này. Khi tỷ lệ nhiễu còn lại giảm từ 1.00 xuống 0.98, ta trừ 0.02×0.8 = 0.016 và được 0.984. Sửa như vậy 25 lần thì đến 0.2. Ước lượng không phải lúc nào cũng chính xác nên không trừ hết một lần mà chia ra sửa dần. Cách này gọi là flow matching (khớp dòng), theo nghĩa rộng được xếp vào mô hình khuếch tán. 1.0 và 0.2 là giá trị ví dụ."],
+ o_e:["5 · Đưa lưới số trở lại thành ảnh","Lưới số của ảnh 832×1216 có 52×76 = 3,952 vị trí, mỗi vị trí 64 giá trị, tổng cộng 252,928. Ảnh điểm ảnh chỉ tính đỏ · lục · lam cũng đã có 3,035,136 giá trị. Mô hình chính chỉ xử lý lượng số đã giảm còn 1/12, còn việc mở ra thành điểm ảnh do bộ giải mã VAE đảm nhận. Những nét mảnh như mắt và tóc cũng chịu ảnh hưởng của bước này."],
+ og_a:["Tư liệu đưa vào ChatGPT","Tên và số lượng ảnh tham chiếu cùng prompt đều có trong hồ sơ công việc của chúng tôi. ImageGen chuyển đổi các tư liệu này bên trong như thế nào thì không được công bố. Cũng không thể biết nó có dùng VAE hay không."],
+ og_b:["Tự hồi quy và khuếch tán","<b>Tự hồi quy</b> nhìn các mảnh đã tạo trước đó để tạo mảnh tiếp theo. Tính năng tạo ảnh của GPT-4o năm 2025 được cho là theo cách này. <b>Khuếch tán</b> bắt đầu toàn bộ từ nhiễu rồi sửa dần mọi vị trí cùng nhau. Qwen-Image-2.1 thuộc loại này. ImageGen mà chúng tôi dùng theo cách nào thì không được công bố, nên cả hai hình đều chỉ là minh họa mô phỏng bằng ảnh hoàn chỉnh."],
+ og_c:["Điều đã biết và chưa biết","Mô hình và mã chạy của Qwen-Image-2.1 đã được công khai nên có thể theo dõi phép tính bên trong. Với ChatGPT ImageGen, chỉ thấy được thứ đưa vào và thứ nhận ra. Vì vậy khi kết quả khác nhau, phía cục bộ có thể tìm xem do bước nào, còn ChatGPT thì chỉ có thể phỏng đoán."],
  char:["Ảnh tham chiếu nhân vật (REF) — Cục bộ A-2","Đây là bước nhân vật của phòng thí nghiệm đi vào ảnh. Cục bộ A-2 nhận hai ảnh cho mỗi nhân vật. Với <b>ảnh khuôn mặt</b>, prompt ghi yêu cầu theo khuôn mặt · mắt · kiểu tóc · màu tóc; với <b>ảnh cơ thể</b>, prompt ghi yêu cầu theo tỷ lệ đầu và cơ thể người lớn, cách nét và đổ bóng. Prompt cũng ghi rõ không sao chép trang phục · dáng · nền của ảnh tham chiếu. Ảnh cơ thể được thay theo từng ô tùy khung hình (bust · half · full) và phong cách (cel · real)."],
  char_st:["Ảnh tham chiếu nhân vật (REF) — Cục bộ + phong cách A-5","Nhận cùng ảnh khuôn mặt và ảnh cơ thể như A-2. Khác biệt nằm ở cách dùng ảnh cơ thể: prompt A-5 yêu cầu <b>chỉ lấy tỷ lệ đầu và cơ thể</b> từ ảnh cơ thể, còn nét · bóng · màu lấy từ ảnh phong cách theo danh mục."],
  char_pair:["Ảnh tham chiếu nhân vật (REF) — Mẫu hai người","Vì cục bộ vẽ hai người trong một ảnh nên nhận bốn ảnh gồm khuôn mặt và cơ thể của hai nhân vật."],
@@ -215,10 +254,10 @@ const EXP={
  draw_gpt:["Vẽ (GPT)","Bản GPT được vẽ bằng ChatGPT ImageGen (GPT-6.2 Sol). Không có ghi nhận thời gian tạo."],
  result:["Kết quả · điểm 1:1","So sánh màu · bố cục · dáng · nền theo thang 0–100 giữa Bản GPT và các ô cùng vị trí (số · nhân vật). Cách tính và thống kê tổng hợp có ở trang phân tích."],
  m_load:["Nạp file","Ba file mô hình (mô hình hiểu chữ 9.35GB · mô hình vẽ 7.26GB · VAE 0.68GB) cộng lại khoảng 17.3GB. Bộ nhớ đồ họa là 16GB nên không thể nạp hết một lúc. Vì vậy nạp trước mô hình hiểu chữ. Dung lượng file theo bản cài trên máy chủ của bạn."],
- m_enc:["Chuyển chữ · ảnh tham chiếu thành số","Mô hình hiểu chữ (Qwen3-VL 8B) đọc prompt và ảnh tham chiếu (ảnh khuôn mặt · ảnh cơ thể · hình que; A-5 có thêm ảnh phong cách) rồi đổi thành khối số mà mô hình vẽ dùng. Mô hình vẽ không đọc chữ trực tiếp mà chỉ nhìn các số này."],
+ m_enc:["Chuyển chữ · ảnh tham chiếu thành số","Mô hình hiểu chữ (Qwen3-VL 8B) đọc prompt cùng với ảnh tham chiếu (ảnh khuôn mặt · ảnh cơ thể · hình que; A-5 có thêm ảnh phong cách) rồi đổi prompt thành số. Chính những ảnh tham chiếu đó cũng đi qua VAE để thành lưới số, và mô hình vẽ nhận cả hai loại số này. Phép tính chi tiết nằm ở Phần 3."],
  m_swap:["Đổi kho","Vì không đủ 16GB để giữ tất cả, mô hình hiểu chữ đã làm xong việc sẽ được gỡ ra và mô hình vẽ được nạp vào. ComfyUI tự động làm việc này. Thứ tự và phần thời gian trên màn hình chỉ là minh họa để dễ hiểu."],
  m_den:["Khử nhiễu","Mô hình vẽ bắt đầu từ một khối nhiễu nhỏ (không gian tiềm ẩn) và khử nhiễu một chút qua từng bước. Cài đặt mặc định của qwen_local.py 2.1 là 25 bước · cfg 1 · euler. Đây là đoạn bàn làm việc (SM, khối tính toán) bận nhất và phần lớn thời gian chạy nằm ở đây. RTX 5060 Ti có 36 SM."],
- m_vae:["Giải mã thành ảnh","Khối số đã khử nhiễu hoàn toàn vẫn chưa phải là ảnh. VAE (0.68GB) giải mã khối này thành ảnh điểm ảnh thực (thường 1024×1536)."],
+ m_vae:["Giải mã thành ảnh","Khối số đã khử nhiễu hoàn toàn vẫn chưa phải là ảnh. VAE (0.68GB) giải mã khối này thành ảnh điểm ảnh thực (phần lớn là 832×1216)."],
  m_save:["Lưu","Ảnh hoàn chỉnh được lưu thành file và nhật ký tạo ảnh ghi thời gian chạy (giây) và seed. Mục 'Thời gian tạo thực tế' ở Phần 2 chính là giá trị từ nhật ký này."],
  g_up:["Gửi đi","Prompt và ảnh tham chiếu đã được gửi đến ChatGPT. Bản GPT nhận trực tiếp chính ảnh mẫu, ảnh phong cách theo danh mục và ảnh khuôn mặt. Không giống cục bộ, các thứ này không được đổi thành thẻ cảnh hay hình que."],
  g_inchk:["Kiểm tra đầu vào","Theo system card của OpenAI (ChatGPT Images 2.0 · 2.5), chữ và ảnh đầu vào được bộ phân loại an toàn kiểm tra trước khi vẽ, và yêu cầu vi phạm chính sách sẽ bị chặn. Trong tài liệu của trang này không có ghi nhận yêu cầu nào trong công việc của chúng tôi bị chặn."],
@@ -256,12 +295,12 @@ function setup(){
  if(!P)return; document.documentElement.style.setProperty("--cur",COL[flow]);
  timeline=[];let s=0;for(const st of STN){if(!USE[flow][st.id])continue;timeline.push({id:st.id,start:s,end:s+DUR[st.id]});s+=DUR[st.id]}
  const L=$("#line");L.innerHTML=STN.map((st,i)=>`<div class="stn${USE[flow][st.id]?"":" skip"}" id="s_${st.id}"><div class="n">${i+1}</div><h3>${st.t}</h3><div class="sub">${st.s}</div><div class="vis">${USE[flow][st.id]?"":(SKIPTXT[flow]?.[st.id]||"")}</div></div>`).join("");
- img=new Image();img.src=resultSrc();noise=null;
+ img=new Image();img.onload=()=>{if(!run)render()};img.src=resultSrc();noise=null;
  $("#fl").textContent=FN[flow];$("#slot").textContent=`src_${P.sid} · ${CH.find(x=>x[0]===ch)[1]}`;
  const x=d()[flow];$("#sec").textContent=flow==="gpt"?"Không có ghi nhận":(x?x.sec.toFixed(1)+" giây":"–");
  reset();
 }
-function reset(){t=0;if(P)mInit();logged=new Set();$("#log").innerHTML="";document.querySelectorAll(".stn").forEach(e=>{e.classList.remove("act","done","warn");if(!e.classList.contains("skip")){const v=e.querySelector(".vis");v.innerHTML="";delete v.dataset.done}});$("#exp").innerHTML='<h2>Giải thích</h2><p class="mute">Khi bấm ▶ Chạy, sự kiện sẽ được ghi theo từng bước. Bấm vào một dòng để mở phần giải thích.</p>';render()}
+function reset(){t=0;if(P){mInit();oInit()}logged=new Set();$("#log").innerHTML="";document.querySelectorAll(".stn").forEach(e=>{e.classList.remove("act","done","warn");if(!e.classList.contains("skip")){const v=e.querySelector(".vis");v.innerHTML="";delete v.dataset.done}});$("#exp").innerHTML='<h2>Giải thích</h2><p class="mute">Khi bấm ▶ Chạy, sự kiện sẽ được ghi theo từng bước. Bấm vào một dòng để mở phần giải thích.</p>';render()}
 function tick(now){if(!run)return;t+=(now-last)/1000*spd;last=now;if(t>=total()){t=total();run=false}render();if(run)requestAnimationFrame(tick)}
 function log(key,txt,kind,exp){if(logged.has(key))return;logged.add(key);const el=document.createElement("div");el.innerHTML=`<span class="t">${t.toFixed(1)}s</span><span class="${kind||""}">${txt}</span>`;el.onclick=()=>{document.querySelectorAll("#log div").forEach(x=>x.classList.remove("sel"));el.classList.add("sel");show(exp)};$("#log").appendChild(el);if(EMBED)$("#elog").textContent="▸ "+[...el.children].map(c=>c.textContent).join("  ");$("#log").scrollTop=1e6;if(kind==="w"||!$("#log .sel"))el.click()}
 function show(k){const e=EXP[k];if(!e)return;$("#exp").innerHTML=`<h2>Giải thích</h2><h3>${e[0]}</h3><p>${e[1]}</p>`}
@@ -302,7 +341,7 @@ function paint(id,p){const el=$("#s_"+id);if(!el)return;const v=el.querySelector
  if(id==="result"){if(!v.dataset.done){
   if(flow==="gpt"){v.innerHTML=`<img src="${resultSrc()}" alt="Bản GPT">`;log("res","Bản GPT hoàn thành · ảnh này là chuẩn","g","result_gpt")}
   else{const n=x.score[flow]||{},ks=[["color","Màu"],["comp","Bố cục"],["pose","Tư thế"],["bg","Nền"]];
-   v.innerHTML=`<div style="width:100%"><div style="display:flex;gap:6px;justify-content:center"><figure style="margin:0;text-align:center"><img src="img/thumb/full/src_${P.sid}_${ch}.webp" style="max-height:120px" alt="Bản GPT"><figcaption class="small mute">Bản GPT</figcaption></figure><figure style="margin:0;text-align:center"><img src="${resultSrc()}" style="max-height:120px" alt="Kết quả"><figcaption class="small mute">${flow==="loc"?"A-2":"A-5"}</figcaption></figure></div><div class="scores">${ks.map(([k,l])=>`<div class="r"><span>${l}</span><span class="t"><i data-w="${n[k]??0}" style="background:var(--cur)"></i></span><b>${n[k]!=null?Math.round(n[k]):"–"}</b></div>`).join("")}</div></div>`;
+   v.innerHTML=`<div style="width:100%"><div style="display:flex;gap:6px;justify-content:center"><figure style="margin:0;text-align:center;flex:1 1 0;min-width:0"><img src="img/thumb/full/src_${P.sid}_${ch}.webp" style="max-height:120px" alt="Bản GPT"><figcaption class="small mute">Bản GPT</figcaption></figure><figure style="margin:0;text-align:center;flex:1 1 0;min-width:0"><img src="${resultSrc()}" style="max-height:120px" alt="Kết quả"><figcaption class="small mute">${flow==="loc"?"A-2":"A-5"}<br>Tạo bằng Qwen21 cục bộ</figcaption></figure></div><div class="scores">${ks.map(([k,l])=>`<div class="r"><span>${l}</span><span class="t"><i data-w="${n[k]??0}" style="background:var(--cur)"></i></span><b>${n[k]!=null?Math.round(n[k]):"–"}</b></div>`).join("")}</div></div>`;
    requestAnimationFrame(()=>v.querySelectorAll(".t i").forEach(i=>i.style.width=i.dataset.w+"%"));
    const lo=ks.filter(([k])=>n[k]!=null).sort((a,b)=>n[a[0]]-n[b[0]])[0];
    log("res",`Điểm 1:1 · ${ks.map(([k,l])=>l+" "+(n[k]!=null?Math.round(n[k]):"–")).join(" · ")}${lo?` · Mục thấp nhất: ${lo[1]}`:""}`,"g","result")}
@@ -322,8 +361,72 @@ function denoise(c,p){const g=c.getContext("2d"),W=c.width,H=c.height;if(!img.co
 // 1부: 기계 — 2부 시계에 맞춰 단계를 나눔(시간 몫은 설명용)
 const SMS=36;function mInit(){const g=$("#sm");if(!g.children.length)g.innerHTML="<i></i>".repeat(SMS);
  const x=d()[flow],loc=flow!=="gpt";$("#facL").classList.toggle("off",!loc);$("#facG").classList.toggle("off",loc);
- $("#gSize").textContent=loc&&x&&x.size?x.size.replace("x","×"):"–";$("#gSec").textContent=loc&&x?x.sec.toFixed(1)+"giây (nhật ký)":"–";
+ $("#gSize").textContent=loc&&x&&x.size?outWH().join("×"):"–";$("#gSec").textContent=loc&&x?x.sec.toFixed(1)+" giây (nhật ký)":"–";
  $("#pkt").innerHTML=pktHTML("gpt");$("#pktL").innerHTML=pktHTML(flow==="st"?"st":"loc");$("#gRecv").textContent="–"}
+// 3부: 모델 안의 계산. 크기 = qwen_local.py SIZE_MAP, 참고 그림 = TextEncodeQwenImage21(resolution 1024, 32의 배수), VAE 16분의 1
+const OUT={"1024x1536":[832,1216],"1536x1024":[1344,768],"1024x1024":[1024,1024]};
+function outWH(f=flow){const x=d()[f];return x&&OUT[x.size]||[832,1216]}
+const STEPS=25,SIG=Array.from({length:STEPS+1},(_,i)=>{const u=1-i/STEPS;return u<=0?0:Math.exp(.69)/(Math.exp(.69)+(1/u-1))});
+const nf=n=>n.toLocaleString("en-US");
+function refGrid(w,h){const r=w/h;return[Math.round(1024*Math.sqrt(r)/32)*2,Math.round(1024/Math.sqrt(r)/32)*2]}
+let OR=[],oNoise=null,oSrc=null,oKey="";
+function oInit(){const loc=flow!=="gpt";$("#opL").classList.toggle("off",!loc);$("#opG").classList.toggle("off",loc);
+ if(!$("#blk").children.length)$("#blk").innerHTML="<i></i>".repeat(32);
+ document.querySelectorAll(".op").forEach(e=>{e.classList.remove("on","ok");e.onclick=()=>show(e.dataset.e)});
+ oSrc=null;oKey="";const f=loc?flow:"loc",R=refs(f),key=P.sid+ch+f;
+ OR=R.map(r=>({...r,g:[64,64]}));
+ $("#conv").innerHTML=OR.map((r,i)=>`<div><img src="${r.src}" alt="" data-i="${i}"><span>→</span><canvas data-i="${i}"></canvas><span>${r.n} ${r.who?r.who+" ":""}${KN[r.kind]}<br><b></b></span></div>`).join("")+'<div><span>Prompt → các con số của phần chữ<br>(mỗi token 4,096 giá trị)</span></div>';
+ $("#conv").querySelectorAll("img").forEach(im=>{const go=()=>{const i=+im.dataset.i;if(!OR[i]||OR[i].src!==im.getAttribute("src"))return;const g=refGrid(im.naturalWidth,im.naturalHeight);OR[i].g=g;
+   const c=$(`#conv canvas[data-i="${i}"]`);c.width=g[0];c.height=g[1];c.style.imageRendering="pixelated";c.getContext("2d").drawImage(im,0,0,g[0],g[1]);
+   c.parentElement.querySelector("b").textContent=`${g[0]}×${g[1]} = ${nf(g[0]*g[1])} vị trí`;oSeq()};im.complete&&im.naturalWidth?go():im.onload=go});
+ const [w,h]=outWH(f),L=$("#lat");L.width=w/16;L.height=h/16;L.style.width=Math.round(120*Math.min(1.6,w/h))+"px";L.style.imageRendering="pixelated";
+ $("#vaen").textContent=`${w/16}×${h/16} vị trí × 64 giá trị = ${nf(w*h/4)}  →  ${w}×${h} điểm ảnh × 3 màu = ${nf(w*h*3)} (gấp 12 lần)`;
+ $("#gin").textContent=refs("gpt").map(r=>`${r.n} ${r.who?r.who+" ":""}${KN[r.kind]}`).join(" + ")+" + prompt";oSeq()}
+const SC={face:"#2b8a3e",body:"#5c940d",style:"#9c36b5",guide:"#868e96"};
+function oSeq(){const f=flow==="gpt"?"loc":flow,[w,h]=outWH(f),N=w*h/256,rs=OR.map(r=>r.g[0]*r.g[1]),sum=rs.reduce((a,b)=>a+b,0),T=sum+N,k=94;
+ $("#seq").innerHTML=OR.map((r,i)=>`<i data-w="${rs[i]/T*k}" style="background:${SC[r.kind]}" title="${r.b}">${r.n} ${KN[r.kind]}</i>`).join("")+`<i data-w="6" style="background:#495057">Chữ</i><i data-w="${N/T*k}" class="nz" style="background:var(--cur)">Nhiễu</i>`;
+ $("#seqn").textContent=`Ảnh tham chiếu ${rs.map(nf).join(" + ")} = ${nf(sum)} vị trí · ảnh sẽ tạo ${w/16}×${h/16} = ${nf(N)} vị trí`;oKey=""}
+function oState(){const pr=seg("prompt"),dr=seg("draw");if(!pr||t<pr.start)return{o:""};
+ if(t<pr.end){const k=(t-pr.start)/(pr.end-pr.start);return k<.6?{o:"A",k:k/.6}:{o:"B",k:(k-.6)/.4}}
+ const k=(t-dr.start)/(dr.end-dr.start);if(k<.15)return{o:"B",k:1};if(k<.9){const s=(k-.15)/.75*STEPS,i=Math.min(STEPS-1,Math.floor(s)),q=s-i;return{o:q<.75?"C":"D",i,q}}return k<1?{o:"E",k:(k-.9)/.1}:{o:"Z"}}
+function oImg(){if(oSrc)return oSrc;if(!img.complete||!img.naturalWidth)return null;return oSrc=img}
+function oLat(s){const c=$("#lat"),W=c.width,H=c.height,g=c.getContext("2d",{willReadFrequently:true}),key=W+"x"+H;
+ if(!oNoise||oNoise.key!==key){const a=new Float32Array(W*H*3);for(let i=0;i<a.length;i++)a[i]=128+55*Math.sqrt(-2*Math.log(1-Math.random()))*Math.cos(6.2832*Math.random());oNoise={key,a}}
+ const im=oImg();if(im&&flow!=="gpt")g.drawImage(im,0,0,W,H);else{g.fillStyle="#999";g.fillRect(0,0,W,H)}
+ const D=g.getImageData(0,0,W,H);for(let i=0,j=0;i<D.data.length;i+=4)for(let q=0;q<3;q++)D.data[i+q]=(1-s)*D.data[i+q]+s*oNoise.a[j++];g.putImageData(D,0,0)}
+function oSig(i){const c=$("#sig"),g=c.getContext("2d"),X=n=>22+n/STEPS*160,Y=v=>102-v*90;g.clearRect(0,0,190,120);g.strokeStyle="#ddd";g.beginPath();g.moveTo(22,8);g.lineTo(22,102);g.lineTo(184,102);g.stroke();
+ g.fillStyle="#77727b";g.font="10px monospace";g.fillText("1",10,15);g.fillText("0",10,105);g.fillText("0",20,115);g.fillText("25",160,115);
+ g.strokeStyle="#bbb";g.beginPath();SIG.forEach((v,n)=>n?g.lineTo(X(n),Y(v)):g.moveTo(X(n),Y(v)));g.stroke();
+ g.strokeStyle=COL[flow];g.lineWidth=2.5;g.beginPath();for(let n=0;n<=i;n++)n?g.lineTo(X(n),Y(SIG[n])):g.moveTo(X(n),Y(SIG[n]));g.stroke();g.lineWidth=1;g.fillStyle=COL[flow];g.beginPath();g.arc(X(i),Y(SIG[i]),4,0,7);g.fill()}
+function oRender(){const S=oState(),loc=flow!=="gpt";
+ if(!loc){const [ph,k]=mPhase(),o={up:"gA",inchk:"gA",think:"gA",gen:"gB"}[ph]||(ph?"gC":""),fill=ph==="gen"?k:["outchk","c2pa","recv"].includes(ph)?1:0;
+  ["gA","gB","gC"].forEach(x=>{$("#"+x).classList.toggle("on",x===o);$("#"+x).classList.toggle("ok",o&&x<o)});gDraw(fill);
+  if(o==="gB")log("og_b","Phần 3 · Cách vẽ không công bố → lấy tự hồi quy và khuếch tán làm ví dụ","","og_b");return}
+ const O="ABCDE",at=S.o==="Z"?5:O.indexOf(S.o);[...O].forEach((x,i)=>{$("#o"+x).classList.toggle("on",i===at);$("#o"+x).classList.toggle("ok",i<at||(at===2&&S.i>0&&i===3))});
+ // 1 · 숫자판으로 줄이기
+ const cs=[...document.querySelectorAll("#conv canvas")],vis=S.o===""?0:S.o==="A"?S.k*(cs.length+.5):99;cs.forEach((c,i)=>c.style.opacity=Math.max(.06,Math.min(1,vis-i)));
+ // 2 · 잇기
+ const sq=[...document.querySelectorAll("#seq i")],n=S.o===""||S.o==="A"?0:S.o==="B"?Math.ceil(S.k*sq.length):sq.length;sq.forEach((e,i)=>{e.style.width=i<n?e.dataset.w+"%":"0";e.classList.toggle("keep",!e.classList.contains("nz")&&(S.i>0||at>3))});
+ // 3 · 32층
+ const st=S.i??(at>3?STEPS-1:-1),q=S.o==="C"?S.q/.75*32:st>=0?32:0,b=Math.floor(q);
+ [...$("#blk").children].forEach((e,i)=>{e.className=S.o==="C"&&i===b?"h":i<b?"f":""});
+ $("#blkn").textContent=st<0?"Đang chờ đến lượt":S.o==="C"?`Lần ${st+1} · tầng ${Math.min(32,b+1)} · ${q-b<.5?"Chú ý: gom giá trị từ chữ, ảnh tham chiếu phía trước và các vị trí khác":"Mạng truyền thẳng: tính lại giá trị ở từng vị trí"}${st?" · chữ và ảnh tham chiếu dùng lại giá trị đã lưu (khi bộ nhớ còn dư)":" · tính cả chữ và ảnh tham chiếu"}`:`Lần ${st+1} · đã qua cả 32 tầng`;
+ // 4 · 잡음 빼기
+ const dn=S.o==="D"||at>3?st+1:Math.max(0,st),key=[P.sid,ch,flow,dn,!!oImg()].join();
+ if(key!==oKey){oKey=key;oLat(SIG[dn]);oSig(dn);const v=s=>(s*1+(1-s)*.2),a=Math.max(0,dn-1);
+  $("#stpn").innerHTML=dn?`Nhiễu còn lại ${SIG[a].toFixed(3)} → <b>${SIG[dn].toFixed(3)}</b><br>Giá trị ở một vị trí (ví dụ):<br>${v(SIG[a]).toFixed(3)} − ${(SIG[a]-SIG[dn]).toFixed(3)}×0.8<br>= <b>${v(SIG[dn]).toFixed(3)}</b> (giá trị hoàn chỉnh 0.2)`:"Nhiễu còn lại 1.000<br>Giá trị ở một vị trí (ví dụ): 1.000<br>Giá trị hoàn chỉnh 0.2, chênh lệch 0.8"}
+ if(at===0)log("o_a","Phần 3 · Bộ mã hóa VAE: ảnh tham chiếu × "+OR.length+"→ lưới số","","o_a");
+ if(at===1)log("o_b","Phần 3 · Nối ảnh tham chiếu · chữ · nhiễu thành một hàng","","o_b");
+ if(at>=2){log("o_c","Phần 3 · Bắt đầu tính qua 32 tầng (lặp 25 lần)","","o_c")}
+ if(S.i>0||at>3)log("o_d","Phần 3 · Bớt một chút nhiễu rồi lặp lại","","o_d");
+ if(at>=4)log("o_e",`Phần 3 · Bộ giải mã VAE: lưới số ${outWH().map(x=>x/16).join("×")} → ảnh ${outWH().join("×")}`,"","o_e")}
+function gDraw(f){const A=$("#ar"),D=$("#df"),a=A.getContext("2d"),g=D.getContext("2d"),im=oImg(),W=150,H=225,cx=12,cy=18,n=Math.floor(f*cx*cy);
+ a.fillStyle="#eee";a.fillRect(0,0,W,H);g.fillStyle="#eee";g.fillRect(0,0,W,H);
+ if(im){const sw=im.naturalWidth/cx,sh=im.naturalHeight/cy,w=W/cx,hh=H/cy;for(let i=0;i<n;i++){const x=i%cx,y=Math.floor(i/cx);a.drawImage(im,x*sw,y*sh,sw,sh,x*w,y*hh,w+.5,hh+.5)}
+  if(n<cx*cy&&f>0){a.strokeStyle="#e8590c";a.lineWidth=2;a.strokeRect(n%cx*w,Math.floor(n/cx)*hh,w,hh)}
+  g.drawImage(im,0,0,W,H)}
+ const s=1-Math.floor(f*25)/25;if(!gDraw.n){gDraw.n=document.createElement("canvas");gDraw.n.width=W;gDraw.n.height=H;const z=gDraw.n.getContext("2d"),q=z.createImageData(W,H);for(let i=0;i<q.data.length;i+=4){q.data[i]=Math.random()*255;q.data[i+1]=Math.random()*255;q.data[i+2]=Math.random()*255;q.data[i+3]=255}z.putImageData(q,0,0)}
+ g.globalAlpha=s;g.drawImage(gDraw.n,0,0);g.globalAlpha=1;$("#arn").textContent=`${n} / ${cx*cy} mảnh (minh họa)`;$("#dfn").textContent=`${Math.floor(f*25)} / 25 lần (minh họa)`}
 function seg(id){return timeline.find(s=>s.id===id)}
 function mPhase(){const pr=seg("prompt"),dr=seg("draw"),rs=seg("result");if(!pr)return["",0];
  if(flow==="gpt"){if(t<pr.start)return["",0];if(t<pr.end)return["up",(t-pr.start)/(pr.end-pr.start)];
@@ -342,7 +445,7 @@ function mRender(){const [ph,k]=mPhase(),cur=getComputedStyle(document.documentE
   if(ph)log("m_"+ph,{up:"Gửi · ảnh tham chiếu "+d().gpt.refs.length+" ảnh và prompt",inchk:"Kiểm tra đầu vào · chữ và ảnh được bộ phân loại an toàn xem trước (tài liệu công khai)",think:"Suy nghĩ · bước suy luận và dùng công cụ trước khi vẽ (tài liệu công khai, không có ghi nhận dùng thực tế)",gen:"Vẽ · cách thức không công bố (lấp mảnh chỉ là minh họa)",outchk:"Kiểm tra kết quả · ảnh tạo ra được bộ phân loại an toàn xem (tài liệu công khai)",c2pa:"Gắn nguồn gốc · siêu dữ liệu C2PA (tài liệu công khai)",recv:"Nhận 1 ảnh Bản GPT"}[ph],"","g_"+ph);return}
  // 로컬: VRAM 막대
  const B=[];let te=0,dm=0,va=0;
- if(ph==="load"){te=9.35*Math.min(1,k*1.2)}else if(ph==="enc"){te=9.35}else if(ph==="swap"){te=9.35*(1-k);dm=7.26*k}else if(ph==="den"){dm=7.26}else if(ph==="vae"){dm=7.26;va=.68}else if(ph==="save"){dm=7.26;va=.68}
+ if(ph==="load"){te=9.35*Math.min(1,k*1.2)}else if(ph==="enc"){te=9.35;va=.68}else if(ph==="swap"){te=9.35*(1-k);dm=7.26*k}else if(ph==="den"){dm=7.26}else if(ph==="vae"){dm=7.26;va=.68}else if(ph==="save"){dm=7.26;va=.68}
  let x0=0;const add=(v,c,l)=>{if(v>.01){B.push(`<i style="left:${x0/16*100}%;width:${v/16*100}%;background:${c}">${v>2?l:""}</i>`);x0+=v}};
  add(te,"#868e96","Mô hình hiểu chữ "+te.toFixed(1)+"GB");add(dm,cur,"Mô hình vẽ "+dm.toFixed(1)+"GB");add(va,"#2f9e44","VAE");
  $("#vbar").innerHTML=B.join("");$("#vuse").textContent="File mô hình "+(te+dm+va).toFixed(1)+" / 16 GB";
@@ -350,14 +453,14 @@ function mRender(){const [ph,k]=mPhase(),cur=getComputedStyle(document.documentE
  $("#fTE").classList.toggle("up",te>.01);$("#fDM").classList.toggle("up",dm>.01);$("#fVA").classList.toggle("up",va>.01);
  const busy=ph==="den"?.85:ph==="enc"?.45:ph==="vae"?.3:0;document.querySelectorAll("#sm i").forEach(e=>e.classList.toggle("h",Math.random()<busy));
  $("#gStep").textContent=ph==="den"?`${Math.min(25,Math.floor(k*25)+1)} / 25 (mặc định)`:ph==="vae"||ph==="save"?"25 / 25":"–";
- if(ph)log("m_"+ph,{load:"VRAM · nạp mô hình hiểu chữ 9.35GB (ba file 17.3GB > 16GB)",enc:"Mô hình hiểu chữ chuyển prompt và ảnh tham chiếu thành số",swap:"VRAM · gỡ mô hình hiểu chữ, nạp mô hình vẽ 7.26GB",den:"Bắt đầu khử nhiễu · 25 bước (mặc định) · công việc trên 36 SM",vae:"Giải mã ảnh bằng VAE 0.68GB · "+(d()[flow]&&d()[flow].size||""),save:"Lưu · nhật ký tạo ảnh "+(d()[flow]?d()[flow].sec.toFixed(1)+" giây":"")}[ph],"","m_"+ph)}
+ if(ph)log("m_"+ph,{load:"VRAM · nạp mô hình hiểu chữ 9.35GB (ba file 17.3GB > 16GB)",enc:"Mô hình hiểu chữ và VAE đổi prompt và ảnh tham chiếu thành số",swap:"VRAM · gỡ mô hình hiểu chữ, nạp mô hình vẽ 7.26GB",den:"Bắt đầu khử nhiễu · 25 bước (mặc định) · công việc trên 36 SM",vae:"Giải mã ảnh bằng VAE 0.68GB · "+outWH().join("×"),save:"Lưu · nhật ký tạo ảnh "+(d()[flow]?d()[flow].sec.toFixed(1)+" giây":"")}[ph],"","m_"+ph)}
 function render(){
  $("#prog").style.width=(total()?t/total()*100:0)+"%";$("#clk").textContent=t.toFixed(1)+" giây";
  let cur="Chờ";
  for(const seg of timeline){const el=$("#s_"+seg.id);
   if(t>=seg.start&&(t<seg.end||(t>=total()&&seg.end===total()&&false))){el.classList.add("act");el.classList.remove("done");cur=STN.find(x=>x.id===seg.id).t;paint(seg.id,(t-seg.start)/(seg.end-seg.start))}
   else if(t>=seg.end){el.classList.remove("act");el.classList.add("done");paint(seg.id,1)}}
- if(t>=total()&&total())cur="Xong";$("#cur").textContent=cur;if(P)mRender();
+ if(t>=total()&&total())cur="Xong";$("#cur").textContent=cur;if(P){mRender();oRender()}
  if(flow==="loc"&&t>=total()&&total())log("style_no","Lưu ý: A-2 không nhận ảnh phong cách theo danh mục","","style_no");
 }
 // 시작: 주소(#번호-캐릭터-흐름) 또는 첫 샘플
