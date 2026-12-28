@@ -1,5 +1,7 @@
 **[한국어](#ko) · [English](#en) · [中文](#zh) · [日本語](#ja) · [Oʻzbekcha](#uz) · [Русский](#ru) · [Tiếng Việt](#vi)**
 
+![Haru, Sia, Moa, Art Teacher](img/intro/cover.webp)
+
 ---
 
 <a id="ko"></a>

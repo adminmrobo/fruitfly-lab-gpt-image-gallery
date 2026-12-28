@@ -6,7 +6,7 @@
 import html, json, math, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import analysis as A
-import flow_section
+import flow_section, intro_section
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D = json.load(open(os.path.join(ROOT, "data/gallery.json"), encoding="utf-8"))
@@ -487,13 +487,13 @@ def build_index():
 <div class="row st"><div class="rl"><b>화풍 이미지</b><span>참고 그림 2번</span></div>{srow}</div>
 {"".join(rows)}</section>''')
     total = 44 + 328
-    body = f'''<header class="top"><div class="eyebrow">Fruit Fly Lab · Image Generation Comparison Gallery v1.0</div>
+    body = f'''{intro_section.cover("ko")}<header class="top"><div class="eyebrow">Fruit Fly Lab · Image Generation Comparison Gallery v1.0</div>
 <div class="badge"><b class="bg-gpt">GPT 제작본 · GPT-6.2 Sol (ChatGPT ImageGen)</b> 372장 · <b class="bg-loc">로컬 생성 · Qwen-Image-2.1</b> 322장 · <b class="bg-st">로컬 + 화풍 · Qwen-Image-2.1</b> 322장</div>
 <h1>초파리 연구실 이미지 생성 비교 갤러리 — GPT · 로컬 · 로컬 + 화풍</h1>
 <p class="lede">{SAMPLE} 82장의 구도 · 포즈 · 배경 · 화풍은 살리고, 인물만 연구실이 저작권을 가진 캐릭터 네 명(하루 · 시아 · 모아 · 작화선생)으로 바꿔 그린 기록입니다. <b>GPT</b>로 그린 328장을 이 연구의 <b>GPT 제작본(이 비교의 기준)</b>으로 삼고, 같은 샘플을 <b>로컬(A-2)</b>과 <b>로컬 + 화풍(A-5)</b>으로 다시 그려 자리마다 1:1로 견줍니다. {SAMPLE}은 싣지 않습니다.</p>
 <div class="stats"><div><b>82</b>{SAMPLE}</div><div><b>11</b>카테고리</div><div><b>44</b>화풍 이미지(GPT)</div><div><b>328</b>GPT 제작본</div><div><b>322</b>로컬 A-2</div><div><b>322</b>로컬 + 화풍 A-5</div><div><b>1,016</b>그림 모두</div></div>
 <p class="by">{AUTHOR}</p></header>
-{flow_section.section("ko")}
+{intro_section.story("ko")}{flow_section.section("ko")}
 {flow_section.refs("ko")}
 <section class="gpu"><div class="refmore"><b>로컬로 그림을 만드는 과정을 더 자세히 보려면</b><a href="https://adminmrobo.github.io/ai_series_03/">그림 한 장은 GPU 안에서 어떻게 만들어질까? (생성형 AI 시리즈 03)</a> — 잡음 걷기 · VAE · 그래픽 메모리 등 GPU 안의 원리를 처음부터 설명<a href="https://adminmrobo.github.io/drawing_lab_local_qwen21/">내 컴퓨터로 캐릭터 그리기 (드로잉 연구실 · 로컬 그림편)</a> — 설치, 명령 창에서 그리기, Qwen-Image-Edit-2511과 2.1 비교, 로컬의 한계</div></section>
 {lab_intro()}
