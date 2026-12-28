@@ -192,7 +192,7 @@ body.efull .intro,body.efull .notesbox,body.efull footer{display:none}body.efull
 <div class="box" id="exp"><h2>解説</h2><p class="mute">左のログの行を押してください。事実だけを書いています — 実際のデータ(シーンカード・プロンプト・生成ログ・点数ファイル)から読んだ値です。</p></div>
 </div>
 <div class="box notesbox" style="margin-top:16px"><h2>このページの読み方</h2><ul class="notes">
-<li><b>実写風の作画サンプル</b>: GPT制作版を作るときの参考として入れた絵82枚。ギャラリーには載せず、第2部1番の段階ではシルエットカード(サーバーの棒人形をX1・X2・X3が真似した絵)を見せています。</li>
+<li><b>実写風の作画サンプル</b>: GPT制作版を作るときの参考として入れた絵82枚。ギャラリーには載せず、第2部1番の段階ではサンプルの代表色だけを載せた色カードを見せています。</li>
 <li><b>GPT制作版(B-2)</b>は、GPTがサンプルとカテゴリの画風画像を参照画像として直接受け取って描きました。<b>ローカル(A-2)</b>はサンプルをシーンカード(文章)と棒人形(絵)に変換して受け取り、<b>ローカル + 画風(A-5)</b>はそこにカテゴリの画風画像をさらに受け取りました。各段階の添付画像名は実際の作業ファイルそのままです。</li>
 <li><b>第2部3番 キャラクター参照画像（REF）</b>：ハル・シア・モア・作画先生の顔と体が絵に入る段階です。GPT制作版は<b>顔の絵</b>1枚（2人のサンプルは相手の顔も含めて2枚）、ローカルA-2・A-5はキャラクターごとに<b>顔の絵＋体の絵</b>の2枚を受け取りました。添付ファイルの名前と順序は実際の作業記録のままで、絵は同じ名前の研究室の参照画像を縮小して掲載しています。</li>
 <li><b>情報が消えた箇所</b>: シーンカードにはあったのにローカルのプロンプトに移らなかった値(カメラの角度・服の丈)を自動で見つけて表示します。このページは修正前の状態(実際に回したプロンプト)をそのまま見せています。</li>
@@ -203,7 +203,7 @@ body.efull .intro,body.efull .notesbox,body.efull footer{display:none}body.efull
 <li><b>第2部8番の点数</b>は、GPT制作版を基準に測った0〜100の点数です(色・構図・ポーズ・背景)。計算方法は<a href="analysis.html">分析ページ</a>にあります。2人サンプル(537・557・573)は、ローカルが組ごとに1枚のため1:1ではありません。</li>
 </ul></div>
 </div>
-<footer>文 · Ahn Sangsun ((株)M-Robo 代表) · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">著者紹介</a><br>ChatGPT段階の出典: <a href="https://deploymentsafety.openai.com/chatgpt-images-2-0">ChatGPT Images 2.0 System Card</a> · <a href="https://deploymentsafety.openai.com/chatgpt-images-2-5">ChatGPT Images 2.5 System Card</a> · <a href="https://openai.com/index/introducing-4o-image-generation/">Introducing 4o Image Generation</a> · <a href="https://openai.com/index/image-generation-api/">Image generation API</a> · <a href="https://developers.openai.com/api/reference/resources/images/methods/edit">Images edit API reference</a>.<br>Qwen-Image-2.1の構造の出典: <a href="https://github.com/QwenLM/Qwen-Image-2.1">QwenLM/Qwen-Image-2.1</a> · <a href="https://github.com/Comfy-Org/ComfyUI">ComfyUI</a>の実行コード(comfy/ldm/qwen_image21・nodes_qwen.py)・<a href="https://arxiv.org/abs/2612.18943">Qwen-Image-2.1の論文</a>。<br>形式の参考: 「"キャラクター踊って" GPUシミュレーター」(インファレンスラーニング3週目)。データ: data/proc/src_*.json(シーンカード・プロンプト・生成時間・点数)、棒人形 img/guide、シルエットカード img/silh、キャラクター参照画像 img/refs(元のファイル: リポジトリ drawing_lab_prompt_design_00 の refs)。</footer>
+<footer>文 · Ahn Sangsun ((株)M-Robo 代表) · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">著者紹介</a><br>ChatGPT段階の出典: <a href="https://deploymentsafety.openai.com/chatgpt-images-2-0">ChatGPT Images 2.0 System Card</a> · <a href="https://deploymentsafety.openai.com/chatgpt-images-2-5">ChatGPT Images 2.5 System Card</a> · <a href="https://openai.com/index/introducing-4o-image-generation/">Introducing 4o Image Generation</a> · <a href="https://openai.com/index/image-generation-api/">Image generation API</a> · <a href="https://developers.openai.com/api/reference/resources/images/methods/edit">Images edit API reference</a>.<br>Qwen-Image-2.1の構造の出典: <a href="https://github.com/QwenLM/Qwen-Image-2.1">QwenLM/Qwen-Image-2.1</a> · <a href="https://github.com/Comfy-Org/ComfyUI">ComfyUI</a>の実行コード(comfy/ldm/qwen_image21・nodes_qwen.py)・<a href="https://arxiv.org/abs/2612.18943">Qwen-Image-2.1の論文</a>。<br>形式の参考: 「"キャラクター踊って" GPUシミュレーター」(インファレンスラーニング3週目)。データ: data/proc/src_*.json(シーンカード・プロンプト・生成時間・点数)、棒人形 img/guide、色カード img/color、キャラクター参照画像 img/refs(元のファイル: リポジトリ drawing_lab_prompt_design_00 の refs)。</footer>
 <script>
 const GROUPS={"G01": {"name": "パステル光", "members": ["511", "519", "523", "530", "539", "549", "560", "566", "568", "569", "579", "587"]}, "G02": {"name": "白地のすっきりセル", "members": ["515", "540", "544", "553", "559", "567", "576", "585"]}, "G03": {"name": "半実写のツヤ室内", "members": ["514", "517", "534", "538", "546", "555", "556", "558", "565", "571", "574"]}, "G04": {"name": "クリスマスのきらめき光の粒", "members": ["516", "518", "522", "524", "526", "533", "541", "545", "551", "564", "577"]}, "G05": {"name": "晴れ空の高彩度", "members": ["510", "513", "537", "562"]}, "G06": {"name": "冬の街の寒色トーン", "members": ["527", "528", "535", "552", "554", "563"]}, "G07": {"name": "細密な街並み風景の絵画調", "members": ["525", "531", "547", "561", "578", "584", "590"]}, "G08": {"name": "ゴシック・ファンタジー装飾", "members": ["520", "536", "580", "583"]}, "G09": {"name": "庭の花と陽射し", "members": ["575", "582", "586", "589"]}, "G10": {"name": "鮮やかなTVアニメのセル", "members": ["509", "550", "557", "570", "572", "573"]}, "G11": {"name": "落ち着いたカジュアルトーン", "members": ["512", "521", "529", "532", "542", "543", "548", "581", "588"]}};
 const EMODE=new URLSearchParams(location.search).get("embed"),EMBED=EMODE==="gpu",EFULL=EMODE==="full";
@@ -227,7 +227,7 @@ const USE={gpt:{sample:1,style:1,char:1,scene:0,guide:0,prompt:1,draw:1,result:1
 const SKIPTXT={gpt:{scene:"GPTはサンプルの絵を直接受け取り<br>シーンカードは使わない",guide:"GPTは棒人形を<br>使わない"},loc:{style:"ローカル A-2は<br>カテゴリの画風画像を<br>使わない"}};
 const DUR={sample:1.4,style:1.4,char:2,scene:1.8,guide:1.6,prompt:4,draw:12,result:2};
 const EXP={
- sample:["サンプル","実写風の作画サンプル82枚は、Facebookのエーアイクリエイター3か所が公開用に投稿した絵を直接集めたものです。研究はこの絵の構図・ポーズ・背景・画風を生かし、人物だけを研究室のキャラクターに置き換えます。このページではサンプルの代わりにシルエットカードを見せています。"],
+ sample:["サンプル","実写風の作画サンプル82枚は、Facebookのエーアイクリエイター3か所が公開用に投稿した絵を直接集めたものです。研究はこの絵の構図・ポーズ・背景・画風を生かし、人物だけを研究室のキャラクターに置き換えます。このページではサンプルの代わりに代表色だけの色カードを見せています。"],
  style:["カテゴリの画風画像","82枚を11の絵のスタイルに分け、カテゴリごとにキャラクター4人をGPTで描いた画風画像44枚を作りました。GPT制作版(B-2)とローカル + 画風(A-5)は、同じカテゴリの画風画像を参照画像として受け取りました。色を測り、絵を見ながら作業者が分けました。検証すると、背景と小物だけが、同じスタイル同士で無作為より似ていました。"],
  style_no:["画風画像を使わない","ローカル A-2はカテゴリの画風画像を受け取っていません。画風はプロンプトのStyle行(文章)だけで伝えられました。これがA-5を別に作った理由です。"],
  o_a:["1・絵と文章を数値に変える","参照画像は2か所に入ります。文章理解モデル(Qwen3-VL 8B)は、参照画像を見ながらプロンプトを読みます。VAEエンコーダーは、同じ参照画像を数値の表に縮めます。たとえば1024×1024の絵は64×64 = 4,096個の位置になり、位置ごとに値が64個あります。本体には<b>文章理解モデルが作った文章の数値</b>と<b>VAEが作った参照画像の数値の表</b>が入ります。ハルの顔の形や髪の色は、この数値の表で伝わります。"],
@@ -311,12 +311,12 @@ const SHOT={bust:"胸上",half:"太もも上",full:"全身"},base=r=>r.replace(/
 function refs(f=flow){const y=d()[f];return (y&&y.refs||[]).map((r,i)=>{const b=base(r),m=b.match(/^(haru|sia|moa|teacher)_(face|(?:cel|real)_(bust|half|full))$/),st=/^style_/.test(b);
  const who=m&&CH.find(x=>x[0]===m[1])[1];
  return{n:i+1,raw:r,b,kind:m?(m[2]==="face"?"face":"body"):st?"style":f==="gpt"?"sample":"guide",who,shot:m&&SHOT[m[3]],
-  src:m?`img/refs/${b}.webp`:st?`img/thumb/style/${b.slice(6)}.webp`:f==="gpt"?`img/silh/src_${P.sid}.webp`:`img/guide/src_${P.sid}.webp`}})}
-const KN={face:"顔の絵",body:"体の絵",style:"画風画像",sample:"サンプル(シルエットで代用)",guide:"棒人形"};
+  src:m?`img/refs/${b}.webp`:st?`img/thumb/style/${b.slice(6)}.webp`:f==="gpt"?`img/color/src_${P.sid}.webp`:`img/guide/src_${P.sid}.webp`}})}
+const KN={face:"顔の絵",body:"体の絵",style:"画風画像",sample:"サンプル(色カードで代用)",guide:"棒人形"};
 function pktHTML(f){return refs(f).map(r=>`<span><img src="${r.src}" alt="">${r.n} ${r.who?r.who+" ":""}${KN[r.kind]} · ${esc(r.raw.replace(/^out:/,""))}</span>`).join("")+"<span>プロンプト</span>"}
 function paint(id,p){const el=$("#s_"+id);if(!el)return;const v=el.querySelector(".vis"),x=d(),S=P.scene;
  if(v.dataset.done&&id!=="draw"&&id!=="result")return;
- if(id==="sample"){v.innerHTML=`<img src="img/silh/src_${P.sid}.webp" alt="src_${P.sid} シルエットカード">`;v.dataset.done=1;
+ if(id==="sample"){v.innerHTML=`<img src="img/color/src_${P.sid}.webp" alt="src_${P.sid} 色カード">`;v.dataset.done=1;
   log("sample",`サンプル src_${P.sid} · ${P.group} ${esc((GROUPS[P.group]||{}).name||P.gname)} · 人物${S.people}人`,"","sample")}
  if(id==="style"){const sr=refs().filter(r=>r.kind==="style");
   if(!sr.length){v.innerHTML='<div class="off2">この枠の作業には<br>画風画像を<br>入れていない</div>';v.dataset.done=1;log("style","画風画像なし · この枠は文章だけで伝えた","","style_miss");return}

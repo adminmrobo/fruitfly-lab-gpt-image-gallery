@@ -379,7 +379,7 @@ def avg_palette(gid):
 
 # ---------- 목록 ----------
 def silh_strip():
-    """맨 위 '그림 스타일 11가지': 스타일 이미지와 특징을 앞에 두고 실루엣은 옅게 보여 준다(tools/style_section.py)"""
+    """맨 위 '그림 스타일 11가지': 스타일 이미지와 특징을 보여 주고 샘플은 색 카드로만 보여 준다(tools/style_section.py)"""
     import style_section
     return style_section.section("ko", {g: (E(v["name"]), f"{len(v['members'])}장") for g, v in D["groups"].items()}, lambda s: f"src/src_{s}.html")
 
@@ -412,13 +412,13 @@ def examples_html():
         def sc_line(m):
             n = (sc.get(k, {}).get(m) or {}).get("n", {})
             return " · ".join(f"{l} {round(n[x])}" for x, l in K if n.get(x) is not None)
-        cells = (f'<figure><img src="img/silh/src_{sid}.webp" alt="src_{sid} 실루엣 카드" loading="lazy"><figcaption>샘플(실루엣)</figcaption></figure>'
+        cells = (f'<figure><img src="img/guide/src_{sid}.webp" alt="막대 인형(샘플의 포즈) src_{sid}" loading="lazy"><figcaption>막대 인형(샘플의 포즈)</figcaption></figure>'
                  f'<figure><img src="img/thumb/full/src_{sid}_{c}.webp" alt="GPT 제작본" loading="lazy"><figcaption><b class="bg-gpt">GPT 제작본</b> 기준</figcaption></figure>'
                  f'<figure><img src="img/thumb/local/src_{sid}_{c}.webp" alt="로컬 A-2" loading="lazy"><figcaption><b class="bg-loc">A-2 로컬</b><br>{sc_line("loc")}</figcaption></figure>'
                  f'<figure><img src="img/thumb/style_local/src_{sid}_{c}.webp" alt="로컬 + 화풍 A-5" loading="lazy"><figcaption><b class="bg-st">A-5 로컬 + 화풍</b><br>{sc_line("st")}</figcaption></figure>')
         rows.append(f'<div class="ex"><div class="exh"><b>src_{sid} · {name}</b><span>{why}</span><a href="src/src_{sid}.html#{c}">구조 분해 보기 →</a><a href="process.html#{sid}-{c}-loc">과정 돌려 보기 →</a></div><div class="exr">{cells}</div></div>')
     return (f'<section class="exs" id="exs"><h2 class="sh"><span class="no">3</span>이 과정으로 나온 그림 — 같은 자리 1:1</h2>'
-            f'<p class="small mute">세 자리를 골라 샘플(실루엣) · GPT 제작본 · A-2 · A-5를 나란히 놓았습니다. 숫자는 GPT 제작본 대비 점수(0~100)입니다. 고른 기준은 각 줄 제목에 적었고, 나머지 자리는 맨 아래 갤러리에서 모두 볼 수 있습니다.</p>{"".join(rows)}</section>')
+            f'<p class="small mute">세 자리를 골라 막대 인형(샘플에서 뽑은 포즈) · GPT 제작본 · A-2 · A-5를 나란히 놓았습니다. 숫자는 GPT 제작본 대비 점수(0~100)입니다. 고른 기준은 각 줄 제목에 적었고, 나머지 자리는 맨 아래 갤러리에서 모두 볼 수 있습니다.</p>{"".join(rows)}</section>')
 
 def results_html():
     """5. 분석 결과 요약(1:1 316자리) + 카테고리 검증"""

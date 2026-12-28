@@ -192,7 +192,7 @@ body.efull .intro,body.efull .notesbox,body.efull footer{display:none}body.efull
 <div class="box" id="exp"><h2>解说</h2><p class="mute">请点击左侧日志中的某一行。这里只陈述事实 — 所有数值均读取自实际数据（场景卡 · 提示词 · 生成日志 · 评分文件）。</p></div>
 </div>
 <div class="box notesbox" style="margin-top:16px"><h2>如何阅读本页</h2><ul class="notes">
-<li><b>写实风格作画样本</b>：制作 GPT 版本时作为参考输入的 82 张图。画廊中不展示原图；第二部分第 1 步显示的是剪影卡（由 X1 · X2 · X3 代替服务器火柴人进行的复现）。</li>
+<li><b>写实风格作画样本</b>：制作 GPT 版本时作为参考输入的 82 张图。画廊中不展示原图；第二部分第 1 步显示的是只含样本代表色的色卡。</li>
 <li><b>GPT 制作版（B-2）</b>：GPT 直接接收样本和类别画风图作为参考图进行绘制。<b>本地（A-2）</b>接收的是样本转换后的场景卡（文字）和火柴人（图像）。<b>本地 + 画风（A-5）</b>则在此基础上额外接收类别画风图。各步骤中附加图像的文件名均为实际工作文件。</li>
 <li><b>第2部分第3项角色参考图（REF）</b>：这一步把 Haru、西娅、茉雅、作画老师的脸和身体放入画面。GPT制作版每格使用<b>脸部图</b>1张（两人样本还包括配对人物的脸，共2张），本地A-2与A-5则为每个角色提供<b>脸部图+身体图</b>共2张。附件名称与顺序为实际工作记录，图片为同名研究室参考图的缩小版。</li>
 <li><b>信息丢失之处</b>：自动标出场景卡中存在、但未被转入本地提示词的数值（镜头角度 · 服装长度）。当前页面展示的是修正前的状态（即实际运行过的提示词）。</li>
@@ -203,7 +203,7 @@ body.efull .intro,body.efull .notesbox,body.efull footer{display:none}body.efull
 <li><b>第二部分第 8 步 评分</b>是以 GPT 制作版为基准、0~100 分的评分（颜色 · 构图 · 姿势 · 背景）。计算方法见<a href="analysis.html">分析页面</a>。双人样本（537 · 557 · 573）因本地每组只有一张，并非 1:1 对比。</li>
 </ul></div>
 </div>
-<footer>撰文：Ahn Sangsun（(株)M-Robo 代表）· <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">作者介绍</a><br>ChatGPT 步骤来源：<a href="https://deploymentsafety.openai.com/chatgpt-images-2-0">ChatGPT Images 2.0 System Card</a> · <a href="https://deploymentsafety.openai.com/chatgpt-images-2-5">ChatGPT Images 2.5 System Card</a> · <a href="https://openai.com/index/introducing-4o-image-generation/">Introducing 4o Image Generation</a> · <a href="https://openai.com/index/image-generation-api/">Image generation API</a> · <a href="https://developers.openai.com/api/reference/resources/images/methods/edit">Images edit API reference</a>。<br>Qwen-Image-2.1 结构出处：<a href="https://github.com/QwenLM/Qwen-Image-2.1">QwenLM/Qwen-Image-2.1</a> · <a href="https://github.com/Comfy-Org/ComfyUI">ComfyUI</a> 运行代码（comfy/ldm/qwen_image21 · nodes_qwen.py） · <a href="https://arxiv.org/abs/2612.18943">Qwen-Image-2.1 论文</a>。<br>格式参考：「"角色跳舞" GPU 模拟器」（推理学习第 3 周）。数据：data/proc/src_*.json（场景卡 · 提示词 · 生成时间 · 评分），火柴人 img/guide，剪影卡 img/silh，角色参考图 img/refs（原始文件：仓库 drawing_lab_prompt_design_00 中的 refs）。</footer>
+<footer>撰文：Ahn Sangsun（(株)M-Robo 代表）· <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">作者介绍</a><br>ChatGPT 步骤来源：<a href="https://deploymentsafety.openai.com/chatgpt-images-2-0">ChatGPT Images 2.0 System Card</a> · <a href="https://deploymentsafety.openai.com/chatgpt-images-2-5">ChatGPT Images 2.5 System Card</a> · <a href="https://openai.com/index/introducing-4o-image-generation/">Introducing 4o Image Generation</a> · <a href="https://openai.com/index/image-generation-api/">Image generation API</a> · <a href="https://developers.openai.com/api/reference/resources/images/methods/edit">Images edit API reference</a>。<br>Qwen-Image-2.1 结构出处：<a href="https://github.com/QwenLM/Qwen-Image-2.1">QwenLM/Qwen-Image-2.1</a> · <a href="https://github.com/Comfy-Org/ComfyUI">ComfyUI</a> 运行代码（comfy/ldm/qwen_image21 · nodes_qwen.py） · <a href="https://arxiv.org/abs/2612.18943">Qwen-Image-2.1 论文</a>。<br>格式参考：「"角色跳舞" GPU 模拟器」（推理学习第 3 周）。数据：data/proc/src_*.json（场景卡 · 提示词 · 生成时间 · 评分），火柴人 img/guide，色卡 img/color，角色参考图 img/refs（原始文件：仓库 drawing_lab_prompt_design_00 中的 refs）。</footer>
 <script>
 const GROUPS={"G01": {"name": "柔和的光感", "members": ["511", "519", "523", "530", "539", "549", "560", "566", "568", "569", "579", "587"]}, "G02": {"name": "白底干净的赛璐璐", "members": ["515", "540", "544", "553", "559", "567", "576", "585"]}, "G03": {"name": "半写实光泽室内", "members": ["514", "517", "534", "538", "546", "555", "556", "558", "565", "571", "574"]}, "G04": {"name": "圣诞闪烁光斑", "members": ["516", "518", "522", "524", "526", "533", "541", "545", "551", "564", "577"]}, "G05": {"name": "晴朗天空·高饱和", "members": ["510", "513", "537", "562"]}, "G06": {"name": "冬季街道·冷色调", "members": ["527", "528", "535", "552", "554", "563"]}, "G07": {"name": "精细街景绘画风", "members": ["525", "531", "547", "561", "578", "584", "590"]}, "G08": {"name": "哥特·奇幻装饰", "members": ["520", "536", "580", "583"]}, "G09": {"name": "花园花朵·阳光", "members": ["575", "582", "586", "589"]}, "G10": {"name": "鲜明的 TV 动画赛璐璐", "members": ["509", "550", "557", "570", "572", "573"]}, "G11": {"name": "沉稳休闲色调", "members": ["512", "521", "529", "532", "542", "543", "548", "581", "588"]}};
 const EMODE=new URLSearchParams(location.search).get("embed"),EMBED=EMODE==="gpu",EFULL=EMODE==="full";
@@ -227,7 +227,7 @@ const USE={gpt:{sample:1,style:1,char:1,scene:0,guide:0,prompt:1,draw:1,result:1
 const SKIPTXT={gpt:{scene:"GPT 直接接收样本图<br>不使用场景卡",guide:"GPT不使用<br>火柴人"},loc:{style:"本地 A-2<br>不使用<br>类别画风图像"}};
 const DUR={sample:1.4,style:1.4,char:2,scene:1.8,guide:1.6,prompt:4,draw:12,result:2};
 const EXP={
- sample:["样本","写实风格作画样本 82 张，是直接收集 Facebook 上三个 AI 创作者团体公开分享的图片。研究保留这些图的构图 · 姿势 · 背景 · 画风，仅将人物替换为研究室角色。本页以剪影卡代替样本展示。"],
+ sample:["样本","写实风格作画样本 82 张，是直接收集 Facebook 上三个 AI 创作者团体公开分享的图片。研究保留这些图的构图 · 姿势 · 背景 · 画风，仅将人物替换为研究室角色。本页以只含代表色的色卡代替样本展示。"],
  style:["类别画风图","将 82 张样本分为 11 种绘画风格，每个类别用 GPT 绘制四个角色的画风图，共 44 张。GPT 制作版（B-2）和本地 + 画风（A-5）接收同一类别的画风图作为参考图。由作业者测量颜色并看图划分。验证结果是，只有背景和道具在同一风格内比随机更相似。"],
  style_no:["不使用画风图","本地 A-2 未接收类别画风图。画风仅通过提示词中的 Style 行（文字）传达。这正是另外制作 A-5 的原因。"],
  o_a:["1 · 把图像和文字转为数字","参考图会进入两个地方。文字理解模型（Qwen3-VL 8B）一边看参考图一边读提示词。VAE 编码器把同样的参考图缩成数字网格。例如，1024×1024 的图像会变成 64×64 = 4,096 个位置，每个位置有 64 个数值。进入主体的是<b>文字理解模型生成的文字数字</b>和<b>VAE 生成的参考图数字网格</b>。Haru 的脸型和发色就是通过这些数字网格传递的。"],
@@ -311,12 +311,12 @@ const SHOT={bust:"胸部以上",half:"大腿以上",full:"全身"},base=r=>r.rep
 function refs(f=flow){const y=d()[f];return (y&&y.refs||[]).map((r,i)=>{const b=base(r),m=b.match(/^(haru|sia|moa|teacher)_(face|(?:cel|real)_(bust|half|full))$/),st=/^style_/.test(b);
  const who=m&&CH.find(x=>x[0]===m[1])[1];
  return{n:i+1,raw:r,b,kind:m?(m[2]==="face"?"face":"body"):st?"style":f==="gpt"?"sample":"guide",who,shot:m&&SHOT[m[3]],
-  src:m?`img/refs/${b}.webp`:st?`img/thumb/style/${b.slice(6)}.webp`:f==="gpt"?`img/silh/src_${P.sid}.webp`:`img/guide/src_${P.sid}.webp`}})}
-const KN={face:"脸部图",body:"身体图",style:"画风图",sample:"样本（以剪影代替）",guide:"火柴人"};
+  src:m?`img/refs/${b}.webp`:st?`img/thumb/style/${b.slice(6)}.webp`:f==="gpt"?`img/color/src_${P.sid}.webp`:`img/guide/src_${P.sid}.webp`}})}
+const KN={face:"脸部图",body:"身体图",style:"画风图",sample:"样本（以色卡代替）",guide:"火柴人"};
 function pktHTML(f){return refs(f).map(r=>`<span><img src="${r.src}" alt="">${r.n} ${r.who?r.who+" ":""}${KN[r.kind]} · ${esc(r.raw.replace(/^out:/,""))}</span>`).join("")+"<span>提示词</span>"}
 function paint(id,p){const el=$("#s_"+id);if(!el)return;const v=el.querySelector(".vis"),x=d(),S=P.scene;
  if(v.dataset.done&&id!=="draw"&&id!=="result")return;
- if(id==="sample"){v.innerHTML=`<img src="img/silh/src_${P.sid}.webp" alt="src_${P.sid} 剪影卡">`;v.dataset.done=1;
+ if(id==="sample"){v.innerHTML=`<img src="img/color/src_${P.sid}.webp" alt="src_${P.sid} 色卡">`;v.dataset.done=1;
   log("sample",`样本 src_${P.sid} · ${P.group} ${esc((GROUPS[P.group]||{}).name||P.gname)} · 人物 ${S.people} 人`,"","sample")}
  if(id==="style"){const sr=refs().filter(r=>r.kind==="style");
   if(!sr.length){v.innerHTML='<div class="off2">此位置的任务<br>没有放入<br>画风图像</div>';v.dataset.done=1;log("style","无画风图 · 此位置仅通过文字传达","","style_miss");return}

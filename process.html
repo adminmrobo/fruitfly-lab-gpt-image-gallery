@@ -192,7 +192,7 @@ body.efull .intro,body.efull .notesbox,body.efull footer{display:none}body.efull
 <div class="box" id="exp"><h2>해설</h2><p class="mute">왼쪽 로그의 줄을 누르세요. 사실만 적습니다 — 실제 데이터(장면 카드 · 프롬프트 · 생성 로그 · 점수 파일)에서 읽은 값입니다.</p></div>
 </div>
 <div class="box notesbox" style="margin-top:16px"><h2>이 페이지를 읽는 법</h2><ul class="notes">
-<li><b>실사풍 작화 샘플</b>: GPT 제작본을 만들 때 참고로 넣은 그림 82장. 갤러리에는 싣지 않고, 2부 1번 단계에는 실루엣 카드(서버 막대 인형을 X1 · X2 · X3가 대신 따라 한 그림)를 보여 줍니다.</li>
+<li><b>실사풍 작화 샘플</b>: GPT 제작본을 만들 때 참고로 넣은 그림 82장. 갤러리에는 싣지 않고, 2부 1번 단계에는 샘플의 대표색만 담은 색 카드를 보여 줍니다.</li>
 <li><b>GPT 제작본(B-2)</b>은 GPT가 샘플과 카테고리 화풍 이미지를 참고 그림으로 직접 받아 그렸습니다. <b>로컬(A-2)</b>은 샘플을 장면 카드(글)와 막대 인형(그림)으로 바꿔 받았고, <b>로컬 + 화풍(A-5)</b>은 여기에 카테고리 화풍 이미지를 더 받았습니다. 각 단계의 첨부 그림 이름은 실제 작업 파일 그대로입니다.</li>
 <li><b>2부 3번 캐릭터 참고 그림(REF)</b>: 하루 · 시아 · 모아 · 작화선생의 얼굴과 몸이 그림에 들어가는 단계입니다. GPT 제작본은 <b>얼굴 그림</b> 1장(두 명 샘플은 짝의 얼굴까지 2장), 로컬 A-2 · A-5는 캐릭터마다 <b>얼굴 그림 + 몸 그림</b> 2장을 받았습니다. 첨부 이름과 순서는 실제 작업 기록 그대로이고, 그림은 같은 이름의 연구실 참고 그림을 줄여 실었습니다.</li>
 <li><b>정보가 사라진 곳</b>: 장면 카드에는 있었는데 로컬 프롬프트에 옮겨지지 않은 값(카메라 각도 · 옷 길이)을 자동으로 찾아 표시합니다. 지금 페이지는 바로잡기 전 상태(실제로 돌린 프롬프트)를 그대로 보여 줍니다.</li>
@@ -203,7 +203,7 @@ body.efull .intro,body.efull .notesbox,body.efull footer{display:none}body.efull
 <li><b>2부 8번 점수</b>는 GPT 제작본을 기준으로 잰 0~100 점수입니다(색 · 구도 · 포즈 · 배경). 계산 방법은 <a href="analysis.html">분석 페이지</a>에 있습니다. 두 명 샘플(537 · 557 · 573)은 로컬이 짝마다 한 장이라 1:1이 아닙니다.</li>
 </ul></div>
 </div>
-<footer>글 · 안상선 ((주)M-Robo 대표) · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">저자 소개</a><br>ChatGPT 단계 출처: <a href="https://deploymentsafety.openai.com/chatgpt-images-2-0">ChatGPT Images 2.0 System Card</a> · <a href="https://deploymentsafety.openai.com/chatgpt-images-2-5">ChatGPT Images 2.5 System Card</a> · <a href="https://openai.com/index/introducing-4o-image-generation/">Introducing 4o Image Generation</a> · <a href="https://openai.com/index/image-generation-api/">Image generation API</a> · <a href="https://developers.openai.com/api/reference/resources/images/methods/edit">Images edit API reference</a>.<br>Qwen-Image-2.1 구조 출처: <a href="https://github.com/QwenLM/Qwen-Image-2.1">QwenLM/Qwen-Image-2.1</a> · <a href="https://github.com/Comfy-Org/ComfyUI">ComfyUI</a> 실행 코드(comfy/ldm/qwen_image21 · nodes_qwen.py) · <a href="https://arxiv.org/abs/2612.18943">Qwen-Image-2.1 논문</a>.<br>형식 참고: 「"캐릭터 춤춰" GPU 시뮬레이터」(인퍼런스러닝 3주차). 데이터: data/proc/src_*.json(장면 카드 · 프롬프트 · 생성 시간 · 점수), 막대 인형 img/guide, 실루엣 카드 img/silh, 캐릭터 참고 그림 img/refs(원래 파일: 저장소 drawing_lab_prompt_design_00의 refs).</footer>
+<footer>글 · 안상선 ((주)M-Robo 대표) · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">저자 소개</a><br>ChatGPT 단계 출처: <a href="https://deploymentsafety.openai.com/chatgpt-images-2-0">ChatGPT Images 2.0 System Card</a> · <a href="https://deploymentsafety.openai.com/chatgpt-images-2-5">ChatGPT Images 2.5 System Card</a> · <a href="https://openai.com/index/introducing-4o-image-generation/">Introducing 4o Image Generation</a> · <a href="https://openai.com/index/image-generation-api/">Image generation API</a> · <a href="https://developers.openai.com/api/reference/resources/images/methods/edit">Images edit API reference</a>.<br>Qwen-Image-2.1 구조 출처: <a href="https://github.com/QwenLM/Qwen-Image-2.1">QwenLM/Qwen-Image-2.1</a> · <a href="https://github.com/Comfy-Org/ComfyUI">ComfyUI</a> 실행 코드(comfy/ldm/qwen_image21 · nodes_qwen.py) · <a href="https://arxiv.org/abs/2612.18943">Qwen-Image-2.1 논문</a>.<br>형식 참고: 「"캐릭터 춤춰" GPU 시뮬레이터」(인퍼런스러닝 3주차). 데이터: data/proc/src_*.json(장면 카드 · 프롬프트 · 생성 시간 · 점수), 막대 인형 img/guide, 색 카드 img/color, 캐릭터 참고 그림 img/refs(원래 파일: 저장소 drawing_lab_prompt_design_00의 refs).</footer>
 <script>
 const GROUPS={"G01": {"name": "파스텔 빛", "members": ["511", "519", "523", "530", "539", "549", "560", "566", "568", "569", "579", "587"]}, "G02": {"name": "흰 바탕 깔끔한 셀", "members": ["515", "540", "544", "553", "559", "567", "576", "585"]}, "G03": {"name": "반실사 광택 실내", "members": ["514", "517", "534", "538", "546", "555", "556", "558", "565", "571", "574"]}, "G04": {"name": "크리스마스 반짝이 빛망울", "members": ["516", "518", "522", "524", "526", "533", "541", "545", "551", "564", "577"]}, "G05": {"name": "맑은 하늘 고채도", "members": ["510", "513", "537", "562"]}, "G06": {"name": "겨울 거리 차가운 톤", "members": ["527", "528", "535", "552", "554", "563"]}, "G07": {"name": "세밀한 거리 풍경 회화풍", "members": ["525", "531", "547", "561", "578", "584", "590"]}, "G08": {"name": "고딕·판타지 장식", "members": ["520", "536", "580", "583"]}, "G09": {"name": "정원 꽃 햇살", "members": ["575", "582", "586", "589"]}, "G10": {"name": "선명한 TV 애니 셀", "members": ["509", "550", "557", "570", "572", "573"]}, "G11": {"name": "차분한 캐주얼 톤", "members": ["512", "521", "529", "532", "542", "543", "548", "581", "588"]}};
 const EMODE=new URLSearchParams(location.search).get("embed"),EMBED=EMODE==="gpu",EFULL=EMODE==="full";
@@ -227,7 +227,7 @@ const USE={gpt:{sample:1,style:1,char:1,scene:0,guide:0,prompt:1,draw:1,result:1
 const SKIPTXT={gpt:{scene:"GPT는 샘플 그림을 직접 받아<br>장면 카드를 쓰지 않음",guide:"GPT는 막대 인형을<br>쓰지 않음"},loc:{style:"로컬 A-2는<br>카테고리 화풍 이미지를<br>쓰지 않음"}};
 const DUR={sample:1.4,style:1.4,char:2,scene:1.8,guide:1.6,prompt:4,draw:12,result:2};
 const EXP={
- sample:["샘플","실사풍 작화 샘플 82장은 페이스북 AI 크리에이터 3곳이 공개용으로 올린 그림을 직접 모은 것입니다. 연구는 이 그림의 구도 · 포즈 · 배경 · 화풍을 살리고 인물만 연구실 캐릭터로 바꿉니다. 이 페이지는 샘플 대신 실루엣 카드를 보여 줍니다."],
+ sample:["샘플","실사풍 작화 샘플 82장은 페이스북 AI 크리에이터 3곳이 공개용으로 올린 그림을 직접 모은 것입니다. 연구는 이 그림의 구도 · 포즈 · 배경 · 화풍을 살리고 인물만 연구실 캐릭터로 바꿉니다. 이 페이지는 샘플 대신 대표색만 담은 색 카드를 보여 줍니다."],
  style:["카테고리 화풍 이미지","82장을 11가지 그림 스타일로 나누고, 카테고리마다 캐릭터 네 명을 GPT로 그린 화풍 이미지 44장을 만들었습니다. GPT 제작본(B-2)과 로컬 + 화풍(A-5)은 같은 카테고리의 화풍 이미지를 참고 그림으로 받았습니다. 색을 재고 그림을 보면서 작업자가 나눴습니다. 검증해 보니 배경과 소품에서만 같은 스타일끼리 무작위보다 비슷했습니다."],
  style_no:["화풍 이미지를 쓰지 않음","로컬 A-2는 카테고리 화풍 이미지를 받지 않았습니다. 화풍은 프롬프트의 Style 줄(글)로만 전해졌습니다. 이것이 A-5를 따로 만든 까닭입니다."],
  o_a:["1 · 그림과 글을 숫자로 바꾸기","참고 그림은 두 곳으로 들어갑니다. 글 이해 모델(Qwen3-VL 8B)은 참고 그림을 보면서 프롬프트를 읽습니다. VAE 인코더는 같은 참고 그림을 숫자판으로 줄입니다. 예를 들어 1024×1024 그림은 64×64 = 4,096자리가 되고, 자리마다 값이 64개 있습니다. 본체에는 <b>글 이해 모델이 만든 글의 숫자</b>와 <b>VAE가 만든 참고 그림의 숫자판</b>이 들어갑니다. 하루의 얼굴 모양과 머리색은 이 숫자판으로 전해집니다."],
@@ -311,12 +311,12 @@ const SHOT={bust:"가슴 위",half:"허벅지 위",full:"전신"},base=r=>r.repl
 function refs(f=flow){const y=d()[f];return (y&&y.refs||[]).map((r,i)=>{const b=base(r),m=b.match(/^(haru|sia|moa|teacher)_(face|(?:cel|real)_(bust|half|full))$/),st=/^style_/.test(b);
  const who=m&&CH.find(x=>x[0]===m[1])[1];
  return{n:i+1,raw:r,b,kind:m?(m[2]==="face"?"face":"body"):st?"style":f==="gpt"?"sample":"guide",who,shot:m&&SHOT[m[3]],
-  src:m?`img/refs/${b}.webp`:st?`img/thumb/style/${b.slice(6)}.webp`:f==="gpt"?`img/silh/src_${P.sid}.webp`:`img/guide/src_${P.sid}.webp`}})}
-const KN={face:"얼굴 그림",body:"몸 그림",style:"화풍 이미지",sample:"샘플(실루엣으로 대신)",guide:"막대 인형"};
+  src:m?`img/refs/${b}.webp`:st?`img/thumb/style/${b.slice(6)}.webp`:f==="gpt"?`img/color/src_${P.sid}.webp`:`img/guide/src_${P.sid}.webp`}})}
+const KN={face:"얼굴 그림",body:"몸 그림",style:"화풍 이미지",sample:"샘플(색 카드로 대신)",guide:"막대 인형"};
 function pktHTML(f){return refs(f).map(r=>`<span><img src="${r.src}" alt="">${r.n} ${r.who?r.who+" ":""}${KN[r.kind]} · ${esc(r.raw.replace(/^out:/,""))}</span>`).join("")+"<span>프롬프트</span>"}
 function paint(id,p){const el=$("#s_"+id);if(!el)return;const v=el.querySelector(".vis"),x=d(),S=P.scene;
  if(v.dataset.done&&id!=="draw"&&id!=="result")return;
- if(id==="sample"){v.innerHTML=`<img src="img/silh/src_${P.sid}.webp" alt="src_${P.sid} 실루엣 카드">`;v.dataset.done=1;
+ if(id==="sample"){v.innerHTML=`<img src="img/color/src_${P.sid}.webp" alt="src_${P.sid} 색 카드">`;v.dataset.done=1;
   log("sample",`샘플 src_${P.sid} · ${P.group} ${esc(P.gname)} · 인물 ${S.people}명`,"","sample")}
  if(id==="style"){const sr=refs().filter(r=>r.kind==="style");
   if(!sr.length){v.innerHTML='<div class="off2">이 자리 작업에는<br>화풍 이미지를<br>넣지 않음</div>';v.dataset.done=1;log("style","화풍 이미지 없음 · 이 자리는 글로만 전함","","style_miss");return}

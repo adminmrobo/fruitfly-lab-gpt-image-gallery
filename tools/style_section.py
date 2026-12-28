@@ -1,6 +1,5 @@
-"""첫 화면의 '그림 스타일 11가지' 부분을 만들고 7개 언어 페이지에 넣는다. 실루엣은 옅게 하고 색 띠를 살린다."""
+"""첫 화면의 '그림 스타일 11가지' 부분을 만들고 7개 언어 페이지에 넣는다. 샘플은 대표색만 담은 색 카드(img/color)로 보여 준다."""
 import json, os, re, html
-import numpy as np
 from PIL import Image
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); J = lambda *p: os.path.join(R, *p); E = html.escape
 G = json.load(open(J("data/style_groups.json"), encoding="utf-8"))["groups"]; WHO = ["haru", "sia", "moa", "teacher"]
@@ -96,13 +95,9 @@ CSS = """<style>.gst{max-width:1280px;margin:22px auto 10px;padding:0 16px;font-
 JS = """<script>(()=>{const r=document.querySelector('.gst'),b=[...r.querySelectorAll('[data-b]')];b.forEach(x=>x.addEventListener('click',()=>{b.forEach(y=>y.setAttribute('aria-pressed',y===x));r.querySelectorAll('img[data-c]').forEach(i=>{i.hidden=i.dataset.c!==x.dataset.b})}))})()</script>"""
 
 def images():
-    os.makedirs(J("img/silh_soft"), exist_ok=True); os.makedirs(J("img/style_s"), exist_ok=True)
+    os.makedirs(J("img/style_s"), exist_ok=True)
     for g, v in G.items():
         for k in WHO: m = Image.open(J(f"img/style/{g}_{k}.webp")).convert("RGB"); m.thumbnail((240, 360)); m.save(J(f"img/style_s/{g}_{k}.webp"), quality=84)
-        for s in v["members"]:
-            a = np.asarray(Image.open(J(f"img/silh/src_{s}.webp")).convert("RGB")).astype(float)
-            band = np.median(np.concatenate([a[:, 2:9], a[:, -9:-2]], 1), 1); band[:6] = band[8]; band[-6:] = band[-9]; B = np.repeat(band[:, None], a.shape[1], 1)
-            m = Image.fromarray(np.clip(B + (a - B) * .13, 0, 255).astype("uint8")); m.thumbnail((120, 165)); m.save(J(f"img/silh_soft/src_{s}.webp"), quality=84)
 
 def section(lang, names, href):
     """names: 그 언어 페이지에 이미 있는 스타일 이름과 장수, href: 샘플 번호 → 구조 분해 주소"""
@@ -115,7 +110,7 @@ def section(lang, names, href):
         P = c["_palette_details"][:5]; S = sum(p["mean_top5_area_share"] for p in P)
         pal = "".join(f'<i style="width:{p["mean_top5_area_share"] / S * 100:.1f}%;background:{p["hex"]}"></i>' for p in P)
         bar = "".join(f'<li><span>{a}</span><em><i style="width:{x:.0f}%"></i></em><span>{x:.0f}</span></li>' for a, x in zip(bars, n))
-        sm = "".join(f'<a class="k" href="{href(s)}"><img src="img/silh_soft/src_{s}.webp" width="48" height="66" loading="lazy" alt="src_{s}">{s}</a>' for s in sorted(v["members"]))
+        sm = "".join(f'<a class="k" href="{href(s)}"><img src="img/color/src_{s}.webp" width="48" height="66" loading="lazy" alt="src_{s}">{s}</a>' for s in sorted(v["members"]))
         dl = "".join(f"<dt>{a}</dt><dd>{E(x)}</dd>" for a, x in zip(ft, F[lang][i]))
         rows += f'<div class="rw"><div class="pic">{im}</div><div><h4><a href="#{g}">{name} <small>{g}</small></a></h4><dl>{dl}</dl></div><div class="co"><p class="gl">{pal_t}</p><div class="pal">{pal}</div><ul>{bar}</ul></div><div class="sm"><p class="gl">{smp}</p><div>{sm}</div></div></div>'
     bt = "".join(f'<button type="button" data-b="{k}" aria-pressed="{"true" if j == 0 else "false"}">{who[j]}</button>' for j, k in enumerate(WHO))
