@@ -6,6 +6,7 @@
 import html, json, math, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import analysis as A
+import flow_section
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D = json.load(open(os.path.join(ROOT, "data/gallery.json"), encoding="utf-8"))
@@ -279,7 +280,7 @@ def flow(title, sub, steps, color):
 # 낱말: 연구에 쓴 수집 그림 82장의 이름은 여기 한 곳에서만 정한다(2026-12-24 회원님 결정).
 SAMPLE = "실사풍 작화 샘플"
 
-# 구조도 2판(2026-12-24 확인): 샘플 82장 → A-2 로컬 / 11개 카테고리 → B-2 GPT 제작본 → A-5 로컬 + 화풍 → 자리마다 1:1 비교
+# 구조도 2판(2026-12-24 확인): 샘플 82장 → A-2 로컬 / 11가지 그림 스타일 → B-2 GPT 제작본 → A-5 로컬 + 화풍 → 자리마다 1:1 비교
 def overview_svg():
     F = 'font-family="IBM Plex Sans KR, system-ui, sans-serif"'
     def box(n, x, y, w, t, d, col, fill="#fff", tc="#1d1b20"):
@@ -291,7 +292,7 @@ def overview_svg():
     o = ['<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="context-stroke" stroke-width="1.8"/></marker>'
          '<clipPath id="avc"><circle cx="22" cy="22" r="21"/></clipPath></defs>']
     o.append(box("sample", 250, 10, 320, f"{SAMPLE} 82장", "AI 크리에이터가 공개용으로 올린 그림을 직접 수집", "#8a8580"))
-    o.append(box("cat", 470, 118, 300, "11개 카테고리", "색 · 화풍 판단 → 배경 · 소품 기준 검증됨", "#e8590c"))
+    o.append(box("cat", 470, 118, 300, "11가지 그림 스타일", "색 · 화풍 판단 → 배경 · 소품 기준 검증됨", "#e8590c"))
     o.append(ar("M360 68 L190 214", "sample", "loc")); o.append(ar("M470 68 L590 114", "sample", "cat"))
     o.append(ar("M620 176 L620 214", "cat", "gpt", "#e8590c"))
     o.append(box("loc", 40, 218, 300, "A-2 · 로컬", "자체 이미지 구조 라이브러리 → Qwen", "#2b6cb0", "#2b6cb0", "#fff"))
@@ -306,12 +307,12 @@ def overview_svg():
 
 TOUR = [
     ("sample", [], "doctor", "박사", f"출발점은 AI 크리에이터들이 공개용으로 올린 그림 82장이야. 우리는 이걸 <b>{SAMPLE}</b>이라고 불러. 구도 · 포즈 · 배경은 이 샘플에서 가져오고, 사람만 우리 연구실 캐릭터로 바꿔."),
-    ("cat", ["sample-cat"], "fruitfly", "초파리", "82장을 색과 화풍을 보고 <b>11개 카테고리</b>로 나눴어. 처음엔 작업자 판단이었어. 나중에 기준을 미리 정해 검증해 보니 <b>배경 · 소품</b>은 같은 카테고리끼리 무작위보다 비슷했고, <b>포즈 · 구도</b>는 차이가 없었어."),
+    ("cat", ["sample-cat"], "fruitfly", "초파리", "82장을 색과 화풍을 보고 <b>11가지 그림 스타일</b>로 나눴어. 처음엔 작업자 판단이었어. 나중에 기준을 미리 정해 검증해 보니 <b>배경 · 소품</b>은 같은 카테고리끼리 무작위보다 비슷했고, <b>포즈 · 구도</b>는 차이가 없었어."),
     ("gpt", ["cat-gpt"], "haru", "조수 하루", "카테고리마다 GPT로 화풍 그림을 만들고(44장), <b>샘플 + 화풍 그림 + 캐릭터 얼굴</b>을 ChatGPT에 넣어 82장 × 4명 = 328장을 그렸어요. 이게 이 연구의 기준인 <b>GPT 제작본</b>이에요."),
     ("loc", ["sample-loc"], "jupanbot", "주판봇", "로컬은 샘플 그림을 직접 안 받아! 샘플을 글로 옮긴 <b>장면 카드</b>와 포즈만 남긴 <b>막대 인형</b>으로 8줄 프롬프트를 만들고, 책상 위 RTX 5060 Ti에서 Qwen-Image-2.1이 그려. 이게 <b>A-2</b>야."),
     ("st", ["loc-st", "gpt-st"], "fruitfly", "초파리", "A-2에는 화풍이 글로만 들어가. 그래서 <b>A-5</b>는 GPT 제작본을 만들 때 쓴 것과 <b>같은 카테고리 화풍 그림</b> 한 장과 화풍 카드를 더 받아서 그렸어."),
     ("cmp", ["st-cmp", "loc-cmp", "gpt-cmp"], "doctor", "박사", "마지막으로 <b>같은 샘플 · 같은 캐릭터끼리</b> 한 장씩 맞대. GPT 제작본 ↔ A-2 ↔ A-5. 색 · 구도 · 포즈 · 배경을 0~100점으로 재고, 1:1이 아닌 두 명 샘플 12자리는 빼서 316자리로 봐."),
-    ("all", ["sample-cat", "cat-gpt", "sample-loc", "loc-st", "gpt-st", "st-cmp", "loc-cmp", "gpt-cmp"], "haru", "조수 하루", "정리하면, 샘플에서 출발해 <b>GPT 제작본(기준)</b>과 <b>로컬 두 가지(A-2 · A-5)</b>를 만들고 같은 자리끼리 비교해요. 바로 아래 3번에서 한 자리를 골라 직접 돌려 볼 수 있어요!"),
+    ("all", ["sample-cat", "cat-gpt", "sample-loc", "loc-st", "gpt-st", "st-cmp", "loc-cmp", "gpt-cmp"], "haru", "조수 하루", "정리하면, 샘플에서 출발해 <b>GPT 제작본(기준)</b>과 <b>로컬 두 가지(A-2 · A-5)</b>를 만들고 같은 자리끼리 비교해요. 과정 페이지에서 한 자리를 골라 직접 돌려 볼 수 있어요!"),
 ]
 TOUR_JS = r"""
 const S=document.getElementById("ovsvg");if(!S)return;let i=-1,timer=null;
@@ -345,7 +346,7 @@ def tour_html():
 
 DG_B = flow("B-2 · GPT 제작본 만들기", "샘플의 구도·포즈·배경은 살리고 인물만 연구실 캐릭터로", [
     (f"{SAMPLE} 82장", "페이스북 AI 크리에이터 3곳이 공개용으로 올린 그림을 직접 수집 · 갤러리에는 싣지 않음", [], False),
-    ("11개 카테고리", "색 · 화풍을 보고 작업자가 나눔 — 미리 정한 기준 검증에서 배경 · 소품만 지지됨", ["G01~G11"], False),
+    ("11가지 그림 스타일", "색 · 화풍을 보고 작업자가 나눔 — 미리 정한 기준 검증에서 배경 · 소품만 지지됨", ["G01~G11"], False),
     ("GPT 화풍 이미지", "카테고리마다 대표 샘플 2장을 화풍 참고로, 캐릭터 4명", ["44장"], True),
     ("GPT 제작본 · GPT-6.2 Sol (ChatGPT ImageGen)", "참고 1 샘플 + 2 같은 카테고리 화풍 이미지 + 3 얼굴 그림(두 명 샘플은 + 4 짝 얼굴)", ["82 × 4명 = 328장", "본 연구의 기준"], True, "#e8590c")], "#e8590c")
 DG_A = flow("A-2 · 로컬로 다시 그리기", "같은 샘플에서 출발 · 카테고리는 쓰지 않음", [
@@ -378,14 +379,9 @@ def avg_palette(gid):
 
 # ---------- 목록 ----------
 def silh_strip():
-    """맨 위 실루엣 카드: 샘플 82장의 포즈 · 인물 수 · 대표색만 보여 주는 시각용 카드(샘플 그림 자체는 싣지 않음)"""
-    rows = []
-    for g, v in D["groups"].items():
-        cards = "".join(f'<a href="src/src_{s}.html" title="src_{s} 구조 분해 보기"><img src="img/silh/src_{s}.webp" alt="src_{s} 실루엣 카드" loading="lazy"><span>{s}</span></a>' for s in sorted(v["members"]))
-        rows.append(f'<div class="sr"><a class="sg" href="#{g}"><span class="pid">{g}</span>{E(v["name"])}<small>{len(v["members"])}장</small></a><div class="sc">{cards}</div></div>')
-    return f'''<section class="silh"><h2 class="sh">{SAMPLE} 82장 — 실루엣 카드로 한눈에</h2>
-<p class="small mute">샘플 그림은 싣지 않고, 서버의 원래 막대 인형(로컬이 받은 포즈 가이드)을 굵게 칠한 실루엣에 X1 · X2 · X3가 대신 서서 포즈와 인물 수를 보여 줍니다. 바탕 띠는 샘플의 대표색 다섯 가지를 차지한 비율만큼 칠했습니다. 카테고리 이름을 누르면 그 카테고리로, 카드를 누르면 그 번호의 구조 분해로 갑니다. 보여 주기 위한 카드이며 점수 계산에는 쓰지 않습니다.</p>
-{"".join(rows)}</section>'''
+    """맨 위 '그림 스타일 11가지': 스타일 이미지와 특징을 앞에 두고 실루엣은 옅게 보여 준다(tools/style_section.py)"""
+    import style_section
+    return style_section.section("ko", {g: (E(v["name"]), f"{len(v['members'])}장") for g, v in D["groups"].items()}, lambda s: f"src/src_{s}.html")
 
 LAB = {"doctor": "박사", "haru": "조수 하루", "fruitfly": "초파리", "jupanbot": "주판봇"}
 def lab_intro():
@@ -400,10 +396,10 @@ def lab_intro():
         ("doctor", "맞아. 그래서 로컬은 두 번 그렸어. <b>A-2</b>는 장면 카드와 막대 인형만 받고, <b>A-5</b>는 같은 카테고리의 화풍 그림을 한 장 더 받아서 그렸지."),
         ("haru", "비교는 어떻게 해요?"),
         ("doctor", "같은 샘플 · 같은 캐릭터끼리 한 장씩(1:1) 맞대고 색 · 구도 · 포즈 · 배경을 0~100 점수로 쟀어. <b>0점</b>은 '다른 샘플을 그린 GPT 제작본만큼' 비슷하다, <b>100점</b>은 '같은 샘플을 그린 GPT 제작본만큼' 비슷하다는 뜻이야."),
-        ("fruitfly", "아래 순서대로 보면 돼요. 2 구조도 → 3 직접 돌려 보는 과정 → 4 실제로 나온 그림 → 5 분석 결과."),
+        ("fruitfly", "아래 순서대로 보면 돼요. 3 실제로 나온 그림 → 4 분석 결과."),
     ]
     rows = "".join(f'<div class="say s-{c}"><img src="img/lab/{c}.webp" alt="{LAB[c]}"><div><b>{LAB[c]}</b><p>{t}</p></div></div>' for c, t in talk)
-    return f'<section class="lab"><h2 class="sh"><span class="no">1</span>연구실에서 쉽게 — 이 갤러리가 하는 일</h2><div class="talk">{rows}</div></section>'
+    return f'<section class="lab" id="lab"><h2 class="sh"><span class="no">2</span>연구실에서 쉽게 — 이 갤러리가 하는 일</h2><div class="talk">{rows}</div></section>'
 
 EXAMPLES = [("569", "sia", "점수가 높게 나온 자리"), ("566", "sia", "중간쯤인 자리"), ("510", "haru", "카메라 각도가 사라진 자리")]
 def examples_html():
@@ -421,7 +417,7 @@ def examples_html():
                  f'<figure><img src="img/thumb/local/src_{sid}_{c}.webp" alt="로컬 A-2" loading="lazy"><figcaption><b class="bg-loc">A-2 로컬</b><br>{sc_line("loc")}</figcaption></figure>'
                  f'<figure><img src="img/thumb/style_local/src_{sid}_{c}.webp" alt="로컬 + 화풍 A-5" loading="lazy"><figcaption><b class="bg-st">A-5 로컬 + 화풍</b><br>{sc_line("st")}</figcaption></figure>')
         rows.append(f'<div class="ex"><div class="exh"><b>src_{sid} · {name}</b><span>{why}</span><a href="src/src_{sid}.html#{c}">구조 분해 보기 →</a><a href="process.html#{sid}-{c}-loc">과정 돌려 보기 →</a></div><div class="exr">{cells}</div></div>')
-    return (f'<section class="exs"><h2 class="sh"><span class="no">4</span>이 과정으로 나온 그림 — 같은 자리 1:1</h2>'
+    return (f'<section class="exs" id="exs"><h2 class="sh"><span class="no">3</span>이 과정으로 나온 그림 — 같은 자리 1:1</h2>'
             f'<p class="small mute">세 자리를 골라 샘플(실루엣) · GPT 제작본 · A-2 · A-5를 나란히 놓았습니다. 숫자는 GPT 제작본 대비 점수(0~100)입니다. 고른 기준은 각 줄 제목에 적었고, 나머지 자리는 맨 아래 갤러리에서 모두 볼 수 있습니다.</p>{"".join(rows)}</section>')
 
 def results_html():
@@ -438,18 +434,36 @@ def results_html():
     cv = json.load(open(os.path.join(ROOT, "data/category_validation.json"), encoding="utf-8"))
     crit = {"pose": "포즈", "background": "배경", "props": "소품", "composition": "구도"}
     cvr = " · ".join(f'{l} {"지지" if cv["criteria"][k]["supported"] else "지지 안 됨"}(z {cv["criteria"][k]["z"]:.1f})' for k, l in crit.items())
-    return f"""<section class="res"><h2 class="sh"><span class="no">5</span>분석 결과 — 지금까지 확인된 것</h2>
+    return f"""<section class="res" id="res"><h2 class="sh"><span class="no">4</span>분석 결과 — 지금까지 확인된 것</h2>
 <table class="rt"><thead><tr><th>GPT 제작본 대비 점수 (1:1인 {len(ks)}자리 평균)</th><th class="c-loc">A-2 로컬</th><th class="c-st">A-5 로컬 + 화풍</th></tr></thead><tbody>{tr}</tbody></table>
 <ul class="small">
 <li><b>읽는 법:</b> 0점은 '다른 샘플을 그린 GPT 제작본만큼', 100점은 '같은 샘플을 그린 GPT 제작본만큼' 비슷하다는 뜻입니다. 평균이 20점 안팎이라는 것은 로컬 그림이 같은 샘플보다 다른 샘플 쪽에 훨씬 가깝게 나왔다는 뜻입니다.</li>
 <li><b>화풍 이미지를 더 준 A-5</b>는 색 점수가 A-2보다 높았고(평균 {m("st","color")[0]:.1f} vs {m("loc","color")[0]:.1f}), 구도 · 포즈 · 배경은 비슷하거나 조금 낮았습니다.</li>
-<li><b>정보가 사라진 곳:</b> 로컬 프롬프트 328개 중 324개가 카메라를 'eye-level'(눈높이)로 적었습니다. 샘플의 각도 정보가 프롬프트로 옮겨지지 않은 것이 포즈 · 구도 점수가 낮은 원인 후보입니다(3번 과정에서 빨간 표시로 볼 수 있음).</li>
-<li><b>11개 카테고리 검증</b>(계산 전에 기준을 정해 둔 검증): {cvr}. 카테고리는 배경 · 소품이 비슷한 그림끼리 묶였고, 포즈 · 구도로 나뉜 분류는 아닙니다.</li>
+<li><b>정보가 사라진 곳:</b> 로컬 프롬프트 328개 중 324개가 카메라를 'eye-level'(눈높이)로 적었습니다. 샘플의 각도 정보가 프롬프트로 옮겨지지 않은 것이 포즈 · 구도 점수가 낮은 원인 후보입니다(<a href="process.html?part=2">과정 페이지</a>에서 빨간 표시로 볼 수 있음).</li>
+<li><b>11가지 그림 스타일 검증</b>(계산 전에 기준을 정해 둔 검증): {cvr}. 카테고리는 배경 · 소품이 비슷한 그림끼리 묶였고, 포즈 · 구도로 나뉜 분류는 아닙니다.</li>
 <li>두 명 샘플 3장(12자리)은 1:1이 아니라 위 평균에서 뺐습니다. 분석 페이지 본문은 이 구조로 다시 쓰는 중입니다.</li>
 </ul>
 <a class="ana" href="analysis.html"><b>실험 전체 분석 →</b><span>항목별 통계 · 차이가 생긴 원인(전달 손실 · 반영 손실) · 실패 유형 · 시간과 비용 · 정정 기록. 본문은 새 구조로 다시 쓰는 중입니다.</span></a></section>"""
 
+def build_structure():
+    """연구 구조 상세 페이지(첫 화면에서 옮김)"""
+    body = f'''<header class="top"><div class="eyebrow">Fruit Fly Lab · Image Generation Comparison Gallery v1.0</div><h1>연구 구조 — GPT 제작본 만들기와 1:1 비교</h1><p class="small"><a href="index.html">← 갤러리로</a></p></header>
+<section class="dgs">
+<div class="dg">{overview_svg()}{tour_html()}</div>
+<div class="dgw">{DG_B}{DG_A}{DG_C}</div>
+<ul class="small mute">
+<li><b>낱말:</b> <b>GPT 제작본</b> = GPT로 그린 328장(이 연구의 기준). <b>{SAMPLE}</b> = GPT 제작본을 만들 때 참고로 넣은 그림 82장(페이스북 AI 크리에이터 3곳이 공개용으로 올린 그림을 직접 수집).</li>
+<li><b>11가지 그림 스타일:</b> 처음에는 샘플의 색 특징과 그림을 보고 작업자가 나눴습니다. 미리 정한 기준으로 검증해 보니 <b>배경 · 소품</b>은 같은 카테고리끼리 무작위보다 비슷했고, <b>포즈 · 구도</b>는 차이가 없었습니다. 로컬(A-2)은 카테고리를 쓰지 않았고, GPT 제작본(B-2)과 로컬 + 화풍(A-5)이 같은 카테고리 화풍 이미지를 씁니다.</li>
+<li><b>이 비교가 보려는 것:</b> 그림을 생성할 때 스타일 조건값을 별도로 주면 결과가 어떻게 달라지는가입니다. 로컬(A-2)과 로컬 + 화풍(A-5)은 모델, 우리가 준 캐릭터 ref, 막대 인형, 장면을 적은 글이 같습니다. 다른 것은 스타일입니다. A-2에는 짧은 글 한 줄만 주었고, A-5에는 그 줄 대신 스타일 이미지와 설명문을 주었습니다. 몸 ref도 A-2에서는 몸 비율과 선 · 명암까지, A-5에서는 몸 비율만 따르게 했습니다. 스타일 이미지에도 같은 캐릭터가 그려져 있어, 캐릭터 정보가 한 번 더 전해졌을 수 있습니다. 기준인 GPT 제작본도 같은 스타일 이미지를 참고했으므로, 점수가 오른 것은 그림이 더 좋아졌다는 뜻이 아니라 조건값이 반영되어 기준에 가까워졌다는 뜻입니다. 시드도 같지만, 다시 그린 15자리는 시드와 문장 일부가 다릅니다.</li>
+<li><b>1:1 비교:</b> GPT 제작본 · A-2 · A-5를 같은 자리(번호 · 캐릭터)끼리 견줍니다. 두 명 샘플 3장(537 · 557 · 573)은 GPT 제작본이 자리마다 그 캐릭터를 앞에 두고 그렸지만 로컬은 짝마다 한 장이라, 이 12자리는 1:1이 아닙니다. 주요 통계는 1:1인 316자리로 냅니다.</li>
+<li><b>1월에 할 일(노트):</b> ① 두 명 샘플 12자리를 로컬 · 로컬 + 화풍으로 자리마다 다시 그려 1:1을 맞춤 ② 비율 보정을 서버 원래 막대 인형으로 다시 함(지난번 실험은 막대 인형을 바꿔 철회).</li>
+</ul></section>
+</body></html>'''
+    open(os.path.join(ROOT, "structure.html"), "w", encoding="utf-8").write(page_head(t="연구 구조 — GPT 제작본 만들기와 1:1 비교 · 초파리 연구실 이미지 생성 비교 갤러리", d="GPT 제작본을 만든 방법과 로컬 그림을 1:1로 견주는 방법") + body)
+
+
 def build_index():
+    build_structure()
     G = D["groups"]
     tabs = '<button class="tab on" data-g="all">전체</button>' + "".join(
         f'<button class="tab" data-g="{g}"><span class="pid">{g}</span>{E(v["name"])}</button>' for g, v in G.items())
@@ -476,24 +490,13 @@ def build_index():
     body = f'''<header class="top"><div class="eyebrow">Fruit Fly Lab · Image Generation Comparison Gallery v1.0</div>
 <div class="badge"><b class="bg-gpt">GPT 제작본 · GPT-6.2 Sol (ChatGPT ImageGen)</b> 372장 · <b class="bg-loc">로컬 생성 · Qwen-Image-2.1</b> 322장 · <b class="bg-st">로컬 + 화풍 · Qwen-Image-2.1</b> 322장</div>
 <h1>초파리 연구실 이미지 생성 비교 갤러리 — GPT · 로컬 · 로컬 + 화풍</h1>
-<p class="lede">{SAMPLE} 82장의 구도 · 포즈 · 배경 · 화풍은 살리고, 인물만 연구실이 저작권을 가진 캐릭터 네 명(하루 · 시아 · 모아 · 작화선생)으로 바꿔 그린 기록입니다. <b>GPT</b>로 그린 328장을 이 연구의 <b>GPT 제작본(기준, 논문의 '원본')</b>으로 삼고, 같은 샘플을 <b>로컬(A-2)</b>과 <b>로컬 + 화풍(A-5)</b>으로 다시 그려 자리마다 1:1로 견줍니다. {SAMPLE}은 싣지 않습니다.</p>
+<p class="lede">{SAMPLE} 82장의 구도 · 포즈 · 배경 · 화풍은 살리고, 인물만 연구실이 저작권을 가진 캐릭터 네 명(하루 · 시아 · 모아 · 작화선생)으로 바꿔 그린 기록입니다. <b>GPT</b>로 그린 328장을 이 연구의 <b>GPT 제작본(이 비교의 기준)</b>으로 삼고, 같은 샘플을 <b>로컬(A-2)</b>과 <b>로컬 + 화풍(A-5)</b>으로 다시 그려 자리마다 1:1로 견줍니다. {SAMPLE}은 싣지 않습니다.</p>
 <div class="stats"><div><b>82</b>{SAMPLE}</div><div><b>11</b>카테고리</div><div><b>44</b>화풍 이미지(GPT)</div><div><b>328</b>GPT 제작본</div><div><b>322</b>로컬 A-2</div><div><b>322</b>로컬 + 화풍 A-5</div><div><b>1,016</b>그림 모두</div></div>
 <p class="by">{AUTHOR}</p></header>
+{flow_section.section("ko")}
+{flow_section.refs("ko")}
+<section class="gpu"><div class="refmore"><b>로컬로 그림을 만드는 과정을 더 자세히 보려면</b><a href="https://adminmrobo.github.io/ai_series_03/">그림 한 장은 GPU 안에서 어떻게 만들어질까? (생성형 AI 시리즈 03)</a> — 잡음 걷기 · VAE · 그래픽 메모리 등 GPU 안의 원리를 처음부터 설명<a href="https://adminmrobo.github.io/drawing_lab_local_qwen21/">내 컴퓨터로 캐릭터 그리기 (드로잉 연구실 · 로컬 그림편)</a> — 설치, 명령 창에서 그리기, Qwen-Image-Edit-2511과 2.1 비교, 로컬의 한계</div></section>
 {lab_intro()}
-<section class="dgs"><h2 class="sh"><span class="no">2</span>연구 구조 — GPT 제작본 만들기와 1:1 비교</h2>
-<div class="dg">{overview_svg()}{tour_html()}</div>
-<div class="dgw">{DG_B}{DG_A}{DG_C}</div>
-<ul class="small mute">
-<li><b>낱말:</b> <b>GPT 제작본</b> = GPT로 그린 328장(이 연구의 기준). <b>{SAMPLE}</b> = GPT 제작본을 만들 때 참고로 넣은 그림 82장(페이스북 AI 크리에이터 3곳이 공개용으로 올린 그림을 직접 수집).</li>
-<li><b>11개 카테고리:</b> 처음에는 샘플의 색 특징과 그림을 보고 작업자가 나눴습니다. 미리 정한 기준으로 검증해 보니 <b>배경 · 소품</b>은 같은 카테고리끼리 무작위보다 비슷했고, <b>포즈 · 구도</b>는 차이가 없었습니다(아래 5번). 로컬(A-2)은 카테고리를 쓰지 않았고, GPT 제작본(B-2)과 로컬 + 화풍(A-5)이 같은 카테고리 화풍 이미지를 씁니다.</li>
-<li><b>1:1 비교:</b> GPT 제작본 · A-2 · A-5를 같은 자리(번호 · 캐릭터)끼리 견줍니다. 두 명 샘플 3장(537 · 557 · 573)은 GPT 제작본이 자리마다 그 캐릭터를 앞에 두고 그렸지만 로컬은 짝마다 한 장이라, 이 12자리는 1:1이 아닙니다. 주요 통계는 1:1인 316자리로 냅니다.</li>
-<li><b>1월에 할 일(노트):</b> ① 두 명 샘플 12자리를 로컬 · 로컬 + 화풍으로 자리마다 다시 그려 1:1을 맞춤 ② 비율 보정을 서버 원래 막대 인형으로 다시 함(지난번 실험은 막대 인형을 바꿔 철회).</li>
-</ul></section>
-<section class="gpu"><h2 class="sh"><span class="no">3</span>그림 한 장이 만들어지는 과정</h2>
-<p class="small mute">위 구조도의 흐름을 실제로 돌려 봅니다. 샘플 · 캐릭터 · 흐름을 고르고 ▶ 실행을 누르면, 위쪽에는 GPU 안에서 일어나는 일(로컬 GPU · ChatGPT 클라우드 GPU)이, 아래쪽에는 자료가 들어간 순서(샘플 → 장면 카드 → 막대 인형 → 프롬프트 → 그리기 → 점수)가 같은 시계로 켜집니다.</p>
-<div class="refmore"><b>로컬로 그림을 만드는 과정을 더 자세히 보려면</b><a href="https://adminmrobo.github.io/ai_series_03/">그림 한 장은 GPU 안에서 어떻게 만들어질까? (생성형 AI 시리즈 03)</a> — 잡음 걷기 · VAE · 그래픽 메모리 등 GPU 안의 원리를 처음부터 설명<a href="https://adminmrobo.github.io/drawing_lab_local_qwen21/">내 컴퓨터로 캐릭터 그리기 (드로잉 연구실 · 로컬 그림편)</a> — 설치, 명령 창에서 그리기, Qwen-Image-Edit-2511과 2.1 비교, 로컬의 한계</div>
-<iframe id="gpuSim" src="process.html?embed=full#510-haru-loc" title="그림이 만들어지는 과정 시뮬레이터" loading="lazy" style="width:100%;height:1500px;border:1px solid var(--line);border-radius:12px;background:#fff"></iframe>
-<script>addEventListener("message",e=>{{if(e.data&&e.data.gpuSimHeight){{document.getElementById("gpuSim").style.height=(e.data.gpuSimHeight+4)+"px"}}}})</script></section>
 {examples_html()}
 {results_html()}
 {silh_strip()}
