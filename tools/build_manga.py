@@ -14,12 +14,13 @@ TXT = {
 "a2": ["누구를 그릴지는 얼굴 그림으로 알려 줘요!", "A face picture tells the AI who to draw!", "画谁，用脸部图告诉它！", "だれを描くかは顔の絵で伝えます！", "Kimni chizishni yuz rasmi bilan aytamiz!", "Кого рисовать, подсказывает рисунок лица!", "Ảnh khuôn mặt cho biết cần vẽ ai!"],
 "a3": ["GPT가 그린 328장을 비교의 기준으로 삼아요!", "The 328 pictures by GPT are our yardstick!", "以 GPT 画的 328 张为比较基准！", "GPTが描いた328枚を比較の基準にします！", "GPT chizgan 328 ta rasm — taqqoslash mezoni!", "328 рисунков GPT — наш эталон!", "328 tấm GPT vẽ là chuẩn để so sánh!"],
 "a4": ["로컬은 샘플을 못 봐요. 글과 막대 인형만 받아요.", "The local model cannot see the sample. It gets only text and a stick figure.", "本地模型看不到样本，只收到文字和火柴人。", "ローカルはサンプルを見られません。文と棒人形だけもらいます。", "Lokal model namunani ko'rmaydi: faqat matn va chizma odamcha.", "Локальная модель не видит образец: только текст и фигурку из палочек.", "Máy cục bộ không thấy mẫu, chỉ nhận chữ và hình người que."],
-"a5": ["그래서 두 번 그렸어. 한 번은 그냥, 한 번은 스타일 그림도 함께!", "So it drew twice: once as is, and once with a style picture!", "所以画了两遍：一遍直接画，一遍加上风格图！", "だから2回描いたよ。1回はそのまま、もう1回はスタイルの絵も一緒に！", "Shuning uchun ikki marta chizdi: avval oddiy, keyin uslub rasmi bilan!", "Поэтому рисовали дважды: просто так и с картинкой стиля!", "Vì thế vẽ hai lần: một lần như thường, một lần kèm ảnh phong cách!"],
 "f0": ["스타일 그림", "Style picture", "风格图", "スタイルの絵", "Uslub rasmi", "Картинка стиля", "Ảnh phong cách"],
 "f1": ["로컬", "Local", "本地", "ローカル", "Lokal", "Локально", "Cục bộ"],
 "f2": ["로컬 + 스타일", "Local + style", "本地 + 风格", "ローカル + スタイル", "Lokal + uslub", "Локально + стиль", "Cục bộ + phong cách"],
-"a6": ["이 그림은 색 점수가 −35점에서 35점으로 올랐어!", "For this picture the color score rose from −35 to 35!", "这张图的色彩分数从 −35 升到 35！", "この絵は色の点数が−35から35に上がったよ！", "Bu rasmda rang bali −35 dan 35 ga ko'tarildi!", "У этого рисунка оценка цвета выросла с −35 до 35!", "Tấm này điểm màu tăng từ −35 lên 35!"],
-"m1": ["움직이는 구조도, 실제 입력, 과정 페이지 네 곳", "animated diagram, real inputs and four process pages", "动态结构图、真实输入与四个过程页面", "動く構造図、実際の入力、過程のページ4つ", "harakatli sxema, haqiqiy kirishlar va to'rtta jarayon sahifasi", "анимированная схема, реальные входы и четыре страницы процесса", "sơ đồ động, đầu vào thật và bốn trang quy trình"],
+"a6": ["같은 장면에 스타일 그림만 더했더니, 색이 GPT 그림에 가까워졌어!", "Same scene, plus one style picture: the colors moved closer to GPT's!", "同一场景，只多给一张风格图，色彩就更接近 GPT 的图了！", "同じ場面にスタイルの絵を足しただけで、色がGPTの絵に近づいたよ！", "Xuddi shu sahnaga faqat uslub rasmi qo'shildi — ranglar GPT rasmiga yaqinlashdi!", "Та же сцена, добавили только картинку стиля, и цвета стали ближе к рисунку GPT!", "Cùng một cảnh, chỉ thêm ảnh phong cách, màu đã gần với tranh GPT hơn!"],
+"m0": ["연구실 식구들의 자세한 대화, GPT와 로컬의 장수가 다른 까닭", "the full lab conversation and why GPT and local counts differ", "实验室成员的详细对话，以及 GPT 与本地张数不同的原因", "研究室のくわしい会話と、GPTとローカルの枚数が違う理由", "laboratoriya a'zolarining batafsil suhbati va rasmlar soni nega farq qilishi", "подробный разговор в лаборатории и почему число рисунков различается", "cuộc trò chuyện đầy đủ và lý do số tranh của GPT và máy cục bộ khác nhau"],
+"r2b": ["316자리의 평균으로 봐도 색 점수가 올랐어요!", "Averaged over all 316 spots, the color score rose too!", "看 316 处的平均值，色彩分数也上升了！", "316か所の平均で見ても、色の点数が上がりました！", "316 ta o'rinning o'rtachasida ham rang bali oshdi!", "И в среднем по 316 местам оценка цвета выросла!", "Tính trung bình 316 vị trí, điểm màu cũng tăng!"],
+"m1": ["움직이는 구조도, 우리가 준 참고 그림, 과정 페이지", "animated diagram, our reference pictures and process pages", "动态结构图、我们提供的参考图与过程页面", "動く構造図、渡した参考の絵、過程のページ", "harakatli sxema, biz bergan namuna rasmlar va jarayon sahifalari", "анимированная схема, наши образцы и страницы процесса", "sơ đồ động, ảnh mẫu đã đưa và các trang quy trình"],
 "r1": ["100점은 같은 샘플을 그린 그림만큼, 0점은 다른 샘플을 그린 그림만큼 비슷하다는 뜻이야.", "100 means as alike as a picture of the same sample; 0 means as alike as a picture of another sample.", "100 分＝和画同一样本的图一样像；0 分＝和画别的样本的图一样像。", "100点は同じサンプルを描いた絵ほど、0点は別のサンプルを描いた絵ほど似ているという意味だよ。", "100 — xuddi shu namuna rasmiday o'xshash, 0 — boshqa namuna rasmiday o'xshash.", "100 — похоже, как рисунок того же образца; 0 — как рисунок другого образца.", "100 là giống như tranh cùng mẫu; 0 là giống như tranh của mẫu khác."],
 "r2": ["스타일 그림을 주니 색 점수가 올랐어요!", "With a style picture, the color score went up!", "给了风格图，色彩分数上升了！", "スタイルの絵をあげたら色の点数が上がりました！", "Uslub rasmi berilgach, rang bali oshdi!", "С картинкой стиля оценка цвета выросла!", "Có ảnh phong cách, điểm màu tăng lên!"],
 "r3": ["구도, 포즈, 배경은 비슷하거나 조금 낮았습니다.", "Layout, pose and background stayed similar or dipped a little.", "构图、姿势、背景差不多或略低。", "構図、ポーズ、背景は同じくらいか少し低めでした。", "Kompozitsiya, poza va fon deyarli bir xil yoki biroz past.", "Композиция, поза и фон — почти так же или чуть ниже.", "Bố cục, tư thế, nền gần như cũ hoặc thấp hơn một chút."],
@@ -70,9 +71,20 @@ body .say>div{border:0;background:#f6f5f3}body .ep{background:#fff;box-shadow:0 
 body nav .tabs:first-child{flex:1 0 100%;gap:0;border-bottom:1px solid var(--line)}body nav .tabs:first-child .tab{border:0;border-bottom:3px solid transparent;border-radius:0;background:none;padding:11px 10px 8px;color:#5c5763}
 body nav .tabs:first-child .tab:hover{color:var(--fg);background:#faf9f7}body nav .tabs:first-child .tab.on{color:var(--fg);font-weight:700;border-bottom-color:#c8553d}body nav .tabs:first-child .tab.on .pid{color:#c8553d}
 body nav .tab.chr{border-color:transparent;background:none;color:var(--fg);padding:5px 11px}body nav .tab.chr.on{background:#f6f5f3}
+/* 도입 이야기의 대화도 만화 장면으로 */
+.itr.itr{max-width:1280px;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:12px;padding:0 32px;box-sizing:border-box}.itr>*{grid-column:span 12}.itr.itr .i-l{grid-column:span 3;min-width:0;margin:0;min-height:250px;border:2px solid #1d1b20;border-radius:6px;background:#fff;display:flex;flex-direction:column;align-items:flex-start;gap:0;overflow:hidden}
+.itr.itr .i-l img{order:2;width:auto;height:140px;max-width:80%;object-fit:contain;margin:auto 0 0 8px;border:0;border-radius:0;background:none}.itr.itr .i-k img{margin:auto 8px 0 auto}
+.itr.itr .i-l>div{order:1;position:relative;max-width:none;margin:12px 12px 18px;background:#fff;border:2px solid #1d1b20;border-radius:20px;padding:7px 14px 9px;font-weight:600;line-height:1.45;overflow-wrap:anywhere}.itr.itr .i-l:lang(ko){word-break:keep-all}.itr.itr .i-l>div>b{font-size:12.5px;font-weight:700;color:#c8553d}
+.itr.itr .i-l>div::before{content:"";position:absolute;left:34px;bottom:-13px;width:18px;height:13px;background:#1d1b20;clip-path:polygon(0 0,100% 0,15% 100%)}.itr.itr .i-k>div::before{left:auto;right:50px;clip-path:polygon(0 0,100% 0,85% 100%)}
+.itr .i-s{margin:4px 0;background:#fff;border:2px solid #1d1b20;border-radius:6px}.itr .i-s strong{color:#c8553d}.itr .i-g{justify-self:center;background:#1d1b20;margin:6px 0 0}
+body .ep .e-l>div{background:#fff;border:2px solid #1d1b20;border-radius:18px;font-weight:600}.zdb>section.cnt,.zdb>section.rfs,.zdb>section.gpu{max-width:none;padding-left:0;padding-right:0;margin-top:24px}
+@media(max-width:1000px){.itr.itr .i-l{grid-column:span 6}}
+@media(max-width:640px){.itr.itr{gap:8px;padding:0 16px}.itr.itr .i-l{grid-column:span 12;min-height:0;flex-direction:row;align-items:flex-end}.itr.itr .i-l img{order:1;width:84px;height:auto;max-height:110px;margin:8px 0 0 4px}.itr.itr .i-l>div{order:2;flex:1;min-width:0;margin:10px 10px 12px 12px}.itr.itr .i-l>div::before{left:-11px;right:auto;bottom:14px;width:11px;height:16px;clip-path:polygon(100% 0,100% 100%,0 80%)}}
 @media(max-width:720px){body nav.bar{position:static}body nav .tabs{min-width:0;max-width:100%}body nav .tabs:first-child{flex-wrap:nowrap;overflow-x:auto}body nav .tabs:first-child .tab{flex:none}}
 </style>"""
 S = "src_577_moa"
+
+def quiet(f): return re.sub(r"(</b>)<span>.*?</span>", r"\1", f[0], count=1), f[1]      # 주판봇의 한마디는 첫 띠에만
 
 def build(lang):
     k = K.Kit(TXT, lang, "img/manga"); t = k.t
@@ -80,20 +92,32 @@ def build(lang):
     q = t("q").split("|"); O, B, V = "#c2410c", "#2b6cb0", "#6741d9"
     gpt, loc, sty = f"img/thumb/full/{S}.webp", f"img/thumb/local/{S}.webp", f"img/thumb/style_local/{S}.webp"
     m1 = k.board(
-        k.pn(1, "", "a1", "doctor_E07", f'<div class="zpr zq2">{k.img("img/guide/src_577.webp", "pt")}{k.img("img/color/src_577.webp", "pt")}</div>'),
-        k.pn(2, "", "a2", "moa_E08", '<div class="zpr zq2">' + "".join(k.img(f"img/refs/{c}_face.webp", "sq") for c in ("haru", "sia", "moa", "teacher")) + "</div>"),
-        k.pn(3, "", "a3", "jupanbot_E12", f'<div class="zpr" style="max-width:170px">{k.fig(gpt, "GPT", "g")}</div>'),
-        k.pn(4, "w5", "a4", "haru_E20", f'<div class="zpr zq2" style="align-items:center">{k.img("img/guide/src_577.webp", "pt")}<div class="zslip"><i>▬▬▬▬</i><i>▬▬▬</i><i>▬▬▬▬▬</i><i>▬▬</i></div></div>'),
-        k.pn(5, "w7 f hero", "a5", "doctor_E08", f'<div class="zpr zq3">{k.fig("img/style_s/G04_moa.webp", t("f0"), "s")}{k.fig(loc, t("f1"), "l")}{k.fig(sty, t("f2"), "s")}</div>'),
-        k.pn(6, "w12", "a6", "fruitfly_E07", f'<div class="zpr zmix" style="grid-template-columns:repeat(3,minmax(0,130px)) minmax(0,1fr)">{k.fig(gpt, "GPT", "g")}{k.fig(loc, t("f1"), "l")}{k.fig(sty, t("f2"), "s")}<div class="zw">{k.bars([(t("f1"), -35, B), (t("f2"), 35, V)], -50, 50)}</div></div>'))
+        k.pn(1, "w6", "a1", "doctor_E07", f'<div class="zpr zq2">{k.img("img/guide/src_577.webp", "pt")}{k.img("img/color/src_577.webp", "pt")}</div>'),
+        k.pn(2, "w6", "a2", "moa_E08", '<div class="zpr zq4">' + "".join(k.img(f"img/refs/{c}_face.webp", "sq") for c in ("haru", "sia", "moa", "teacher")) + "</div>"),
+        k.pn(3, "w6", "a3", "jupanbot_E12", f'<div class="zpr" style="max-width:170px">{k.fig(gpt, "GPT", "g")}</div>'),
+        k.pn(4, "w6", "a4", "haru_E20", f'<div class="zpr zq2" style="align-items:center">{k.img("img/guide/src_577.webp", "pt")}<div class="zslip"><i>▬▬▬▬</i><i>▬▬▬</i><i>▬▬▬▬▬</i><i>▬▬</i></div></div>'))
+    m2 = k.board(k.pn(1, "w12 hero", "a6", "fruitfly_E07", f'<div class="zpr zmix" style="grid-template-columns:repeat(4,minmax(0,130px)) minmax(0,1fr)">{k.fig("img/style_s/G04_moa.webp", t("f0"), "s")}{k.fig(loc, t("f1"), "l")}{k.fig(sty, t("f2"), "s")}{k.fig(gpt, "GPT", "g")}<div class="zw"><span class="zsub">{q[0]}</span>{k.bars([(t("f1"), -35, B), (t("f2"), 35, V)], -50, 50)}</div></div>'))
     m4 = k.board(
         k.pn(1, "w5", "r1", "doctor_E07", '<div class="zpr"><div class="zbig" style="font-size:30px">0 → 100</div></div>'),
-        k.pn(2, "w7 f", "r2", "haru_E01", f'<div class="zpr"><span class="zsub">{q[0]}</span>{k.bars([(t("f1"), -3.7, B), (t("f2"), 10.6, V)], -10, 30)}</div>'),
+        k.pn(2, "w7 f", "r2b", "haru_E01", f'<div class="zpr"><span class="zsub">{q[0]}</span>{k.bars([(t("f1"), -3.7, B), (t("f2"), 10.6, V)], -10, 30)}</div>'),
         k.pn(3, "w6", "r3", "sia_E10", f'<div class="zpr">' + "".join(f'<span class="zsub">{n}</span>{k.bars([(t("f1"), a, B), (t("f2"), b, V)], 0, 30)}' for n, a, b in ((q[1], 22.1, 19.2), (q[2], 20.0, 19.8), (q[3], 24.7, 22.8))) + "</div>"),
         k.pn(4, "w6", "r4", "fruitfly_E07", f'<div class="zpr"><div class="zbig">324</div><span class="zsub">{t("r4n")}</span></div>'),
         k.pn(5, "w12 hero", "r5", "moa_E08", f'<div class="zcr" style="padding:0;justify-content:flex-start">{"".join(f"<img src=img/manga/{x}.webp alt={chr(34)}{chr(34)} loading=lazy>" for x in ("haru_E09", "jupanbot_E09", "teacher_E08"))}</div>'))
-    s = K.wrap(s, r'(<section class="flw" id="flow">.*?</h2>)(.*?)(</section>)', m1, k.fold("m1"))
-    s = K.wrap(s, r'(<section class="res" id="res">.*?</h2>)(.*?)(</section>)', m4, k.fold("m4"))
+    # 차례: 도입 이야기 → 1 이 갤러리가 하는 일 → 2 ref와 스타일 → 3 나온 그림 → 4 결과. 딸린 설명은 각 번호의 펼쳐보기 안으로 모은다
+    def cut(pat):
+        nonlocal s
+        m = re.search(pat, s, re.S); assert m, (p, pat); s = s[:m.start()] + s[m.end():]; return m[0].strip()
+    cnt, refs, gpu = cut(r'<!-- count:start -->.*?<!-- count:end -->\n?'), cut(r'<section class="rfs" id="refs">.*?</section>\n?'), cut(r'<section class="gpu">.*?</section>\n?')
+    lab, flow = cut(r'<section class="lab" id="lab">.*?</section>\n?'), cut(r'<section class="flw" id="flow">.*?</section>\n?')
+    no = lambda x, n: re.sub(r'(<span class="no">)\d(</span>)', rf"\g<1>{n}\2", x, count=1)
+    def box(x, n, what, board, more, first=False):
+        m = re.fullmatch(r'(<section.*?</h2>)(.*)(</section>)', no(x, n), re.S); f = k.fold(what); f = f if first else quiet(f)
+        return m[1] + K.mg(board) + f[0] + m[2].strip() + "\n" + "\n".join(more) + f[1] + m[3] + "\n"
+    i = s.index('<section class="exs"')
+    s = s[:i] + box(lab, 1, "m0", m1, [cnt], True) + box(flow, 2, "m1", m2, [refs, gpu]) + s[i:]
+    s = K.wrap(s, r'(<section class="res" id="res">.*?</h2>)(.*?)(</section>)', m4, quiet(k.fold("m4")))
+    s = re.sub(r'(<a class="i-g" href=")#flow"', r'\1#lab"', s)
+    s = re.sub(r'img/intro/((?:haru|sia|moa|teacher|doctor|jupanbot|fruitfly|x3)_)e(\d\d)\.webp', r"img/manga/\1E\2.webp", s)
     s = s.replace('<nav class="bar">', K.mg(f'<div style="max-width:1360px;margin:40px auto 0;padding:0 32px;box-sizing:border-box">{k.guide("moa_E08", "g0", ("g1", "g2", "g3"))}</div>') + '<nav class="bar">', 1)
     s = s.replace("</h1>", "</h1>" + K.mg(K.CSS + CSS + k.steps(["s1", "s2", "s3", "s4", "s5"])), 1)
     open(p, "w", encoding="utf-8").write(s)
@@ -109,7 +133,6 @@ def put(s, mark, x, after=False):
     assert mark in s, mark
     return s.replace(mark, mark + K.mg(x) if after else K.mg(x) + mark, 1)
 def three(k): return f'<div class="zpr zq3">{k.fig(GPT, "GPT", "g")}{k.fig(LOC, k.t("f1"), "l")}{k.fig(STY, k.t("f2"), "s")}</div>'
-def quiet(f): return re.sub(r"(</b>)<span>.*?</span>", r"\1", f[0], count=1), f[1]      # 주판봇의 한마디는 첫 띠에만
 
 def build_process(lang):
     p, s, k = page("process", lang)
