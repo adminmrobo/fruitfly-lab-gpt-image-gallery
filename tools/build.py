@@ -504,7 +504,7 @@ def build_index():
 <nav class="bar"><div class="in"><div class="tabs">{tabs}</div><span class="sep"></span><div class="tabs">{chips}</div><span class="spacer"></span>
 <div class="filters vw"><button class="on" data-v="all3">셋 다</button><button data-v="gpt">GPT</button><button data-v="loc">로컬</button><button data-v="st">로컬+화풍</button></div><div class="filters"><button class="on" data-f="all">모두</button><button data-f="got">도착한 그림</button><button data-f="wait">준비 중</button></div></div></nav>
 <main><p class="hint">👆 <b>그림이나 번호의 [구조 분해 보기]를 누르면</b> 그 번호의 {SAMPLE}을 열 가지(포즈·카메라·구도·배경·헤어·의상·비율·피부색·감정·화풍)로 나눠 읽은 페이지와, GPT·로컬 결과를 나란히 놓고 실제로 돌린 프롬프트까지 볼 수 있습니다.</p>{"".join(secs)}</main>
-{epilogue_section.section("ko")}<footer><p>원본은 GPT 이미지 생성(라벨 <span class="lb gpt">GPT-6.2 Sol (ChatGPT ImageGen)</span>)으로 그렸습니다. 참고 그림은 1 {SAMPLE} · 2 같은 카테고리의 화풍 이미지 · 3 캐릭터 얼굴 그림이고, 두 명 샘플(src_537 · 557 · 573)은 4 짝 캐릭터 얼굴 그림을 더했습니다. 색 코드 · 채도 · 밝기 · 대비는 샘플 픽셀에서 계산한 값입니다. 로컬 그림은 회원님 서버의 Qwen-Image-2.1로 그렸습니다. 앞선 508장은 <a href="{SRC_SITE}index.html">그림 한 장 구조 분해</a>에 있습니다.</p><p>{AUTHOR}</p></footer>
+{epilogue_section.section("ko")}<footer><p>원본은 GPT 이미지 생성(라벨 <span class="lb gpt">GPT-6.2 Sol (ChatGPT ImageGen)</span>)으로 그렸습니다. 참고 그림은 1 {SAMPLE} · 2 같은 카테고리의 화풍 이미지 · 3 캐릭터 얼굴 그림이고, 두 명 샘플(src_537 · 557 · 573)은 4 짝 캐릭터 얼굴 그림을 더했습니다. 색 코드 · 채도 · 밝기 · 대비는 샘플 픽셀에서 계산한 값입니다. 로컬 그림은 연구실 로컬 서버의 Qwen-Image-2.1로 그렸습니다. 앞선 508장은 <a href="{SRC_SITE}index.html">그림 한 장 구조 분해</a>에 있습니다.</p><p>{AUTHOR}</p></footer>
 <script>{JS_INDEX}</script></body></html>'''
     open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write(
         page_head(t="초파리 연구실 이미지 생성 비교 갤러리", d="실사풍 작화 샘플 82장을 연구실 캐릭터로 바꿔 그린 GPT 제작본과 로컬 · 로컬 + 화풍 그림 1,016장을 카테고리별로 견줍니다.") + body)
