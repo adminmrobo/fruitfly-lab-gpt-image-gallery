@@ -19,7 +19,7 @@ CSS = """<style>
 .zmg{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:12px;margin:14px 0}
 .zpn{position:relative;grid-column:span 4;min-width:0;min-height:320px;border:2px solid var(--i);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;background:#fff}
 .zpn.w5{grid-column:span 5}.zpn.w6{grid-column:span 6}.zpn.w7{grid-column:span 7}.zpn.w12{grid-column:span 12;min-height:0}
-.zpn.hero{background:repeating-conic-gradient(from 0deg at 26% 72%,#fff 0 5deg,#f6f1e4 5deg 7deg,#fff 7deg 11deg)}
+.zpn.hero{background:radial-gradient(#efe7da 1.5px,transparent 1.8px) 0 0/16px 16px,#fff}
 .zk{position:absolute;left:10px;top:6px;color:var(--m);font-weight:700;font-size:14px}
 .zbb{position:relative;z-index:1;margin:14px 14px 0 40px;align-self:flex-start;background:#fff;border:2px solid var(--i);border-radius:22px;padding:9px 16px;font-weight:600;font-size:16px;line-height:1.45;text-wrap:balance;overflow-wrap:anywhere}.zbb:lang(ko){word-break:keep-all}
 .zbb::after{content:"";position:absolute;left:34px;bottom:-13px;width:18px;height:13px;background:var(--i);clip-path:polygon(0 0,100% 0,15% 100%)}.zbb::before{content:"";position:absolute;left:37px;bottom:-8px;width:12px;height:10px;background:#fff;clip-path:polygon(0 0,100% 0,15% 100%);z-index:1}
