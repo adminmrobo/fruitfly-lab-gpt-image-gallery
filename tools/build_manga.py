@@ -1,4 +1,5 @@
 # index*.html 7개 언어판에 표지 아래 다섯 단계, 만화 대시보드(1 방법 · 4 분석 결과), 고르기 안내를 넣고 원래 설명은 펼쳐보기로 감싼다.
+# 상세 페이지 process · analysis · structure도 같은 형식이다(build_process · build_analysis · build_structure).
 #   python3 tools/build_manga.py   (몇 번 돌려도 같다. 첫 화면을 다시 만들었으면 이것도 돌린다)
 import os, re
 import manga_kit as K
@@ -31,6 +32,36 @@ TXT = {
 "g1": ["스타일 고르기|파스텔 빛부터 캐주얼 톤까지 11가지", "Pick a style|Eleven, from pastel light to casual tones", "选画风|从柔和粉彩到休闲色调，共 11 种", "スタイルを選ぶ|パステルからカジュアルまで11種類", "Uslub tanlang|Pasteldan kundalik ranggacha 11 xil", "Выберите стиль|Одиннадцать: от пастели до повседневного", "Chọn phong cách|11 kiểu, từ phấn nhạt đến thường ngày"],
 "g2": ["인물 고르기|네 명 가운데 보고 싶은 사람만", "Pick characters|Show only the ones you want", "选人物|只看想看的人", "人物を選ぶ|4人の中から見たい人だけ", "Qahramonni tanlang|Faqat xohlaganingizni ko'ring", "Выберите героинь|Только тех, кто нужен", "Chọn nhân vật|Chỉ xem người bạn muốn"],
 "g3": ["그림 누르기|실제로 쓴 글과 비교 결과가 나와요", "Click a picture|See the real prompt and the comparison", "点击图片|查看真实提示词和比较结果", "絵を押す|実際の文と比較結果が出ます", "Rasmni bosing|Haqiqiy matn va taqqoslash chiqadi", "Нажмите на рисунок|Откроются текст и сравнение", "Bấm vào tranh|Xem câu lệnh thật và kết quả so sánh"],
+"p1": ["그림 한 장이 만들어진 과정을 처음부터 다시 틀어 볼 수 있어.", "You can replay how one picture was made, from start to finish.", "可以从头重播一张图的制作过程。", "絵1枚ができるまでを最初から再生できるよ。", "Bitta rasm qanday yaratilganini boshidan qayta ko'rish mumkin.", "Можно с самого начала посмотреть, как создавался один рисунок.", "Có thể xem lại từ đầu quá trình tạo ra một bức tranh."],
+"p2": ["GPT는 샘플 그림을 직접 보고, 로컬은 글과 막대 인형으로 받아요.", "GPT sees the sample itself; the local model gets text and a stick figure.", "GPT 直接看样本，本地模型只收到文字和火柴人。", "GPTはサンプルを直接見て、ローカルは文と棒人形でもらいます。", "GPT namunani o'zi ko'radi, lokal esa matn va chizma odamcha oladi.", "GPT видит сам образец, а локальная модель получает текст и фигурку.", "GPT nhìn thẳng mẫu, còn máy cục bộ nhận chữ và hình người que."],
+"p3": ["로컬은 잡음에서 시작해 25번 다듬어요.", "The local model starts from noise and refines it 25 times.", "本地模型从噪点开始，修 25 次。", "ローカルはノイズから始めて25回整えます。", "Lokal model shovqindan boshlab 25 marta sayqallaydi.", "Локальная модель начинает с шума и правит 25 раз.", "Máy cục bộ bắt đầu từ nhiễu và chỉnh 25 lần."],
+"p4": ["GPT 속은 공개되지 않았어요. 그래서 모르는 건 모른다고 적었습니다!", "GPT's inside is not public. So we wrote “unknown” where we do not know!", "GPT 内部没有公开。不知道的就写不知道！", "GPTの中は公開されていません。だから分からないことは分からないと書きました！", "GPT ichki tuzilishi ochiq emas. Shuning uchun bilmaganimizni “noma'lum” deb yozdik!", "Устройство GPT не раскрыто. Поэтому о неизвестном так и написали!", "Bên trong GPT không được công khai. Điều gì chưa biết thì ghi là chưa biết!"],
+"pg": ["그림을 고르고 ▶ 단추를 누르세요. 그다음은 구경만 하면 돼요!", "Pick a picture and press ▶. Then just watch!", "选一张图，按 ▶，然后看就行！", "絵を選んで▶を押してください。あとは見るだけ！", "Rasmni tanlab ▶ ni bosing. Keyin faqat tomosha qiling!", "Выберите рисунок и нажмите ▶. Дальше просто смотрите!", "Chọn một bức rồi bấm ▶. Sau đó chỉ việc xem!"],
+"pg1": ["고르기|샘플 한 장과 인물 한 명", "Pick|One sample and one character", "选择|一张样本和一个人物", "選ぶ|サンプル1枚と人物1人", "Tanlang|Bitta namuna va bitta qahramon", "Выберите|Один образец и одну героиню", "Chọn|Một mẫu và một nhân vật"],
+"pg2": ["▶ 누르기|단계가 차례로 켜져요", "Press ▶|The steps light up in order", "按 ▶|各步骤依次亮起", "▶を押す|段階が順番に点きます", "▶ ni bosing|Bosqichlar birma-bir yonadi", "Нажмите ▶|Шаги загораются по очереди", "Bấm ▶|Các bước lần lượt sáng lên"],
+"pg3": ["기록 누르기|쉬운 해설이 나와요", "Click a log line|A simple explanation appears", "点击记录|显示简单解说", "記録を押す|やさしい解説が出ます", "Yozuvni bosing|Oddiy izoh chiqadi", "Нажмите на запись|Появится простое пояснение", "Bấm vào dòng ghi|Hiện lời giải thích dễ hiểu"],
+"pm": ["이 페이지를 읽는 법과 숫자의 출처", "how to read this page and where the numbers come from", "本页读法与数字来源", "このページの読み方と数字の出典", "sahifani o'qish usuli va raqamlar manbasi", "как читать страницу и откуда числа", "cách đọc trang này và nguồn số liệu"],
+"t1": ["길은 셋으로 갈라져요. GPT, 로컬, 그리고 로컬 + 스타일!", "The road splits in three: GPT, local, and local + style!", "路分成三条：GPT、本地、本地 + 风格！", "道は3つに分かれます。GPT、ローカル、ローカル + スタイル！", "Yo'l uchga bo'linadi: GPT, lokal va lokal + uslub!", "Дорога делится на три: GPT, локально и локально + стиль!", "Đường chia làm ba: GPT, cục bộ, và cục bộ + phong cách!"],
+"t2": ["같은 자리끼리 나란히 놓고 견줘. 딱 맞게 견줄 수 있는 자리는 316곳이야.", "We compare the same spots side by side. 316 spots match one to one.", "把相同位置并排比较。能一对一比较的有 316 处。", "同じ場所どうしを並べて比べるよ。1対1で比べられるのは316か所。", "Bir xil o'rinlarni yonma-yon solishtiramiz. Aniq mos keladigani 316 ta.", "Сравниваем одинаковые места рядом. Один к одному совпадают 316.", "So sánh các vị trí giống nhau. Có 316 vị trí khớp một đối một."],
+"tg": ["아래 구조도에서 ▶ 단추를 누르면 연구실 식구들이 차례로 설명해요!", "Press ▶ in the diagram below and the lab crew explains it step by step!", "按下面结构图的 ▶，实验室成员会依次讲解！", "下の構造図で▶を押すと、研究室のみんなが順番に説明します！", "Pastdagi sxemada ▶ ni bosing, laboratoriya a'zolari navbat bilan tushuntiradi!", "Нажмите ▶ на схеме ниже, и команда лаборатории всё объяснит по шагам!", "Bấm ▶ ở sơ đồ bên dưới, mọi người trong phòng thí nghiệm sẽ giải thích lần lượt!"],
+"tm": ["세 길의 자세한 구조도와 낱말 풀이", "detailed diagrams of the three paths and terms", "三条路的详细结构图与名词解释", "3つの道の詳しい構造図と用語", "uch yo'lning batafsil sxemasi va atamalar", "подробные схемы трёх путей и термины", "sơ đồ chi tiết của ba đường và thuật ngữ"],
+"h1": ["어떻게 쟀나", "How we measured", "怎么测的", "どう測ったか", "Qanday o'lchadik", "Как мы измеряли", "Đo bằng cách nào"],
+"h2": ["무엇이 달라졌나", "What changed", "有什么变化", "何が変わったか", "Nima o'zgardi", "Что изменилось", "Điều gì thay đổi"],
+"h3": ["점수가 낮은 까닭", "Why some scores are low", "分数低的原因", "点数が低い理由", "Nega ba'zi ballar past", "Почему некоторые баллы низкие", "Vì sao có điểm thấp"],
+"h4": ["기록과 출처", "Records and sources", "记录与出处", "記録と出典", "Yozuvlar va manbalar", "Записи и источники", "Ghi chép và nguồn"],
+"n1": ["GPT 그림을 기준으로 두고, 로컬 그림이 얼마나 비슷한지 여섯 가지로 쟀어.", "With the GPT picture as the yardstick, we checked six things.", "以 GPT 的图为基准，从六个方面测相似度。", "GPTの絵を基準に、ローカルの絵がどれだけ似ているかを6つで測ったよ。", "GPT rasmini mezon qilib, lokal rasm qanchalik o'xshashini olti jihatdan o'lchadik.", "Взяли рисунок GPT за эталон и проверили сходство по шести пунктам.", "Lấy tranh GPT làm chuẩn, ta đo độ giống theo sáu mục."],
+"n1l": ["색|구도|카메라|포즈|비율|배경", "Color|Layout|Camera|Pose|Proportion|Background", "色彩|构图|镜头|姿势|比例|背景", "色|構図|カメラ|ポーズ|比率|背景", "Rang|Kompozitsiya|Kamera|Poza|Nisbat|Fon", "Цвет|Композиция|Камера|Поза|Пропорции|Фон", "Màu|Bố cục|Máy quay|Tư thế|Tỉ lệ|Nền"],
+"n2": ["구도는 두 그림의 사람 자리를 포개 봐요. 많이 겹칠수록 점수가 높아요.", "For layout, we lay one figure over the other. More overlap, higher score.", "构图是把两张图的人物位置叠起来看，重叠越多分越高。", "構図は2枚の人物の位置を重ねます。たくさん重なるほど高得点。", "Kompozitsiyada ikki rasmdagi odam o'rnini ustma-ust qo'yamiz. Qancha ko'p qoplansa, ball shuncha yuqori.", "Для композиции накладываем фигуры друг на друга. Больше совпадение, выше балл.", "Với bố cục, ta chồng vị trí người của hai tranh. Chồng càng nhiều, điểm càng cao."],
+"n3": ["포즈는 뼈대 점 17개가 얼마나 가까운지 봐요!", "For pose, we see how close 17 body points are!", "姿势是看 17 个骨架点有多接近！", "ポーズは骨組みの点17個がどれだけ近いかを見ます！", "Pozada 17 ta skelet nuqtasi qanchalik yaqinligiga qaraymiz!", "Для позы смотрим, насколько близки 17 точек скелета!", "Với tư thế, ta xem 17 điểm khung xương gần nhau đến đâu!"],
+"n4": ["애니 그림에서는 뼈대 점을 찾기 어려워. 코를 찾은 샘플이 이만큼뿐이야.", "Body points are hard to find in anime pictures. The nose was found in only this many samples.", "动漫图里很难找到骨架点。能找到鼻子的样本只有这么多。", "アニメの絵では骨組みの点を見つけにくい。鼻が見つかったサンプルはこれだけ。", "Anime rasmda skelet nuqtalarini topish qiyin. Burun topilgan namunalar shuncha, xolos.", "В аниме-рисунках точки скелета найти трудно. Нос нашли только в стольких образцах.", "Khó tìm điểm khung xương trong tranh anime. Chỉ ngần này mẫu tìm được mũi."],
+"n5": ["옷 길이가 달라진 그림도 있어요. 글에 길이를 안 적은 그림이 이렇게 많았거든요!", "Some clothes changed length. This many texts never mentioned it!", "有些衣服长短变了。没写长度的文字有这么多！", "服の長さが変わった絵もあります。文に長さを書いていないものがこんなに多かったんです！", "Ba'zi kiyimlar uzunligi o'zgargan. Shuncha matnda uzunlik yozilmagan edi!", "На некоторых рисунках изменилась длина одежды. В стольких текстах она не указана!", "Có tranh bị đổi độ dài trang phục. Từng này đoạn chữ không ghi độ dài!"],
+"n6": ["로컬이 328자리를 모두 그리는 데 걸린 시간이에요. 저는 안 졸았습니다!", "This is how long the local model took for all 328 spots. I did not doze off!", "这是本地画完全部 328 处的时间。我可没打瞌睡！", "ローカルが328か所すべてを描くのにかかった時間です。私は寝ていません！", "Lokal model 328 o'rinni chizishga shuncha vaqt sarfladi. Men mudramadim!", "Столько времени ушло у локальной модели на все 328 мест. Я не задремал!", "Đây là thời gian máy cục bộ vẽ hết 328 vị trí. Tôi không hề ngủ gật!"],
+"r3b": ["카메라, 구도, 포즈, 배경은 비슷하거나 낮아졌습니다.", "Camera, layout, pose and background stayed similar or dropped.", "镜头、构图、姿势、背景差不多或有所下降。", "カメラ、構図、ポーズ、背景は同じくらいか下がりました。", "Kamera, kompozitsiya, poza va fon deyarli bir xil yoki pasaygan.", "Камера, композиция, поза и фон: почти так же или ниже.", "Máy quay, bố cục, tư thế, nền gần như cũ hoặc giảm."],
+"hr": ["시간", "hours", "小时", "時間", "soat", "часа", "giờ"],
+"nm1": ["실험 설계, 점수 계산법, 움직여 보는 실험 여섯 가지", "experiment design, scoring and six hands-on demos", "实验设计、评分方法与六个互动实验", "実験の設計、点数の計算、動かせる実験6つ", "tajriba dizayni, ball hisobi va oltita amaliy sinov", "план эксперимента, подсчёт баллов и шесть интерактивных опытов", "thiết kế thí nghiệm, cách tính điểm và sáu thử nghiệm tương tác"],
+"nm2": ["항목별, 인물별, 스타일별 점수", "scores by item, character and style", "按项目、人物、画风的分数", "項目別、人物別、スタイル別の点数", "jihat, qahramon va uslub bo'yicha ballar", "баллы по пунктам, героиням и стилям", "điểm theo mục, nhân vật và phong cách"],
+"nm3": ["포즈, 달라진 점, 신체 비율을 하나씩 살펴본 기록", "a closer look at pose, changes and body proportions", "逐项查看姿势、变化与身体比例", "ポーズ、変わった点、体の比率を一つずつ見た記録", "poza, o'zgarishlar va tana nisbati bo'yicha batafsil", "подробно о позе, изменениях и пропорциях тела", "xem kỹ tư thế, thay đổi và tỉ lệ cơ thể"],
+"nm4": ["다시 그린 기록, 시간과 비용, 사라진 정보, 참고 문헌", "redrawn pictures, time and cost, lost information and references", "重画记录、时间与费用、丢失的信息、参考文献", "描き直しの記録、時間と費用、消えた情報、参考文献", "qayta chizilganlar, vaqt va xarajat, yo'qolgan ma'lumot, adabiyotlar", "перерисовки, время и стоимость, потерянные данные, литература", "ghi chép vẽ lại, thời gian và chi phí, thông tin bị mất, tài liệu"],
 }
 CSS = "<style>" + K.TIDY + """
 body .badge{display:block;background:none;color:var(--mute);padding:0;margin:6px 0 0}body .badge b.bg-gpt{color:#c2410c}body .badge b.bg-loc{color:#2b6cb0}body .badge b.bg-st{color:#6741d9}
@@ -67,6 +98,60 @@ def build(lang):
     s = s.replace("</h1>", "</h1>" + K.mg(K.CSS + CSS + k.steps(["s1", "s2", "s3", "s4", "s5"])), 1)
     open(p, "w", encoding="utf-8").write(s)
 
+SUB = """<style>html:root{--bg:#fff;--line:#e7e5e1}body{background:#fff}.zd>summary{color:#1d1b20}.zd .zdb>section.s{border:0;padding-top:14px}.zgt{font-size:24px;margin:44px 0 6px;letter-spacing:-.01em}body.embed .zsh,body.efull .zsh{display:none}.zdb .dgw{margin-top:0}.ztc{width:auto;height:170px;max-width:100%;object-fit:contain;display:inline-block;vertical-align:bottom}.zr4{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 28px}@media(max-width:640px){.zr4.zr4{grid-template-columns:minmax(0,1fr)}}</style><script>/* 첫 화면에서 특정 부분으로 바로 온 사람에게는 만화를 접어 둔다. 메뉴로 펼쳐보기 안을 찾아가면 먼저 펼친다 */document.addEventListener("DOMContentLoaded",function(){if(/[?&](part|embed)=/.test(location.search))document.querySelectorAll(".zsh").forEach(function(e){e.hidden=true});go(location.hash)});function go(h){var t=/^#[a-z]\\w*$/i.test(h)&&document.getElementById(h.slice(1)),d=t&&t.closest("details.zd");if(d){d.open=true;t.scrollIntoView()}}addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)go(a.hash)});</script>"""
+GPT, LOC, STY = f"img/thumb/full/{S}.webp", f"img/thumb/local/{S}.webp", f"img/thumb/style_local/{S}.webp"
+
+def page(name, lang):
+    p = f"{ROOT}/{name}{'' if lang == 'ko' else '.' + lang}.html"
+    return p, K.strip(open(p, encoding="utf-8").read()), K.Kit(TXT, lang, "img/manga")
+def save(p, s): open(p, "w", encoding="utf-8").write(s)
+def put(s, mark, x, after=False):
+    assert mark in s, mark
+    return s.replace(mark, mark + K.mg(x) if after else K.mg(x) + mark, 1)
+def three(k): return f'<div class="zpr zq3">{k.fig(GPT, "GPT", "g")}{k.fig(LOC, k.t("f1"), "l")}{k.fig(STY, k.t("f2"), "s")}</div>'
+def quiet(f): return re.sub(r"(</b>)<span>.*?</span>", r"\1", f[0], count=1), f[1]      # 주판봇의 한마디는 첫 띠에만
+
+def build_process(lang):
+    p, s, k = page("process", lang)
+    b = k.board(k.pn(1, "", "p1", "doctor_E07", f'<div class="zpr" style="max-width:170px">{k.fig(LOC, k.t("f1"), "l")}</div>'),
+        k.pn(2, "w7 f", "p2", "haru_E20", f'<div class="zpr zq3" style="align-items:center">{k.fig(GPT, "GPT", "g")}{k.img("img/guide/src_577.webp", "pt")}<div class="zslip"><i>▬▬▬▬</i><i>▬▬▬</i><i>▬▬▬▬▬</i></div></div>').replace("zpn w7", "zpn w8"),
+        k.pn(3, "w6", "p3", "teacher_E07", '<div class="zpr"><div class="zbig">× 25</div></div>'),
+        k.pn(4, "w6", "p4", "jupanbot_E09", '<div class="zpr"><div class="zbig">GPT ?</div></div>'))
+    s = put(s, '<div class="ctl">', K.CSS + SUB + "<style>.zpn.w8{grid-column:span 8}@media(max-width:1000px){.zpn.w8{grid-column:span 12}.zmg>.zpn:first-child{grid-column:span 12}}</style>" + f'<div class="wrap zsh">{b}{k.guide("moa_E08", "pg", ("pg1", "pg2", "pg3"))}</div>')
+    m = re.search(r'<div class="box notesbox".*?</ul></div>', s, re.S); f = k.fold("pm")
+    save(p, s[:m.start()] + f[0].replace('class="zd"', 'class="zd zsh"') + m[0] + f[1] + s[m.end():])
+
+def build_structure(lang):
+    p, s, k = page("structure", lang)
+    b = k.board(k.pn(1, "", "a1", "doctor_E07", f'<div class="zpr zq2">{k.img("img/guide/src_577.webp", "pt")}{k.img("img/color/src_577.webp", "pt")}</div>'),
+        k.pn(2, "", "t1", "haru_E01", three(k)), k.pn(3, "f", "t2", "fruitfly_E07", '<div class="zpr"><div class="zbig">316</div><span class="zsub">/ 328</span></div>'))
+    s = put(s, '<section class="dgs">', K.CSS + SUB + b + f'<div class="zlg"><img src="img/manga/moa_E08.webp" alt=""><div><div class="zbb">{k.t("tg")}</div></div></div>', True)
+    save(p, K.wrap(s, r'(</script></div>\s*)(<div class="dgw">.*?</ul>)(</section>)', "", k.fold("tm")))
+
+def build_analysis(lang):
+    p, s, k = page("analysis", lang); t = k.t; q, n6 = t("q").split("|"), t("n1l").split("|"); B, V = "#2b6cb0", "#6741d9"
+    row = lambda nm, a, b: f'<span class="zsub">{nm}</span>' + k.bars([(t("f1"), a, B), (t("f2"), b, V)], -10, 60)
+    box = '<svg viewBox="0 0 120 130" style="width:100%;max-width:170px" aria-hidden="true"><rect x="28" y="10" width="62" height="100" fill="#8fc7a0"/><rect x="12" y="10" width="78" height="112" fill="none" stroke="#c2410c" stroke-width="4"/><rect x="28" y="4" width="78" height="106" fill="none" stroke="#6741d9" stroke-width="4"/></svg>'
+    groups = [("flow", "res", "h1", "nm1", k.board(
+            k.pn(1, "", "n1", "doctor_E07", '<div class="zpr">' + k.slip(*n6) + "</div>"), k.pn(2, "", "n2", "teacher_E07", f'<div class="zpr">{box}</div>'),
+            k.pn(3, "f", "n3", "haru_E01", f'<div class="zpr" style="max-width:170px">{k.img("img/guide/src_577.webp", "pt")}</div>'))),
+        ("res", "pose", "h2", "nm2", k.board(
+            k.pn(1, "w5", "r1", "doctor_E08", '<div class="zpr"><div class="zbig" style="font-size:28px">0 → 100</div></div>'),
+            k.pn(2, "w7 f", "r2", "haru_E01", f'<div class="zpr">{row(q[0], -7.0, 10.5)}</div>'),
+            k.pn(3, "w12", "r3b", "sia_E10", '<div class="zpr zr4">' + "".join(f"<div>{row(*x)}</div>" for x in ((n6[2], 54.3, 47.2), (q[1], 24.8, 20.0), (q[2], 10.1, 9.0), (q[3], 37.5, 32.4))) + "</div>"))),
+        ("pose", "fail", "h3", "nm3", k.board(
+            k.pn(1, "", "r4", "fruitfly_E07", f'<div class="zpr"><div class="zbig">324</div><span class="zsub">{t("r4n")}</span></div>'),
+            k.pn(2, "", "n4", "doctor_E12", '<div class="zpr"><div class="zbig">29</div><span class="zsub">/ 82</span></div>'),
+            k.pn(3, "f", "n5", "haru_E04", '<div class="zpr"><div class="zbig">280</div><span class="zsub">/ 328</span></div>'))),
+        ("fail", None, "h4", "nm4", k.board(
+            k.pn(1, "w6", "n6", "jupanbot_E12", f'<div class="zpr"><div class="zbig">{k.dec(7.6)}</div><span class="zsub">{t("hr")}</span></div>'),
+            k.pn(2, "w6 hero", "r5", "moa_E08", f'<div style="flex:1;align-self:flex-end;text-align:right">{k.img("img/manga/teacher_E08.webp", "ztc")}</div>')))]
+    for i, (a, z, h, what, b) in enumerate(groups):
+        x = s.index(f'<section class="s" id="{a}">'); y = s.index(f'<section class="s" id="{z}">' if z else "<footer>", x)
+        f = k.fold(what); f = f if i == 0 else quiet(f)
+        s = s[:x] + K.mg(f'<h2 class="zgt">{t(h)}</h2>{b}') + f[0] + s[x:y] + f[1] + s[y:]
+    save(p, put(s, '<nav class="toc">', K.CSS + SUB))
+
 if __name__ == "__main__":
-    for l in K.LANGS: build(l)
+    for l in K.LANGS: build(l); build_process(l); build_structure(l); build_analysis(l)
     print("만화 대시보드:", " ".join(K.LANGS))
